@@ -516,6 +516,145 @@ STUDY_DATA.push({
           explanation: "A área do retângulo formado sob a reta v × t corresponde a base (Δt) × altura (v) = deslocamento (ΔS)."
         }
       ]
+    },
+     {
+      id: "fis-cinematica-muv-graficos",
+      title: "Cinemática: MUV, Queda Livre e Gráficos",
+      mindmap: {
+        rootTitle: "Cinemática: MUV, Queda Livre & Gráficos",
+        rootSub: "Aceleração constante, funções horárias, Torricelli, movimentos verticais, Relação de Galileu e leitura de gráficos no ENEM",
+        nodes: [
+          {
+            title: "MUV: Aceleração & Classificação do Movimento",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Movimento Uniformemente Variado (MUV):</strong> A velocidade varia de maneira uniforme porque a <strong>aceleração (a) é constante</strong> e diferente de zero. Unidade no SI: <strong>m/s²</strong>.",
+              "<strong>Aceleração Escalar Média:</strong> <strong>a = Δv / Δt</strong> (lembre-se: Δ sempre indica <em>final − inicial</em>).",
+              "<strong>Progressivo vs. Retrógrado (olhe o sinal de v):</strong><br>• <em>Progressivo (v &gt; 0):</em> a favor da trajetória.<br>• <em>Retrógrado (v &lt; 0):</em> contra a trajetória.",
+              "<strong>Acelerado vs. Retardado (compare os sinais de v e a):</strong><br>• <strong>Acelerado</strong> (ganha velocidade em módulo): <em>v</em> e <em>a</em> têm o <strong>mesmo sinal</strong> (v &gt; 0, a &gt; 0 ou v &lt; 0, a &lt; 0).<br>• <strong>Retardado</strong> (freia / perde velocidade): <em>v</em> e <em>a</em> têm <strong>sinais opostos</strong> (v &gt; 0, a &lt; 0 ou v &lt; 0, a &gt; 0)."
+            ]
+          },
+          {
+            title: "Equações do MUV & Atalho da Velocidade Média",
+            tone: "tone-amber",
+            items: [
+              "<strong>Equação Horária da Velocidade:</strong> <strong>v = v₀ + a · t</strong> (função do 1º grau no tempo).",
+              "<strong>Função Horária do Espaço ('Sorvetão'):</strong> <strong>S = S₀ + v₀ · t + (a · t²) / 2</strong> (função do 2º grau — origina-se da área do trapézio no gráfico v × t).",
+              "<strong>Equação de Torricelli:</strong> <strong>v² = v₀² + 2 · a · ΔS</strong>.<br>• <em>Macete:</em> 'Quando o tempo não é dado, Torricelli é usado (ou pedido)!'",
+              "<strong>Velocidade Média no MUV:</strong> Além de <em>vₘ = ΔS / Δt</em> (que vale sempre), <strong>exclusivamente no MUV</strong> podemos usar a média aritmética: <strong>vₘ = (v + v₀) / 2</strong>."
+            ],
+            formula: "v = v₀ + a·t  |  S = S₀ + v₀·t + (a·t²)/2  |  v² = v₀² + 2·a·ΔS"
+          },
+          {
+            title: "Queda Livre, Relação de Galileu & Lançamento Vertical",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Queda Livre:</strong> Corpo abandonado do repouso (<strong>v₀ = 0</strong>) sem resistência do ar, sujeito apenas à gravidade (<strong>g ≈ 10 m/s²</strong>). Fórmula direta da altura: <strong>h = (g · t²) / 2</strong>.<br>• <em>Curiosidade ENEM:</em> Um paraquedista com paraquedas aberto <strong>não</strong> está em queda livre, pois a resistência do ar o faz atingir velocidade constante!",
+              "<strong>Relação de Galileu (Atalho Incrível!):</strong> Quando um corpo parte do repouso (v₀ = 0) com aceleração constante, as distâncias percorridas em intervalos de tempo iguais crescem na sequência dos <strong>números ímpares</strong>: <strong>x, 3x, 5x, 7x...</strong> (com g = 10 m/s², a cada segundo cai <em>5 m, 15 m, 25 m, 35 m...</em>).",
+              "<strong>Lançamento Vertical para Cima:</strong> Parte com v₀ &gt; 0 e sofre gravidade contrária (a = −g). No ponto mais alto, a velocidade se anula (<strong>v = 0</strong>).<br>• Tempo de subida: <strong>tₛ = v₀ / g</strong> | Altura máxima: <strong>Hₘₐₓ = v₀² / (2g)</strong>.",
+              "<strong>Lançamento Vertical para Baixo:</strong> Parte com v₀ &gt; 0 a favor da gravidade (a = +g); aplicam-se normalmente as fórmulas do MUV."
+            ]
+          },
+          {
+            title: "Leitura de Gráficos: MU × MUV (Campeão no ENEM!)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            table: [
+              ["Gráfico", "No MU (v constante, a = 0)", "No MUV (a constante ≠ 0)"],
+              ["<strong>Espaço × Tempo (S × t)</strong>", "<strong>Reta inclinada</strong> (crescente se v &gt; 0; decrescente se v &lt; 0). Cruza o eixo t na origem S = 0.", "<strong>Parábola</strong> (concavidade para cima se a &gt; 0; para baixo se a &lt; 0). O <strong>vértice</strong> indica inversão do movimento (v = 0)."],
+              ["<strong>Velocidade × Tempo (v × t)</strong>", "<strong>Reta horizontal</strong> paralela ao eixo t (acima se v &gt; 0; abaixo se v &lt; 0).", "<strong>Reta inclinada</strong> (tg θ = a). Quando a reta cruza o eixo t (v = 0), ocorre a <strong>inversão do sentido</strong> do movimento."]
+            ],
+            formula: "<strong>Propriedade de Ouro (MU e MUV):</strong> A <strong>ÁREA</strong> sob o gráfico <strong>v × t</strong> é numericamente igual ao deslocamento <strong>ΔS</strong>!"
+          },
+          {
+            title: "Esquema Visual: Gráficos do MU e do MUV",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:8px 0;'><svg viewBox='0 0 660 185' style='width:100%; max-width:640px; height:auto; font-family:sans-serif;'><rect x='5' y='5' width='155' height='175' rx='10' fill='#F7F4FC' stroke='#D8CCF0'/><text x='82' y='24' text-anchor='middle' font-size='11.5' font-weight='bold' fill='#3B2E5A'>MU: S × t</text><line x1='30' y1='130' x2='142' y2='130' stroke='#555' stroke-width='1.5'/><line x1='30' y1='130' x2='30' y2='42' stroke='#555' stroke-width='1.5'/><line x1='30' y1='112' x2='130' y2='52' stroke='#2E7D5B' stroke-width='2.5'/><text x='128' y='48' font-size='10' font-weight='bold' fill='#2E7D5B'>v&gt;0</text><text x='82' y='152' text-anchor='middle' font-size='10.5' fill='#444'>Reta inclinada</text><text x='82' y='167' text-anchor='middle' font-size='10' fill='#666'>(Função 1º grau)</text><rect x='170' y='5' width='155' height='175' rx='10' fill='#F7F4FC' stroke='#D8CCF0'/><text x='247' y='24' text-anchor='middle' font-size='11.5' font-weight='bold' fill='#3B2E5A'>MU: v × t</text><line x1='195' y1='130' x2='307' y2='130' stroke='#555' stroke-width='1.5'/><line x1='195' y1='130' x2='195' y2='42' stroke='#555' stroke-width='1.5'/><rect x='196' y='72' width='95' height='57' fill='#D5ECD4' fill-opacity='0.6'/><line x1='195' y1='72' x2='295' y2='72' stroke='#2E7D5B' stroke-width='2.5'/><text x='244' y='105' text-anchor='middle' font-size='10.5' font-weight='bold' fill='#1F573B'>Área = ΔS</text><text x='247' y='152' text-anchor='middle' font-size='10.5' fill='#444'>Reta horizontal</text><text x='247' y='167' text-anchor='middle' font-size='10' fill='#666'>(v constante)</text><rect x='335' y='5' width='155' height='175' rx='10' fill='#FFF9EE' stroke='#F0DFB8'/><text x='412' y='24' text-anchor='middle' font-size='11.5' font-weight='bold' fill='#6B440B'>MUV: S × t</text><line x1='360' y1='130' x2='472' y2='130' stroke='#555' stroke-width='1.5'/><line x1='360' y1='130' x2='360' y2='42' stroke='#555' stroke-width='1.5'/><path d='M368,120 Q416,38 464,120' fill='none' stroke='#C94A4A' stroke-width='2.5'/><circle cx='416' cy='79' r='3.5' fill='#333'/><text x='416' y='69' text-anchor='middle' font-size='9.5' font-weight='bold' fill='#333'>v = 0</text><text x='412' y='152' text-anchor='middle' font-size='10.5' fill='#444'>Parábola (2º grau)</text><text x='412' y='167' text-anchor='middle' font-size='10' fill='#666'>Vértice = inversão</text><rect x='500' y='5' width='155' height='175' rx='10' fill='#FFF9EE' stroke='#F0DFB8'/><text x='577' y='24' text-anchor='middle' font-size='11.5' font-weight='bold' fill='#6B440B'>MUV: v × t</text><line x1='525' y1='96' x2='637' y2='96' stroke='#555' stroke-width='1.5'/><line x1='525' y1='132' x2='525' y2='42' stroke='#555' stroke-width='1.5'/><line x1='525' y1='52' x2='625' y2='128' stroke='#7E5AA6' stroke-width='2.5'/><circle cx='583' cy='96' r='3.5' fill='#C94A4A'/><text x='595' y='88' font-size='9.5' font-weight='bold' fill='#C94A4A'>Inversão</text><text x='577' y='152' text-anchor='middle' font-size='10.5' fill='#444'>Reta inclinada</text><text x='577' y='167' text-anchor='middle' font-size='10' fill='#666'>Área = ΔS | tgθ = a</text></svg></div>"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM — Torricelli) Um automóvel trafega a 72 km/h em uma rodovia quando o motorista avista um obstáculo e aciona os freios, imprimindo uma desaceleração constante de módulo 4 m/s² até parar completamente. Qual é a distância percorrida pelo veículo durante a frenagem?<br>a) 25 m | b) 40 m | c) 50 m | d) 80 m | e) 100 m",
+          answer: "c) 50 m",
+          steps: "<strong>1. Converter a velocidade para o SI (÷ 3,6):</strong><br>v₀ = 72 km/h ÷ 3,6 = 20 m/s. Como o carro para, v = 0 e a = −4 m/s².<br><br><strong>2. Aplicar Torricelli (o tempo não foi dado!):</strong><br>v² = v₀² + 2 · a · ΔS<br>0² = 20² + 2 · (−4) · ΔS<br>0 = 400 − 8 · ΔS ⇒ 8 · ΔS = 400 ⇒ ΔS = <strong>50 m</strong>.<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "(Estilo ENEM — Lançamento Vertical) Uma bola é lançada verticalmente para cima a partir do solo com velocidade inicial de 30 m/s. Desprezando a resistência do ar e adotando g = 10 m/s², qual é o tempo de subida e a altura máxima atingida pela bola?<br>a) 2 s e 20 m | b) 3 s e 45 m | c) 3 s e 90 m | d) 6 s e 45 m | e) 6 s e 90 m",
+          answer: "b) 3 s e 45 m",
+          steps: "<strong>1. Calcular o tempo de subida (v = 0 no topo):</strong><br>tₛ = v₀ / g = 30 / 10 = <strong>3 s</strong>.<br><br><strong>2. Calcular a altura máxima:</strong><br>Hₘₐₓ = v₀² / (2g) = 30² / (2 · 10) = 900 / 20 = <strong>45 m</strong>.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo ENEM — Relação de Galileu) Uma pedra é abandonada do repouso em queda livre (g = 10 m/s²) a partir do alto de um prédio. Sabendo que no 1º segundo de queda ela percorre 5 metros, qual distância ela percorre EXCLUSIVAMENTE durante o 3º segundo de queda?<br>a) 10 m | b) 15 m | c) 20 m | d) 25 m | e) 45 m",
+          answer: "d) 25 m",
+          steps: "<strong>1. Aplicar a Relação de Galileu (números ímpares: x, 3x, 5x...):</strong><br>• 1º segundo: x = 5 m.<br>• 2º segundo: 3x = 3 · 5 = 15 m.<br>• 3º segundo: 5x = 5 · 5 = <strong>25 m</strong>.<br><br><strong>Gabarito: D</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Quando um movimento no MUV é classificado como 'acelerado' e quando é 'retardado'?",
+          highlight: "Acelerado = v e a têm o mesmo sinal; Retardado = v e a têm sinais contrários",
+          explanation: "Atenção: se v < 0 e a < 0, o movimento é retrógrado e ACELERADO (o módulo da velocidade está aumentando!)."
+        },
+        {
+          front: "Qual é a fórmula da Equação de Torricelli e qual é a dica para saber quando usá-la?",
+          highlight: "v² = v₀² + 2·a·ΔS — use quando a questão NÃO der nem pedir o tempo (t)",
+          explanation: "Ela elimina a variável tempo combinando a função da velocidade com a do espaço."
+        },
+        {
+          front: "Em qual tipo de movimento é permitido calcular a velocidade média pela média aritmética (v + v₀) / 2?",
+          highlight: "Exclusivamente no MUV (aceleração constante)",
+          explanation: "Já a fórmula geral vₘ = ΔS / Δt pode ser usada em qualquer movimento."
+        },
+        {
+          front: "Por que um paraquedista descendo com o paraquedas aberto NÃO está em queda livre?",
+          highlight: "Porque há resistência do ar (atrito), fazendo-o atingir velocidade constante",
+          explanation: "Queda livre exige ausência de atrito, atuando apenas a aceleração da gravidade (g)."
+        },
+        {
+          front: "O que diz a Relação de Galileu para um corpo que parte do repouso com aceleração constante?",
+          highlight: "Em intervalos de tempo iguais, as distâncias percorridas seguem os números ímpares (x, 3x, 5x, 7x...)",
+          explanation: "Na queda livre com g = 10 m/s², o corpo cai 5 m no 1º s, 15 m no 2º s, 25 m no 3º s e assim por diante."
+        },
+        {
+          front: "No gráfico Velocidade × Tempo (v × t), o que representam a ÁREA sob a curva e o ponto onde a reta cruza o eixo t?",
+          highlight: "Área = deslocamento (ΔS); cruzamento no eixo t (v = 0) = inversão do movimento",
+          explanation: "Além disso, no MUV, a inclinação da reta (tg θ) corresponde numericamente à aceleração (a)."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Equação de Torricelli",
+          template: "Quando um problema de MUV não informa o ___, devemos utilizar a Equação de ___, dada por v² = v₀² + 2·a·ΔS.",
+          answers: ["tempo", "Torricelli"],
+          distractors: ["espaço", "Galileu", "Sorvetão"],
+          explanation: "Torricelli relaciona velocidade, aceleração e deslocamento sem depender do tempo."
+        },
+        {
+          type: "Classificação do MUV",
+          template: "Um veículo que se desloca no sentido contrário à trajetória (v < 0) enquanto freia (a > 0) realiza um movimento ___ e ___.",
+          answers: ["retrógrado", "retardado"],
+          distractors: ["progressivo", "acelerado", "uniforme"],
+          explanation: "v < 0 indica movimento retrógrado; v e a com sinais opostos indicam movimento retardado."
+        },
+        {
+          type: "Lançamento Vertical para Cima",
+          template: "Ao lançar um objeto verticalmente para cima com velocidade inicial v₀, no ponto mais alto sua velocidade é ___, o tempo de subida vale v₀ / g e a altura máxima é dada por ___.",
+          answers: ["zero", "v₀² / (2g)"],
+          distractors: ["máxima", "g·t² / 2", "v₀ · g"],
+          explanation: "No ponto de altura máxima ocorre a inversão do movimento (v = 0), e por Torricelli obtemos Hₘₐₓ = v₀² / (2g)."
+        },
+        {
+          type: "Gráficos da Cinemática",
+          template: "No MUV, o gráfico Espaço × Tempo (S × t) é uma ___ cujo vértice indica v = 0; já no gráfico Velocidade × Tempo (v × t), a ___ sob a linha equivale ao deslocamento ΔS.",
+          answers: ["parábola", "área"],
+          distractors: ["reta horizontal", "altura", "origem"],
+          explanation: "Como o espaço varia com t² no MUV, S × t é uma parábola; e a área sob v × t sempre dá ΔS."
+        }
+      ]
     }
   ]
 });
