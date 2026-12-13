@@ -212,6 +212,102 @@ STUDY_DATA.push({
           explanation: "O Art. 225 trata do meio ambiente, e 'cidadania mutilada' é o conceito de Milton Santos sobre a exclusão de direitos nas periferias."
         }
       ]
-    }
+    },
+     {
+      id: "red-rep-heranca-escravocrata-trabalho",
+      title: "Repertórios-Chave: Herança Escravocrata e Trabalho no Brasil",
+      mindmap: {
+        rootTitle: "Herança Escravocrata & Trabalho",
+        rootSub: "Três sociólogos complementares (Jessé Souza, Florestan Fernandes e Ricardo Antunes) para garantir repertório produtivo na Competência 2",
+        nodes: [
+          {
+            title: "1. Jessé Souza — A Elite do Atraso (Mais Versátil)",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Ideia-Chave:</strong> A escravidão é a base estrutural da sociedade brasileira. Ela deixou uma <strong>hierarquia moral</strong> que trata trabalhadores operacionais como cidadãos de segunda classe, naturalizando a exploração e a retirada de direitos e conforto.",
+              "<strong>Modelo de Aplicação:</strong> <em>'Sob a ótica do sociólogo Jessé Souza, em A Elite do Atraso, a herança escravocrata consolidou uma hierarquia social que naturaliza a desvalorização de determinados trabalhadores. Essa dinâmica reflete-se contemporaneamente em [problema do tema], evidenciando que...'</em>"
+            ]
+          },
+          {
+            title: "2. Florestan Fernandes — A Integração do Negro na Sociedade de Classes (Clássico)",
+            tone: "tone-amber",
+            items: [
+              "<strong>Ideia-Chave:</strong> A abolição formal não rompeu com a <strong>mentalidade senhorial</strong>. O capitalismo brasileiro modernizou-se mantendo relações de trabalho autoritárias, assimétricas e excludentes.",
+              "<strong>Modelo de Aplicação:</strong> <em>'Conforme analisado por Florestan Fernandes em A Integração do Negro na Sociedade de Classes, a transição para o trabalho livre no Brasil não eliminou a mentalidade senhorial. Sob essa perspectiva, [problema do tema] revela a persistência de estruturas autoritárias que...'</em>"
+            ]
+          },
+          {
+            title: "3. Ricardo Antunes — O Privilégio da Servidão (Contemporâneo)",
+            tone: "tone-pink",
+            items: [
+              "<strong>Ideia-Chave:</strong> A precarização atual (informalidade, escalas exaustivas, trabalho por aplicativos) cria uma <strong>nova forma de servidão</strong>, reduzindo o tempo livre e comprometendo a dignidade do trabalhador.",
+              "<strong>Modelo de Aplicação:</strong> <em>'Na obra O Privilégio da Servidão, o sociólogo Ricardo Antunes demonstra como a precarização contemporânea submete o trabalhador a rotinas exaustivas e sem garantias. Tal cenário dialoga diretamente com [problema do tema], uma vez que...'</em>"
+            ]
+          },
+          {
+            title: "Mapa de Conexões: Onde Encaixar Cada Repertório",
+            tone: "tone-indigo",
+            fullWidth: true,
+            table: [
+              ["Possível Tema do ENEM", "Autor Mais Indicado", "Conexão Argumentativa (Gancho)"],
+              ["<strong>Jornadas exaustivas / Saúde mental no trabalho</strong>", "Ricardo Antunes ou Jessé Souza", "A visão de que o descanso é 'preguiça' e a cobrança excessiva adoecem o trabalhador e violam o direito ao lazer."],
+              ["<strong>Precarização / Uberização / Informalidade</strong>", "Ricardo Antunes", "A flexibilização sem direitos reproduz uma lógica de servidão moderna disfarçada de autonomia."],
+              ["<strong>Desvalorização do trabalho manual ou de serviços</strong>", "Jessé Souza", "O desprezo histórico por funções operacionais mantém salários baixos e condições degradantes."],
+              ["<strong>Desigualdade social e racismo estrutural</strong>", "Florestan Fernandes", "A ausência de políticas de reparação pós-abolição perpetua a concentração da população negra em subempregos."],
+              ["<strong>Invisibilidade do trabalho doméstico e de cuidado</strong>", "Jessé Souza ou Florestan Fernandes", "A naturalização do trabalho servil mantém o cuidado desvalorizado e historicamente associado à subalternidade."]
+            ],
+            formula: "<strong>Regra da Produtividade (C2):</strong> Nunca cite o autor e encerre o parágrafo! Conecte-o ao tema no período seguinte usando: <em>'De maneira análoga...'</em>, <em>'Sob essa ótica...'</em> ou <em>'Essa herança explica por que...'</em>"
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Modelo de Desenvolvimento 1) Como aplicar <strong>Ricardo Antunes</strong> de forma produtiva em um tema sobre <em>Os desafios da precarização e das jornadas exaustivas no Brasil contemporâneo</em>?",
+          answer: "Conectando o conceito de 'privilégio da servidão' à rotina sem garantias e ao adoecimento físico e mental dos trabalhadores.",
+          steps: "<strong>Exemplo pronto de D1:</strong><br><em>'Em primeiro plano, a flexibilização das leis trabalhistas e a expansão das plataformas digitais intensificaram a vulnerabilidade do trabalhador brasileiro. Na obra O Privilégio da Servidão, o sociólogo Ricardo Antunes demonstra como a precarização contemporânea submete profissionais a rotinas exaustivas e sem garantias, criando uma servidão moderna disfarçada de autonomia. De maneira análoga, entregadores, motoristas e trabalhadores em escalas extenuantes veem seu tempo de lazer reduzido, o que favorece o adoecimento mental e compromete a dignidade humana. Assim, a ausência de limites claros nas novas relações laborais aprofunda a exploração.'</em>"
+        },
+        {
+          question: "(Modelo de Desenvolvimento 2) Como articular <strong>Jessé Souza</strong> ou <strong>Florestan Fernandes</strong> em um tema sobre <em>A invisibilidade do trabalho doméstico e de cuidado no Brasil</em>?",
+          answer: "Explicando como a herança escravocrata e a mentalidade senhorial naturalizaram o desprezo por funções ligadas ao cuidado e ao serviço manual.",
+          steps: "<strong>Exemplo pronto de D2:</strong><br><em>'Ademais, a desvalorização histórica das atividades de cuidado e do trabalho doméstico possui raízes profundas na formação social do país. Sob a ótica do sociólogo Jessé Souza, em A Elite do Atraso, a herança escravocrata consolidou uma hierarquia moral que trata trabalhadores operacionais como cidadãos de segunda classe. Essa herança explica por que o trabalho doméstico — exercido majoritariamente por mulheres negras — ainda enfrenta baixa remuneração, informalidade e invisibilidade social, perpetuando privilégios históricos e desigualdades estruturais.'</em>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a tese central de Jessé Souza em 'A Elite do Atraso' para temas de trabalho e desigualdade?",
+          highlight: "A escravidão deixou uma hierarquia moral que trata trabalhadores operacionais como cidadãos de segunda classe",
+          explanation: "É o repertório mais versátil do bloco: serve para trabalho manual, jornadas exaustivas, trabalho doméstico e desigualdade."
+        },
+        {
+          front: "Como usar Florestan Fernandes ('A Integração do Negro na Sociedade de Classes') em temas sobre trabalho no Brasil?",
+          highlight: "A abolição formal não eliminou a mentalidade senhorial nem as relações de trabalho autoritárias e excludentes",
+          explanation: "Excelente para conectar a ausência de reparação pós-abolição à concentração da população negra em subempregos."
+        },
+        {
+          front: "O que Ricardo Antunes denuncia na obra 'O Privilégio da Servidão'?",
+          highlight: "A precarização contemporânea (informalidade, aplicativos e escalas exaustivas) gera uma nova forma de servidão",
+          explanation: "Ideal para temas de uberização, flexibilização trabalhista, saúde mental no trabalho e perda do tempo livre."
+        },
+        {
+          front: "Qual erro faz o corretor penalizar um bom repertório como 'improdutivo' na Competência 2?",
+          highlight: "Apenas citar o autor/obra e encerrar o parágrafo sem conectar a ideia ao problema específico da proposta",
+          explanation: "Sempre inclua um período seguinte fazendo a ponte com conectivos como 'Sob essa ótica...', 'De maneira análoga...' ou 'Essa herança explica por que...'."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Repertório: Jessé Souza",
+          template: "Em 'A Elite do Atraso', o sociólogo ___ explica que a herança escravocrata criou uma ___ que naturaliza a desvalorização de trabalhadores operacionais.",
+          answers: ["Jessé Souza", "hierarquia moral"],
+          distractors: ["Ricardo Antunes", "servidão digital", "cidadania mutilada"],
+          explanation: "Jessé Souza aponta a escravidão como base estrutural que divide a sociedade e rebaixa trabalhadores manuais e de serviços."
+        },
+        {
+          type: "Repertório: Florestan Fernandes",
+          template: "Segundo Florestan Fernandes, em 'A Integração do Negro na Sociedade de Classes', a abolição formal não rompeu com a ___, mantendo relações de trabalho autoritárias e ___.",
+          answers: ["mentalidade senhorial", "excludentes"],
+          distractors: ["autonomia digital", "igualitárias", "consciência crítica"],
+          explanation:
+             }
   ]
 });
