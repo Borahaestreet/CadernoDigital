@@ -714,10 +714,10 @@ STUDY_DATA.push({
       ]
     },
      {
-      id: "port-classes-do-nome",
-      title: "Classes do Nome: Substantivo, Artigo, Numeral e Adjetivo",
+      id: "port-classes",
+      title: "Classes: Substantivo, Artigo, Numeral e Adjetivo",
       mindmap: {
-        rootTitle: "Classes do Nome (Variáveis)",
+        rootTitle: "Classes Variáveis",
         rootSub: "Substantivo, Artigo, Numeral e Adjetivo — classificação, derivação imprópria e regras de flexão de plural",
         nodes: [
           {
