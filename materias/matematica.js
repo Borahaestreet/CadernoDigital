@@ -280,6 +280,254 @@ STUDY_DATA.push({
         }
       ]
     },
+     {
+      id: "mat-fracoes",
+      title: "Frações",
+      mindmap: {
+        rootTitle: "Frações",
+        rootSub: "Frações equivalentes, comparação, número misto e as quatro operações básicas com frações",
+        nodes: [
+          {
+            title: "1. Frações Equivalentes e Comparação",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Frações Equivalentes:</strong> Representam a <strong>mesma parte do todo</strong> (ex.: <strong>1/2 = 2/4 = 3/6</strong> — todas representam a metade do círculo). Para encontrar, basta multiplicar (ou dividir) o numerador e o denominador pelo mesmo número.",
+              "<strong>Comparar Duas Frações:</strong> É determinar se elas são iguais ou, caso sejam diferentes, ver qual é maior (&gt;):<br>• <em>Denominadores iguais:</em> basta ver qual numerador é maior (ex.: <strong>3/5 &gt; 2/5</strong>).<br>• <em>Denominadores diferentes:</em> deve-se fatorar os denominadores primeiro para encontrar o <strong>MMC</strong>. Ao encontrar o MMC, divida-o pelo denominador original para descobrir qual múltiplo foi usado e multiplique o numerador por esse mesmo valor (ex.: entre 5/6 e 7/8, o MMC é 24 ⇒ <strong>21/24 &gt; 20/24</strong>, logo 7/8 &gt; 5/6)."
+            ]
+          },
+          {
+            title: "2. Adição e Subtração de Frações",
+            tone: "tone-amber",
+            items: [
+              "<strong>Denominadores Iguais:</strong> Como o denominador é o mesmo, é só conservar a base e fazer a operação na ordem com os numeradores.<br>• <em>Exemplo:</em> <strong>3/5 - 6/5 + 12/5 = 9/5</strong>.",
+              "<strong>Denominadores Diferentes:</strong> É só fazer o <strong>MMC</strong> entre os denominadores (atenção aos sinais e sempre tente reduzir/simplificar o resultado!).<br>• <em>Exemplo:</em> 2/15 + 5/3 - 13/5 = (2 + 25 - 39) / 15 = -12/15 (dividindo por 3) = <strong>-4/5</strong>.<br>• <em>Dica com denominadores primos entre si:</em> o MMC é a multiplicação direta deles (ex.: em 2/3 + 3/5 + 4/7, MMC = 3 · 5 · 7 = 105 ⇒ (70 + 63 + 60) / 105 = <strong>193/105</strong>)."
+            ]
+          },
+          {
+            title: "3. Número Misto (Parte Inteira + Fração)",
+            tone: "tone-emerald",
+            items: [
+              "<strong>O que é:</strong> É a junção de uma parte inteira com uma fração própria.",
+              "<strong>Como transformar em fração imprópria:</strong> Multiplique o denominador pelo número inteiro e some (ou subtraia) o numerador, mantendo o denominador original:<br>• <strong>2 ½</strong> = 2 + 1/2 = (2 · 2 + 1) / 2 = <strong>5/2</strong>.<br>• <strong>5 + 3/7</strong> = (7 · 5 + 3) / 7 = <strong>38/7</strong>.<br>• <strong>8 - 3/4</strong> = (4 · 8 - 3) / 4 = <strong>29/4</strong>."
+            ]
+          },
+          {
+            title: "4. Multiplicação e Divisão de Frações",
+            tone: "tone-pink",
+            items: [
+              "<strong>Multiplicação:</strong> Multiplica-se numerador com numerador e denominador com denominador. <strong>Dica:</strong> você pode <em>'cortar'</em> (simplificar) os múltiplos de cima com os de baixo antes de multiplicar!<br>• <em>Exemplo A:</em> 3/5 · 7/2 = <strong>21/10</strong>.<br>• <em>Exemplo B:</em> 2/5 · 5/3 · 9/4 = 90/60 (÷ 30) = <strong>3/2</strong> (ou cortando 5 com 5, 9 com 3 e 2 com 4).",
+              "<strong>Divisão:</strong> Mantém a primeira fração (numerador) e <strong>multiplica pelo inverso</strong> da segunda fração (denominador).<br>• <em>Exemplo:</em> (3/5) ÷ (7/2) = 3/5 · 2/7 = <strong>6/35</strong>.",
+              "<strong>Atenção (Inverso ≠ Oposto):</strong><br>• <em>Inverso de 3:</em> <strong>1/3</strong> (inverte numerador e denominador).<br>• <em>Oposto de 3:</em> <strong>-3</strong> (troca o sinal)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Do Resumo — Comparação de Frações) Compare as frações <strong>5/6</strong> e <strong>7/8</strong> e determine qual delas é a maior:<br>a) 5/6 é maior, pois 6 é menor que 8.<br>b) 7/8 é maior, pois equivale a 21/24 enquanto 5/6 equivale a 20/24.<br>c) São frações equivalentes.<br>d) 5/6 é maior, pois equivale a 22/24.",
+          answer: "b) 7/8 é maior, pois equivale a 21/24 enquanto 5/6 equivale a 20/24.",
+          steps: "<strong>1. Fatorar os denominadores diferentes (6 e 8) para achar o MMC:</strong><br>MMC(6, 8) = 24.<br><br><strong>2. Dividir o MMC pelo denominador original e multiplicar o numerador:</strong><br>• Para 5/6: 24 ÷ 6 = 4 ⇒ 5 · 4 = 20 ⇒ <strong>20/24</strong>.<br>• Para 7/8: 24 ÷ 8 = 3 ⇒ 7 · 3 = 21 ⇒ <strong>21/24</strong>.<br><br><strong>3. Comparar os numeradores:</strong><br>Como 21/24 &gt; 20/24, concluímos que <strong>7/8 &gt; 5/6</strong>.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Do Resumo — Adição, Subtração e Simplificação) Calcule e simplifique ao máximo a expressão:<br><strong>2/15 + 5/3 - 13/5</strong><br>a) -12/15 | b) -4/5 | c) 4/5 | d) -6/15 | e) 14/5",
+          answer: "b) -4/5",
+          steps: "<strong>1. Encontrar o MMC entre 15, 3 e 5:</strong><br>MMC(15, 3, 5) = 15.<br><br><strong>2. Ajustar os numeradores e operar mantendo os sinais:</strong><br>• 15 ÷ 15 = 1 ⇒ 1 · 2 = 2<br>• 15 ÷ 3 = 5 ⇒ 5 · 5 = 25<br>• 15 ÷ 5 = 3 ⇒ 3 · 13 = 39<br>Conta: (2 + 25 - 39) / 15 = -12 / 15.<br><br><strong>3. Reduzir a fração dividindo numerador e denominador por 3:</strong><br>-12 ÷ 3 = -4 e 15 ÷ 3 = 5 ⇒ <strong>-4/5</strong>.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Do Resumo — Multiplicação com Cancelamento e Divisão) Resolva as duas operações: I) <strong>(2/5) · (5/3) · (9/4)</strong> e II) <strong>(3/5) ÷ (7/2)</strong>.<br>a) 3/2 e 21/10 | b) 3/2 e 6/35 | c) 2/3 e 6/35 | d) 9/6 e 35/6",
+          answer: "b) 3/2 e 6/35",
+          steps: "<strong>1. Resolver I cortando os múltiplos:</strong><br>• Corta 5 com 5 (sobra 1).<br>• Simplifica 9 e 3 por 3 (sobra 3 no numerador).<br>• Simplifica 2 e 4 por 2 (sobra 2 no denominador).<br>Resultado I = <strong>3/2</strong>.<br><br><strong>2. Resolver II (mantém a primeira e multiplica pelo inverso da segunda):</strong><br>(3/5) · (2/7) = (3 · 2) / (5 · 7) = <strong>6/35</strong>.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "O que são frações equivalentes e como encontrá-las?",
+          highlight: "Frações que representam a mesma parte do todo; basta multiplicar ou dividir numerador e denominador pelo mesmo número",
+          explanation: "Exemplo: 1/2, 2/4 e 3/6 são equivalentes porque todas representam exatamente a metade."
+        },
+        {
+          front: "Como comparar duas frações com denominadores diferentes (ex.: 5/6 e 7/8)?",
+          highlight: "Fatore os denominadores para achar o MMC, divida pelo denominador antigo e multiplique o resultado pelo numerador",
+          explanation: "Com o mesmo denominador (24), basta comparar os numeradores: 21/24 > 20/24, logo 7/8 > 5/6."
+        },
+        {
+          front: "Como transformar um número misto (ex.: 2 ½) ou uma soma inteira (ex.: 5 + 3/7) em uma única fração?",
+          highlight: "Multiplique o denominador pela parte inteira e some (ou subtraia) o numerador",
+          explanation: "Exemplo: em 2 ½, fazemos (2 · 2 + 1) / 2 = 5/2; em 8 - 3/4, fazemos (4 · 8 - 3) / 4 = 29/4."
+        },
+        {
+          front: "Qual é a regra para dividir uma fração por outra?",
+          highlight: "Mantém a primeira fração (numerador) e multiplica pelo inverso da segunda (denominador)",
+          explanation: "Exemplo: (3/5) ÷ (7/2) = (3/5) · (2/7) = 6/35."
+        },
+        {
+          front: "Qual é a diferença entre o INVERSO e o OPOSTO de um número (ex.: 3)?",
+          highlight: "Inverso de 3 = 1/3  |  Oposto de 3 = -3",
+          explanation: "O inverso troca numerador e denominador de lugar; o oposto (ou simétrico) apenas troca o sinal."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Comparação de Frações (MMC)",
+          template: "Ao encontrar o MMC entre denominadores diferentes, devemos ___ o MMC pelo denominador original e depois ___ o numerador pelo mesmo múltiplo encontrado.",
+          answers: ["dividir", "multiplicar"],
+          distractors: ["somar", "subtrair", "inverter"],
+          explanation: "Divide-se o MMC pelo denominador antigo para achar o fator de ajuste e multiplica-se o numerador por esse fator."
+        },
+        {
+          type: "Número Misto",
+          template: "Transformando o número misto 2 ½ em fração imprópria obtemos ___; já calculando 8 - 3/4 obtemos ___.",
+          answers: ["5/2", "29/4"],
+          distractors: ["3/2", "35/4", "5/4"],
+          explanation: "2 ½ = (2·2 + 1)/2 = 5/2; e 8 - 3/4 = (4·8 - 3)/4 = 29/4."
+        },
+        {
+          type: "Divisão, Inverso e Oposto",
+          template: "Na divisão de frações, mantemos a primeira fração e multiplicamos pelo ___ da segunda; lembre-se de que o inverso de 3 é ___, enquanto seu oposto é -3.",
+          answers: ["inverso", "1/3"],
+          distractors: ["oposto", "-1/3", "3/1"],
+          explanation: "Dividir por uma fração equivale a multiplicar pelo seu inverso (troca de numerador por denominador)."
+        }
+      ]
+    },
+     {
+      id: "mat-potenciacao",
+      title: "Potenciação e Propriedades das Potências",
+      mindmap: {
+        rootTitle: "Potenciação (aᵐ)",
+        rootSub: "Definição, regra dos sinais com e sem parênteses, expoentes especiais e todas as propriedades operatórias",
+        nodes: [
+          {
+            title: "1. Definição & Atenção aos Sinais (+ / -)",
+            tone: "tone-pink",
+            items: [
+              "<strong>Definição (aᵐ):</strong> Multiplicação da base <em>a</em> por ela mesma <em>m</em> vezes (ex.: <strong>3⁴ = 3 · 3 · 3 · 3 = 81</strong>).",
+              "<strong>Base Negativa COM Parênteses:</strong> O sinal faz parte da base e também é elevado ao expoente.<br>• <em>Expoente PAR → resultado POSITIVO:</em> <strong>(-3)² = (-3) · (-3) = +9</strong>.<br>• <em>Expoente ÍMPAR → resultado NEGATIVO:</em> <strong>(-3)³ = (-3) · (-3) · (-3) = 9 · (-3) = -27</strong>.",
+              "<strong>Base Negativa SEM Parênteses (Pegadinha!):</strong> Se não tem parênteses, <strong>preserva-se o sinal</strong> fora da potência: <strong>-3² = -(3)² = -9</strong> (só o 3 está ao quadrado!).",
+              "<strong>Casos Especiais:</strong><br>• Expoente 1: <strong>a¹ = a</strong> (ex.: 7¹ = 7).<br>• Expoente 0: <strong>a⁰ = 1</strong>, desde que <strong>a ≠ 0</strong> (ex.: (-5)⁰ = 1 e -5⁰ = -1)."
+            ]
+          },
+          {
+            title: "2. Propriedades das Potências (Ida e Volta!)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Dica de Ouro para o ENEM:</strong> Saiba usar todas as propriedades tanto na <strong>ida</strong> (para simplificar expressões) quanto na <strong>volta</strong> (para abrir expoentes em equações exponenciais e contagem de algarismos)."
+            ],
+            table: [
+              ["Propriedade", "Fórmula (Ida e Volta)", "Como Funciona na Prática"],
+              ["<strong>1. Produto de mesma base</strong>", "aᵐ · aⁿ = aᵐ⁺ⁿ<br><em>Volta:</em> aˣ⁺ʸ = aˣ · aʸ", "Conserva a base e <strong>soma</strong> os expoentes.<br>Ex.: 2³ · 2⁴ = 2³⁺⁴ = 2⁷ = 128."],
+              ["<strong>2. Divisão de mesma base</strong>", "aᵐ ÷ aⁿ = aᵐ⁻ⁿ<br><em>Volta:</em> aˣ⁻ʸ = aˣ / aʸ", "Conserva a base e <strong>subtrai</strong> os expoentes (cuidado com o sinal do de baixo!).<br>Ex.: 5⁶ ÷ 5² = 5⁶⁻² = 5⁴ | a³ ÷ a⁻² = a³⁻⁽⁻²⁾ = a⁵."],
+              ["<strong>3. Potência de potência</strong>", "(aᵐ)ⁿ = aᵐ·ⁿ", "Conserva a base e <strong>multiplica</strong> os expoentes.<br>Ex.: (2³)² = 2³·² = 2⁶ = 64. <em>(Atenção: (2³)² = 2⁶ ≠ 2^(3²) = 2⁹!)</em>"],
+              ["<strong>4. Potência de produto ou quociente</strong>", "(a · b)ⁿ = aⁿ · bⁿ<br>(a / b)ⁿ = aⁿ / bⁿ", "Distribui o expoente para todos os fatores internos.<br>Ex.: (2 · 5)³ = 2³ · 5³ | (3 / 4)² = 3² / 4² = 9 / 16."],
+              ["<strong>5. Expoente negativo (Inteiro)</strong>", "a⁻ⁿ = 1 / aⁿ", "Inverte a base e troca o sinal do expoente para positivo.<br>Ex.: 2⁻³ = 1 / 2³ = 1 / 8."],
+              ["<strong>6. Expoente negativo (Fração)</strong>", "(a / b)⁻ⁿ = (b / a)ⁿ", "Basta <strong>inverter a fração</strong> e deixar o expoente <strong>n positivo</strong>!<br>Ex.: (2 / 3)⁻² = (3 / 2)² = 9 / 4."],
+              ["<strong>7. Expoente fracionário</strong>", "a^(x / y) = ʸ√(aˣ)", "Transforma potência em raiz: quem está <strong>em cima (x)</strong> vai para dentro; quem está <strong>embaixo (y)</strong> vira o índice da raiz.<br>Ex.: 8^(2/3) = ³√(8²) = ³√64 = 4."]
+            ]
+          },
+          {
+            title: "3. Exemplos Comentados do Resumo (Simplificação)",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Exemplo A (Potência de produto + divisão de mesma base):</strong><br>(a² · b³)⁵ / [ (a²)³ · b⁸ ] = (a¹⁰ · b¹⁵) / (a⁶ · b⁸) = a¹⁰⁻⁶ · b¹⁵⁻⁸ = <strong>a⁴ · b⁷</strong>.",
+              "<strong>Exemplo B (Expoentes algébricos):</strong><br>[ a^(2(n+1)) · a^(3-n) ] / a^(1+n) = (a^(2n+2) · a^(3-n)) / a^(1+n) = a^(n+5) / a^(1+n) = a^((n+5)-(1+n)) = a^(n+5-1-n) = <strong>a⁴</strong>."
+            ]
+          },
+          {
+            title: "4. Estratégias Clássicas de Prova (Comparação e Potência de 10)",
+            tone: "tone-amber",
+            items: [
+              "<strong>Comparar Potências Grandes (Igualar Expoentes):</strong><br>Para saber se <strong>4³⁰⁰⁰ &lt; 3⁴⁰⁰⁰</strong>, reescreva ambos com o mesmo expoente 1.000 usando potência de potência:<br>• 4³⁰⁰⁰ = (4³)¹⁰⁰⁰ = <strong>64¹⁰⁰⁰</strong><br>• 3⁴⁰⁰⁰ = (3⁴)¹⁰⁰⁰ = <strong>81¹⁰⁰⁰</strong><br>Como 64 &lt; 81, a desigualdade 4³⁰⁰⁰ &lt; 3⁴⁰⁰⁰ é <strong>VERDADEIRA</strong>!",
+              "<strong>Formar Potências de 10 (5 · 2 = 10):</strong><br>Sempre que aparecerem fatores de <strong>5</strong> e <strong>2</strong> (ou 4, 8, 16...), junte pares com o mesmo expoente para formar 10ⁿ e contar zeros/algarismos facilmente!"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Do Resumo — Simplificação Algébrica) Simplifique a expressão:<br><strong>[ a^(2(n+1)) · a^(3-n) ] / a^(1+n)</strong><br>a) a² | b) a⁴ | c) a^(2n) | d) a^(n+4) | e) a⁶",
+          answer: "b) a⁴",
+          steps: "<strong>1. Aplicar a distributiva no primeiro expoente:</strong><br>2(n + 1) = 2n + 2 ⇒ numerador fica: a^(2n+2) · a^(3-n).<br><br><strong>2. Multiplicação de mesma base no numerador (soma os expoentes):</strong><br>(2n + 2) + (3 - n) = n + 5 ⇒ temos a^(n+5) / a^(1+n).<br><br><strong>3. Divisão de mesma base (subtrai o expoente de baixo):</strong><br>a^((n+5) - (1+n)) = a^(n + 5 - 1 - n) = <strong>a⁴</strong>.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Do Resumo — Contagem de Algarismos) Quantos algarismos possui o número resultante da expressão <strong>5⁸ · 4³</strong>?<br>a) 6 algarismos | b) 7 algarismos | c) 8 algarismos | d) 9 algarismos | e) 11 algarismos",
+          answer: "c) 8 algarismos",
+          steps: "<strong>1. Fatorar a base 4 para obter base 2:</strong><br>5⁸ · (2²)³ = 5⁸ · 2⁶.<br><br><strong>2. Separar 5⁸ para igualar o expoente 6 do fator 2⁶:</strong><br>5⁸ = 5² · 5⁶ ⇒ 5² · (5⁶ · 2⁶).<br><br><strong>3. Agrupar (5 · 2)⁶ = 10⁶:</strong><br>5² · (5 · 2)⁶ = 25 · 10⁶ = 25.000.000.<br><br><strong>4. Contar os algarismos:</strong><br>2 algarismos do 25 + 6 zeros = <strong>8 algarismos</strong>.<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "(Do Resumo — Verdadeiro ou Falso) Julgue as duas afirmações a seguir:<br>I. 4³⁰⁰⁰ &lt; 3⁴⁰⁰⁰<br>II. (-2³)² = (-2²)³<br>Assinale a alternativa correta:<br>a) I é verdadeira e II é verdadeira.<br>b) I é verdadeira e II é falsa.<br>c) I é falsa e II é verdadeira.<br>d) I é falsa e II é falsa.",
+          answer: "b) I é verdadeira e II é falsa.",
+          steps: "<strong>1. Analisar a afirmação I:</strong><br>Igualando os expoentes em 1.000: 4³⁰⁰⁰ = (4³)¹⁰⁰⁰ = 64¹⁰⁰⁰ e 3⁴⁰⁰⁰ = (3⁴)¹⁰⁰⁰ = 81¹⁰⁰⁰. Como 64 &lt; 81, a afirmação I é <strong>VERDADEIRA</strong>.<br><br><strong>2. Analisar a afirmação II (cuidado com parênteses!):</strong><br>• Lado esquerdo: (-2³)² = (-8)² = <strong>+64</strong> (expoente par fora dos parênteses).<br>• Lado direito: (-2²)³ = (-4)³ = <strong>-64</strong> (base negativa e expoente ímpar).<br>• Como +64 ≠ -64, a afirmação II é <strong>FALSA</strong>.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo ENEM — Expoente Negativo e Fracionário) Calcule o valor numérico da expressão:<br><strong>(2 / 3)⁻² + 27^(2/3) - (-2)⁴</strong><br>a) -27/4 | b) -19/4 | c) 19/4 | d) 27/4 | e) 45/4",
+          answer: "b) -19/4",
+          steps: "<strong>1. Resolver cada termo separadamente:</strong><br>• (2 / 3)⁻²: inverte a fração e deixa o expoente positivo ⇒ (3 / 2)² = <strong>9 / 4</strong>.<br>• 27^(2/3): transforma em raiz ⇒ ³√(27²) = (³√27)² = 3² = <strong>9</strong>.<br>• (-2)⁴: base negativa com expoente par ⇒ <strong>+16</strong> (mas há um sinal de menos na frente: - 16).<br><br><strong>2. Somar os resultados:</strong><br>(9 / 4) + 9 - 16 = (9 / 4) - 7 = (9 - 28) / 4 = <strong>-19 / 4</strong>.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença entre (-3)² e -3²?",
+          highlight: "(-3)² = +9  |  -3² = -9",
+          explanation: "Com parênteses, o sinal negativo faz parte da base e fica positivo no expoente par. Sem parênteses, preserva-se o sinal negativo fora da potência."
+        },
+        {
+          front: "Na multiplicação e na divisão de potências de mesma base, o que fazemos com os expoentes?",
+          highlight: "Multiplicação = soma (aᵐ · aⁿ = aᵐ⁺ⁿ)  |  Divisão = subtrai (aᵐ ÷ aⁿ = aᵐ⁻ⁿ)",
+          explanation: "Lembre-se de sempre conservar a base e, na divisão, respeitar a regra de sinais ao subtrair o expoente de baixo."
+        },
+        {
+          front: "Como resolver uma fração elevada a um expoente negativo, como (a / b)⁻ⁿ?",
+          highlight: "Inverte a fração e deixa o expoente positivo: (b / a)ⁿ",
+          explanation: "Exemplo: (2 / 5)⁻² = (5 / 2)² = 25 / 4."
+        },
+        {
+          front: "Como transformar uma potência de expoente fracionário a^(x/y) em raiz?",
+          highlight: "a^(x/y) = ʸ√(aˣ)",
+          explanation: "O numerador (x) continua como expoente dentro da raiz e o denominador (y) torna-se o índice da raiz."
+        },
+        {
+          front: "Qual é a diferença entre (2³)² e 2^(3²)?",
+          highlight: "(2³)² = 2⁶ = 64  |  2^(3²) = 2⁹ = 512",
+          explanation: "Com parênteses aplicamos potência de potência (multiplica os expoentes: 3 · 2 = 6); sem parênteses resolvemos primeiro a potência de cima (3² = 9)."
+        },
+        {
+          front: "Como comparar duas potências grandes com bases e expoentes diferentes, como 4³⁰⁰⁰ e 3⁴⁰⁰⁰?",
+          highlight: "Iguale os expoentes usando potência de potência: (4³)¹⁰⁰⁰ = 64¹⁰⁰⁰ e (3⁴)¹⁰⁰⁰ = 81¹⁰⁰⁰",
+          explanation: "Com o mesmo expoente (1.000), basta comparar as bases: como 64 < 81, concluímos que 4³⁰⁰⁰ < 3⁴⁰⁰⁰."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Regra dos Sinais (Parênteses)",
+          template: "Na potência (-5)², o resultado vale ___ porque o expoente é par e está fora dos parênteses; já em -5², o resultado vale ___ porque, sem parênteses, preserva-se o sinal.",
+          answers: ["25", "-25"],
+          distractors: ["-10", "10", "1"],
+          explanation: "(-5)² = (-5)·(-5) = +25; já -5² = -(5·5) = -25."
+        },
+        {
+          type: "Expoente Negativo em Fração",
+          template: "Para calcular (3 / 4)⁻², basta ___ a fração e deixar o expoente positivo, obtendo (4 / 3)², que resulta em ___.",
+          answers: ["inverter", "16 / 9"],
+          distractors: ["manter", "-9 / 16", "9 / 16"],
+          explanation: "Ao inverter a base fracionária (3/4 → 4/3), o expoente -2 torna-se +2: 4² / 3² = 16/9."
+        },
+        {
+          type: "Potência de Potência e Divisão",
+          template: "Simplificando a expressão (x³)⁴ ÷ x⁵, primeiro multiplicamos os expoentes no primeiro termo obtendo x¹², e depois ___ os expoentes na divisão, chegando a ___.",
+          answers: ["subtraímos", "x⁷"],
+          distractors: ["somamos", "x¹⁷", "x²"],
+          explanation: "Potência de potência: (x³)⁴ = x³·⁴ = x¹². Divisão de mesma base: x¹² ÷ x⁵ = x¹²⁻⁵ = x⁷."
+        },
+        {
+          type: "Expoente Fracionário",
+          template: "A potência 16^(3/4) equivale à raiz ___, cujo valor numérico final é ___.",
+          answers: ["⁴√(16³)", "8"],
+          distractors: ["³√(16⁴)", "12", "64"],
+          explanation: "O denominador 4 vira índice da raiz e o numerador 3 vira expoente: ⁴√(16³) = (⁴√16)³ = 2³ = 8."
+        }
+      ]
+    },
     {
       id: "mat-progressoes",
       title: "Progressões: PA e PG",
