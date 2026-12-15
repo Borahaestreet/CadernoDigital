@@ -660,7 +660,10 @@ STUDY_DATA.push({
           answers: ["3 - √2"],
           distractors: ["√2 - 3", "-3 - √2", "√2 + 3"],
           explanation: "Quando a expressão interna é negativa, o módulo inverte os sinais: -(√2 - 3) = 3 - √2."
-    {
+        }
+         ]
+     },
+     {
       id: "mat-progressoes",
       title: "Progressões: PA e PG",
       mindmap: {
