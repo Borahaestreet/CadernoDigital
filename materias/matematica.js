@@ -11,9 +11,9 @@ STUDY_DATA.push({
   topics: [
     {
       id: "mat-basica",
-      title: "Matemática Básica",
+      title: "Resumo Rápido",
       mindmap: {
-        rootTitle: "Conceitos Iniciais",
+        rootTitle: "Conceitos Iniciais Essenciais",
         rootSub: "Fundamentos, Proporção e Equações → Ferramentas essenciais para interpretação, cálculo rápido e resolução de problemas do ENEM",
         nodes: [
           {
