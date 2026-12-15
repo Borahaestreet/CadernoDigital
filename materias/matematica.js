@@ -20,9 +20,9 @@ STUDY_DATA.push({
             title: "Conjuntos Numéricos e Dízimas",
             tone: "tone-lilac",
             items: [
-              "<strong>Hierarquia:</strong> ℕ (Naturais: 0, 1, 2...) ⊂ ℤ (Inteiros: negativos e positivos) ⊂ ℚ (Racionais: frações a/b com b ≠ 0, decimais exatos e dízimas) ⊂ ℝ (Reais: ℚ ∪ 𝕀).",
-              "<strong>Irracionais (𝕀):</strong> Decimais infinitos e não periódicos (ex.: π ≈ 3,14, √2 ≈ 1,41). Não viram fração.",
-              "<strong>Fração Geratriz (Dízimas):</strong><br>• Dízima Simples: 0,555... = 5 / 9 (um 9 por algarismo do período)<br>• Dízima Composta: 0,2555... = (25 - 2) / 90 = 23 / 90<br><em>Regra:</em> (parte não periódica + período) - (parte não periódica) sobre um 9 por algarismo periódico + um 0 por intruso."
+              "<strong>Hierarquia:</strong> <span class=\"term-hl\">ℕ</span> (Naturais: 0, 1, 2...) ⊂ <span class=\"term-hl\">ℤ</span> (Inteiros: negativos e positivos) ⊂ <span class=\"term-hl\">ℚ</span> (Racionais: frações <span class=\"term-hl\">a/b</span> com <span class=\"term-hl\">b ≠ 0</span>, decimais exatos e dízimas) ⊂ <span class=\"term-hl\">ℝ</span> (Reais: ℚ ∪ 𝕀).",
+              "<strong>Irracionais (<span class=\"term-hl\">𝕀</span>):</strong> Decimais infinitos e não periódicos (ex.: <span class=\"term-hl\">π ≈ 3,14</span>, <span class=\"term-hl\">√2 ≈ 1,41</span>). Não viram fração.",
+              "<strong>Fração Geratriz (Dízimas):</strong><br>• <strong>Dízima Simples:</strong> 0,555... = <span class=\"term-hl\">5 / 9</span> (um 9 por algarismo do período)<br>• <strong>Dízima Composta:</strong> 0,2555... = <span class=\"term-hl\">(25 - 2) / 90</span> = 23 / 90<br><em>Regra:</em> (parte não periódica + período) - (parte não periódica) sobre um <span class=\"term-hl\">9</span> por algarismo periódico + um <span class=\"term-hl\">0</span> por intruso."
             ],
             formula: "∈: pertence | ⊂: está contido | ⊃: contém | ∩: interseção |<br>∪: união | ∅: vazio"
           },
@@ -30,18 +30,18 @@ STUDY_DATA.push({
             title: "Divisibilidade, Primos, MMC e MDC",
             tone: "tone-amber",
             items: [
-              "<strong>P/ agilizar:</strong><br>• Por 3 ou 9: Soma dos algarismos divisível por 3 ou 9.<br>• Por 4: Dois últimos algarismos divisíveis por 4.<br>• Por 6: Divisível por 2 e por 3 ao mesmo tempo.",
-              "<strong>Fatoração Prima:</strong><br>Todo número composto se escreve como produto de primos (ex.: 120 = 2³ · 3 · 5).",
-              "<strong>MMC:</strong> Fatora tudo até chegar a 1 e multiplica todos os primos.",
-              "<strong>MDC:</strong> Fatora e multiplica apenas os números que fatoraram a fileira inteira."
+              "<strong>Critérios p/ agilizar:</strong><br>• <strong>Por 3 ou 9:</strong> Soma dos algarismos divisível por 3 ou 9.<br>• <strong>Por 4:</strong> Dois últimos algarismos divisíveis por 4.<br>• <strong>Por 6:</strong> Divisível por 2 e por 3 ao mesmo tempo.",
+              "<strong>Fatoração Prima:</strong> Todo número composto se escreve como produto de <span class=\"term-hl\">números primos</span> (ex.: 120 = <span class=\"term-hl\">2³ · 3 · 5</span>).",
+              "<strong>MMC (Mínimo Múltiplo Comum):</strong> Fatora tudo até chegar a 1 e multiplica <span class=\"term-hl\">todos os primos</span>.",
+              "<strong>MDC (Máximo Divisor Comum):</strong> Fatora e multiplica <span class=\"term-hl\">apenas os comuns</span> que dividiram a fileira inteira."
             ]
           },
           {
             title: "Potenciação, Radiciação & Notação Científica",
             tone: "tone-pink",
             items: [
-              "<strong>Propriedades de Potência &amp; Raiz:</strong><br>• aᵐ · aⁿ = aᵐ⁺ⁿ | aᵐ ÷ aⁿ = aᵐ⁻ⁿ | (aᵐ)ⁿ = aᵐ·ⁿ<br>• Expoente negativo: a⁻ⁿ = (1 / a)ⁿ<br>• Expoente fração: a^(m/n) = ⁿ√(aᵐ)<br>• Cuidado na raiz: √(a²) = |a| (ex.: √49 = 7, sempre positivo).",
-              "<strong>Notação Científica:</strong> N · 10ˣ, onde 1 ≤ N &lt; 10 e x ∈ ℤ.<br>• <em>Vírgula anda para a esquerda:</em> expoente <strong>aumenta</strong> (4.500 = 4,5 · 10³).<br>• <em>Vírgula anda para a direita:</em> expoente <strong>diminui</strong> (0,0045 = 4,5 · 10⁻³)."
+              "<strong>Propriedades de Potência &amp; Raiz:</strong><br>• <span class=\"term-hl\">aᵐ · aⁿ = aᵐ⁺ⁿ</span> | <span class=\"term-hl\">aᵐ ÷ aⁿ = aᵐ⁻ⁿ</span> | <span class=\"term-hl\">(aᵐ)ⁿ = aᵐ·ⁿ</span><br>• <strong>Expoente negativo:</strong> <span class=\"term-hl\">a⁻ⁿ = (1 / a)ⁿ</span><br>• <strong>Expoente fração:</strong> <span class=\"term-hl\">a^(m/n) = ⁿ√(aᵐ)</span><br>• <strong>Cuidado na raiz:</strong> <span class=\"term-hl\">√(a²) = |a|</span> (ex.: √49 = 7, sempre positivo).",
+              "<strong>Notação Científica (<span class=\"term-hl\">N · 10ˣ</span>):</strong> Onde <span class=\"term-hl\">1 ≤ N &lt; 10</span> e <span class=\"term-hl\">x ∈ ℤ</span>.<br>• <em>Vírgula anda para a esquerda:</em> expoente <span class=\"term-hl\">aumenta</span> (4.500 = 4,5 · 10³).<br>• <em>Vírgula anda para a direita:</em> expoente <span class=\"term-hl\">diminui</span> (0,0045 = 4,5 · 10⁻³)."
             ]
           },
           {
@@ -50,10 +50,10 @@ STUDY_DATA.push({
             fullWidth: true,
             table: [
               ["Grandeza", "Escala de Conversão", "Passo entre casas"],
-              ["Comprimento", "km – hm – dam – <strong>m</strong> – dm – cm – mm", "× 10 (direita) / ÷ 10 (esquerda)"],
-              ["Área", "km² – hm² – dam² – <strong>m²</strong> – dm² – cm² – mm²", "× 100 (direita) / ÷ 100 (esquerda)"],
-              ["Volume", "km³ – hm³ – dam³ – <strong>m³</strong> – dm³ – cm³ – mm³", "× 1.000 (direita) / ÷ 1.000 (esquerda)"],
-              ["Capacidade", "kL – hL – daL – <strong>L</strong> – dL – cL – mL", "× 10 (direita) / ÷ 10 (esquerda)"]
+              ["<strong>Comprimento</strong>", "km – hm – dam – <span class=\"term-hl\">m</span> – dm – cm – mm", "× 10 (direita) / ÷ 10 (esquerda)"],
+              ["<strong>Área</strong>", "km² – hm² – dam² – <span class=\"term-hl\">m²</span> – dm² – cm² – mm²", "× 100 (direita) / ÷ 100 (esquerda)"],
+              ["<strong>Volume</strong>", "km³ – hm³ – dam³ – <span class=\"term-hl\">m³</span> – dm³ – cm³ – mm³", "× 1.000 (direita) / ÷ 1.000 (esquerda)"],
+              ["<strong>Capacidade</strong>", "kL – hL – daL – <span class=\"term-hl\">L</span> – dL – cL – mL", "× 10 (direita) / ÷ 10 (esquerda)"]
             ],
             formula: "<strong>Volume ↔ Capacidade:</strong><br>1 cm³ = 1 mL | 1 dm³ = 1 L | 1 m³ = 1.000 L"
           },
@@ -61,8 +61,8 @@ STUDY_DATA.push({
             title: "Razão, Proporção, Escala e Regra de Três",
             tone: "tone-indigo",
             items: [
-              "<strong>Escala Cartográfica:</strong> Sempre na mesma unidade (geralmente cm). Para <strong>ÁREA</strong>, eleve a escala linear ao quadrado: (d / D)² = Área_desenho / Área_real.",
-              "<strong>Regra de Três (Simples e Composta):</strong><br>• <em>Diretamente Proporcional:</em> As duas grandezas crescem ou diminuem juntas (multiplica cruzado).<br>• <em>Inversamente Proporcional:</em> Enquanto uma sobe, a outra desce — ex.: velocidade e tempo, operários e dias (multiplica em linha reta)."
+              "<strong>Escala Cartográfica (<span class=\"term-hl\">E = d / D</span>):</strong> Sempre na mesma unidade (geralmente cm). Para <strong>ÁREA</strong>, eleve a escala linear ao quadrado: <span class=\"term-hl\">(d / D)² = Área_desenho / Área_real</span>.",
+              "<strong>Regra de Três (Simples e Composta):</strong><br>• <strong>Diretamente Proporcional:</strong> As duas grandezas crescem ou diminuem juntas (<span class=\"term-hl\">multiplica cruzado</span>).<br>• <strong>Inversamente Proporcional:</strong> Enquanto uma sobe, a outra desce — ex.: velocidade e tempo, operários e dias (<span class=\"term-hl\">multiplica em linha reta</span>)."
             ],
             formula: "Escala = Medida no Desenho (d) / Medida Real (D)"
           },
@@ -70,8 +70,8 @@ STUDY_DATA.push({
             title: "Porcentagem & Fator de Multiplicação",
             tone: "tone-amber",
             items: [
-              "<strong>Cálculo Rápido:</strong> p% de V = (p / 100) · V.",
-              "<strong>Fator de Atualização (Aumentos e Descontos Sucessivos):</strong><br>• Aumento de i%: Multiplique por (1 + i) → Ex.: +20% = × 1,20.<br>• Desconto de i%: Multiplique por (1 - i) → Ex.: -15% = × 0,85."
+              "<strong>Cálculo Rápido:</strong> <span class=\"term-hl\">p% de V</span> = (p / 100) · V.",
+              "<strong>Fator de Atualização (Aumentos e Descontos Sucessivos):</strong><br>• <strong>Aumento de i%:</strong> Multiplique por <span class=\"term-hl\">(1 + i)</span> → Ex.: +20% = <span class=\"term-hl\">× 1,20</span>.<br>• <strong>Desconto de i%:</strong> Multiplique por <span class=\"term-hl\">(1 - i)</span> → Ex.: -15% = <span class=\"term-hl\">× 0,85</span>."
             ],
             formula: "Exemplo prático (+30%, depois -10% e -20%):<br>Fator final = 1,30 · 0,90 · 0,80 = 0,936 ⇒ Desconto final de 6,4%"
           },
@@ -79,8 +79,8 @@ STUDY_DATA.push({
             title: "Produtos Notáveis, Fatoração e Equações",
             tone: "tone-lilac",
             items: [
-              "<strong>Produtos Notáveis:</strong><br>• (a + b)² = a² + 2ab + b²<br>• (a - b)² = a² - 2ab + b²<br>• (a + b)(a - b) = a² - b² <em>(Diferença de quadrados)</em>",
-              "<strong>Equação do 2º Grau (ax² + bx + c = 0):</strong><br>• <em>Bhaskara:</em> Δ = b² - 4ac e x = (-b ± √Δ) / (2a)<br>• <em>Soma e Produto:</em> S = x₁ + x₂ = -b / a e P = x₁ · x₂ = c / a"
+              "<strong>Produtos Notáveis:</strong><br>• <span class=\"term-hl\">(a + b)² = a² + 2ab + b²</span><br>• <span class=\"term-hl\">(a - b)² = a² - 2ab + b²</span><br>• <span class=\"term-hl\">(a + b)(a - b) = a² - b²</span> <em>(Diferença de quadrados)</em>",
+              "<strong>Equação do 2º Grau (<span class=\"term-hl\">ax² + bx + c = 0</span>):</strong><br>• <strong>Bhaskara:</strong> <span class=\"term-hl\">Δ = b² - 4ac</span> e <span class=\"term-hl\">x = (-b ± √Δ) / (2a)</span><br>• <strong>Soma e Produto:</strong> <span class=\"term-hl\">S = x₁ + x₂ = -b / a</span> e <span class=\"term-hl\">P = x₁ · x₂ = c / a</span>"
             ]
           }
         ]
@@ -189,7 +189,7 @@ STUDY_DATA.push({
         }
       ]
     },
-     {
+    {
       id: "mat-conjuntos",
       title: "Teoria dos Conjuntos e Diagramas de Venn",
       mindmap: {
@@ -200,9 +200,9 @@ STUDY_DATA.push({
             title: "Representação & Relações Básicas",
             tone: "tone-lilac",
             items: [
-              "<strong>Elemento × Conjunto:</strong> Usa-se <strong>∈</strong> (pertence) e <strong>∉</strong> (não pertence). Ex.: 3 ∈ {1, 2, 3}.",
-              "<strong>Conjunto × Conjunto:</strong> Usa-se <strong>⊂</strong> (está contido), <strong>⊄</strong> (não está contido) e <strong>⊃</strong> (contém). Ex.: {1, 2} ⊂ {1, 2, 3}.",
-              "<strong>Conjuntos Especiais:</strong> <em>Vazio</em> (∅ ou { }, sem elementos — está contido em qualquer conjunto), <em>Unitário</em> (1 elemento) e <em>Universo</em> (U, reúne todos os elementos do problema)."
+              "<strong>Elemento × Conjunto:</strong> Usa-se <span class=\"term-hl\">∈</span> (pertence) e <span class=\"term-hl\">∉</span> (não pertence). Ex.: 3 ∈ {1, 2, 3}.",
+              "<strong>Conjunto × Conjunto:</strong> Usa-se <span class=\"term-hl\">⊂</span> (está contido), <span class=\"term-hl\">⊄</span> (não está contido) e <span class=\"term-hl\">⊃</span> (contém). Ex.: {1, 2} ⊂ {1, 2, 3}.",
+              "<strong>Conjuntos Especiais:</strong> <strong>Vazio</strong> (<span class=\"term-hl\">∅</span> ou { }, sem elementos — está contido em qualquer conjunto), <strong>Unitário</strong> (1 elemento) e <strong>Universo</strong> (<span class=\"term-hl\">U</span>, reúne todos os elementos do problema)."
             ]
           },
           {
@@ -211,19 +211,19 @@ STUDY_DATA.push({
             fullWidth: true,
             table: [
               ["Operação", "Símbolo", "Significado", "Palavra-chave no ENEM"],
-              ["<strong>União</strong>", "A ∪ B", "Junta todos os elementos de A e de B (sem repetir).", "<em>'ou'</em> / <em>'pelo menos um'</em>"],
-              ["<strong>Interseção</strong>", "A ∩ B", "Apenas os elementos comuns aos dois conjuntos.", "<em>'e'</em> / <em>'ambos'</em> / <em>'ao mesmo tempo'</em>"],
-              ["<strong>Diferença</strong>", "A - B", "Elementos que estão em A, mas NÃO estão em B.", "<em>'apenas A'</em> / <em>'somente A'</em>"],
-              ["<strong>Complementar</strong>", "Aᶜ ou Ā", "Tudo o que falta em A para completar o Universo U.", "<em>'não gosta de A'</em> / <em>'nenhum'</em>"]
+              ["<strong>União</strong>", "<span class=\"term-hl\">A ∪ B</span>", "Junta todos os elementos de <span class=\"term-hl\">A</span> e de <span class=\"term-hl\">B</span> (sem repetir).", "<em>'ou'</em> / <em>'pelo menos um'</em>"],
+              ["<strong>Interseção</strong>", "<span class=\"term-hl\">A ∩ B</span>", "Apenas os elementos comuns aos dois conjuntos.", "<em>'e'</em> / <em>'ambos'</em> / <em>'ao mesmo tempo'</em>"],
+              ["<strong>Diferença</strong>", "<span class=\"term-hl\">A - B</span>", "Elementos que estão em <span class=\"term-hl\">A</span>, mas NÃO estão em <span class=\"term-hl\">B</span>.", "<em>'apenas A'</em> / <em>'somente A'</em>"],
+              ["<strong>Complementar</strong>", "<span class=\"term-hl\">Aᶜ ou Ā</span>", "Tudo o que falta em <span class=\"term-hl\">A</span> para completar o Universo <span class=\"term-hl\">U</span>.", "<em>'não gosta de A'</em> / <em>'nenhum'</em>"]
             ]
           },
           {
             title: "Resolução com Diagramas de Venn (Regra de Ouro)",
             tone: "tone-emerald",
             items: [
-              "<strong>1º Passo:</strong> Comece SEMPRE preenchendo pela <strong>interseção central</strong> (quem pertence a todos os conjuntos ao mesmo tempo).",
-              "<strong>2º Passo:</strong> Subtraia a interseção ao preencher as regiões exclusivas (<em>'apenas A'</em> e <em>'apenas B'</em>).",
-              "<strong>3º Passo:</strong> Não esqueça de somar quem está <strong>fora dos círculos</strong> (<em>'nenhum dos dois'</em>) para fechar o total do Universo."
+              "<strong>1º Passo:</strong> Comece SEMPRE preenchendo pela <span class=\"term-hl\">interseção central</span> (quem pertence a todos os conjuntos ao mesmo tempo).",
+              "<strong>2º Passo:</strong> Subtraia a interseção ao preencher as <span class=\"term-hl\">regiões exclusivas</span> (<em>'apenas A'</em> e <em>'apenas B'</em>).",
+              "<strong>3º Passo:</strong> Não esqueça de somar quem está <span class=\"term-hl\">fora dos círculos</span> (<em>'nenhum dos dois'</em>) para fechar o total do Universo <span class=\"term-hl\">U</span>."
             ],
             formula: "Fórmula da União (2 conjuntos):<br>n(A ∪ B) = n(A) + n(B) - n(A ∩ B)"
           }
@@ -280,7 +280,7 @@ STUDY_DATA.push({
         }
       ]
     },
-     {
+    {
       id: "mat-fracoes",
       title: "Frações",
       mindmap: {
@@ -291,33 +291,33 @@ STUDY_DATA.push({
             title: "1. Frações Equivalentes e Comparação",
             tone: "tone-lilac",
             items: [
-              "<strong>Frações Equivalentes:</strong> Representam a <strong>mesma parte do todo</strong> (ex.: <strong>1/2 = 2/4 = 3/6</strong> — todas representam a metade do círculo). Para encontrar, basta multiplicar (ou dividir) o numerador e o denominador pelo mesmo número.",
-              "<strong>Comparar Duas Frações:</strong> É determinar se elas são iguais ou, caso sejam diferentes, ver qual é maior (&gt;):<br>• <em>Denominadores iguais:</em> basta ver qual numerador é maior (ex.: <strong>3/5 &gt; 2/5</strong>).<br>• <em>Denominadores diferentes:</em> deve-se fatorar os denominadores primeiro para encontrar o <strong>MMC</strong>. Ao encontrar o MMC, divida-o pelo denominador original para descobrir qual múltiplo foi usado e multiplique o numerador por esse mesmo valor (ex.: entre 5/6 e 7/8, o MMC é 24 ⇒ <strong>21/24 &gt; 20/24</strong>, logo 7/8 &gt; 5/6)."
+              "<strong>Frações Equivalentes:</strong> Representam a <span class=\"term-hl\">mesma parte do todo</span> (ex.: <strong>1/2 = 2/4 = 3/6</strong> — todas representam a metade do círculo). Para encontrar, basta multiplicar (ou dividir) o <span class=\"term-hl\">numerador</span> e o <span class=\"term-hl\">denominador</span> pelo mesmo número.",
+              "<strong>Comparar Duas Frações:</strong> É determinar se elas são iguais ou, caso sejam diferentes, ver qual é maior (&gt;):<br>• <strong>Denominadores iguais:</strong> basta ver qual <span class=\"term-hl\">numerador</span> é maior (ex.: <strong>3/5 &gt; 2/5</strong>).<br>• <strong>Denominadores diferentes:</strong> deve-se fatorar os denominadores primeiro para encontrar o <span class=\"term-hl\">MMC</span>. Ao encontrar o MMC, divida-o pelo denominador original para descobrir qual múltiplo foi usado e multiplique o numerador por esse mesmo valor (ex.: entre 5/6 e 7/8, o MMC é 24 ⇒ <strong>21/24 &gt; 20/24</strong>, logo <span class=\"term-hl\">7/8 &gt; 5/6</span>)."
             ]
           },
           {
             title: "2. Adição e Subtração de Frações",
             tone: "tone-amber",
             items: [
-              "<strong>Denominadores Iguais:</strong> Como o denominador é o mesmo, é só conservar a base e fazer a operação na ordem com os numeradores.<br>• <em>Exemplo:</em> <strong>3/5 - 6/5 + 12/5 = 9/5</strong>.",
-              "<strong>Denominadores Diferentes:</strong> É só fazer o <strong>MMC</strong> entre os denominadores (atenção aos sinais e sempre tente reduzir/simplificar o resultado!).<br>• <em>Exemplo:</em> 2/15 + 5/3 - 13/5 = (2 + 25 - 39) / 15 = -12/15 (dividindo por 3) = <strong>-4/5</strong>.<br>• <em>Dica com denominadores primos entre si:</em> o MMC é a multiplicação direta deles (ex.: em 2/3 + 3/5 + 4/7, MMC = 3 · 5 · 7 = 105 ⇒ (70 + 63 + 60) / 105 = <strong>193/105</strong>)."
+              "<strong>Denominadores Iguais:</strong> Como o denominador é o mesmo, é só <span class=\"term-hl\">conservar a base</span> e fazer a operação na ordem com os numeradores.<br>• <em>Exemplo:</em> <strong>3/5 - 6/5 + 12/5 = 9/5</strong>.",
+              "<strong>Denominadores Diferentes:</strong> É só fazer o <span class=\"term-hl\">MMC</span> entre os denominadores (atenção aos sinais e sempre tente <span class=\"term-hl\">reduzir/simplificar</span> o resultado!).<br>• <em>Exemplo:</em> 2/15 + 5/3 - 13/5 = (2 + 25 - 39) / 15 = -12/15 (dividindo por 3) = <strong>-4/5</strong>.<br>• <strong>Dica com denominadores primos entre si:</strong> o MMC é a multiplicação direta deles (ex.: em 2/3 + 3/5 + 4/7, MMC = 3 · 5 · 7 = 105 ⇒ (70 + 63 + 60) / 105 = <strong>193/105</strong>)."
             ]
           },
           {
             title: "3. Número Misto (Parte Inteira + Fração)",
             tone: "tone-emerald",
             items: [
-              "<strong>O que é:</strong> É a junção de uma parte inteira com uma fração própria.",
-              "<strong>Como transformar em fração imprópria:</strong> Multiplique o denominador pelo número inteiro e some (ou subtraia) o numerador, mantendo o denominador original:<br>• <strong>2 ½</strong> = 2 + 1/2 = (2 · 2 + 1) / 2 = <strong>5/2</strong>.<br>• <strong>5 + 3/7</strong> = (7 · 5 + 3) / 7 = <strong>38/7</strong>.<br>• <strong>8 - 3/4</strong> = (4 · 8 - 3) / 4 = <strong>29/4</strong>."
+              "<strong>O que é:</strong> É a junção de uma <span class=\"term-hl\">parte inteira</span> com uma <span class=\"term-hl\">fração própria</span>.",
+              "<strong>Como transformar em fração imprópria:</strong> Multiplique o <span class=\"term-hl\">denominador</span> pelo número inteiro e some (ou subtraia) o <span class=\"term-hl\">numerador</span>, mantendo o denominador original:<br>• <strong>2 ½</strong> = 2 + 1/2 = (2 · 2 + 1) / 2 = <span class=\"term-hl\">5/2</span>.<br>• <strong>5 + 3/7</strong> = (7 · 5 + 3) / 7 = <span class=\"term-hl\">38/7</span>.<br>• <strong>8 - 3/4</strong> = (4 · 8 - 3) / 4 = <span class=\"term-hl\">29/4</span>."
             ]
           },
           {
             title: "4. Multiplicação e Divisão de Frações",
             tone: "tone-pink",
             items: [
-              "<strong>Multiplicação:</strong> Multiplica-se numerador com numerador e denominador com denominador. <strong>Dica:</strong> você pode <em>'cortar'</em> (simplificar) os múltiplos de cima com os de baixo antes de multiplicar!<br>• <em>Exemplo A:</em> 3/5 · 7/2 = <strong>21/10</strong>.<br>• <em>Exemplo B:</em> 2/5 · 5/3 · 9/4 = 90/60 (÷ 30) = <strong>3/2</strong> (ou cortando 5 com 5, 9 com 3 e 2 com 4).",
-              "<strong>Divisão:</strong> Mantém a primeira fração (numerador) e <strong>multiplica pelo inverso</strong> da segunda fração (denominador).<br>• <em>Exemplo:</em> (3/5) ÷ (7/2) = 3/5 · 2/7 = <strong>6/35</strong>.",
-              "<strong>Atenção (Inverso ≠ Oposto):</strong><br>• <em>Inverso de 3:</em> <strong>1/3</strong> (inverte numerador e denominador).<br>• <em>Oposto de 3:</em> <strong>-3</strong> (troca o sinal)."
+              "<strong>Multiplicação:</strong> Multiplica-se <span class=\"term-hl\">numerador com numerador</span> e <span class=\"term-hl\">denominador com denominador</span>. <strong>Dica:</strong> você pode <em>'cortar'</em> (simplificar) os múltiplos de cima com os de baixo antes de multiplicar!<br>• <em>Exemplo A:</em> 3/5 · 7/2 = <strong>21/10</strong>.<br>• <em>Exemplo B:</em> 2/5 · 5/3 · 9/4 = 90/60 (÷ 30) = <strong>3/2</strong> (ou cortando 5 com 5, 9 com 3 e 2 com 4).",
+              "<strong>Divisão:</strong> Mantém a primeira fração (numerador) e <span class=\"term-hl\">multiplica pelo inverso</span> da segunda fração (denominador).<br>• <em>Exemplo:</em> (3/5) ÷ (7/2) = 3/5 · 2/7 = <strong>6/35</strong>.",
+              "<strong>Atenção (<span class=\"term-hl\">Inverso ≠ Oposto</span>):</strong><br>• <strong>Inverso de 3:</strong> <span class=\"term-hl\">1/3</span> (inverte numerador e denominador).<br>• <strong>Oposto de 3:</strong> <span class=\"term-hl\">-3</span> (troca o sinal)."
             ]
           }
         ]
@@ -390,7 +390,7 @@ STUDY_DATA.push({
         }
       ]
     },
-     {
+    {
       id: "mat-potenciacao",
       title: "Potenciação e Propriedades das Potências",
       mindmap: {
@@ -401,10 +401,10 @@ STUDY_DATA.push({
             title: "1. Definição & Atenção aos Sinais (+ / -)",
             tone: "tone-pink",
             items: [
-              "<strong>Definição (aᵐ):</strong> Multiplicação da base <em>a</em> por ela mesma <em>m</em> vezes (ex.: <strong>3⁴ = 3 · 3 · 3 · 3 = 81</strong>).",
-              "<strong>Base Negativa COM Parênteses:</strong> O sinal faz parte da base e também é elevado ao expoente.<br>• <em>Expoente PAR → resultado POSITIVO:</em> <strong>(-3)² = (-3) · (-3) = +9</strong>.<br>• <em>Expoente ÍMPAR → resultado NEGATIVO:</em> <strong>(-3)³ = (-3) · (-3) · (-3) = 9 · (-3) = -27</strong>.",
-              "<strong>Base Negativa SEM Parênteses (Pegadinha!):</strong> Se não tem parênteses, <strong>preserva-se o sinal</strong> fora da potência: <strong>-3² = -(3)² = -9</strong> (só o 3 está ao quadrado!).",
-              "<strong>Casos Especiais:</strong><br>• Expoente 1: <strong>a¹ = a</strong> (ex.: 7¹ = 7).<br>• Expoente 0: <strong>a⁰ = 1</strong>, desde que <strong>a ≠ 0</strong> (ex.: (-5)⁰ = 1 e -5⁰ = -1)."
+              "<strong>Definição (<span class=\"term-hl\">aᵐ</span>):</strong> Multiplicação da base <span class=\"term-hl\">a</span> por ela mesma <span class=\"term-hl\">m</span> vezes (ex.: <strong>3⁴ = 3 · 3 · 3 · 3 = 81</strong>).",
+              "<strong>Base Negativa COM Parênteses:</strong> O sinal faz parte da base e também é elevado ao expoente.<br>• <strong>Expoente PAR → resultado POSITIVO:</strong> <span class=\"term-hl\">(-3)²</span> = (-3) · (-3) = <strong>+9</strong>.<br>• <strong>Expoente ÍMPAR → resultado NEGATIVO:</strong> <span class=\"term-hl\">(-3)³</span> = (-3) · (-3) · (-3) = 9 · (-3) = <strong>-27</strong>.",
+              "<strong>Base Negativa SEM Parênteses (Pegadinha!):</strong> Se não tem parênteses, <span class=\"term-hl\">preserva-se o sinal</span> fora da potência: <span class=\"term-hl\">-3² = -(3)² = -9</span> (só o 3 está ao quadrado!).",
+              "<strong>Casos Especiais:</strong><br>• <strong>Expoente 1:</strong> <span class=\"term-hl\">a¹ = a</span> (ex.: 7¹ = 7).<br>• <strong>Expoente 0:</strong> <span class=\"term-hl\">a⁰ = 1</span>, desde que <span class=\"term-hl\">a ≠ 0</span> (ex.: (-5)⁰ = 1 e -5⁰ = -1)."
             ]
           },
           {
@@ -412,33 +412,33 @@ STUDY_DATA.push({
             tone: "tone-indigo",
             fullWidth: true,
             items: [
-              "<strong>Dica de Ouro para o ENEM:</strong> Saiba usar todas as propriedades tanto na <strong>ida</strong> (para simplificar expressões) quanto na <strong>volta</strong> (para abrir expoentes em equações exponenciais e contagem de algarismos)."
+              "<strong>Dica de Ouro para o ENEM:</strong> Saiba usar todas as propriedades tanto na <span class=\"term-hl\">ida</span> (para simplificar expressões) quanto na <span class=\"term-hl\">volta</span> (para abrir expoentes em equações exponenciais e contagem de algarismos)."
             ],
             table: [
               ["Propriedade", "Fórmula (Ida e Volta)", "Como Funciona na Prática"],
-              ["<strong>1. Produto de mesma base</strong>", "aᵐ · aⁿ = aᵐ⁺ⁿ<br><em>Volta:</em> aˣ⁺ʸ = aˣ · aʸ", "Conserva a base e <strong>soma</strong> os expoentes.<br>Ex.: 2³ · 2⁴ = 2³⁺⁴ = 2⁷ = 128."],
-              ["<strong>2. Divisão de mesma base</strong>", "aᵐ ÷ aⁿ = aᵐ⁻ⁿ<br><em>Volta:</em> aˣ⁻ʸ = aˣ / aʸ", "Conserva a base e <strong>subtrai</strong> os expoentes (cuidado com o sinal do de baixo!).<br>Ex.: 5⁶ ÷ 5² = 5⁶⁻² = 5⁴ | a³ ÷ a⁻² = a³⁻⁽⁻²⁾ = a⁵."],
-              ["<strong>3. Potência de potência</strong>", "(aᵐ)ⁿ = aᵐ·ⁿ", "Conserva a base e <strong>multiplica</strong> os expoentes.<br>Ex.: (2³)² = 2³·² = 2⁶ = 64. <em>(Atenção: (2³)² = 2⁶ ≠ 2^(3²) = 2⁹!)</em>"],
-              ["<strong>4. Potência de produto ou quociente</strong>", "(a · b)ⁿ = aⁿ · bⁿ<br>(a / b)ⁿ = aⁿ / bⁿ", "Distribui o expoente para todos os fatores internos.<br>Ex.: (2 · 5)³ = 2³ · 5³ | (3 / 4)² = 3² / 4² = 9 / 16."],
-              ["<strong>5. Expoente negativo (Inteiro)</strong>", "a⁻ⁿ = 1 / aⁿ", "Inverte a base e troca o sinal do expoente para positivo.<br>Ex.: 2⁻³ = 1 / 2³ = 1 / 8."],
-              ["<strong>6. Expoente negativo (Fração)</strong>", "(a / b)⁻ⁿ = (b / a)ⁿ", "Basta <strong>inverter a fração</strong> e deixar o expoente <strong>n positivo</strong>!<br>Ex.: (2 / 3)⁻² = (3 / 2)² = 9 / 4."],
-              ["<strong>7. Expoente fracionário</strong>", "a^(x / y) = ʸ√(aˣ)", "Transforma potência em raiz: quem está <strong>em cima (x)</strong> vai para dentro; quem está <strong>embaixo (y)</strong> vira o índice da raiz.<br>Ex.: 8^(2/3) = ³√(8²) = ³√64 = 4."]
+              ["<strong>1. Produto de mesma base</strong>", "<span class=\"term-hl\">aᵐ · aⁿ = aᵐ⁺ⁿ</span><br><em>Volta:</em> <span class=\"term-hl\">aˣ⁺ʸ = aˣ · aʸ</span>", "Conserva a base <span class=\"term-hl\">a</span> e <strong>soma</strong> os expoentes.<br>Ex.: 2³ · 2⁴ = 2³⁺⁴ = 2⁷ = 128."],
+              ["<strong>2. Divisão de mesma base</strong>", "<span class=\"term-hl\">aᵐ ÷ aⁿ = aᵐ⁻ⁿ</span><br><em>Volta:</em> <span class=\"term-hl\">aˣ⁻ʸ = aˣ / aʸ</span>", "Conserva a base <span class=\"term-hl\">a</span> e <strong>subtrai</strong> os expoentes (cuidado com o sinal do de baixo!).<br>Ex.: 5⁶ ÷ 5² = 5⁶⁻² = 5⁴ | a³ ÷ a⁻² = a³⁻⁽⁻²⁾ = a⁵."],
+              ["<strong>3. Potência de potência</strong>", "<span class=\"term-hl\">(aᵐ)ⁿ = aᵐ·ⁿ</span>", "Conserva a base <span class=\"term-hl\">a</span> e <strong>multiplica</strong> os expoentes.<br>Ex.: (2³)² = 2³·² = 2⁶ = 64. <em>(Atenção: (2³)² = 2⁶ ≠ 2^(3²) = 2⁹!)</em>"],
+              ["<strong>4. Potência de produto ou quociente</strong>", "<span class=\"term-hl\">(a · b)ⁿ = aⁿ · bⁿ</span><br><span class=\"term-hl\">(a / b)ⁿ = aⁿ / bⁿ</span>", "Distribui o expoente <span class=\"term-hl\">n</span> para todos os fatores internos.<br>Ex.: (2 · 5)³ = 2³ · 5³ | (3 / 4)² = 3² / 4² = 9 / 16."],
+              ["<strong>5. Expoente negativo (Inteiro)</strong>", "<span class=\"term-hl\">a⁻ⁿ = 1 / aⁿ</span>", "Inverte a base <span class=\"term-hl\">a</span> e troca o sinal do expoente para positivo.<br>Ex.: 2⁻³ = 1 / 2³ = 1 / 8."],
+              ["<strong>6. Expoente negativo (Fração)</strong>", "<span class=\"term-hl\">(a / b)⁻ⁿ = (b / a)ⁿ</span>", "Basta <strong>inverter a fração</strong> e deixar o expoente <span class=\"term-hl\">n</span> positivo!<br>Ex.: (2 / 3)⁻² = (3 / 2)² = 9 / 4."],
+              ["<strong>7. Expoente fracionário</strong>", "<span class=\"term-hl\">a^(x / y) = ʸ√(aˣ)</span>", "Transforma potência em raiz: quem está <strong>em cima (<span class=\"term-hl\">x</span>)</strong> vai para dentro; quem está <strong>embaixo (<span class=\"term-hl\">y</span>)</strong> vira o índice da raiz.<br>Ex.: 8^(2/3) = ³√(8²) = ³√64 = 4."]
             ]
           },
           {
             title: "3. Exemplos Comentados do Resumo (Simplificação)",
             tone: "tone-emerald",
             items: [
-              "<strong>Exemplo A (Potência de produto + divisão de mesma base):</strong><br>(a² · b³)⁵ / [ (a²)³ · b⁸ ] = (a¹⁰ · b¹⁵) / (a⁶ · b⁸) = a¹⁰⁻⁶ · b¹⁵⁻⁸ = <strong>a⁴ · b⁷</strong>.",
-              "<strong>Exemplo B (Expoentes algébricos):</strong><br>[ a^(2(n+1)) · a^(3-n) ] / a^(1+n) = (a^(2n+2) · a^(3-n)) / a^(1+n) = a^(n+5) / a^(1+n) = a^((n+5)-(1+n)) = a^(n+5-1-n) = <strong>a⁴</strong>."
+              "<strong>Exemplo A (Potência de produto + divisão de mesma base):</strong><br>(a² · b³)⁵ / [ (a²)³ · b⁸ ] = (a¹⁰ · b¹⁵) / (a⁶ · b⁸) = a¹⁰⁻⁶ · b¹⁵⁻⁸ = <span class=\"term-hl\">a⁴ · b⁷</span>.",
+              "<strong>Exemplo B (Expoentes algébricos):</strong><br>[ a^(2(n+1)) · a^(3-n) ] / a^(1+n) = (a^(2n+2) · a^(3-n)) / a^(1+n) = a^(n+5) / a^(1+n) = a^((n+5)-(1+n)) = a^(n+5-1-n) = <span class=\"term-hl\">a⁴</span>."
             ]
           },
           {
             title: "4. Estratégias Clássicas de Prova (Comparação e Potência de 10)",
             tone: "tone-amber",
             items: [
-              "<strong>Comparar Potências Grandes (Igualar Expoentes):</strong><br>Para saber se <strong>4³⁰⁰⁰ &lt; 3⁴⁰⁰⁰</strong>, reescreva ambos com o mesmo expoente 1.000 usando potência de potência:<br>• 4³⁰⁰⁰ = (4³)¹⁰⁰⁰ = <strong>64¹⁰⁰⁰</strong><br>• 3⁴⁰⁰⁰ = (3⁴)¹⁰⁰⁰ = <strong>81¹⁰⁰⁰</strong><br>Como 64 &lt; 81, a desigualdade 4³⁰⁰⁰ &lt; 3⁴⁰⁰⁰ é <strong>VERDADEIRA</strong>!",
-              "<strong>Formar Potências de 10 (5 · 2 = 10):</strong><br>Sempre que aparecerem fatores de <strong>5</strong> e <strong>2</strong> (ou 4, 8, 16...), junte pares com o mesmo expoente para formar 10ⁿ e contar zeros/algarismos facilmente!"
+              "<strong>Comparar Potências Grandes (Igualar Expoentes):</strong><br>Para saber se <strong>4³⁰⁰⁰ &lt; 3⁴⁰⁰⁰</strong>, reescreva ambos com o mesmo expoente <span class=\"term-hl\">1.000</span> usando potência de potência:<br>• 4³⁰⁰⁰ = (4³)¹⁰⁰⁰ = <span class=\"term-hl\">64¹⁰⁰⁰</span><br>• 3⁴⁰⁰⁰ = (3⁴)¹⁰⁰⁰ = <span class=\"term-hl\">81¹⁰⁰⁰</span><br>Como 64 &lt; 81, a desigualdade 4³⁰⁰⁰ &lt; 3⁴⁰⁰⁰ é <strong>VERDADEIRA</strong>!",
+              "<strong>Formar Potências de 10 (<span class=\"term-hl\">5 · 2 = 10</span>):</strong><br>Sempre que aparecerem fatores de <span class=\"term-hl\">5</span> e <span class=\"term-hl\">2</span> (ou 4, 8, 16...), junte pares com o mesmo expoente para formar <span class=\"term-hl\">10ⁿ</span> e contar zeros/algarismos facilmente!"
             ]
           }
         ]
@@ -539,9 +539,9 @@ STUDY_DATA.push({
             title: "Progressão Aritmética (PA) — Crescimento Linear",
             tone: "tone-amber",
             items: [
-              "<strong>Definição:</strong> Cada termo, a partir do 2º, é obtido <strong>somando</strong> uma constante chamada <strong>razão (r)</strong> ao termo anterior (r = a₂ - a₁).",
-              "<strong>Classificação:</strong> <em>Crescente</em> (r &gt; 0), <em>Decrescente</em> (r &lt; 0) ou <em>Constante</em> (r = 0).",
-              "<strong>Propriedade de Ouro (Termo Médio):</strong> Qualquer termo é a <strong>média aritmética</strong> dos seus vizinhos equidistantes: aₙ = (aₙ₋₁ + aₙ₊₁) / 2. Além disso, a soma dos termos equidistantes dos extremos é constante!"
+              "<strong>Definição:</strong> Cada termo, a partir do 2º, é obtido <strong>somando</strong> uma constante chamada <span class=\"term-hl\">razão (r)</span> ao termo anterior (<span class=\"term-hl\">r = a₂ - a₁</span>).",
+              "<strong>Classificação:</strong> <strong>Crescente</strong> (<span class=\"term-hl\">r &gt; 0</span>), <strong>Decrescente</strong> (<span class=\"term-hl\">r &lt; 0</span>) ou <strong>Constante</strong> (<span class=\"term-hl\">r = 0</span>).",
+              "<strong>Propriedade de Ouro (Termo Médio):</strong> Qualquer termo <span class=\"term-hl\">aₙ</span> é a <strong>média aritmética</strong> dos seus vizinhos equidistantes: <span class=\"term-hl\">aₙ = (aₙ₋₁ + aₙ₊₁) / 2</span>. Além disso, a soma dos termos equidistantes dos extremos é constante!"
             ],
             formula: "Termo Geral: aₙ = a₁ + (n - 1) · r<br>Soma dos n termos: Sₙ = (a₁ + aₙ) · n / 2"
           },
@@ -549,9 +549,9 @@ STUDY_DATA.push({
             title: "Progressão Geométrica (PG) — Crescimento Exponencial",
             tone: "tone-pink",
             items: [
-              "<strong>Definição:</strong> Cada termo, a partir do 2º, é obtido <strong>multiplicando</strong> o termo anterior por uma constante chamada <strong>razão (q)</strong> (q = a₂ / a₁).",
-              "<strong>Propriedade de Ouro (Termo Médio):</strong> O quadrado de um termo é o produto dos vizinhos: (aₙ)² = aₙ₋₁ · aₙ₊₁.",
-              "<strong>Soma Infinita (PG Convergente):</strong> Quando <strong>-1 &lt; q &lt; 1</strong> (ex.: q = 1/2), os termos vão diminuindo até tender a zero e a soma infinita converge para um valor finito!"
+              "<strong>Definição:</strong> Cada termo, a partir do 2º, é obtido <strong>multiplicando</strong> o termo anterior por uma constante chamada <span class=\"term-hl\">razão (q)</span> (<span class=\"term-hl\">q = a₂ / a₁</span>).",
+              "<strong>Propriedade de Ouro (Termo Médio):</strong> O quadrado de um termo <span class=\"term-hl\">aₙ</span> é o produto dos vizinhos: <span class=\"term-hl\">(aₙ)² = aₙ₋₁ · aₙ₊₁</span>.",
+              "<strong>Soma Infinita (PG Convergente):</strong> Quando <span class=\"term-hl\">-1 &lt; q &lt; 1</span> (ex.: <span class=\"term-hl\">q = 1/2</span>), os termos vão diminuindo até tender a zero e a soma infinita converge para um valor finito!"
             ],
             formula: "Termo Geral: aₙ = a₁ · qⁿ⁻¹<br>Soma Finita (q ≠ 1): Sₙ = a₁ · (qⁿ - 1) / (q - 1)<br>Soma Infinita (|q| &lt; 1): S∞ = a₁ / (1 - q)"
           },
@@ -560,10 +560,10 @@ STUDY_DATA.push({
             tone: "tone-indigo",
             fullWidth: true,
             table: [
-              ["Característica", "Progressão Aritmética (PA)", "Progressão Geométrica (PG)"],
+              ["Característica", "Progressão Aritmética (<span class=\"term-hl\">PA</span>)", "Progressão Geométrica (<span class=\"term-hl\">PG</span>)"],
               ["<strong>Padrão no texto</strong>", "<em>'aumenta R$ 50 por mês'</em>, <em>'soma 4 cadeiras por fileira'</em>.", "<em>'dobra a cada hora'</em>, <em>'cai pela metade'</em>, <em>'cresce 10% ao ano'</em>."],
-              ["<strong>Relação com Funções</strong>", "Comporta-se como uma <strong>Função do 1º Grau</strong> (reta).", "Comporta-se como uma <strong>Função Exponencial</strong> (curva)."],
-              ["<strong>Aplicação Financeira</strong>", "<strong>Juros Simples</strong> (cresce um valor fixo).", "<strong>Juros Compostos</strong> (fator multiplicativo (1 + i)ᵗ)."]
+              ["<strong>Relação com Funções</strong>", "Comporta-se como uma <span class=\"term-hl\">Função do 1º Grau</span> (reta).", "Comporta-se como uma <span class=\"term-hl\">Função Exponencial</span> (curva)."],
+              ["<strong>Aplicação Financeira</strong>", "<span class=\"term-hl\">Juros Simples</span> (cresce um valor fixo).", "<span class=\"term-hl\">Juros Compostos</span> (fator multiplicativo <span class=\"term-hl\">(1 + i)ᵗ</span>)."]
             ]
           }
         ]
@@ -630,9 +630,9 @@ STUDY_DATA.push({
             title: "Triângulos: Propriedades, Retângulo & Equilátero",
             tone: "tone-lilac",
             items: [
-              "<strong>Fundamentos:</strong> Soma dos ângulos internos = <strong>180°</strong>. Condição de existência: qualquer lado é menor que a soma dos outros dois.",
-              "<strong>Triângulo Retângulo (Ângulo de 90°):</strong><br>• <em>Pitágoras:</em> a² = b² + c² (clássicos: <strong>3–4–5</strong> e <strong>5–12–13</strong>).<br>• <em>Relações Métricas:</em> h² = m · n | b² = a · m | c² = a · n | a · h = b · c.<br>• <em>Trigonometria (SOH-CAH-TOA):</em> sen = Oposto/Hip | cos = Adjacente/Hip | tg = Oposto/Adjacente.",
-              "<strong>Triângulo Equilátero (3 lados = L, ângulos = 60°):</strong><br>• Altura: <strong>h = L√3 / 2</strong> | Área: <strong>A = L²√3 / 4</strong>."
+              "<strong>Fundamentos:</strong> Soma dos ângulos internos = <span class=\"term-hl\">180°</span>. Condição de existência: qualquer lado é menor que a soma dos outros dois.",
+              "<strong>Triângulo Retângulo (Ângulo de 90°):</strong><br>• <strong>Pitágoras:</strong> <span class=\"term-hl\">a² = b² + c²</span> (clássicos: <span class=\"term-hl\">3–4–5</span> e <span class=\"term-hl\">5–12–13</span>).<br>• <strong>Relações Métricas:</strong> <span class=\"term-hl\">h² = m · n</span> | <span class=\"term-hl\">b² = a · m</span> | <span class=\"term-hl\">c² = a · n</span> | <span class=\"term-hl\">a · h = b · c</span>.<br>• <strong>Trigonometria (SOH-CAH-TOA):</strong> <span class=\"term-hl\">sen</span> = Oposto/Hip | <span class=\"term-hl\">cos</span> = Adjacente/Hip | <span class=\"term-hl\">tg</span> = Oposto/Adjacente.",
+              "<strong>Triângulo Equilátero (3 lados = <span class=\"term-hl\">L</span>, ângulos = 60°):</strong><br>• <strong>Altura:</strong> <span class=\"term-hl\">h = L√3 / 2</span> | <strong>Área:</strong> <span class=\"term-hl\">A = L²√3 / 4</span>."
             ],
             formula: "Área Geral do Triângulo: A = (b · h) / 2  |  Com ângulo α: A = (a · b · sen α) / 2"
           },
@@ -642,21 +642,21 @@ STUDY_DATA.push({
             fullWidth: true,
             table: [
               ["Figura", "Características Principais", "Fórmula da Área"],
-              ["<strong>Retângulo</strong>", "4 ângulos de 90°; lados opostos iguais.", "A = b · h"],
-              ["<strong>Quadrado</strong>", "4 lados iguais (L) e 4 ângulos de 90°; diagonal d = L√2.", "A = L²"],
-              ["<strong>Paralelogramo</strong>", "Lados opostos paralelos e iguais.", "A = b · h"],
-              ["<strong>Losango</strong>", "4 lados iguais; diagonais perpendiculares (D e d).", "A = (D · d) / 2"],
-              ["<strong>Trapézio</strong>", "1 par de lados paralelos: Base maior (B) e menor (b).", "A = (B + b) · h / 2"],
-              ["<strong>Hexágono Regular</strong>", "Formado exatamente por <strong>6 triângulos equiláteros</strong>!", "A = 6 · (L²√3 / 4) = 3L²√3 / 2"]
+              ["<strong>Retângulo</strong>", "4 ângulos de 90°; lados opostos iguais (<span class=\"term-hl\">b</span> e <span class=\"term-hl\">h</span>).", "<span class=\"term-hl\">A = b · h</span>"],
+              ["<strong>Quadrado</strong>", "4 lados iguais (<span class=\"term-hl\">L</span>) e 4 ângulos de 90°; diagonal <span class=\"term-hl\">d = L√2</span>.", "<span class=\"term-hl\">A = L²</span>"],
+              ["<strong>Paralelogramo</strong>", "Lados opostos paralelos e iguais.", "<span class=\"term-hl\">A = b · h</span>"],
+              ["<strong>Losango</strong>", "4 lados iguais; diagonais perpendiculares (<span class=\"term-hl\">D</span> e <span class=\"term-hl\">d</span>).", "<span class=\"term-hl\">A = (D · d) / 2</span>"],
+              ["<strong>Trapézio</strong>", "1 par de lados paralelos: Base maior (<span class=\"term-hl\">B</span>) e menor (<span class=\"term-hl\">b</span>).", "<span class=\"term-hl\">A = (B + b) · h / 2</span>"],
+              ["<strong>Hexágono Regular</strong>", "Formado exatamente por <span class=\"term-hl\">6 triângulos equiláteros</span>!", "<span class=\"term-hl\">A = 6 · (L²√3 / 4) = 3L²√3 / 2</span>"]
             ]
           },
           {
             title: "Circunferência, Círculo, Arco e Setor Circular",
             tone: "tone-amber",
             items: [
-              "<strong>Comprimento da Circunferência (Borda):</strong> <strong>C = 2 · π · R</strong> (lembre-se: diâmetro D = 2R).",
-              "<strong>Área do Círculo (Interior):</strong> <strong>A = π · R²</strong>.",
-              "<strong>Arco & Setor Circular (Regra de Três com 360°!):</strong><br>• Comprimento do arco de ângulo α: <strong>L_arco = (α / 360°) · 2πR</strong>.<br>• Área do setor circular ('fatia de pizza'): <strong>A_setor = (α / 360°) · πR²</strong>."
+              "<strong>Comprimento da Circunferência (Borda):</strong> <span class=\"term-hl\">C = 2 · π · R</span> (lembre-se: diâmetro <span class=\"term-hl\">D = 2R</span>).",
+              "<strong>Área do Círculo (Interior):</strong> <span class=\"term-hl\">A = π · R²</span>.",
+              "<strong>Arco &amp; Setor Circular (Regra de Três com <span class=\"term-hl\">360°</span>!):</strong><br>• <strong>Comprimento do arco</strong> de ângulo <span class=\"term-hl\">α</span>: <span class=\"term-hl\">L_arco = (α / 360°) · 2πR</span>.<br>• <strong>Área do setor circular</strong> ('fatia de pizza'): <span class=\"term-hl\">A_setor = (α / 360°) · πR²</span>."
             ],
             formula: "Dica ENEM: Se a questão não der o valor de π, deixe indicado; se der (3 ou 3,14), substitua só no final!"
           }
@@ -724,8 +724,8 @@ STUDY_DATA.push({
             title: "Poliedros Regulares & Relação de Euler",
             tone: "tone-lilac",
             items: [
-              "<strong>Relação de Euler (Poliedros Convexos):</strong> <strong>V + F = A + 2</strong> (Vértices + Faces = Arestas + 2). Contagem de arestas: cada aresta pertence a 2 faces ⇒ 2A = soma dos lados de todas as faces.",
-              "<strong>Os 5 Poliedros Regulares (Sólidos de Platão):</strong> Todas as faces são polígonos regulares idênticos — <em>Tetraedro</em> (4 triângulos), <em>Hexaedro/Cubo</em> (6 quadrados), <em>Octaedro</em> (8 triângulos), <em>Dodecaedro</em> (12 pentágonos) e <em>Icosaedro</em> (20 triângulos)."
+              "<strong>Relação de Euler (Poliedros Convexos):</strong> <span class=\"term-hl\">V + F = A + 2</span> (Vértices + Faces = Arestas + 2). Contagem de arestas: cada aresta pertence a 2 faces ⇒ <span class=\"term-hl\">2A = soma dos lados</span> de todas as faces.",
+              "<strong>Os 5 Poliedros Regulares (Sólidos de Platão):</strong> Todas as faces são polígonos regulares idênticos — <strong>Tetraedro</strong> (4 triângulos), <strong>Hexaedro/Cubo</strong> (6 quadrados), <strong>Octaedro</strong> (8 triângulos), <strong>Dodecaedro</strong> (12 pentágonos) e <strong>Icosaedro</strong> (20 triângulos)."
             ]
           },
           {
@@ -733,25 +733,25 @@ STUDY_DATA.push({
             tone: "tone-indigo",
             fullWidth: true,
             items: [
-              "<strong>Macete Geral de Volumes:</strong> Sólidos 'retos' (duas bases iguais: Prismas e Cilindros) ⇒ <strong>V = A_base · h</strong>. Sólidos 'com ponta' (Pirâmides e Cones) ⇒ <strong>V = (A_base · h) / 3</strong>!"
+              "<strong>Macete Geral de Volumes:</strong> Sólidos 'retos' (duas bases iguais: Prismas e Cilindros) ⇒ <span class=\"term-hl\">V = A_base · h</span>. Sólidos 'com ponta' (Pirâmides e Cones) ⇒ <span class=\"term-hl\">V = (A_base · h) / 3</span>!"
             ],
             table: [
               ["Sólido", "Volume (V)", "Área Total / Detalhe Importante"],
-              ["<strong>Cubo</strong> (aresta a)", "V = a³", "A_total = 6a² | Diagonal do cubo: D = a√3"],
-              ["<strong>Paralelepípedo</strong> (a, b, c)", "V = a · b · c", "A_total = 2(ab + ac + bc) | Diagonal: D = √(a² + b² + c²)"],
-              ["<strong>Prisma Qualquer</strong>", "V = A_base · h", "A_total = 2·A_base + A_lateral"],
-              ["<strong>Cilindro</strong> (raio R, altura h)", "V = π · R² · h", "A_lateral = 2πRh (retângulo planificado!) | A_total = 2πR² + 2πRh"],
-              ["<strong>Pirâmide</strong>", "V = (A_base · h) / 3", "Atenção ao apótema da pirâmide (g): g² = h² + a_base²"],
-              ["<strong>Cone</strong> (raio R, altura h)", "V = (π · R² · h) / 3", "Geratriz (g): g² = h² + R² | A_lateral = π·R·g"],
-              ["<strong>Esfera</strong> (raio R)", "V = (4/3) · π · R³", "Área da superfície esférica: A = 4 · π · R²"]
+              ["<strong>Cubo</strong> (aresta <span class=\"term-hl\">a</span>)", "<span class=\"term-hl\">V = a³</span>", "A_total = <span class=\"term-hl\">6a²</span> | Diagonal do cubo: <span class=\"term-hl\">D = a√3</span>"],
+              ["<strong>Paralelepípedo</strong> (<span class=\"term-hl\">a, b, c</span>)", "<span class=\"term-hl\">V = a · b · c</span>", "A_total = <span class=\"term-hl\">2(ab + ac + bc)</span> | Diagonal: <span class=\"term-hl\">D = √(a² + b² + c²)</span>"],
+              ["<strong>Prisma Qualquer</strong>", "<span class=\"term-hl\">V = A_base · h</span>", "A_total = 2·A_base + A_lateral"],
+              ["<strong>Cilindro</strong> (raio <span class=\"term-hl\">R</span>, altura <span class=\"term-hl\">h</span>)", "<span class=\"term-hl\">V = π · R² · h</span>", "A_lateral = <span class=\"term-hl\">2πRh</span> (retângulo planificado!) | A_total = 2πR² + 2πRh"],
+              ["<strong>Pirâmide</strong>", "<span class=\"term-hl\">V = (A_base · h) / 3</span>", "Atenção ao apótema da pirâmide (<span class=\"term-hl\">g</span>): <span class=\"term-hl\">g² = h² + a_base²</span>"],
+              ["<strong>Cone</strong> (raio <span class=\"term-hl\">R</span>, altura <span class=\"term-hl\">h</span>)", "<span class=\"term-hl\">V = (π · R² · h) / 3</span>", "Geratriz (<span class=\"term-hl\">g</span>): <span class=\"term-hl\">g² = h² + R²</span> | A_lateral = <span class=\"term-hl\">π·R·g</span>"],
+              ["<strong>Esfera</strong> (raio <span class=\"term-hl\">R</span>)", "<span class=\"term-hl\">V = (4/3) · π · R³</span>", "Área da superfície esférica: <span class=\"term-hl\">A = 4 · π · R²</span>"]
             ]
           },
           {
             title: "Planificação de Sólidos & Projeção Ortogonal (Clássicos do ENEM!)",
             tone: "tone-pink",
             items: [
-              "<strong>Planificação de Sólidos:</strong> É 'abrir' o sólido 3D em uma folha plana.<br>• <em>Cilindro:</em> 1 retângulo (largura = 2πR) + 2 círculos.<br>• <em>Cone:</em> 1 setor circular (raio = geratriz g) + 1 círculo.<br>• <em>Cubo:</em> 6 quadrados (faces opostas nunca dividem aresta!).",
-              "<strong>Projeção Ortogonal:</strong> É a <strong>'sombra' exata</strong> de um objeto ou trajetória projetada a <strong>90°</strong> sobre um plano (como o chão ou uma parede).<br>• Movimento <em>vertical</em> (subir/descer) projetado no chão vira apenas um <strong>ponto</strong>!<br>• Movimento <em>circular horizontal</em> projetado no chão vira uma circunferência; projetado na parede lateral vira um <strong>segmento de reta</strong>."
+              "<strong>Planificação de Sólidos:</strong> É 'abrir' o sólido 3D em uma folha plana.<br>• <strong>Cilindro:</strong> 1 retângulo (largura = <span class=\"term-hl\">2πR</span>) + 2 círculos.<br>• <strong>Cone:</strong> 1 setor circular (raio = geratriz <span class=\"term-hl\">g</span>) + 1 círculo.<br>• <strong>Cubo:</strong> 6 quadrados (faces opostas nunca dividem aresta!).",
+              "<strong>Projeção Ortogonal:</strong> É a <span class=\"term-hl\">'sombra' exata</span> de um objeto ou trajetória projetada a <span class=\"term-hl\">90°</span> sobre um plano (como o chão ou uma parede).<br>• Movimento <strong>vertical</strong> (subir/descer) projetado no chão vira apenas um <span class=\"term-hl\">ponto</span>!<br>• Movimento <strong>circular horizontal</strong> projetado no chão vira uma <span class=\"term-hl\">circunferência</span>; projetado na parede lateral vira um <span class=\"term-hl\">segmento de reta</span>."
             ]
           }
         ]
@@ -820,28 +820,28 @@ STUDY_DATA.push({
             fullWidth: true,
             table: [
               ["Medida", "Como Calcular", "Pegadinha Clássica no ENEM"],
-              ["<strong>Média Aritmética Simples</strong>", "Soma todos os valores e divide pela quantidade (n).", "É muito sensível a valores extremos (um único valor altíssimo puxa a média para cima)."],
-              ["<strong>Média Ponderada</strong>", "Multiplica cada valor pelo seu <strong>peso</strong> e divide pela <strong>soma dos pesos</strong>.", "Cuidado: nunca divida pela quantidade de itens — divida sempre pela soma dos pesos!"],
-              ["<strong>Mediana (Md)</strong>", "<strong>1º:</strong> Coloque os dados em ordem (rol)!<br>• <em>n ímpar:</em> termo exato do meio.<br>• <em>n par:</em> média dos dois termos centrais.", "<strong>Erro nº 1:</strong> tentar achar a mediana sem ordenar os dados antes!"],
-              ["<strong>Moda (Mo)</strong>", "Valor que aparece com <strong>maior frequência</strong> (o que mais se repete).", "Em tabelas/gráficos de frequência, olhe qual valor tem a barra mais alta (não confunda o valor com a frequência!)."]
+              ["<strong>Média Aritmética Simples</strong>", "Soma todos os valores e divide pela <span class=\"term-hl\">quantidade (n)</span>.", "É muito sensível a valores extremos (um único valor altíssimo puxa a média para cima)."],
+              ["<strong>Média Ponderada</strong>", "Multiplica cada valor pelo seu <strong>peso</strong> e divide pela <span class=\"term-hl\">soma dos pesos</span>.", "Cuidado: nunca divida pela quantidade de itens — divida sempre pela soma dos pesos!"],
+              ["<strong>Mediana (<span class=\"term-hl\">Md</span>)</strong>", "<strong>1º:</strong> Coloque os dados em <span class=\"term-hl\">ordem (rol)</span>!<br>• <strong>n ímpar:</strong> termo exato do meio.<br>• <strong>n par:</strong> média dos dois termos centrais.", "<strong>Erro nº 1:</strong> tentar achar a mediana sem ordenar os dados antes!"],
+              ["<strong>Moda (<span class=\"term-hl\">Mo</span>)</strong>", "Valor que aparece com <span class=\"term-hl\">maior frequência</span> (o que mais se repete).", "Em tabelas/gráficos de frequência, olhe qual valor tem a barra mais alta (não confunda o valor com a frequência!)."]
             ]
           },
           {
             title: "Noção de Dispersão (Regularidade dos Dados)",
             tone: "tone-lilac",
             items: [
-              "<strong>Variância e Desvio Padrão (DP):</strong> Medem o quanto os dados estão <strong>espalhados</strong> em torno da média.",
-              "<strong>Leitura Rápida no ENEM:</strong><br>• <strong>Menor Desvio Padrão</strong> ⇒ dados mais próximos da média (equipe/máquina <strong>mais regular, homogênea e confiável</strong>).<br>• <strong>Maior Desvio Padrão</strong> ⇒ dados muito distantes da média (<strong>irregular / heterogênea</strong>)."
+              "<strong>Variância e Desvio Padrão (<span class=\"term-hl\">DP</span>):</strong> Medem o quanto os dados estão <span class=\"term-hl\">espalhados</span> em torno da média.",
+              "<strong>Leitura Rápida no ENEM:</strong><br>• <span class=\"term-hl\">Menor Desvio Padrão</span> ⇒ dados mais próximos da média (equipe/máquina <strong>mais regular, homogênea e confiável</strong>).<br>• <span class=\"term-hl\">Maior Desvio Padrão</span> ⇒ dados muito distantes da média (<strong>irregular / heterogênea</strong>)."
             ]
           },
           {
             title: "Interpretação de Gráficos (Checklist Anti-Erro)",
             tone: "tone-amber",
             items: [
-              "<strong>1. Leia Título, Eixos e Unidades:</strong> Confira se o eixo está em <em>milhares</em>, <em>milhões</em>, <em>%</em> ou valores absolutos.",
-              "<strong>2. Atenção à Escala dos Eixos:</strong> Verifique se o eixo Y começa no 0 ou se há cortes que exageram visualmente pequenas diferenças.",
-              "<strong>3. Gráficos de Setores (Pizza):</strong> Relacionam porcentagem com ângulo central — lembre-se de que <strong>100% = 360°</strong> (logo, 1% = 3,6°).",
-              "<strong>4. Taxa vs. Quantidade:</strong> Uma queda na <em>taxa de crescimento</em> positiva não significa que o total diminuiu — significa apenas que cresceu mais devagar!"
+              "<strong>1. Leia Título, Eixos e Unidades:</strong> Confira se o eixo está em <span class=\"term-hl\">milhares</span>, <span class=\"term-hl\">milhões</span>, <span class=\"term-hl\">%</span> ou valores absolutos.",
+              "<strong>2. Atenção à Escala dos Eixos:</strong> Verifique se o eixo Y começa no <span class=\"term-hl\">0</span> ou se há cortes que exageram visualmente pequenas diferenças.",
+              "<strong>3. Gráficos de Setores (Pizza):</strong> Relacionam porcentagem com ângulo central — lembre-se de que <span class=\"term-hl\">100% = 360°</span> (logo, <span class=\"term-hl\">1% = 3,6°</span>).",
+              "<strong>4. Taxa vs. Quantidade:</strong> Uma queda na <span class=\"term-hl\">taxa de crescimento</span> positiva não significa que o total diminuiu — significa apenas que cresceu mais devagar!"
             ]
           }
         ]
