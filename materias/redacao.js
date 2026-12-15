@@ -308,6 +308,7 @@ STUDY_DATA.push({
           answers: ["mentalidade senhorial", "excludentes"],
           distractors: ["autonomia digital", "igualitárias", "consciência crítica"],
           explanation:
-             }
-  ]
+              }
+      ]
+    }]
 });
