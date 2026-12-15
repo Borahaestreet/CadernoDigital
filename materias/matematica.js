@@ -659,7 +659,6 @@ STUDY_DATA.push({
         rootSub: "Triângulos, relações métricas e trigonométricas, áreas de polígonos, hexágono regular e circunferência — presença certa todo ano",
         nodes: [
           {
-            {
             title: "Triângulos: Propriedades, Retângulo & Equilátero",
             tone: "tone-lilac",
             fullWidth: true,
