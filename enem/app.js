@@ -91,6 +91,198 @@ let fbMissedItems = [];
 let fbReinforcementRead = false;
 
 /* ============================================================================
+   MOTOR DE VOZ DA PROFESSORA (WEB SPEECH API - PT-BR)
+   ============================================================================ */
+let speechRate = 1;
+let isSpeaking = false;
+let isSpeechPaused = false;
+let speechChunks = [];
+let speechChunkIndex = 0;
+
+function getPreferredPtBrVoice() {
+  if (!("speechSynthesis" in window)) return null;
+  const voices = window.speechSynthesis.getVoices();
+  const ptVoices = voices.filter((v) => v.lang && v.lang.toLowerCase().startsWith("pt"));
+  if (ptVoices.length === 0) return null;
+
+  const femaleHints = ["francisca", "thalita", "maria", "luciana", "google português", "vitória", "camila", "heloisa"];
+  for (const hint of femaleHints) {
+    const match = ptVoices.find((v) => v.name.toLowerCase().includes(hint));
+    if (match) return match;
+  }
+  return ptVoices.find((v) => v.lang.toLowerCase() === "pt-br") || ptVoices[0];
+}
+
+if ("speechSynthesis" in window) {
+  window.speechSynthesis.onvoiceschanged = () => getPreferredPtBrVoice();
+}
+
+function cleanTextForSpeech(html) {
+  if (!html) return "";
+  return String(html)
+    .replace(/<svg[\s\S]*?<\/svg>/gi, " ")
+    .replace(/<br\s*\/?>/gi, ". ")
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&amp;/gi, " e ")
+    .replace(/&lt;/gi, " menor que ")
+    .replace(/&gt;/gi, " maior que ")
+    .replace(/⇒|→/g, ", logo, ")
+    .replace(/≠/g, " diferente de ")
+    .replace(/≈/g, " aproximadamente ")
+    .replace(/≤/g, " menor ou igual a ")
+    .replace(/≥/g, " maior ou igual a ")
+    .replace(/·/g, " vezes ")
+    .replace(/÷/g, " dividido por ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function buildTeacherSpeechText(topic) {
+  if (topic.audioScript) {
+    return cleanTextForSpeech(topic.audioScript);
+  }
+
+  const mm = topic.mindmap;
+  const parts = [];
+  parts.push(`Olá! Vamos revisar agora o tema ${cleanTextForSpeech(mm.rootTitle)}.`);
+  if (mm.rootSub) {
+    parts.push(`${cleanTextForSpeech(mm.rootSub)}.`);
+  }
+
+  mm.nodes.forEach((node) => {
+    const titleClean = cleanTextForSpeech(node.title).replace(/^\d+[\.\)]\s*/, "");
+    parts.push(`Vamos ver o ponto ${titleClean}.`);
+
+    if (Array.isArray(node.items)) {
+      node.items.forEach((item) => {
+        const text = cleanTextForSpeech(item);
+        if (text) parts.push(text);
+      });
+    }
+
+    if (node.formula) {
+      parts.push(`Atenção à fórmula: ${cleanTextForSpeech(node.formula)}.`);
+    }
+  });
+
+  parts.push("Bons estudos! Agora você já pode praticar nos Flashcards ou no jogo Completar.");
+  return parts.join(" ");
+}
+
+function splitSpeechIntoChunks(fullText) {
+  const sentences = fullText.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [fullText];
+  const chunks = [];
+  let buffer = "";
+
+  sentences.forEach((s) => {
+    const trimmed = s.trim();
+    if (!trimmed) return;
+    if ((buffer + " " + trimmed).length > 220 && buffer.length > 0) {
+      chunks.push(buffer.trim());
+      buffer = trimmed;
+    } else {
+      buffer += (buffer ? " " : "") + trimmed;
+    }
+  });
+  if (buffer.trim()) chunks.push(buffer.trim());
+  return chunks;
+}
+
+function updateAudioBarUI() {
+  const playBtn = document.getElementById("audio-play-btn");
+  const stopBtn = document.getElementById("audio-stop-btn");
+  const statusEl = document.getElementById("audio-teacher-status");
+  if (!playBtn || !statusEl) return;
+
+  if (isSpeaking && !isSpeechPaused) {
+    playBtn.innerHTML = "<span>⏸️ Pausar explicação</span>";
+    statusEl.textContent = "Professora explicando...";
+    if (stopBtn) stopBtn.classList.remove("hidden");
+  } else if (isSpeaking && isSpeechPaused) {
+    playBtn.innerHTML = "<span>▶️ Continuar</span>";
+    statusEl.textContent = "Explicação pausada";
+    if (stopBtn) stopBtn.classList.remove("hidden");
+  } else {
+    playBtn.innerHTML = "<span>▶️ Ouvir explicação</span>";
+    statusEl.textContent = "Explicação em áudio (Professora)";
+    if (stopBtn) stopBtn.classList.add("hidden");
+  }
+}
+
+function speakNextChunk() {
+  if (!isSpeaking || speechChunkIndex >= speechChunks.length) {
+    stopTeacherSpeech();
+    return;
+  }
+
+  const utterance = new SpeechSynthesisUtterance(speechChunks[speechChunkIndex]);
+  const voice = getPreferredPtBrVoice();
+  if (voice) utterance.voice = voice;
+  utterance.lang = "pt-BR";
+  utterance.rate = speechRate;
+  utterance.pitch = 1.04;
+
+  utterance.onend = () => {
+    if (!isSpeaking || isSpeechPaused) return;
+    speechChunkIndex++;
+    speakNextChunk();
+  };
+
+  utterance.onerror = () => {
+    stopTeacherSpeech();
+  };
+
+  window.speechSynthesis.speak(utterance);
+}
+
+function toggleTeacherSpeech() {
+  if (!("speechSynthesis" in window)) {
+    alert("Seu navegador não possui suporte para leitura de áudio automática.");
+    return;
+  }
+
+  if (isSpeaking && !isSpeechPaused) {
+    window.speechSynthesis.pause();
+    isSpeechPaused = true;
+    updateAudioBarUI();
+    return;
+  }
+
+  if (isSpeaking && isSpeechPaused) {
+    window.speechSynthesis.resume();
+    isSpeechPaused = false;
+    updateAudioBarUI();
+    return;
+  }
+
+  const topic = getCurrentTopic();
+  if (!topic) return;
+
+  window.speechSynthesis.cancel();
+  const fullText = buildTeacherSpeechText(topic);
+  speechChunks = splitSpeechIntoChunks(fullText);
+  speechChunkIndex = 0;
+  isSpeaking = true;
+  isSpeechPaused = false;
+  updateAudioBarUI();
+  speakNextChunk();
+}
+
+function stopTeacherSpeech() {
+  if ("speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+  }
+  isSpeaking = false;
+  isSpeechPaused = false;
+  speechChunks = [];
+  speechChunkIndex = 0;
+  updateAudioBarUI();
+}
+
+window.addEventListener("beforeunload", stopTeacherSpeech);
+
+/* ============================================================================
    REFERÊNCIAS DO DOM
    ============================================================================ */
 const topbarInnerEl = document.querySelector(".topbar-inner");
@@ -575,6 +767,7 @@ function setSubjectsDrawerOpen(isOpen) {
 }
 
 function showHome() {
+  stopTeacherSpeech();
   currentView = "home";
   setSubjectsDrawerOpen(false);
   viewHomeEl.classList.remove("hidden");
@@ -591,6 +784,7 @@ function showHome() {
 }
 
 function showEmptySubject(subjectId) {
+  stopTeacherSpeech();
   currentView = "empty";
   currentSubjectId = subjectId;
   currentTopicId = null;
@@ -611,6 +805,7 @@ function showEmptySubject(subjectId) {
 }
 
 function showTopic(subjectId, topicId, mode = "mindmap") {
+  stopTeacherSpeech();
   const subj = STUDY_DATA.find((s) => s.id === subjectId) || STUDY_DATA[0];
   if (!subj.topics || subj.topics.length === 0) {
     showEmptySubject(subj.id);
@@ -1015,6 +1210,30 @@ function buildNodeInnerHtml(node) {
   return `${listHtml}${formulaHtml}${tableHtml}${graphsHtml}${diagramHtml}`;
 }
 
+function buildAudioTeacherBarHtml() {
+  return `
+    <div class="audio-teacher-bar">
+      <div class="audio-teacher-info">
+        <span class="audio-wave-badge" aria-hidden="true">🎧</span>
+        <span id="audio-teacher-status">Explicação em áudio (Professora)</span>
+      </div>
+      <div class="audio-teacher-controls">
+        <button type="button" class="btn-audio-play" id="audio-play-btn">
+          <span>▶️ Ouvir explicação</span>
+        </button>
+        <button type="button" class="btn-audio-stop hidden" id="audio-stop-btn">
+          <span>⏹️ Parar</span>
+        </button>
+        <select class="audio-speed-select" id="audio-speed-select" aria-label="Velocidade da voz">
+          <option value="1" ${speechRate === 1 ? "selected" : ""}>1.0x</option>
+          <option value="1.25" ${speechRate === 1.25 ? "selected" : ""}>1.25x</option>
+          <option value="1.5" ${speechRate === 1.5 ? "selected" : ""}>1.5x</option>
+        </select>
+      </div>
+    </div>
+  `;
+}
+
 function buildMindmapStyleBarHtml() {
   return `
     <div class="mm-style-bar">
@@ -1210,8 +1429,9 @@ function renderMindmap() {
     `;
   }
 
+  const audioBarHtml = buildAudioTeacherBarHtml();
   const practiceHtml = buildPracticeSectionHtml(topic);
-  viewMindmapEl.innerHTML = `${styleBarHtml}${mapBodyHtml}${practiceHtml}`;
+  viewMindmapEl.innerHTML = `${audioBarHtml}${styleBarHtml}${mapBodyHtml}${practiceHtml}`;
   updateLayoutForMode();
 
   requestAnimationFrame(syncActiveMindmapConnectors);
@@ -1225,6 +1445,29 @@ function renderMindmap() {
       btn.textContent = isHidden ? "👁️ Ver resolução passo a passo" : "🙈 Ocultar resolução";
     });
   });
+
+  const audioPlayBtn = document.getElementById("audio-play-btn");
+  const audioStopBtn = document.getElementById("audio-stop-btn");
+  const audioSpeedSelect = document.getElementById("audio-speed-select");
+
+  if (audioPlayBtn) audioPlayBtn.addEventListener("click", toggleTeacherSpeech);
+  if (audioStopBtn) audioStopBtn.addEventListener("click", stopTeacherSpeech);
+  if (audioSpeedSelect) {
+    audioSpeedSelect.addEventListener("change", (e) => {
+      speechRate = parseFloat(e.target.value) || 1;
+      if (isSpeaking) {
+        const savedIdx = speechChunkIndex;
+        const savedChunks = [...speechChunks];
+        window.speechSynthesis.cancel();
+        speechChunks = savedChunks;
+        speechChunkIndex = savedIdx;
+        isSpeaking = true;
+        isSpeechPaused = false;
+        updateAudioBarUI();
+        speakNextChunk();
+      }
+    });
+  }
 
   viewMindmapEl.querySelectorAll(".mm-style-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -1252,6 +1495,7 @@ function renderMindmap() {
    CONTROLE DE ABAS (MAPA MENTAL VS FLASHCARDS VS COMPLETAR)
    ============================================================================ */
 function setMode(mode) {
+  stopTeacherSpeech();
   const topic = getCurrentTopic();
   currentMode = topic ? mode : "mindmap";
 
