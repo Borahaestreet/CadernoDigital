@@ -338,6 +338,7 @@ const viewFlashcardsEl = document.getElementById("view-flashcards");
 const viewFillblankEl = document.getElementById("view-fillblank");
 const tabVestibularBtn = document.getElementById("tab-vestibular");
 const viewVestibularEl = document.getElementById("view-vestibular");
+const vestQuestionsContainerEl = document.getElementById("vest-questions-container");
 
 // Elementos do jogo Completar
 const fbStudyScreen = document.getElementById("fb-study-screen");
