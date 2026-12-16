@@ -382,24 +382,28 @@
         </div>
       </section>
       <!-- ============================================================
-     BLOCO: SALVAR / LEVAR SEU PROGRESSO (EXPORTAR E IMPORTAR JSON)
-     ============================================================ -->
-<section class="backup-card" aria-label="Salvar ou carregar progresso">
-  <h3 class="backup-title">💾 Salvar / levar seu progresso</h3>
-  <p class="backup-desc">
-    Seu progresso fica salvo <span class="term-hl">só neste navegador</span>. Para não perder tudo ao trocar de aparelho ou limpar o navegador, exporte um arquivo de backup (<span class="term-hl">.json</span>) e importe-o depois onde quiser.
-  </p>
-
-  <div class="backup-actions">
-    <button type="button" class="btn-backup" id="btn-export-progress">
-      ⬆️ Exportar progresso
-    </button>
-    <button type="button" class="btn-backup" id="btn-import-progress">
-      ⬇️ Importar progresso
-    </button>
-    <input type="file" id="input-import-progress" accept=".json,application/json" hidden />
-  </div>
-</section>
+           BLOCO: SALVAR / LEVAR SEU PROGRESSO (EXPORTAR E IMPORTAR JSON)
+           ============================================================ -->
+      <section class="bg-[#fffdf7] border-2 border-[#c4dae8] rounded-2xl p-5 sm:p-6 shadow-sm space-y-3" aria-label="Salvar ou carregar progresso">
+        <div class="flex items-center gap-2.5">
+          <span class="w-2.5 h-6 rounded-full bg-[#432f2e]"></span>
+          <h3 class="text-base sm:text-lg font-extrabold text-[#432f2e] tracking-tight">
+            💾 Salvar / levar seu progresso
+          </h3>
+        </div>
+        <p class="text-xs sm:text-sm font-medium text-[#432f2e]/90 leading-relaxed">
+          Seu progresso fica salvo <span class="term-hl">só neste navegador</span>. Para não perder os módulos concluídos ao trocar de aparelho ou limpar o navegador, exporte um arquivo de backup (<span class="term-hl">.json</span>) e importe-o depois onde quiser.
+        </p>
+        <div class="pt-1 flex flex-wrap gap-3">
+          <button type="button" id="btn-export-progress" class="px-4 py-2.5 rounded-xl bg-[#432f2e] hover:bg-[#573e3d] text-[#feefb8] text-xs sm:text-sm font-extrabold transition-all shadow-sm cursor-pointer">
+            ⬆️ Exportar progresso
+          </button>
+          <button type="button" id="btn-import-progress" class="px-4 py-2.5 rounded-xl bg-[#c4dae8] hover:bg-[#b2cde0] border border-[#432f2e]/25 text-[#432f2e] text-xs sm:text-sm font-extrabold transition-all shadow-sm cursor-pointer">
+            ⬇️ Importar progresso
+          </button>
+          <input type="file" id="input-import-progress" accept=".json,application/json" hidden />
+        </div>
+      </section>
     </div>
 
     <!-- PÁGINA 2: CONTEÚDO DETALHADO DO MÓDULO SELECIONADO (Largura total quando em estudo) -->
@@ -2459,6 +2463,75 @@
     loadProgress();
     setupSearch();
     renderAll();
+    // Exportar e Importar Progresso (.json)
+    (function initProgressBackup() {
+      const exportBtn = document.getElementById('btn-export-progress');
+      const importBtn = document.getElementById('btn-import-progress');
+      const fileInput = document.getElementById('input-import-progress');
+
+      if (!exportBtn || !importBtn || !fileInput) return;
+
+      exportBtn.addEventListener('click', () => {
+        const dadosSalvos = {};
+        for (let i = 0; i < localStorage.length; i++) {
+          const chave = localStorage.key(i);
+          dadosSalvos[chave] = localStorage.getItem(chave);
+        }
+
+        const pacote = {
+          origem: document.title || 'Caderno Digital',
+          dataExportacao: new Date().toISOString(),
+          dados: dadosSalvos
+        };
+
+        const blob = new Blob([JSON.stringify(pacote, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        const dataHoje = new Date().toISOString().slice(0, 10);
+
+        link.href = url;
+        link.download = `backup-concurso-${dataHoje}.json`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+
+        if (typeof showToast === 'function') {
+          showToast('Arquivo de backup (.json) baixado com sucesso!', true);
+        }
+      });
+
+      importBtn.addEventListener('click', () => {
+        fileInput.click();
+      });
+
+      fileInput.addEventListener('change', (evento) => {
+        const arquivo = evento.target.files[0];
+        if (!arquivo) return;
+
+        const leitor = new FileReader();
+        leitor.onload = (e) => {
+          try {
+            const conteudo = JSON.parse(e.target.result);
+            const registros = conteudo.dados ? conteudo.dados : conteudo;
+
+            Object.keys(registros).forEach((chave) => {
+              localStorage.setItem(chave, registros[chave]);
+            });
+
+            if (typeof showToast === 'function') {
+              showToast('Progresso restaurado! Atualizando a página...', true);
+            }
+            setTimeout(() => window.location.reload(), 800);
+          } catch (erro) {
+            if (typeof showToast === 'function') {
+              showToast('Arquivo inválido. Selecione um backup .json válido.', false);
+            }
+          }
+        };
+        leitor.readAsText(arquivo);
+      });
+    })();
   </script>
 </body>
 </html>
