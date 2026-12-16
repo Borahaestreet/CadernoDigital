@@ -522,7 +522,7 @@ STUDY_DATA.push({
           answers: ["amido", "quitina"],
           distractors: ["celulose", "glicogênio", "ribose"],
           explanation: "Plantas reservam energia na forma de amido; a quitina (nitrogenada) forma a parede de fungos e o exoesqueleto de artrópodes."
-        }
+        },
          {
           type: "Digestão de Polissacarídeos",
           template: "Ruminantes e outros herbívoros aproveitam os três polissacarídeos alimentares porque conseguem digerir diretamente o ___ e o ___, enquanto microrganismos mutualísticos em seu tubo digestório degradam a ___.",
