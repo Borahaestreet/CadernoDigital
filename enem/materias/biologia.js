@@ -523,6 +523,184 @@ STUDY_DATA.push({
           distractors: ["celulose", "glicogênio", "ribose"],
           explanation: "Plantas reservam energia na forma de amido; a quitina (nitrogenada) forma a parede de fungos e o exoesqueleto de artrópodes."
         }
+         {
+          type: "Digestão de Polissacarídeos",
+          template: "Ruminantes e outros herbívoros aproveitam os três polissacarídeos alimentares porque conseguem digerir diretamente o ___ e o ___, enquanto microrganismos mutualísticos em seu tubo digestório degradam a ___.",
+          answers: ["amido", "glicogênio", "celulose"],
+          distractors: ["quitina", "sacarose", "lactose"],
+          explanation: "Animais possuem enzimas para quebrar o amido e o glicogênio em glicose, mas dependem de bactérias e protozoários simbiontes para produzir celulase e digerir a celulose.",
+          lesson: "Enquanto o <span class='term-hl'>amido</span> e o <span class='term-hl'>glicogênio</span> são digeridos pelas enzimas próprias do animal, a <span class='term-hl'>celulose</span> só é aproveitada graças à enzima celulase produzida por microrganismos em associação mutualística."
+        },
+         ],
+         vestibular: [
+        {
+          exam: "Questão de Vestibular",
+          statement: "Alimentos de origem vegetal e animal fornecem nutrientes utilizados pelo nosso organismo para a obtenção de energia e para a síntese de moléculas. Após determinada refeição, completadas a digestão e a absorção, o nutriente majoritariamente absorvido foi a glicose. Considerando as alternativas abaixo, é correto afirmar que essa refeição estava constituída de",
+          options: [
+            "contrafilé na brasa.",
+            "camarão na chapa.",
+            "ovo frito.",
+            "frango assado.",
+            "arroz e feijão."
+          ],
+          correctIndex: 4,
+          explanation: "A <span class='term-hl'>glicose</span> é o produto final da digestão de carboidratos complexos como o <span class='term-hl'>amido</span>, abundante em alimentos de origem vegetal como o arroz e o feijão. Já carnes, camarão, ovo e frango são fontes predominantes de proteínas e lipídios."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "O destino de uma molécula de celulose presente nas fibras encontradas na alface ingerida por uma pessoa, numa refeição, é",
+          options: [
+            "entrar nas células e ser \"queimada\" nas mitocôndrias, liberando energia para o organismo.",
+            "ser \"desmontada\" no tubo digestório, fornecendo energia para as células.",
+            "servir de matéria-prima para a síntese da glicose.",
+            "entrar nas células e ser utilizada pelos ribossomos na síntese de proteínas.",
+            "ser eliminada pelas fezes, sem sofrer alteração no tubo digestório."
+          ],
+          correctIndex: 4,
+          explanation: "Embora seja um polímero de glicose, a <span class='term-hl'>celulose</span> apresenta ligações entre moléculas de beta-glicose que o sistema digestório humano não consegue quebrar por não produzir a enzima <span class='term-hl'>celulase</span>. Por isso, ela passa intacta pelo intestino, formando o bolo fecal."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "O glicogênio e o amido, ambos polímeros da D-glicose, constituem polissacarídeos de reserva e são encontrados:",
+          options: [
+            "nas células do músculo estriado esquelético.",
+            "nas células animal e vegetal, respectivamente.",
+            "nas células hepáticas em diferentes quantidades.",
+            "nas células vegetal e animal, respectivamente.",
+            "tanto nas células animais quanto vegetais, na mesma proporção."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class='term-hl'>glicogênio</span> é o polissacarídeo de reserva energética dos <span class='term-hl'>animais</span> (estocado no fígado e nos músculos) e dos fungos, enquanto o <span class='term-hl'>amido</span> exerce essa mesma função de reserva nas células <span class='term-hl'>vegetais</span>."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "Os animais que consomem as folhas de um livro alimentam-se da celulose contida no papel. Em uma planta, a celulose é encontrada",
+          options: [
+            "armazenada no vacúolo presente no citoplasma.",
+            "em todos os órgãos, como componente da parede celular.",
+            "apenas nas folhas, associada ao parênquima.",
+            "apenas nos órgãos de reserva, como caule e raiz.",
+            "apenas nos tecidos condutores do xilema e do floema."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>celulose</span> é um polissacarídeo com função <span class='term-hl'>estrutural</span> que reveste externamente todas as células vegetais, compondo a <span class='term-hl'>parede celular</span> em raiz, caule, folhas, flores e frutos."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "Em uma dieta alimentar foram recomendados ao paciente alimentos ricos em fibras. Embora não sejamos capazes de digeri-las, elas são importantes e úteis na alimentação, por absorverem água, estimularem as contrações musculares do intestino, etc. Nessa dieta alimentar, o paciente deve consumir alimentos com maior quantidade de",
+          options: [
+            "amido.",
+            "lipídio.",
+            "proteína.",
+            "celulose.",
+            "sacarose."
+          ],
+          correctIndex: 3,
+          explanation: "As fibras alimentares insolúveis presentes nos vegetais são constituídas principalmente por <span class='term-hl'>celulose</span>, carboidrato não digerível pelos humanos que hidrata o bolo fecal e estimula o <span class='term-hl'>peristaltismo intestinal</span>."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "A produção de biocombustíveis é resultado direto do fomento a pesquisas científicas em biotecnologia que ocorreu no Brasil nas últimas décadas. A escolha do vegetal a ser usado considera, entre outros aspectos, a produtividade da matéria-prima em termos de rendimento e custo associados. O etanol é produzido a partir da fermentação de carboidratos e quanto mais simples a molécula de glicídio, mais eficiente é o processo.<br><br>O vegetal que apresenta maior eficiência na produção de etanol é",
+          options: [
+            "o milho, pois apresenta sementes com alto teor de amido.",
+            "a mandioca, pois apresenta raízes com alto teor de celulose.",
+            "a soja, pois apresenta sementes com alto teor de glicogênio.",
+            "o feijão, pois apresenta sementes com alto teor de quitina.",
+            "a cana-de-açúcar, pois apresenta colmos com alto teor de sacarose."
+          ],
+          correctIndex: 4,
+          explanation: "A <span class='term-hl'>cana-de-açúcar</span> acumula grande quantidade de <span class='term-hl'>sacarose</span> (um dissacarídeo simples formado por glicose e frutose), que é fermentada diretamente pelas leveduras sem exigir etapas prévias de quebra de longas cadeias como ocorre no amido do milho."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "As algas são uma opção sustentável na produção de biocombustível, pois possuem estrutura simples e se reproduzem mais rapidamente que os vegetais, além da grande capacidade de absorverem dióxido de carbono. Esses organismos não são constituídos por tecidos heterogêneos, entretanto, assim como os vegetais, possuem parede celular.<br><br>Para obtenção de biocombustível a partir de algas e vegetais, é necessário utilizar no processo a enzima",
+          options: [
+            "amilase.",
+            "maltase.",
+            "celulase.",
+            "fosfatase.",
+            "quitinase."
+          ],
+          correctIndex: 2,
+          explanation: "Como a parede celular de algas e plantas é rica em <span class='term-hl'>celulose</span>, utiliza-se a enzima <span class='term-hl'>celulase</span> para hidrolisar esse polissacarídeo em moléculas livres de glicose, que depois serão fermentadas para gerar etanol."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "Os carboidratos são compostos que representam fontes de energia de grande importância para as células vegetais e animais. Eles desempenham também funções estruturais e estão associados a outras substâncias tais como as proteínas e ácidos nucleicos. São exemplos de polissacarídeos:",
+          options: [
+            "galactose, maltose e amido.",
+            "sacarose, frutose e celulose.",
+            "amido, celulose e ácido hialurônico.",
+            "lactose, glicogênio e ribose.",
+            "glicose, frutose e galactose."
+          ],
+          correctIndex: 2,
+          explanation: "Os <span class='term-hl'>polissacarídeos</span> são macromoléculas formadas pela união de centenas ou milhares de monossacarídeos. São exemplos dessa classe o <span class='term-hl'>amido</span> (reserva vegetal), a <span class='term-hl'>celulose</span> (parede celular) e o <span class='term-hl'>ácido hialurônico</span> (matriz extracelular)."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "A intolerância à lactose é uma inabilidade para digerir completamente a lactose, o açúcar predominante do leite. A lactose é um dissacarídeo e sua absorção requer hidrólise prévia no intestino delgado por uma beta-galactosidase da borda em escova, comumente chamada lactase. A deficiência de lactase conduz à má-digestão da lactose e à consequente intolerância. A lactose não digerida, conforme passa pelo cólon, é fermentada por bactérias colônicas, havendo produção de ácidos orgânicos de cadeia curta e gases. Isto resulta em cólicas, flatulência, dor e diarreia osmótica.<br><br>A ação da beta-galactosidase da borda em escova, comumente chamada lactase, sobre a lactose produz:",
+          options: [
+            "Um polissacarídeo de galactose e um monossacarídeo de glicose.",
+            "Um dissacarídeo de glicose e uma proteína de reserva do leite.",
+            "Um monossacarídeo de glicose e um monossacarídeo de galactose.",
+            "Um monossacarídeo de glicose e um polissacarídeo de glicogênio.",
+            "Uma proteína do leite e uma substância de reserva vegetal."
+          ],
+          correctIndex: 2,
+          explanation: "A <span class='term-hl'>lactose</span> é um dissacarídeo constituído pela união de duas hexoses. Quando sofre hidrólise catalisada pela enzima <span class='term-hl'>lactase</span>, ela se divide em um monossacarídeo de <span class='term-hl'>glicose</span> e um monossacarídeo de <span class='term-hl'>galactose</span>."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "Pesquisadores franceses identificaram um gene chamado de RN, que, quando mutado, altera o metabolismo energético do músculo de suínos, provocando um acúmulo de glicogênio muscular, o que prejudica a qualidade da carne e a produção de presunto.<br><br>Com base nos conhecimentos sobre o glicogênio e o seu acúmulo como reserva nos vertebrados, é correto afirmar:",
+          options: [
+            "É um tipo de glicolipídeo de reserva muscular acumulado pela ação da adrenalina.",
+            "É um tipo de glicoproteína de reserva muscular acumulado pela ação do glucagon.",
+            "É um polímero de glicose estocado no fígado e nos músculos pela ação da insulina.",
+            "É um polímero de frutose, presente apenas em músculos de suínos.",
+            "É um polímero proteico estocado no fígado e nos músculos pela ação do glucagon."
+          ],
+          correctIndex: 2,
+          explanation: "O <span class='term-hl'>glicogênio</span> é um polissacarídeo (polímero de <span class='term-hl'>glicose</span>) armazenado principalmente nas células do fígado e dos músculos esqueléticos. Sua síntese (glicogênese) é estimulada pelo hormônio <span class='term-hl'>insulina</span> após as refeições."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "No processo industrial de produção de etanol a partir do milho, os grãos passam inicialmente por uma etapa de hidrólise antes de seguirem para a fermentação realizada por leveduras.<br><br>A etapa de hidrólise na produção de etanol a partir do milho é fundamental para que",
+          options: [
+            "a glicose seja convertida em sacarose.",
+            "as enzimas dessa planta sejam ativadas.",
+            "a maceração favoreça a solubilização em água.",
+            "o amido seja transformado em substratos utilizáveis pela levedura.",
+            "os grãos com diferentes composições químicas sejam padronizados."
+          ],
+          correctIndex: 3,
+          explanation: "O milho armazena energia na forma de <span class='term-hl'>amido</span>, um polissacarídeo grande que as leveduras não conseguem fermentar diretamente. A <span class='term-hl'>hidrólise</span> quebra o amido em moléculas menores de <span class='term-hl'>glicose</span>, tornando o substrato aproveitável na fermentação alcoólica."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "A tabela abaixo mostra o teor de proteínas, carboidratos e lipídios em alguns alimentos, expresso em gramas por 100 g de peso seco:<br>• <strong>Carne seca:</strong> 48,0 g de proteínas | 0 g de carboidratos | 11,0 g de lipídios<br>• <strong>Farinha de mandioca:</strong> 1,3 g de proteínas | 80,8 g de carboidratos | 0,5 g de lipídios<br>• <strong>Arroz:</strong> 8,0 g de proteínas | 76,5 g de carboidratos | 1,4 g de lipídios<br>• <strong>Toucinho:</strong> 9,7 g de proteínas | 0 g de carboidratos | 64,0 g de lipídios<br><br>Com base nos dados da tabela, assinale a alternativa que contém a dieta mais adequada para um jogador de futebol antes de uma competição.",
+          options: [
+            "Arroz com farinha de mandioca.",
+            "Arroz com toucinho.",
+            "Carne seca com farinha de mandioca.",
+            "Carne seca com toucinho."
+          ],
+          correctIndex: 0,
+          explanation: "Antes de atividades físicas intensas, o organismo necessita de energia rápida e de fácil digestão, fornecida principalmente pelos <span class='term-hl'>carboidratos</span>. De acordo com a tabela, o <span class='term-hl'>arroz</span> (76,5 g) e a <span class='term-hl'>farinha de mandioca</span> (80,8 g) apresentam as maiores concentrações desse nutriente energético."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "A equação química a seguir esquematiza a ação de certas carboidratases:<br><strong>C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆</strong><br><br>Se o produto da reação for somente glicose, o carboidrato hidrolisado e a enzima que age sobre ele são",
+          options: [
+            "sacarose e invertase.",
+            "amilose e amilase.",
+            "lactose e lactase.",
+            "levulose e levulase.",
+            "maltose e maltase."
+          ],
+          correctIndex: 4,
+          explanation: "A <span class='term-hl'>maltose</span> é um dissacarídeo formado exclusivamente por duas moléculas de glicose. Ao sofrer hidrólise catalisada pela enzima <span class='term-hl'>maltase</span>, cada molécula de maltose origina <span class='term-hl'>duas moléculas de glicose</span>."
+        }
       ]
     },
     {
