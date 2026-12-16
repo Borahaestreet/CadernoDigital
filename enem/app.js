@@ -77,6 +77,7 @@ let isFlipped = false;
 let correctCount = 0;
 let missedCards = [];
 let isTransitioning = false;
+let fcReinforcementRead = false;
 
 // Estado do joguinho Completar
 let fbDeck = [];
@@ -86,6 +87,8 @@ let fbChips = [];
 let fbFirstTryCorrect = 0;
 let fbAttemptedCurrent = false;
 let fbLocked = false;
+let fbMissedItems = [];
+let fbReinforcementRead = false;
 
 /* ============================================================================
    REFERÊNCIAS DO DOM
@@ -163,6 +166,12 @@ const fbNextBtn = document.getElementById("fb-next-btn");
 const fbScorePercentEl = document.getElementById("fb-score-percent");
 const fbScoreHeadlineEl = document.getElementById("fb-score-headline");
 const fbScoreFeedbackEl = document.getElementById("fb-score-feedback");
+const fbMissedBoxEl = document.getElementById("fb-missed-box");
+const fbMissedCountEl = document.getElementById("fb-missed-count");
+const fbMissedListEl = document.getElementById("fb-missed-list");
+const fbLockHintEl = document.getElementById("fb-lock-hint");
+const fbAckReadBtn = document.getElementById("fb-ack-read-btn");
+const fbRetryMissedBtn = document.getElementById("fb-retry-missed-btn");
 const fbRestartBtn = document.getElementById("fb-restart-btn");
 const fbGotoFcBtn = document.getElementById("fb-goto-fc-btn");
 
@@ -192,6 +201,8 @@ const fcScoreFeedbackEl = document.getElementById("fc-score-feedback");
 const fcMissedBoxEl = document.getElementById("fc-missed-box");
 const fcMissedCountEl = document.getElementById("fc-missed-count");
 const fcMissedListEl = document.getElementById("fc-missed-list");
+const fcLockHintEl = document.getElementById("fc-lock-hint");
+const fcAckReadBtn = document.getElementById("fc-ack-read-btn");
 const fcRetryMissedBtn = document.getElementById("fc-retry-missed-btn");
 const fcRestartAllBtn = document.getElementById("fc-restart-all-btn");
 
@@ -200,7 +211,7 @@ const glitterCanvas = document.getElementById("glitter-canvas");
 const ctx = glitterCanvas.getContext("2d");
 
 /* ============================================================================
-   FUNÇÕES AUXILIARES DE DADOS E TEMA POR MATÉRIA
+   FUNÇÕES AUXILIARES DE DADOS, REFORÇO E TEMA POR MATÉRIA
    ============================================================================ */
 function getCurrentSubject() {
   return STUDY_DATA.find((s) => s.id === currentSubjectId) || STUDY_DATA[0];
@@ -226,6 +237,85 @@ function getTotalTopicsCount() {
 function updateGlobalStats() {
   const totalTopics = getTotalTopicsCount();
   globalProgressPillEl.textContent = `✦ ${masteredTopics.size}/${totalTopics} tópicos dominados`;
+}
+
+function stripHtmlTags(html) {
+  if (!html) return "";
+  return String(html).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+}
+
+function extractKeywords(text) {
+  const stopWords = new Set([
+    "como", "qual", "quais", "para", "pelo", "pela", "pelos", "pelas", "entre",
+    "sobre", "quando", "onde", "porque", "essa", "esse", "esta", "este", "isso",
+    "isto", "mais", "menos", "muito", "cada", "todo", "toda", "todos", "todas",
+    "sendo", "apenas", "somente", "diferenca", "exemplo", "exemplos", "funcao"
+  ]);
+  return stripHtmlTags(text)
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9\s]/g, " ")
+    .split(/\s+/)
+    .filter((w) => w.length >= 4 && !stopWords.has(w));
+}
+
+function buildReinforcementLesson(topic, queryText, baseExplanation) {
+  if (!topic || !topic.mindmap || !Array.isArray(topic.mindmap.nodes)) {
+    return baseExplanation || "";
+  }
+
+  const keywords = extractKeywords(queryText);
+  let bestNode = null;
+  let bestSnippets = [];
+  let bestScore = 0;
+
+  topic.mindmap.nodes.forEach((node) => {
+    const titleNorm = stripHtmlTags(node.title)
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
+
+    let nodeScore = 0;
+    keywords.forEach((kw) => {
+      if (titleNorm.includes(kw)) nodeScore += 3;
+    });
+
+    const scoredItems = [];
+    if (Array.isArray(node.items)) {
+      node.items.forEach((itemHtml) => {
+        if (itemHtml.includes("<svg")) return;
+        const plain = stripHtmlTags(itemHtml)
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "");
+        let itemScore = 0;
+        keywords.forEach((kw) => {
+          if (plain.includes(kw)) itemScore += 2;
+        });
+        if (itemScore > 0) scoredItems.push({ html: itemHtml, score: itemScore });
+      });
+    }
+
+    scoredItems.sort((a, b) => b.score - a.score);
+    const totalScore = nodeScore + scoredItems.reduce((acc, s) => acc + s.score, 0);
+
+    if (totalScore > bestScore && scoredItems.length > 0) {
+      bestScore = totalScore;
+      bestNode = node;
+      bestSnippets = scoredItems.slice(0, 2).map((s) => s.html);
+    }
+  });
+
+  if (bestNode && bestSnippets.length > 0) {
+    return `
+      <strong>Revisão do conteúdo (${stripHtmlTags(bestNode.title)}):</strong><br>
+      ${bestSnippets.join("<br>• ")}<br><br>
+      <strong>Por que essa é a resposta:</strong> ${baseExplanation}
+    `;
+  }
+
+  return `<strong>Explicação detalhada:</strong> ${baseExplanation}`;
 }
 
 function updateLayoutForMode() {
@@ -294,7 +384,6 @@ function drawEditorialConnectors() {
     const drawAnchorSquare = (x, y) =>
       `<rect x="${(x - 3.5).toFixed(1)}" y="${(y - 3.5).toFixed(1)}" width="7" height="7" rx="1.5" fill="#FAF5EC" stroke="${strokeColor}" stroke-width="1.8" />`;
 
-    // Cartões acima do centro -> cotovelo arredondado entrando no topo do bloco central
     topNodes.forEach(({ nRect, midY }, idx) => {
       const sx = side === "left" ? nRect.right - gRect.left + 4 : nRect.left - gRect.left - 4;
       const sy = midY;
@@ -309,7 +398,6 @@ function drawEditorialConnectors() {
       pathsHtml += `<line x1="${(elbowX - 4.5).toFixed(1)}" y1="${ey.toFixed(1)}" x2="${(elbowX + 4.5).toFixed(1)}" y2="${ey.toFixed(1)}" stroke="${strokeColor}" stroke-width="2.2" stroke-linecap="round" />`;
     });
 
-    // Cartões alinhados ao lado do centro -> linha reta horizontal direta
     midNodes.forEach(({ nRect, midY }) => {
       const sx = side === "left" ? nRect.right - gRect.left + 4 : nRect.left - gRect.left - 4;
       const sy = midY;
@@ -320,7 +408,6 @@ function drawEditorialConnectors() {
       pathsHtml += `<line x1="${ex.toFixed(1)}" y1="${(sy - 4.5).toFixed(1)}" x2="${ex.toFixed(1)}" y2="${(sy + 4.5).toFixed(1)}" stroke="${strokeColor}" stroke-width="2.2" stroke-linecap="round" />`;
     });
 
-    // Cartões abaixo do centro -> cotovelo arredondado entrando na base do bloco central
     botNodes.forEach(({ nRect, midY }, idx) => {
       const sx = side === "left" ? nRect.right - gRect.left + 4 : nRect.left - gRect.left - 4;
       const sy = midY;
@@ -406,7 +493,6 @@ function drawOrganicConnectors() {
     `;
   }
 
-  // Setas para os cartões de cima
   const topCards = Array.from(wrap.querySelectorAll(".mm-organic-top .mm-node"));
   topCards.forEach((card, i) => {
     const r = card.getBoundingClientRect();
@@ -419,7 +505,6 @@ function drawOrganicConnectors() {
     pathsHtml += drawCurvedArrow(sx, sy, cx, cy, tx, ty, getNodeColor(card));
   });
 
-  // Setas para os cartões de baixo
   const bottomCards = Array.from(wrap.querySelectorAll(".mm-organic-bottom .mm-node"));
   bottomCards.forEach((card, i) => {
     const r = card.getBoundingClientRect();
@@ -608,7 +693,6 @@ function renderSidebar() {
 function buildMuGraphsHtml() {
   return `
     <div class="mu-graphs-grid">
-      <!-- 1. S x t Progressivo -->
       <div class="mu-graph-card">
         <svg viewBox="0 0 220 145" xmlns="http://www.w3.org/2000/svg">
           <text x="110" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#684B93">S × t • Progressivo (v &gt; 0)</text>
@@ -624,7 +708,6 @@ function buildMuGraphsHtml() {
         </svg>
       </div>
 
-      <!-- 2. S x t Retrógrado -->
       <div class="mu-graph-card">
         <svg viewBox="0 0 220 145" xmlns="http://www.w3.org/2000/svg">
           <text x="110" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#AD2163">S × t • Retrógrado (v &lt; 0)</text>
@@ -640,7 +723,6 @@ function buildMuGraphsHtml() {
         </svg>
       </div>
 
-      <!-- 3. v x t Progressivo -->
       <div class="mu-graph-card">
         <svg viewBox="0 0 220 145" xmlns="http://www.w3.org/2000/svg">
           <text x="110" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#684B93">v × t • Progressivo (v &gt; 0)</text>
@@ -658,7 +740,6 @@ function buildMuGraphsHtml() {
         </svg>
       </div>
 
-      <!-- 4. v x t Retrógrado -->
       <div class="mu-graph-card">
         <svg viewBox="0 0 220 145" xmlns="http://www.w3.org/2000/svg">
           <text x="110" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#AD2163">v × t • Retrógrado (v &lt; 0)</text>
@@ -686,50 +767,39 @@ function buildDiagramHtml(key) {
   if (key === "geo-fusos-visual") {
     return `
       <div class="mm-diagram-duo">
-        <!-- SVG 1: Meridianos, Greenwich (0°), +Leste / -Oeste e Linha de Data (180°) -->
         <div class="mm-diagram-card">
           <svg viewBox="0 0 320 205" xmlns="http://www.w3.org/2000/svg">
             <text x="160" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#35234A">Meridianos &amp; Sentido das Horas (15° = 1h)</text>
-            <!-- Globo -->
             <circle cx="160" cy="108" r="68" fill="#EFE8F6" stroke="#7B5EA7" stroke-width="2" />
-            <!-- Meridianos elípticos -->
             <ellipse cx="160" cy="108" rx="46" ry="68" fill="none" stroke="#C3B3D4" stroke-width="1.3" stroke-dasharray="3,2"/>
             <ellipse cx="160" cy="108" rx="22" ry="68" fill="none" stroke="#C3B3D4" stroke-width="1.3" stroke-dasharray="3,2"/>
-            <!-- Equador suave -->
             <line x1="92" y1="108" x2="228" y2="108" stroke="#DACADD" stroke-width="1.2" />
-            <!-- Meridiano de Greenwich (0°) -->
             <line x1="160" y1="36" x2="160" y2="180" stroke="#7B5EA7" stroke-width="2.6" />
             <rect x="114" y="96" width="92" height="22" rx="11" fill="#7B5EA7" />
             <text x="160" y="111" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">Greenwich (0°)</text>
-            <!-- Seta Oeste (-) -->
             <path d="M138 56 L58 56" stroke="#AD2163" stroke-width="2.4" stroke-linecap="round"/>
             <polygon points="54,56 64,51 64,61" fill="#AD2163"/>
             <rect x="14" y="65" width="94" height="36" rx="8" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.1"/>
             <text x="61" y="80" text-anchor="middle" font-size="10" font-weight="800" fill="#AD2163">OESTE (–)</text>
             <text x="61" y="94" text-anchor="middle" font-size="9" font-weight="700" fill="#4B3963">Horas diminuem</text>
-            <!-- Seta Leste (+) -->
             <path d="M182 56 L262 56" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
             <polygon points="266,56 256,51 256,61" fill="#059669"/>
             <rect x="212" y="65" width="94" height="36" rx="8" fill="#E3F7EF" stroke="#059669" stroke-width="1.1"/>
             <text x="259" y="80" text-anchor="middle" font-size="10" font-weight="800" fill="#047857">LESTE (+)</text>
             <text x="259" y="94" text-anchor="middle" font-size="9" font-weight="700" fill="#4B3963">Horas aumentam</text>
-            <!-- Nota Linha de Data -->
             <rect x="40" y="182" width="240" height="20" rx="10" fill="#FAEECD" stroke="#D97706" stroke-width="1"/>
             <text x="160" y="195" text-anchor="middle" font-size="9.5" font-weight="800" fill="#8A5A0A">Lado oposto (Pacífico): Linha de Data = 180°</text>
           </svg>
         </div>
 
-        <!-- SVG 2: Os 4 Fusos Horários do Brasil -->
         <div class="mm-diagram-card">
           <svg viewBox="0 0 320 205" xmlns="http://www.w3.org/2000/svg">
             <text x="160" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#35234A">Os 4 Fusos Horários do Brasil (Todos a Oeste)</text>
-            <!-- 4 Faixas verticais de fusos -->
             <rect x="22" y="34" width="64" height="128" rx="10" fill="#FCEBF3" stroke="#DB2777" stroke-width="1.4"/>
             <rect x="92" y="34" width="68" height="128" rx="10" fill="#E9ECFD" stroke="#4F46E5" stroke-width="1.4"/>
             <rect x="166" y="34" width="76" height="128" rx="10" fill="#FAEECD" stroke="#D97706" stroke-width="1.8"/>
             <rect x="248" y="34" width="52" height="128" rx="10" fill="#E3F7EF" stroke="#059669" stroke-width="1.4"/>
 
-            <!-- Títulos das faixas -->
             <text x="54" y="54" text-anchor="middle" font-size="11" font-weight="800" fill="#AD2163">UTC -5</text>
             <text x="54" y="69" text-anchor="middle" font-size="9" font-weight="700" fill="#4B3963">75° O</text>
             <text x="54" y="96" text-anchor="middle" font-size="9" font-weight="700" fill="#35234A">AC e</text>
@@ -757,7 +827,6 @@ function buildDiagramHtml(key) {
             <text x="274" y="113" text-anchor="middle" font-size="8.8" font-weight="700" fill="#35234A">(Noronha)</text>
             <text x="274" y="148" text-anchor="middle" font-size="10" font-weight="800" fill="#047857">ex: 13h</text>
 
-            <!-- Seta sentido Leste -->
             <path d="M36 180 L282 180" stroke="#7B5EA7" stroke-width="2" stroke-linecap="round"/>
             <polygon points="286,180 277,176 277,184" fill="#7B5EA7"/>
             <text x="160" y="196" text-anchor="middle" font-size="9.5" font-weight="800" fill="#684B93">Oeste → Leste: soma +1 hora a cada faixa</text>
@@ -770,25 +839,20 @@ function buildDiagramHtml(key) {
   if (key === "geo-sol-visual") {
     return `
       <div class="mm-diagram-duo">
-        <!-- SVG 1: Rosa dos Ventos Completa -->
         <div class="mm-diagram-card">
           <svg viewBox="0 0 300 215" xmlns="http://www.w3.org/2000/svg">
             <text x="150" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#35234A">Rosa dos Ventos (Cardeais e Colaterais)</text>
-            <!-- Círculo guia -->
             <circle cx="150" cy="116" r="56" fill="#EFE8F6" stroke="#C3B3D4" stroke-width="1.5" stroke-dasharray="4,3"/>
-            <!-- Pontos Colaterais (estrela menor) -->
             <polygon points="150,116 184,82 162,116" fill="#DACADD" stroke="#7B5EA7" stroke-width="1"/>
             <polygon points="150,116 116,82 138,116" fill="#DACADD" stroke="#7B5EA7" stroke-width="1"/>
             <polygon points="150,116 184,150 162,116" fill="#DACADD" stroke="#7B5EA7" stroke-width="1"/>
             <polygon points="150,116 116,150 138,116" fill="#DACADD" stroke="#7B5EA7" stroke-width="1"/>
-            <!-- Pontos Cardeais (estrela principal) -->
             <polygon points="150,52 161,105 150,116 139,105" fill="#7B5EA7" />
             <polygon points="150,180 161,127 150,116 139,127" fill="#C3B3D4" stroke="#7B5EA7" stroke-width="1.2"/>
             <polygon points="214,116 161,105 150,116 161,127" fill="#FAEECD" stroke="#D97706" stroke-width="1.3"/>
             <polygon points="86,116 139,105 150,116 139,127" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.3"/>
             <circle cx="150" cy="116" r="5" fill="#FFFFFF" stroke="#35234A" stroke-width="1.8"/>
 
-            <!-- Rótulos Cardeais -->
             <text x="150" y="37" text-anchor="middle" font-size="11" font-weight="800" fill="#684B93">N (Norte)</text>
             <text x="150" y="48" text-anchor="middle" font-size="8.5" font-weight="700" fill="#705B8A">Setentrional / Boreal</text>
 
@@ -801,7 +865,6 @@ function buildDiagramHtml(key) {
             <text x="44" y="114" text-anchor="middle" font-size="10.5" font-weight="800" fill="#AD2163">O (Oeste)</text>
             <text x="44" y="126" text-anchor="middle" font-size="8.5" font-weight="700" fill="#AD2163">Ocidental / Poente</text>
 
-            <!-- Rótulos Colaterais -->
             <text x="103" y="75" text-anchor="middle" font-size="9.5" font-weight="800" fill="#4B3963">NO</text>
             <text x="197" y="75" text-anchor="middle" font-size="9.5" font-weight="800" fill="#4B3963">NE</text>
             <text x="103" y="164" text-anchor="middle" font-size="9.5" font-weight="800" fill="#4B3963">SO</text>
@@ -809,41 +872,30 @@ function buildDiagramHtml(key) {
           </svg>
         </div>
 
-        <!-- SVG 2: Globo com Trópicos, Equador e Incidência Solar -->
         <div class="mm-diagram-card">
           <svg viewBox="0 0 320 215" xmlns="http://www.w3.org/2000/svg">
             <text x="160" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#35234A">Trópicos, Equador &amp; Posição do Sol</text>
-            <!-- Globo -->
             <circle cx="118" cy="116" r="72" fill="#EFE8F6" stroke="#7B5EA7" stroke-width="2" />
-            <!-- Faixa Intertropical -->
             <rect x="48" y="88" width="140" height="56" rx="14" fill="#FAEECD" opacity="0.72" />
-            <!-- Trópico de Câncer -->
             <line x1="54" y1="88" x2="182" y2="88" stroke="#D97706" stroke-width="1.8" stroke-dasharray="4,2"/>
-            <!-- Linha do Equador -->
             <line x1="46" y1="116" x2="190" y2="116" stroke="#7B5EA7" stroke-width="2.2" />
-            <!-- Trópico de Capricórnio -->
             <line x1="54" y1="144" x2="182" y2="144" stroke="#D97706" stroke-width="1.8" stroke-dasharray="4,2"/>
 
-            <!-- Sol indicando zona intertropical -->
             <circle cx="24" cy="116" r="11" fill="#FBBF24" stroke="#D97706" stroke-width="1.5"/>
             <path d="M38 116 L50 116" stroke="#D97706" stroke-width="2" stroke-linecap="round"/>
 
-            <!-- Rótulos das linhas -->
             <text x="118" y="83" text-anchor="middle" font-size="8.6" font-weight="800" fill="#8A5A0A">Trópico de Câncer (23°27' N)</text>
             <text x="118" y="112" text-anchor="middle" font-size="9.2" font-weight="800" fill="#35234A">Linha do Equador (0°)</text>
             <text x="118" y="156" text-anchor="middle" font-size="8.6" font-weight="800" fill="#8A5A0A">Trópico de Capricórnio (23°27' S)</text>
 
-            <!-- Chamada Norte (Acima de Câncer) -->
             <rect x="198" y="42" width="114" height="44" rx="8" fill="#E9ECFD" stroke="#4F46E5" stroke-width="1.2"/>
             <text x="255" y="59" text-anchor="middle" font-size="9" font-weight="800" fill="#3D47A8">Acima de 23°27' N</text>
             <text x="255" y="73" text-anchor="middle" font-size="8.8" font-weight="700" fill="#35234A">Sol sempre ao SUL ↓</text>
 
-            <!-- Chamada Zona Intertropical -->
             <rect x="198" y="96" width="114" height="38" rx="8" fill="#FAEECD" stroke="#D97706" stroke-width="1.2"/>
             <text x="255" y="112" text-anchor="middle" font-size="8.8" font-weight="800" fill="#8A5A0A">Zona Intertropical</text>
             <text x="255" y="125" text-anchor="middle" font-size="8.4" font-weight="700" fill="#4B3963">Sol passa a pino (90°)</text>
 
-            <!-- Chamada Sul (Abaixo de Capricórnio) -->
             <rect x="198" y="146" width="114" height="46" rx="8" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.2"/>
             <text x="255" y="162" text-anchor="middle" font-size="9" font-weight="800" fill="#AD2163">Abaixo de 23°27' S</text>
             <text x="255" y="175" text-anchor="middle" font-size="8.5" font-weight="700" fill="#35234A">Ex: Curitiba (25° S)</text>
@@ -859,22 +911,17 @@ function buildDiagramHtml(key) {
       <div class="mm-diagram-inline">
         <svg viewBox="0 0 320 96" xmlns="http://www.w3.org/2000/svg">
           <text x="160" y="14" text-anchor="middle" font-size="10.5" font-weight="800" fill="#684B93">Síntese por Desidratação (Ligação Glicosídica)</text>
-          <!-- Hexágono 1 -->
           <polygon points="34,34 54,34 64,52 54,70 34,70 24,52" fill="#EFE8F6" stroke="#7B5EA7" stroke-width="1.8"/>
           <text x="44" y="55" text-anchor="middle" font-size="8.5" font-weight="800" fill="#35234A">Mono</text>
           <text x="79" y="56" text-anchor="middle" font-size="13" font-weight="800" fill="#7B5EA7">+</text>
-          <!-- Hexágono 2 -->
           <polygon points="104,34 124,34 134,52 124,70 104,70 94,52" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.8"/>
           <text x="114" y="55" text-anchor="middle" font-size="8.5" font-weight="800" fill="#35234A">Mono</text>
-          <!-- Seta -->
           <path d="M144 52 L176 52" stroke="#7B5EA7" stroke-width="2" stroke-linecap="round"/>
           <polygon points="180,52 172,48 172,56" fill="#7B5EA7"/>
-          <!-- Dissacarídeo -->
           <polygon points="196,34 214,34 222,52 214,70 196,70 188,52" fill="#EFE8F6" stroke="#7B5EA7" stroke-width="1.6"/>
           <line x1="222" y1="52" x2="234" y2="52" stroke="#D97706" stroke-width="2.6"/>
           <polygon points="242,34 260,34 268,52 260,70 242,70 234,52" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.6"/>
           <text x="228" y="85" text-anchor="middle" font-size="8.5" font-weight="800" fill="#684B93">Dissacarídeo</text>
-          <!-- + H2O -->
           <rect x="275" y="40" width="40" height="24" rx="8" fill="#E3F7EF" stroke="#059669" stroke-width="1.3"/>
           <text x="295" y="56" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">+ H₂O</text>
         </svg>
@@ -887,7 +934,6 @@ function buildDiagramHtml(key) {
       <div class="mm-diagram-inline">
         <svg viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg">
           <text x="160" y="14" text-anchor="middle" font-size="10.5" font-weight="800" fill="#3D47A8">Bicamada Fosfolipídica (Molécula Anfipática)</text>
-          <!-- Fileira superior -->
           <g stroke="#7B5EA7" stroke-width="1.6" fill="none">
             <circle cx="52" cy="34" r="7" fill="#C3B3D4"/><path d="M49,41 Q47,49 49,56 M55,41 Q57,49 55,56"/>
             <circle cx="76" cy="34" r="7" fill="#C3B3D4"/><path d="M73,41 Q71,49 73,56 M79,41 Q81,49 79,56"/>
@@ -895,7 +941,6 @@ function buildDiagramHtml(key) {
             <circle cx="124" cy="34" r="7" fill="#C3B3D4"/><path d="M121,41 Q119,49 121,56 M127,41 Q129,49 127,56"/>
             <circle cx="148" cy="34" r="7" fill="#C3B3D4"/><path d="M145,41 Q143,49 145,56 M151,41 Q153,49 151,56"/>
           </g>
-          <!-- Fileira inferior -->
           <g stroke="#7B5EA7" stroke-width="1.6" fill="none">
             <circle cx="52" cy="84" r="7" fill="#C3B3D4"/><path d="M49,77 Q47,69 49,62 M55,77 Q57,69 55,62"/>
             <circle cx="76" cy="84" r="7" fill="#C3B3D4"/><path d="M73,77 Q71,69 73,62 M79,77 Q81,69 79,62"/>
@@ -903,7 +948,6 @@ function buildDiagramHtml(key) {
             <circle cx="124" cy="84" r="7" fill="#C3B3D4"/><path d="M121,77 Q119,69 121,62 M127,77 Q129,69 127,62"/>
             <circle cx="148" cy="84" r="7" fill="#C3B3D4"/><path d="M145,77 Q143,69 145,62 M151,77 Q153,69 151,62"/>
           </g>
-          <!-- Legendas laterais -->
           <rect x="174" y="25" width="136" height="24" rx="7" fill="#E9ECFD" stroke="#4F46E5" stroke-width="1"/>
           <text x="242" y="40" text-anchor="middle" font-size="8.8" font-weight="800" fill="#3D47A8">Cabeça Polar (Hidrofílica)</text>
 
@@ -920,20 +964,17 @@ function buildDiagramHtml(key) {
     return `
       <div class="mm-diagram-inline">
         <svg viewBox="0 0 300 94" xmlns="http://www.w3.org/2000/svg">
-          <!-- Caixas km/h e m/s -->
           <rect x="24" y="34" width="76" height="32" rx="10" fill="#FAEECD" stroke="#D97706" stroke-width="1.8"/>
           <text x="62" y="54" text-anchor="middle" font-size="13" font-weight="800" fill="#8A5A0A">km/h</text>
 
           <rect x="200" y="34" width="76" height="32" rx="10" fill="#EFE8F6" stroke="#7B5EA7" stroke-width="1.8"/>
           <text x="238" y="54" text-anchor="middle" font-size="13" font-weight="800" fill="#684B93">m/s</text>
 
-          <!-- Seta superior (÷ 3,6) -->
           <path d="M104 38 Q150 10 194 36" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
           <polygon points="198,38 189,37 193,30" fill="#059669"/>
           <rect x="126" y="6" width="48" height="20" rx="10" fill="#E3F7EF" stroke="#059669" stroke-width="1.2"/>
           <text x="150" y="20" text-anchor="middle" font-size="10.5" font-weight="800" fill="#047857">÷ 3,6</text>
 
-          <!-- Seta inferior (× 3,6) -->
           <path d="M196 62 Q150 88 106 64" fill="none" stroke="#AD2163" stroke-width="2.2" stroke-linecap="round"/>
           <polygon points="102,62 111,63 107,70" fill="#AD2163"/>
           <rect x="126" y="68" width="48" height="20" rx="10" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.2"/>
@@ -1037,7 +1078,6 @@ function renderMindmap() {
   let mapBodyHtml = "";
 
   if (currentMindmapStyle === "classic") {
-    // ESTILO 1: CLÁSSICO (original com nuvem no topo + grid de cartões)
     const nodesHtml = mm.nodes
       .map((node) => {
         const isFull = node.hasMuGraphs || node.fullWidth;
@@ -1074,7 +1114,6 @@ function renderMindmap() {
       </div>
     `;
   } else if (currentMindmapStyle === "organic") {
-    // ESTILO 2: ORGÂNICO / CRIATIVO (bloco central radial + cartões orgânicos com sombra pastel)
     const regularNodes = mm.nodes.filter((n) => !n.hasMuGraphs && !n.fullWidth);
     const fullNodes = mm.nodes.filter((n) => n.hasMuGraphs || n.fullWidth);
     const splitIdx = Math.ceil(regularNodes.length / 2);
@@ -1114,7 +1153,6 @@ function renderMindmap() {
       </div>
     `;
   } else {
-    // ESTILO 3: EDITORIAL / CONECTADO (colunas laterais conectadas ao núcleo central)
     const regularNodes = mm.nodes.filter((n) => !n.hasMuGraphs && !n.fullWidth);
     const fullNodes = mm.nodes.filter((n) => n.hasMuGraphs || n.fullWidth);
     const leftNodes = [];
@@ -1179,7 +1217,6 @@ function renderMindmap() {
   requestAnimationFrame(syncActiveMindmapConnectors);
   setTimeout(syncActiveMindmapConnectors, 260);
 
-  // Liga os botões de abrir/fechar resolução das questões práticas
   viewMindmapEl.querySelectorAll(".practice-toggle-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const sol = document.getElementById(`practice-sol-${btn.dataset.practiceIdx}`);
@@ -1189,7 +1226,6 @@ function renderMindmap() {
     });
   });
 
-  // Liga os botões de troca de estilo do Mapa Mental
   viewMindmapEl.querySelectorAll(".mm-style-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const nextStyle = btn.dataset.mmStyle;
@@ -1200,7 +1236,6 @@ function renderMindmap() {
     });
   });
 
-  // Botão para expandir/recolher o mapa em tela larga
   const expandBtn = document.getElementById("mm-expand-btn");
   if (expandBtn) {
     expandBtn.addEventListener("click", () => {
@@ -1392,7 +1427,7 @@ function triggerSuccessGlitter(targetWrapper = cardWrapperEl, glitterTarget = ca
 }
 
 /* ============================================================================
-   MOTOR DO JOGUINHO "COMPLETAR" (DRAG & DROP + CLIQUE RÁPIDO)
+   MOTOR DO JOGUINHO "COMPLETAR" (DRAG & DROP + REFORÇO OBRIGATÓRIO)
    ============================================================================ */
 function shuffleArray(arr) {
   const copy = [...arr];
@@ -1403,11 +1438,13 @@ function shuffleArray(arr) {
   return copy;
 }
 
-function startFillBlankSession() {
+function startFillBlankSession(customDeck = null) {
   const topic = getCurrentTopic();
-  fbDeck = topic.fillblanks || [];
+  fbDeck = customDeck ? [...customDeck] : [...(topic.fillblanks || [])];
   fbIndex = 0;
   fbFirstTryCorrect = 0;
+  fbMissedItems = [];
+  fbReinforcementRead = false;
 
   fbSummaryScreen.classList.add("hidden");
   fbStudyScreen.classList.remove("hidden");
@@ -1451,7 +1488,6 @@ function renderFillBlankUI(validationStates = null) {
     fbSegmentsEl.appendChild(seg);
   }
 
-  // Renderiza frase com lacunas interativas
   const parts = item.template.split("___");
   fbSentenceEl.innerHTML = "";
 
@@ -1475,13 +1511,11 @@ function renderFillBlankUI(validationStates = null) {
         blankEl.classList.add(validationStates[idx] === "correct" ? "is-correct" : "is-wrong");
       }
 
-      // Clique na lacuna devolve a ficha ao banco
       blankEl.addEventListener("click", () => {
         if (fbLocked) return;
         removeChipFromBlank(idx);
       });
 
-      // Drag & Drop sobre a lacuna
       blankEl.addEventListener("dragover", (e) => {
         if (fbLocked) return;
         e.preventDefault();
@@ -1504,7 +1538,6 @@ function renderFillBlankUI(validationStates = null) {
     }
   });
 
-  // Renderiza Banco de Opções
   fbBankEl.innerHTML = "";
   fbChips.forEach((chip) => {
     const btn = document.createElement("button");
@@ -1521,7 +1554,6 @@ function renderFillBlankUI(validationStates = null) {
       e.dataTransfer.setData("text/plain", chip.id);
     });
 
-    // Clique rápido preenche a próxima lacuna vazia
     btn.addEventListener("click", () => {
       if (chip.used || fbLocked) return;
       const emptyIdx = fbSlots.findIndex((s) => s === null);
@@ -1538,7 +1570,6 @@ function placeChipInBlank(chipId, blankIdx) {
   const chip = fbChips.find((c) => c.id === chipId);
   if (!chip || chip.used) return;
 
-  // Se a lacuna já tinha outra ficha, devolve a anterior ao banco
   if (fbSlots[blankIdx]) {
     const prevChip = fbChips.find((c) => c.id === fbSlots[blankIdx].chipId);
     if (prevChip) prevChip.used = false;
@@ -1566,6 +1597,12 @@ function clearFillBlanks() {
   fbChips.forEach((c) => (c.used = false));
   fbFeedbackEl.classList.add("hidden");
   renderFillBlankUI();
+}
+
+function registerFillBlankMiss(item) {
+  if (!fbMissedItems.includes(item)) {
+    fbMissedItems.push(item);
+  }
 }
 
 function checkFillBlank() {
@@ -1601,6 +1638,7 @@ function checkFillBlank() {
     fbNextBtn.textContent = fbIndex + 1 < fbDeck.length ? "Próximo desafio →" : "Ver resultado";
   } else {
     fbAttemptedCurrent = true;
+    registerFillBlankMiss(item);
     userStats.wrong++;
     saveProgress();
 
@@ -1633,6 +1671,7 @@ function retryFillBlankWrongOnly() {
 
 function revealFillBlankAnswer() {
   const item = fbDeck[fbIndex];
+  registerFillBlankMiss(item);
   fbLocked = true;
   fbSlots = item.answers.map((ans, idx) => ({ chipId: `ans_${idx}`, text: ans }));
   fbChips.forEach((c) => (c.used = item.answers.includes(c.text)));
@@ -1657,10 +1696,23 @@ function nextFillBlank() {
   }
 }
 
+function formatCompletedTemplate(item) {
+  const parts = item.template.split("___");
+  let result = "";
+  parts.forEach((part, idx) => {
+    result += part;
+    if (idx < item.answers.length) {
+      result += `<span class="term-hl">${item.answers[idx]}</span>`;
+    }
+  });
+  return result;
+}
+
 function finishFillBlankSession() {
   fbStudyScreen.classList.add("hidden");
   fbSummaryScreen.classList.remove("hidden");
 
+  const topic = getCurrentTopic();
   const total = fbDeck.length;
   const percent = total > 0 ? Math.round((fbFirstTryCorrect / total) * 100) : 0;
 
@@ -1670,14 +1722,52 @@ function finishFillBlankSession() {
   if (percent === 100) {
     fbScoreFeedbackEl.textContent = "Excelente domínio! Você completou todas as lacunas e fórmulas sem errar.";
   } else if (percent >= 60) {
-    fbScoreFeedbackEl.textContent = "Ótimo treino! Que tal praticar os Flashcards agora para fixar de vez?";
+    fbScoreFeedbackEl.textContent = "Ótimo treino! Leia o resumo de reforço abaixo antes de refazer os desafios em que errou.";
   } else {
-    fbScoreFeedbackEl.textContent = "Bom aquecimento! Jogue novamente para consolidar os detalhes e evitar as pegadinhas.";
+    fbScoreFeedbackEl.textContent = "Bom aquecimento! Revise com atenção o conteúdo abaixo para liberar uma nova tentativa nos erros.";
+  }
+
+  if (fbMissedItems.length > 0 && fbMissedBoxEl) {
+    fbReinforcementRead = false;
+    fbMissedBoxEl.classList.remove("hidden");
+    if (fbRetryMissedBtn) {
+      fbRetryMissedBtn.classList.remove("hidden");
+      fbRetryMissedBtn.disabled = true;
+    }
+    if (fbLockHintEl) {
+      fbLockHintEl.textContent = "🔒 Leia o resumo acima para liberar o botão de refazer";
+      fbLockHintEl.classList.remove("unlocked");
+    }
+    if (fbAckReadBtn) {
+      fbAckReadBtn.textContent = "✓ Já li e entendi os conteúdos";
+      fbAckReadBtn.classList.remove("confirmed");
+    }
+    if (fbMissedCountEl) fbMissedCountEl.textContent = fbMissedItems.length;
+    if (fbMissedListEl) {
+      fbMissedListEl.innerHTML = fbMissedItems
+        .map((item) => {
+          const completedPhrase = formatCompletedTemplate(item);
+          const detailedLesson =
+            item.lesson ||
+            buildReinforcementLesson(topic, `${item.type} ${item.template} ${item.answers.join(" ")}`, item.explanation);
+          return `
+            <div class="reinforcement-item">
+              <span class="reinforcement-topic-tag">🧩 ${item.type}</span>
+              <div class="reinforcement-q">Frase completa: ${completedPhrase}</div>
+              <div class="reinforcement-lesson">${detailedLesson}</div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+  } else {
+    if (fbMissedBoxEl) fbMissedBoxEl.classList.add("hidden");
+    if (fbRetryMissedBtn) fbRetryMissedBtn.classList.add("hidden");
   }
 }
 
 /* ============================================================================
-   MOTOR DOS FLASHCARDS (COM REPETIÇÃO INTELIGENTE POR DIFICULDADE)
+   MOTOR DOS FLASHCARDS (COM REPETIÇÃO INTELIGENTE E REFORÇO OBRIGATÓRIO)
    ============================================================================ */
 function getCardPerfKey(topicId, origIndex) {
   return `${topicId}_${origIndex}`;
@@ -1712,6 +1802,7 @@ function startFlashcardSession(deck) {
   missedCards = [];
   isFlipped = false;
   isTransitioning = false;
+  fcReinforcementRead = false;
 
   fcWelcomeScreen.classList.add("hidden");
   fcSummaryScreen.classList.add("hidden");
@@ -1811,25 +1902,40 @@ function finishFlashcardSession() {
     saveProgress();
     renderSidebar();
   } else if (percent >= 70) {
-    fcScoreFeedbackEl.textContent = "Ótimo resultado! Revise os cartões abaixo para fechar 100% neste assunto.";
+    fcScoreFeedbackEl.textContent = "Ótimo resultado! Leia o resumo de reforço abaixo para fechar 100% neste assunto.";
   } else {
-    fcScoreFeedbackEl.textContent = "Bom treino! Releia as explicações abaixo e refaça os cartões que você errou.";
+    fcScoreFeedbackEl.textContent = "Bom treino! Leia atentamente o resumo de reforço abaixo para liberar a revisão dos cartões que você errou.";
   }
 
   if (missedCards.length > 0) {
+    fcReinforcementRead = false;
     fcMissedBoxEl.classList.remove("hidden");
     fcRetryMissedBtn.classList.remove("hidden");
+    fcRetryMissedBtn.disabled = true;
+
+    if (fcLockHintEl) {
+      fcLockHintEl.textContent = "🔒 Leia o resumo acima para liberar a revisão";
+      fcLockHintEl.classList.remove("unlocked");
+    }
+    if (fcAckReadBtn) {
+      fcAckReadBtn.textContent = "✓ Já li e entendi os conteúdos";
+      fcAckReadBtn.classList.remove("confirmed");
+    }
+
     fcMissedCountEl.textContent = missedCards.length;
     fcMissedListEl.innerHTML = missedCards
-      .map(
-        (c) => `
-        <div class="missed-item">
-          <div class="missed-q">${c.front}</div>
-          <div class="missed-a">${c.highlight}</div>
-          <div class="missed-e">${c.explanation}</div>
-        </div>
-      `
-      )
+      .map((c) => {
+        const detailedLesson =
+          c.lesson || buildReinforcementLesson(topic, `${c.front} ${c.highlight}`, c.explanation);
+        return `
+          <div class="reinforcement-item">
+            <span class="reinforcement-topic-tag">✦ Ponto de atenção</span>
+            <div class="reinforcement-q">${c.front}</div>
+            <div class="reinforcement-ans">✓ Resposta-chave: ${c.highlight}</div>
+            <div class="reinforcement-lesson">${detailedLesson}</div>
+          </div>
+        `;
+      })
       .join("");
   } else {
     fcMissedBoxEl.classList.add("hidden");
@@ -1843,7 +1949,7 @@ function finishFlashcardSession() {
 brandHomeBtn.addEventListener("click", showHome);
 sidebarHomeBtn.addEventListener("click", showHome);
 emptyBackHomeBtn.addEventListener("click", showHome);
-// Zerar progresso (confirmação inline sem usar confirm())
+
 resetProgressBtn.addEventListener("click", () => {
   resetProgressBtn.classList.add("hidden");
   resetConfirmBox.classList.remove("hidden");
@@ -1864,7 +1970,6 @@ resetConfirmYes.addEventListener("click", () => {
   resetProgressBtn.classList.remove("hidden");
 });
 
-// Seletor rápido na Página Inicial
 quickSubjectSelect.addEventListener("change", (e) => {
   populateQuickTopics(e.target.value);
 });
@@ -1881,7 +1986,6 @@ quickGoFillblankBtn.addEventListener("click", () => {
   showTopic(quickSubjectSelect.value, quickTopicSelect.value || null, "fillblank");
 });
 
-// Botão discreto para abrir/fechar a lista de matérias na barra lateral
 if (toggleSubjectsBtn) {
   toggleSubjectsBtn.addEventListener("click", () => {
     const isCurrentlyHidden = subjectTabsEl.classList.contains("hidden");
@@ -1889,7 +1993,6 @@ if (toggleSubjectsBtn) {
   });
 }
 
-// Navegação da barra lateral (Matérias e Tópicos)
 subjectTabsEl.addEventListener("click", (e) => {
   const btn = e.target.closest(".subject-btn");
   if (!btn) return;
@@ -1913,12 +2016,11 @@ topicListEl.addEventListener("click", (e) => {
   showTopic(currentSubjectId, btn.dataset.topic, currentView === "topic" ? currentMode : "mindmap");
 });
 
-// Abas de modo do tópico
 tabMindmapBtn.addEventListener("click", () => setMode("mindmap"));
 tabFlashcardsBtn.addEventListener("click", () => setMode("flashcards"));
 tabFillblankBtn.addEventListener("click", () => setMode("fillblank"));
 
-// Eventos dos Flashcards
+// Eventos dos Flashcards + Confirmação do Resumo de Reforço
 fcStartBtn.addEventListener("click", () => {
   const topic = getCurrentTopic();
   if (topic) startFlashcardSession(buildPrioritizedDeck(topic));
@@ -1926,7 +2028,22 @@ fcStartBtn.addEventListener("click", () => {
 cardContainerEl.addEventListener("click", flipCard);
 fcWrongBtn.addEventListener("click", () => evaluateCard(false));
 fcRightBtn.addEventListener("click", () => evaluateCard(true));
+
+if (fcAckReadBtn) {
+  fcAckReadBtn.addEventListener("click", () => {
+    fcReinforcementRead = true;
+    fcRetryMissedBtn.disabled = false;
+    fcAckReadBtn.textContent = "✓ Leitura confirmada! Revisão liberada";
+    fcAckReadBtn.classList.add("confirmed");
+    if (fcLockHintEl) {
+      fcLockHintEl.textContent = "🔓 Tudo pronto! Agora você pode refazer os cartões errados";
+      fcLockHintEl.classList.add("unlocked");
+    }
+  });
+}
+
 fcRetryMissedBtn.addEventListener("click", () => {
+  if (!fcReinforcementRead) return;
   if (missedCards.length > 0) startFlashcardSession(missedCards);
 });
 fcRestartAllBtn.addEventListener("click", () => {
@@ -1934,13 +2051,34 @@ fcRestartAllBtn.addEventListener("click", () => {
   if (topic) startFlashcardSession(buildPrioritizedDeck(topic));
 });
 
-// Eventos do joguinho Completar
+// Eventos do joguinho Completar + Confirmação do Resumo de Reforço
 fbClearBtn.addEventListener("click", clearFillBlanks);
 fbCheckBtn.addEventListener("click", checkFillBlank);
 fbRetryBtn.addEventListener("click", retryFillBlankWrongOnly);
 fbRevealBtn.addEventListener("click", revealFillBlankAnswer);
 fbNextBtn.addEventListener("click", nextFillBlank);
-fbRestartBtn.addEventListener("click", startFillBlankSession);
+
+if (fbAckReadBtn) {
+  fbAckReadBtn.addEventListener("click", () => {
+    fbReinforcementRead = true;
+    if (fbRetryMissedBtn) fbRetryMissedBtn.disabled = false;
+    fbAckReadBtn.textContent = "✓ Leitura confirmada! Nova tentativa liberada";
+    fbAckReadBtn.classList.add("confirmed");
+    if (fbLockHintEl) {
+      fbLockHintEl.textContent = "🔓 Tudo pronto! Agora você pode refazer os desafios errados";
+      fbLockHintEl.classList.add("unlocked");
+    }
+  });
+}
+
+if (fbRetryMissedBtn) {
+  fbRetryMissedBtn.addEventListener("click", () => {
+    if (!fbReinforcementRead) return;
+    if (fbMissedItems.length > 0) startFillBlankSession(fbMissedItems);
+  });
+}
+
+fbRestartBtn.addEventListener("click", () => startFillBlankSession());
 fbGotoFcBtn.addEventListener("click", () => setMode("flashcards"));
 
 // Atalhos de teclado durante o estudo com Flashcards
@@ -1957,7 +2095,6 @@ document.addEventListener("keydown", (e) => {
     evaluateCard(true);
   }
 });
-
 
 /* ============================================================================
    EXPORTAR / IMPORTAR PROGRESSO (BACKUP EM ARQUIVO .json)
@@ -2016,7 +2153,6 @@ importProgressInput.addEventListener("change", () => {
         throw new Error("formato");
       }
 
-      // Só aceita tópicos e cartões que existem neste caderno
       const validTopicIds = new Set(STUDY_DATA.flatMap((s) => s.topics.map((t) => t.id)));
       masteredTopics = new Set(data.mastered.filter((id) => validTopicIds.has(id)));
 
@@ -2060,4 +2196,3 @@ importProgressInput.addEventListener("change", () => {
 updateGlobalStats();
 renderHomeQuickSelector();
 showHome();
-  
