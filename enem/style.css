@@ -2574,3 +2574,168 @@ svg text[fill="#705B8A"] {
   cursor: pointer;
   outline: none;
 }
+/* ==================== SEÇÃO DE QUESTÕES DE VESTIBULARES ==================== */
+.vestibular-stage {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  animation: fadeUp 0.25s ease-out;
+}
+
+.vest-empty-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  padding: 2.3rem 1.4rem;
+  background: var(--surface-soft);
+  border: 2px dashed var(--lilac-main);
+  border-radius: 1.2rem;
+}
+
+.vest-empty-icon {
+  font-size: 2.6rem;
+  line-height: 1;
+}
+
+.vest-empty-title {
+  font-family: var(--font-title);
+  font-size: 1.22rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.vest-empty-desc {
+  max-width: 480px;
+  font-size: 0.88rem;
+  color: var(--text-body);
+}
+
+.vest-card {
+  background: #FFFFFF;
+  border: 1.5px solid var(--lilac-rose);
+  border-left: 5px solid var(--subj-accent, var(--primary));
+  border-radius: 1.15rem;
+  padding: 1.2rem 1.3rem;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.vest-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.vest-exam-badge {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--subj-accent, var(--primary-dark));
+  background: var(--subj-bg, #EFE8F6);
+  border: 1px solid var(--subj-accent, var(--lilac-main));
+  padding: 0.2rem 0.68rem;
+  border-radius: 999px;
+}
+
+.vest-question-text {
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: #1E122B;
+  line-height: 1.6;
+}
+
+.vest-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.vest-option-btn {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: left;
+  color: #1E122B;
+  background: var(--surface-soft);
+  border: 1.5px solid var(--lilac-rose);
+  border-radius: 0.85rem;
+  padding: 0.68rem 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  line-height: 1.48;
+  transition: all 0.16s ease;
+}
+
+.vest-option-btn:hover:not(:disabled) {
+  background: #EFE8F6;
+  border-color: var(--primary);
+  transform: translateX(2px);
+}
+
+.vest-option-btn:disabled {
+  cursor: default;
+}
+
+.vest-option-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1.5px solid var(--lilac-main);
+  font-family: var(--font-title);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+  flex-shrink: 0;
+  margin-top: 0.05rem;
+}
+
+.vest-option-btn.is-correct {
+  background: #ECFDF5;
+  border-color: #10B981;
+  color: #065F46;
+  font-weight: 700;
+}
+
+.vest-option-btn.is-correct .vest-option-letter {
+  background: #10B981;
+  border-color: #10B981;
+  color: #FFFFFF;
+}
+
+.vest-option-btn.is-wrong {
+  background: #FEF2F2;
+  border-color: #EF4444;
+  color: #991B1B;
+}
+
+.vest-option-btn.is-wrong .vest-option-letter {
+  background: #EF4444;
+  border-color: #EF4444;
+  color: #FFFFFF;
+}
+
+.vest-explanation {
+  background: linear-gradient(180deg, #FFFDF7 0%, #FAF3E3 100%);
+  border: 1.5px dashed #EAD7A8;
+  border-radius: 0.9rem;
+  padding: 0.85rem 1rem;
+  font-size: 0.86rem;
+  color: #1E122B;
+  line-height: 1.55;
+  animation: fadeUp 0.2s ease-out;
+}
