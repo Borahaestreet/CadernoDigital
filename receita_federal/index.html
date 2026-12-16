@@ -381,6 +381,25 @@
           </div>
         </div>
       </section>
+      <!-- ============================================================
+     BLOCO: SALVAR / LEVAR SEU PROGRESSO (EXPORTAR E IMPORTAR JSON)
+     ============================================================ -->
+<section class="backup-card" aria-label="Salvar ou carregar progresso">
+  <h3 class="backup-title">💾 Salvar / levar seu progresso</h3>
+  <p class="backup-desc">
+    Seu progresso fica salvo <span class="term-hl">só neste navegador</span>. Para não perder tudo ao trocar de aparelho ou limpar o navegador, exporte um arquivo de backup (<span class="term-hl">.json</span>) e importe-o depois onde quiser.
+  </p>
+
+  <div class="backup-actions">
+    <button type="button" class="btn-backup" id="btn-export-progress">
+      ⬆️ Exportar progresso
+    </button>
+    <button type="button" class="btn-backup" id="btn-import-progress">
+      ⬇️ Importar progresso
+    </button>
+    <input type="file" id="input-import-progress" accept=".json,application/json" hidden />
+  </div>
+</section>
     </div>
 
     <!-- PÁGINA 2: CONTEÚDO DETALHADO DO MÓDULO SELECIONADO (Largura total quando em estudo) -->
