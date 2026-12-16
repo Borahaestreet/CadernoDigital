@@ -510,7 +510,7 @@ STUDY_DATA.push({
     },
      {
       id: "bio-vitaminas",
-      title: "Vitaminas: Classificação, Funções e Hipovitaminoses",
+      title: "Vitaminas",
       mindmap: {
         rootTitle: "Vitaminas",
         rootSub: "Micronutrientes reguladores, atuação como coenzimas e doenças causadas por carência nutricional",
