@@ -11,9 +11,9 @@
   --primary: #7B5EA7;
   --primary-dark: #684B93;
   --primary-light: #9A7EC4;
-  --text-main: #35234A;
-  --text-body: #4B3963;
-  --text-muted: #705B8A;
+  --text-main: #1E122B;
+  --text-sub: #332247;
+  --text-muted: #3D2B52;
   --danger: #DC2626;
   --success: #059669;
   --radius-lg: 1.35rem;
@@ -2313,4 +2313,30 @@ body {
 .notebook-footer .footer-back {
   margin-top: 0.45rem;
   font-size: 0.84rem;
+}
+/* Aumenta o contraste de leitura em todo o Caderno Digital */
+body,
+.mm-list li,
+.mm-table td,
+.fc-explanation,
+.practice-steps,
+.fb-template {
+  color: #1E122B !important;
+}
+
+.mm-list strong,
+.mm-table td strong {
+  color: #0F0718 !important;
+  font-weight: 800;
+}
+
+.mm-sub,
+.card-subtitle,
+.mm-formula {
+  color: #332247 !important;
+}
+svg text[fill="#35234A"],
+svg text[fill="#4B3963"],
+svg text[fill="#705B8A"] {
+  fill: #1A0F26 !important;
 }
