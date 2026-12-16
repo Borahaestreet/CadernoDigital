@@ -286,6 +286,34 @@ STUDY_DATA.push({
           explanation: "Hidrólise quebra moléculas usando H₂O; síntese por desidratação une moléculas liberando H₂O.",
           lesson: "Guarde a oposição: <span class='term-hl'>hidrólise</span> consome água para quebrar ligações, enquanto a <span class='term-hl'>síntese por desidratação</span> forma ligações liberando água."
         }
+      ],
+      vestibular: [
+        {
+          exam: "Questão de Vestibular",
+          statement: "A análise bioquímica de três órgãos pertencentes a um mesmo ser vivo revelou o seguinte resultado:<br>• <strong>Órgão X:</strong> apresenta 70% de água.<br>• <strong>Órgão Y:</strong> apresenta 50% de água.<br>• <strong>Órgão Z:</strong> apresenta 20% de água.<br><br>Relacionando os órgãos X, Y e Z aos fatores que influenciam a taxa de água em um organismo, o resultado da análise permite concluir que",
+          options: [
+            "o órgão X apresenta a menor atividade metabólica.",
+            "o órgão Z apresenta a maior atividade metabólica.",
+            "a atividade metabólica do órgão X é maior que a do órgão Z.",
+            "a atividade metabólica do órgão Z é maior que a do órgão X.",
+            "os órgãos X, Y e Z apresentam atividades metabólicas semelhantes."
+          ],
+          correctIndex: 2,
+          explanation: "A quantidade de <span class='term-hl'>água</span> nos tecidos é diretamente proporcional à sua <span class='term-hl'>atividade metabólica</span>, pois as reações químicas celulares dependem de meio aquoso. Como o órgão X possui 70% de água contra apenas 20% do órgão Z, o metabolismo de X é muito mais intenso."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "Uma molécula de água é formada por dois átomos de hidrogênio e um de oxigênio (H₂O), que formam um ângulo, estabelecendo uma zona positiva e outra negativa. Essa disposição dos átomos favorece diferentes propriedades da água. Ao observar um inseto leve caminhando sobre a superfície de um lago sem afundar, identifica-se a propriedade da água correspondente à",
+          options: [
+            "redução de densidade ao congelar.",
+            "atração por substâncias polares.",
+            "coesão entre moléculas, gerando alta tensão superficial.",
+            "participação em reações de síntese por desidratação ou de quebra por hidrólise.",
+            "capacidade de dissolução, tornando-a o solvente universal."
+          ],
+          correctIndex: 2,
+          explanation: "As moléculas de água atraem-se fortemente entre si por meio de <span class='term-hl'>ligações de hidrogênio</span>, fenômeno denominado <span class='term-hl'>coesão</span>. Na superfície da água, essa atração cria uma película resistente chamada <span class='term-hl'>tensão superficial</span>, capaz de sustentar pequenos insetos."
+        }
       ]
     },
     {
@@ -383,9 +411,75 @@ STUDY_DATA.push({
           explanation: "Iodo previne o bócio endêmico; flúor fortalece ossos e dentes contra cáries.",
           lesson: "O <span class='term-hl'>iodo</span> evita o aumento da tireoide (<span class='term-hl'>bócio</span>), e o <span class='term-hl'>flúor</span> mineraliza os dentes reduzindo a incidência de cáries."
         }
+      ],
+      vestibular: [
+        {
+          exam: "Questão de Vestibular",
+          statement: "Associe os elementos químicos da lista superior com as funções orgânicas abaixo:<br><strong>1. Magnésio | 2. Potássio | 3. Iodo | 4. Cálcio | 5. Sódio | 6. Ferro</strong><br><br>( ) formação do tecido ósseo<br>( ) transporte de oxigênio<br>( ) assimilação de energia luminosa<br>( ) equilíbrio de água no corpo<br>( ) transmissão de impulso nervoso<br><br>A sequência numérica correta, de cima para baixo, é",
+          options: [
+            "4 - 3 - 1 - 5 - 2.",
+            "5 - 6 - 3 - 4 - 1.",
+            "4 - 6 - 1 - 5 - 2.",
+            "5 - 4 - 3 - 6 - 1.",
+            "6 - 4 - 2 - 3 - 1."
+          ],
+          correctIndex: 2,
+          explanation: "A correspondência correta associa: <span class='term-hl'>Cálcio (4)</span> à mineralização de ossos e dentes; <span class='term-hl'>Ferro (6)</span> à hemoglobina no transporte de oxigênio; <span class='term-hl'>Magnésio (1)</span> à molécula de clorofila na fotossíntese; <span class='term-hl'>Sódio (5)</span> ao equilíbrio osmótico e hídrico; e <span class='term-hl'>Potássio (2)</span> à condução do impulso nervoso."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "Os animais necessitam de elementos minerais para uma variedade de funções. A nutrição mineral inadequada pode levar a doenças de deficiência. Embora, há mais de um século, o ferro tenha sido reconhecido como nutriente essencial, sua deficiência constitui um dos maiores problemas de saúde não apenas do Brasil, mas do mundo. O estágio final da deficiência do ferro se manifesta por:",
+          options: [
+            "Anemia hipocrômica, microcítica.",
+            "Neutropenia.",
+            "Calvície.",
+            "Anormalidades ósseas.",
+            "Lesões na pele."
+          ],
+          correctIndex: 0,
+          explanation: "O <span class='term-hl'>ferro (Fe²⁺)</span> é componente essencial do grupo heme da <span class='term-hl'>hemoglobina</span>. Sua deficiência grave provoca <span class='term-hl'>anemia ferropriva</span>, caracterizada por hemácias menores que o normal (microcíticas) e com menor teor de pigmento respiratório (hipocrômicas)."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "Alimentos como carnes, legumes, vegetais verde-escuros, fígado e gema de ovo contribuem para aumentar, principalmente, o teor de",
+          options: [
+            "ferro do sangue.",
+            "cálcio dos ossos.",
+            "fósforo do cérebro.",
+            "flúor dos dentes.",
+            "magnésio dos nervos."
+          ],
+          correctIndex: 0,
+          explanation: "Carnes vermelhas, vísceras como o fígado, gema de ovo, leguminosas e folhas verde-escuras são as principais fontes alimentares de <span class='term-hl'>ferro</span>, mineral utilizado na síntese de <span class='term-hl'>hemoglobina</span> nas hemácias do sangue."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "Os distúrbios por deficiência de iodo (DDI) são fenômenos naturais e permanentes amplamente distribuídos em várias regiões do mundo. Populações que vivem em áreas deficientes em iodo têm o risco de apresentar os distúrbios causados por essa deficiência, cujos impactos sobre os níveis de desenvolvimento humano, social e econômico são muito graves. No Brasil, vigora uma lei que obriga os produtores de sal de cozinha a incluírem em seu produto certa quantidade de iodeto de potássio. Essa inclusão visa prevenir problemas em qual glândula humana?",
+          options: [
+            "Hipófise.",
+            "Tireoide.",
+            "Pâncreas.",
+            "Suprarrenal.",
+            "Paratireoide."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class='term-hl'>iodo</span> é matéria-prima indispensável para a glândula <span class='term-hl'>tireoide</span> sintetizar os hormônios T3 e T4. Sua carência na alimentação provoca o aumento compensatório da glândula, quadro conhecido como <span class='term-hl'>bócio endêmico</span>."
+        },
+        {
+          exam: "Questão de Vestibular",
+          statement: "O elemento químico fundamental no processo de contração e relaxamento muscular é o",
+          options: [
+            "mercúrio.",
+            "cálcio.",
+            "enxofre.",
+            "argônio."
+          ],
+          correctIndex: 1,
+          explanation: "Além de integrar ossos e dentes e atuar na coagulação sanguínea, o íon <span class='term-hl'>cálcio (Ca²⁺)</span> é liberado pelo retículo sarcoplasmático nas fibras musculares para permitir o deslizamento entre actina e miosina durante a <span class='term-hl'>contração muscular</span>."
+        }
       ]
     },
-     {
+    {
       id: "bio-glicidios",
       title: "Glicídios",
       mindmap: {
@@ -523,16 +617,16 @@ STUDY_DATA.push({
           distractors: ["celulose", "glicogênio", "ribose"],
           explanation: "Plantas reservam energia na forma de amido; a quitina (nitrogenada) forma a parede de fungos e o exoesqueleto de artrópodes."
         },
-         {
+        {
           type: "Digestão de Polissacarídeos",
           template: "Ruminantes e outros herbívoros aproveitam os três polissacarídeos alimentares porque conseguem digerir diretamente o ___ e o ___, enquanto microrganismos mutualísticos em seu tubo digestório degradam a ___.",
           answers: ["amido", "glicogênio", "celulose"],
           distractors: ["quitina", "sacarose", "lactose"],
           explanation: "Animais possuem enzimas para quebrar o amido e o glicogênio em glicose, mas dependem de bactérias e protozoários simbiontes para produzir celulase e digerir a celulose.",
           lesson: "Enquanto o <span class='term-hl'>amido</span> e o <span class='term-hl'>glicogênio</span> são digeridos pelas enzimas próprias do animal, a <span class='term-hl'>celulose</span> só é aproveitada graças à enzima celulase produzida por microrganismos em associação mutualística."
-        },
-         ],
-         vestibular: [
+        }
+      ],
+      vestibular: [
         {
           exam: "Questão de Vestibular",
           statement: "Alimentos de origem vegetal e animal fornecem nutrientes utilizados pelo nosso organismo para a obtenção de energia e para a síntese de moléculas. Após determinada refeição, completadas a digestão e a absorção, o nutriente majoritariamente absorvido foi a glicose. Considerando as alternativas abaixo, é correto afirmar que essa refeição estava constituída de",
@@ -837,7 +931,7 @@ STUDY_DATA.push({
         }
       ]
     },
-     {
+    {
       id: "bio-proteinas",
       title: "Proteínas",
       mindmap: {
@@ -1062,7 +1156,7 @@ STUDY_DATA.push({
         }
       ]
     },
-     {
+    {
       id: "bio-vitaminas",
       title: "Vitaminas",
       mindmap: {
