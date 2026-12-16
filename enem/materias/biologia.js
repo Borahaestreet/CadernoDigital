@@ -11,7 +11,7 @@ STUDY_DATA.push({
   topics: [
     {
       id: "bio-glicidios",
-      title: "Glicídios (Carboidratos)",
+      title: "Glicídios",
       mindmap: {
         rootTitle: "GLICÍDIOS (Carboidratos / Açúcares)",
         rootSub: "Compostos orgânicos: C, H e O • Fórmula geral: Cₙ(H₂O)ₙ",
@@ -285,7 +285,7 @@ STUDY_DATA.push({
     },
      {
       id: "bio-proteinas",
-      title: "Proteínas: Estrutura, Funções e Desnaturação",
+      title: "Proteínas",
       mindmap: {
         rootTitle: "Proteínas",
         rootSub: "Polímeros de aminoácidos, níveis estruturais, funções biológicas e desnaturação proteica no ENEM",
@@ -400,7 +400,7 @@ STUDY_DATA.push({
     },
     {
       id: "bio-enzimas",
-      title: "Enzimas: Catalisadores Biológicos e Cinética Enzimática",
+      title: "Enzimas",
       mindmap: {
         rootTitle: "Enzimas (Catalisadores Biológicos)",
         rootSub: "Energia de ativação, especificidade substrato-enzima, cofatores, fatores limitantes e tipos de inibição",
@@ -505,6 +505,319 @@ STUDY_DATA.push({
           answers: ["saturação", "sítios ativos"],
           distractors: ["desnaturação", "cofatores", "inibidores"],
           explanation: "Quando todas as enzimas estão ocupadas ao mesmo tempo, a reação atinge sua velocidade máxima."
+        }
+      ]
+    },
+     {
+      id: "bio-vitaminas",
+      title: "Vitaminas: Classificação, Funções e Hipovitaminoses",
+      mindmap: {
+        rootTitle: "Vitaminas",
+        rootSub: "Micronutrientes reguladores, atuação como coenzimas e doenças causadas por carência nutricional",
+        nodes: [
+          {
+            title: "1. Conceito Geral e Classificação",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Natureza Química:</strong> São compostos orgânicos <span class=\"term-hl\">reguladores</span> (micronutrientes) necessários em pequenas quantidades diárias. <span class=\"term-hl\">Não fornecem energia</span> (calorias) nem exercem função estrutural.",
+              "<strong>Atuação Metabólica:</strong> Muitas funcionam como <span class=\"term-hl\">coenzimas</span>, ativando enzimas indispensáveis para o metabolismo celular.",
+              "<strong>Obtenção:</strong> A maioria não é sintetizada pelo corpo humano em quantidade suficiente, devendo ser obtida pela alimentação (exceções: <span class=\"term-hl\">vitamina D</span>, sintetizada na pele com raios UV, e <span class=\"term-hl\">vitamina K</span> e algumas do complexo B, produzidas pela microbiota intestinal).",
+              "<strong>Hipovitaminose vs. Hipervitaminose:</strong> A falta causa doenças específicas (<span class=\"term-hl\">hipovitaminose</span> ou avitaminose); o excesso de vitaminas lipossolúveis pode gerar toxicidade (<span class=\"term-hl\">hipervitaminose</span>)."
+            ]
+          },
+          {
+            title: "2. Vitaminas Lipossolúveis (K, A, D, E)",
+            tone: "tone-amber",
+            items: [
+              "<strong>Solubilidade e Armazenamento:</strong> Solúveis em <span class=\"term-hl\">lipídios</span> (dependem da bile para absorção intestinal) e ficam <span class=\"term-hl\">armazenadas no fígado</span> e no tecido adiposo.",
+              "<strong>Vitamina A (<span class=\"term-hl\">Retinol</span>):</strong> Saúde visual (formação da rodopsina) e manutenção dos epitélios. Carência causa <span class=\"term-hl\">cegueira noturna</span> (hemeralopia) e xeroftalmia (ressecamento da córnea).",
+              "<strong>Vitamina D (<span class=\"term-hl\">Calciferol</span>):</strong> Estimula a absorção intestinal de <span class=\"term-hl\">cálcio e fósforo</span> para mineralização óssea. Carência causa <span class=\"term-hl\">raquitismo</span> (crianças) e <span class=\"term-hl\">osteomalácia</span> (adultos).",
+              "<strong>Vitamina E (<span class=\"term-hl\">Tocoferol</span>):</strong> Potente <span class=\"term-hl\">antioxidante</span> que protege as membranas celulares contra radicais livres. Carência provoca anemia hemolítica e alterações neuromusculares.",
+              "<strong>Vitamina K (<span class=\"term-hl\">Filoquinona</span>):</strong> Essencial para a <span class=\"term-hl\">coagulação sanguínea</span> (síntese de protrombina no fígado). Carência provoca <span class=\"term-hl\">hemorragias</span>."
+            ]
+          },
+          {
+            title: "3. Vitaminas Hidrossolúveis (Complexo B e Vitamina C)",
+            tone: "tone-emerald",
+            fullWidth: true,
+            items: [
+              "<strong>Características Gerais:</strong> Solúveis em <span class=\"term-hl\">água</span>, não ficam armazenadas em grandes reservas no corpo e seu excesso é <span class=\"term-hl\">eliminado na urina</span>, exigindo ingestão diária regular."
+            ],
+            table: [
+              ["Vitamina", "Principais Fontes", "Função no Organismo", "Doença por Carência (Hipovitaminose)"],
+              ["<strong>B1 (<span class=\"term-hl\">Tiamina</span>)</strong>", "Cereais integrais, carnes, leguminosas", "Coenzima na respiração celular e funcionamento neural", "<span class=\"term-hl\">Beribéri</span> (fraqueza muscular e inflamação dos nervos)"],
+              ["<strong>B3 (<span class=\"term-hl\">Niacina</span>)</strong>", "Carnes, amendoim, grãos integrais", "Forma coenzimas <span class=\"term-hl\">NAD</span> e <span class=\"term-hl\">NADP</span> (metabolismo energético)", "<span class=\"term-hl\">Pelagra</span> (doença dos 3 Ds: dermatite, diarreia e demência)"],
+              ["<strong>B9 (<span class=\"term-hl\">Ácido Fólico</span>)</strong>", "Vegetais verde-escuros, feijão, fígado", "Síntese de DNA e divisão celular (essencial na gestação)", "Anemia megaloblástica e <span class=\"term-hl\">má-formação do tubo neural</span> fetal"],
+              ["<strong>B12 (<span class=\"term-hl\">Cobalamina</span>)</strong>", "Alimentos de origem animal (carnes, ovos, leite)", "Maturação das hemácias e manutenção da bainha de mielina", "<span class=\"term-hl\">Anemia perniciosa</span> e distúrbios neurológicos"],
+              ["<strong>C (<span class=\"term-hl\">Ácido Ascórbico</span>)</strong>", "Frutas cítricas (acerola, laranja, limão), caju", "Antioxidante e cofator na síntese de <span class=\"term-hl\">colágeno</span>", "<span class=\"term-hl\">Escorbuto</span> (sangramento gengival e queda dos dentes)"]
+            ]
+          },
+          {
+            title: "4. Esquema Visual: Lipossolúveis vs. Hidrossolúveis",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 195' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='328' height='187' rx='12' fill='#FFFDF7' stroke='#EFE0B9' stroke-width='1.5'/><rect x='16' y='14' width='304' height='24' rx='7' fill='#FAEECD'/><text x='168' y='30' text-anchor='middle' font-size='11.5' font-weight='800' fill='#8A5A0A'>Lipossolúveis (Macete: KADE)</text><rect x='24' y='48' width='64' height='46' rx='8' fill='#FFFFFF' stroke='#D97706' stroke-width='1.4'/><text x='56' y='66' text-anchor='middle' font-size='13' font-weight='800' fill='#8F2424'>Vit. K</text><text x='56' y='83' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>Coagulação</text><rect x='98' y='48' width='64' height='46' rx='8' fill='#FFFFFF' stroke='#D97706' stroke-width='1.4'/><text x='130' y='66' text-anchor='middle' font-size='13' font-weight='800' fill='#8F2424'>Vit. A</text><text x='130' y='83' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>Visão / Pele</text><rect x='172' y='48' width='64' height='46' rx='8' fill='#FFFFFF' stroke='#D97706' stroke-width='1.4'/><text x='204' y='66' text-anchor='middle' font-size='13' font-weight='800' fill='#8F2424'>Vit. D</text><text x='204' y='83' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>Ossos / Ca<tspan baseline-shift='super' font-size='70%'>2+</tspan></text><rect x='246' y='48' width='64' height='46' rx='8' fill='#FFFFFF' stroke='#D97706' stroke-width='1.4'/><text x='278' y='66' text-anchor='middle' font-size='13' font-weight='800' fill='#8F2424'>Vit. E</text><text x='278' y='83' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>Antioxidante</text><rect x='24' y='106' width='286' height='70' rx='8' fill='#FFFFFF' stroke='#EFE0B9' stroke-width='1.2'/><text x='167' y='125' text-anchor='middle' font-size='10' font-weight='800' fill='#8A5A0A'>Solúveis em Gorduras (Absorção com ajuda da Bile)</text><text x='167' y='143' text-anchor='middle' font-size='9.5' font-weight='700' fill='#35234A'>• Armazenadas no fígado e tecido adiposo</text><text x='167' y='160' text-anchor='middle' font-size='9.5' font-weight='700' fill='#AD2163'>• Excesso pode causar hipervitaminose (toxicidade)</text><rect x='348' y='4' width='328' height='187' rx='12' fill='#F4FBF7' stroke='#BCEAD5' stroke-width='1.5'/><rect x='360' y='14' width='304' height='24' rx='7' fill='#E3F7EF'/><text x='512' y='30' text-anchor='middle' font-size='11.5' font-weight='800' fill='#047857'>Hidrossolúveis (Complexo B e Vitamina C)</text><rect x='368' y='48' width='138' height='46' rx='8' fill='#FFFFFF' stroke='#059669' stroke-width='1.4'/><text x='437' y='66' text-anchor='middle' font-size='12' font-weight='800' fill='#047857'>Complexo B</text><text x='437' y='83' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>B1, B2, B3, B5, B6, B9, B12</text><rect x='516' y='48' width='138' height='46' rx='8' fill='#FFFFFF' stroke='#059669' stroke-width='1.4'/><text x='585' y='66' text-anchor='middle' font-size='12' font-weight='800' fill='#047857'>Vitamina C</text><text x='585' y='83' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>Colágeno / Escorbuto</text><rect x='368' y='106' width='286' height='70' rx='8' fill='#FFFFFF' stroke='#BCEAD5' stroke-width='1.2'/><text x='511' y='125' text-anchor='middle' font-size='10' font-weight='800' fill='#047857'>Solúveis em Água (Fácil absorção intestinal)</text><text x='511' y='143' text-anchor='middle' font-size='9.5' font-weight='700' fill='#35234A'>• Não acumulam reservas (excesso sai na urina)</text><text x='511' y='160' text-anchor='middle' font-size='9.5' font-weight='700' fill='#3D47A8'>• Exigem reposição diária constante na dieta</text></svg></div>"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) A vitamina D desempenha papel fundamental na homeostase mineral do organismo humano, regulando a absorção intestinal de cálcio e fósforo. Em regiões de alta latitude, onde a incidência solar durante o inverno é reduzida, observa-se maior predisposição populacional ao raquitismo infantil e à osteomalácia em adultos. Essa relação ocorre porque a radiação ultravioleta B (UVB) é necessária para:<br>a) hidrolisar as moléculas de cálcio presentes no sangue.<br>b) converter um precursor lipídico na pele em vitamina D ativa.<br>c) estimular a excreção renal de vitaminas lipossolúveis.<br>d) substituir a ação da vitamina K na coagulação sanguínea.<br>e) promover a síntese de colágeno nas cartilagens articulares.",
+          answer: "b) converter um precursor lipídico na pele em vitamina D ativa.",
+          steps: "<strong>1. Recordar a origem da vitamina D:</strong><br>Embora também possa ser obtida em alimentos (peixes gordurosos, gema de ovo), a principal fonte humana de vitamina D é a síntese cutânea a partir de um derivado do colesterol estimulada pelos raios solares UVB.<br><br><strong>2. Relacionar à função óssea:</strong><br>Sem vitamina D suficiente, o intestino reduz a absorção de cálcio, prejudicando a mineralização dos ossos.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Durante longas viagens marítimas nos séculos XV e XVI, muitos tripulantes desenvolviam sangramento nas gengivas, perda de dentes, hemorragias subcutâneas e dificuldade de cicatrização, quadro conhecido como escorbuto. A inclusão de frutas cítricas na dieta prevenia a doença por fornecer:<br>a) vitamina A, essencial para a integridade dos epitélios.<br>b) vitamina B12, necessária à maturação das hemácias.<br>c) vitamina C, indispensável como cofator na síntese de colágeno.<br>d) vitamina K, responsável pela ativação da protrombina.<br>e) vitamina B1, atuante na respiração aeróbica dos neurônios.",
+          answer: "c) vitamina C, indispensável como cofator na síntese de colágeno.",
+          steps: "<strong>1. Identificar a hipovitaminose:</strong><br>O <strong>escorbuto</strong> é provocado pela deficiência grave de <strong>vitamina C (ácido ascórbico)</strong>.<br><br><strong>2. Explicar o mecanismo fisiológico:</strong><br>A vitamina C atua como cofator na síntese e estabilização das fibras de <strong>colágeno</strong>, proteína que sustenta vasos sanguíneos, gengivas e pele.<br><br><strong>Gabarito: C</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Quais são as quatro vitaminas LIPOSSOLÚVEIS e onde ficam armazenadas no corpo humano?",
+          highlight: "Vitaminas K, A, D e E (macete: KADE); armazenadas no fígado e no tecido adiposo",
+          explanation: "Por serem solúveis em lipídios, dependem da bile para serem absorvidas no intestino e podem causar toxicidade em excesso."
+        },
+        {
+          front: "Qual vitamina previne a cegueira noturna e qual previne o escorbuto?",
+          highlight: "Cegueira noturna = Vitamina A (Retinol)  |  Escorbuto = Vitamina C (Ácido Ascórbico)",
+          explanation: "A vitamina A participa dos pigmentos visuais da retina; a vitamina C é essencial na síntese de colágeno."
+        },
+        {
+          front: "Por que gestantes recebem suplementação de vitamina B9 (ácido fólico) no início da gravidez?",
+          highlight: "Para prevenir defeitos no fechamento do tubo neural do embrião (como espinha bífida)",
+          explanation: "O ácido fólico é indispensável para a síntese de DNA e a intensa multiplicação celular embrionária."
+        },
+        {
+          front: "Por que pessoas com dieta estritamente vegana precisam monitorar e suplementar a vitamina B12?",
+          highlight: "Porque a vitamina B12 (cobalamina) é encontrada naturalmente apenas em alimentos de origem animal",
+          explanation: "Sua deficiência causa anemia perniciosa (megaloblástica) e danos neurológicos."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Vitaminas Lipossolúveis",
+          template: "A deficiência de vitamina ___ compromete a coagulação sanguínea e provoca hemorragias, enquanto a falta de vitamina ___ prejudica a absorção de cálcio e causa raquitismo.",
+          answers: ["K", "D"],
+          distractors: ["C", "B1", "E"],
+          explanation: "Vitamina K atua na coagulação (síntese de protrombina); vitamina D regula a absorção de cálcio e a mineralização óssea."
+        },
+        {
+          type: "Vitaminas Hidrossolúveis",
+          template: "As vitaminas hidrossolúveis (complexo B e vitamina C) não formam grandes reservas no organismo, pois seu excesso é excretado na ___, exigindo reposição ___.",
+          answers: ["urina", "diária"],
+          distractors: ["bile", "mensal", "gordura"],
+          explanation: "Por dissolverem-se em água, são filtradas pelos rins e eliminadas na urina."
+        }
+      ]
+    },
+    {
+      id: "bio-acidos-nucleicos-basico",
+      title: "Ácidos Nucleicos: Estrutura do DNA e do RNA",
+      mindmap: {
+        rootTitle: "Ácidos Nucleicos (DNA e RNA)",
+        rootSub: "Nucleotídeos, pentoses, bases nitrogenadas, regra de Chargaff e diferenças estruturais entre DNA e RNA",
+        nodes: [
+          {
+            title: "1. Nucleotídeos e Ligação Fosfodiéster",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Definição:</strong> Ácidos nucleicos são polímeros informacionais formados pela união de monômeros chamados <span class=\"term-hl\">nucleotídeos</span>.",
+              "<strong>Os 3 Componentes de um Nucleotídeo:</strong><br>1) Um <span class=\"term-hl\">grupo fosfato</span> (PO₄³⁻), que confere caráter ácido e carga negativa.<br>2) Uma <span class=\"term-hl\">pentose</span> (açúcar de 5 carbonos): <span class=\"term-hl\">desoxirribose</span> no DNA ou <span class=\"term-hl\">ribose</span> no RNA.<br>3) Uma <span class=\"term-hl\">base nitrogenada</span> ligada ao carbono 1' da pentose.",
+              "<strong>Ligação Fosfodiéster:</strong> Une o fosfato (carbono 5') de um nucleotídeo à hidroxila (carbono 3') do nucleotídeo seguinte, formando o esqueleto <span class=\"term-hl\">açúcar-fosfato</span> no sentido <span class=\"term-hl\">5' → 3'</span>."
+            ]
+          },
+          {
+            title: "2. Bases Nitrogenadas e Regra de Chargaff",
+            tone: "tone-pink",
+            items: [
+              "<strong>Bases Púricas (2 anéis carbônicos):</strong> <span class=\"term-hl\">Adenina (A)</span> e <span class=\"term-hl\">Guanina (G)</span> (presentes tanto no DNA quanto no RNA).",
+              "<strong>Bases Pirimídicas (1 anel carbônico):</strong> <span class=\"term-hl\">Citosina (C)</span> (comum a ambos), <span class=\"term-hl\">Timina (T)</span> (exclusiva do DNA) e <span class=\"term-hl\">Uracila (U)</span> (exclusiva do RNA).",
+              "<strong>Pareamento Específico (Pontes de Hidrogênio):</strong> Uma base púrica sempre se liga a uma pirimídica:<br>• No DNA: <span class=\"term-hl\">A = T</span> (2 ligações de hidrogênio) e <span class=\"term-hl\">C ≡ G</span> (3 ligações de hidrogênio — região mais estável ao calor!).<br>• No RNA (pareamento com DNA ou dobra interna): <span class=\"term-hl\">A = U</span> e <span class=\"term-hl\">C ≡ G</span>.",
+              "<strong>Regra de Chargaff (DNA Dupla Fita):</strong> A quantidade de adenina é igual à de timina (<span class=\"term-hl\">A = T</span>) e a de citosina é igual à de guanina (<span class=\"term-hl\">C = G</span>), logo a razão <span class=\"term-hl\">(A + G) / (T + C) = 1</span>."
+            ]
+          },
+          {
+            title: "3. Comparativo Completo: DNA vs. RNA",
+            tone: "tone-emerald",
+            fullWidth: true,
+            table: [
+              ["Característica", "DNA (Ácido Desoxirribonucleico)", "RNA (Ácido Ribonucleico)"],
+              ["<strong>Pentose (Açúcar)</strong>", "<span class=\"term-hl\">Desoxirribose</span> (possui um oxigênio a menos no carbono 2')", "<span class=\"term-hl\">Ribose</span>"],
+              ["<strong>Bases Nitrogenadas</strong>", "Adenina (A), Guanina (G), Citosina (C) e <span class=\"term-hl\">Timina (T)</span>", "Adenina (A), Guanina (G), Citosina (C) e <span class=\"term-hl\">Uracila (U)</span>"],
+              ["<strong>Estrutura Espacial</strong>", "<span class=\"term-hl\">Dupla fita</span> helicoidal e <span class=\"term-hl\">antiparalela</span> (uma 5'→3' e outra 3'→5')", "<span class=\"term-hl\">Fita simples</span> (pode dobrar-se sobre si mesma no RNAt e RNAr)"],
+              ["<strong>Localização (Eucariontes)</strong>", "Núcleo (cromossomos), <span class=\"term-hl\">mitocôndrias</span> e <span class=\"term-hl\">cloroplastos</span>", "Produzido no núcleo e atua principalmente no <span class=\"term-hl\">citoplasma</span>"],
+              ["<strong>Função e Tipos</strong>", "Armazenar e transmitir a informação genética hereditária", "Executar a síntese proteica: <span class=\"term-hl\">RNAm</span> (mensageiro), <span class=\"term-hl\">RNAt</span> (transportador) e <span class=\"term-hl\">RNAr</span> (ribossômico)"]
+            ]
+          },
+          {
+            title: "4. Esquema Visual: Nucleotídeo, Bases e Dupla Hélice",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 205' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='328' height='197' rx='12' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.5'/><rect x='16' y='14' width='304' height='24' rx='7' fill='#ECE3F5'/><text x='168' y='30' text-anchor='middle' font-size='11.5' font-weight='800' fill='#5E4387'>Estrutura do Nucleotídeo (Monômero)</text><circle cx='62' cy='98' r='22' fill='#FAEECD' stroke='#D97706' stroke-width='1.8'/><text x='62' y='102' text-anchor='middle' font-size='11' font-weight='800' fill='#8A5A0A'>Fosfato</text><line x1='84' y1='98' x2='114' y2='98' stroke='#35234A' stroke-width='2'/><polygon points='154,72 192,94 178,132 130,132 116,94' fill='#E3F7EF' stroke='#059669' stroke-width='1.8'/><text x='154' y='106' text-anchor='middle' font-size='10.5' font-weight='800' fill='#047857'>Pentose</text><line x1='192' y1='94' x2='220' y2='94' stroke='#35234A' stroke-width='2'/><rect x='220' y='74' width='94' height='40' rx='8' fill='#F8DEDE' stroke='#B84A4A' stroke-width='1.8'/><text x='267' y='92' text-anchor='middle' font-size='10.5' font-weight='800' fill='#8F2424'>Base</text><text x='267' y='106' text-anchor='middle' font-size='10' font-weight='800' fill='#8F2424'>Nitrogenada</text><rect x='20' y='146' width='296' height='44' rx='8' fill='#FFFFFF' stroke='#DCD2EB' stroke-width='1.2'/><text x='168' y='164' text-anchor='middle' font-size='9.5' font-weight='800' fill='#5E4387'>Púricas (2 anéis): Adenina e Guanina (Água Pura)</text><text x='168' y='180' text-anchor='middle' font-size='9.5' font-weight='700' fill='#35234A'>Pirimídicas (1 anel): Citosina, Timina (DNA) e Uracila (RNA)</text><rect x='348' y='4' width='328' height='197' rx='12' fill='#F4FBF7' stroke='#BCEAD5' stroke-width='1.5'/><rect x='360' y='14' width='304' height='24' rx='7' fill='#E3F7EF'/><text x='512' y='30' text-anchor='middle' font-size='11.5' font-weight='800' fill='#047857'>Pareamento DNA (Antiparalelo) vs. RNA</text><line x1='386' y1='52' x2='386' y2='142' stroke='#7B5EA7' stroke-width='3'/><line x1='474' y1='52' x2='474' y2='142' stroke='#7B5EA7' stroke-width='3'/><text x='374' y='56' font-size='9' font-weight='800' fill='#7B5EA7'>5'</text><text x='374' y='144' font-size='9' font-weight='800' fill='#7B5EA7'>3'</text><text x='484' y='56' font-size='9' font-weight='800' fill='#7B5EA7'>3'</text><text x='484' y='144' font-size='9' font-weight='800' fill='#7B5EA7'>5'</text><text x='430' y='72' text-anchor='middle' font-size='10.5' font-weight='800' fill='#8F2424'>A == T (2 pontes)</text><text x='430' y='100' text-anchor='middle' font-size='10.5' font-weight='800' fill='#047857'>C ≡≡ G (3 pontes)</text><text x='430' y='128' text-anchor='middle' font-size='10.5' font-weight='800' fill='#8F2424'>T == A (2 pontes)</text><text x='430' y='162' text-anchor='middle' font-size='10' font-weight='800' fill='#35234A'>DNA: Dupla Fita (A = T, C = G)</text><line x1='522' y1='48' x2='522' y2='186' stroke='#BCEAD5' stroke-width='1.5'/><line x1='564' y1='52' x2='564' y2='142' stroke='#D97706' stroke-width='3'/><text x='552' y='56' font-size='9' font-weight='800' fill='#D97706'>5'</text><text x='552' y='144' font-size='9' font-weight='800' fill='#D97706'>3'</text><rect x='566' y='62' width='26' height='16' rx='4' fill='#FAEECD' stroke='#D97706'/><text x='579' y='74' text-anchor='middle' font-size='9.5' font-weight='800' fill='#35234A'>A</text><rect x='566' y='84' width='26' height='16' rx='4' fill='#FCEBF3' stroke='#AD2163'/><text x='579' y='96' text-anchor='middle' font-size='9.5' font-weight='800' fill='#AD2163'>U</text><rect x='566' y='106' width='26' height='16' rx='4' fill='#E3F7EF' stroke='#059669'/><text x='579' y='118' text-anchor='middle' font-size='9.5' font-weight='800' fill='#35234A'>G</text><rect x='566' y='128' width='26' height='16' rx='4' fill='#E9ECFD' stroke='#3D47A8'/><text x='579' y='140' text-anchor='middle' font-size='9.5' font-weight='800' fill='#35234A'>C</text><text x='606' y='162' text-anchor='middle' font-size='10' font-weight='800' fill='#8A5A0A'>RNA: Fita Simples (com Uracila)</text></svg></div>"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM / Vestibular) Ao analisar a composição de bases nitrogenadas de uma amostra de ácido nucleico extraída de um vírus recém-descoberto, um laboratório encontrou os seguintes percentuais: Adenina = 28%, Uracila = 22%, Guanina = 30% e Citosina = 20%. Com base nesses dados, conclui-se que o material genético desse vírus é constituído por:<br>a) DNA de fita dupla, pois a soma das bases totaliza 100%.<br>b) DNA de fita simples, devido à ausência de timina.<br>c) RNA de fita dupla, pois apresenta pareamento exato entre A e U.<br>d) RNA de fita simples, pois possui uracila e não obedece à igualdade A = U e C = G.<br>e) híbrido de DNA e RNA em proporções equivalentes.",
+          answer: "d) RNA de fita simples, pois possui uracila e não obedece à igualdade A = U e C = G.",
+          steps: "<strong>1. Identificar o tipo de ácido nucleico pela base exclusiva:</strong><br>A presença de <strong>uracila (U)</strong> no lugar de timina comprova que se trata de <strong>RNA</strong>.<br><br><strong>2. Verificar se a fita é simples ou dupla pela Regra de Chargaff:</strong><br>Em moléculas de fita dupla, os percentuais de bases complementares seriam iguais (A = U e C = G). Como A (28%) ≠ U (22%) e G (30%) ≠ C (20%), trata-se de <strong>RNA de fita simples</strong>.<br><br><strong>Gabarito: D</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Em uma molécula de DNA de dupla fita com 400 nucleotídeos, constatou-se que 20% das bases nitrogenadas são de adenina. Quantos nucleotídeos de citosina existem nessa molécula de DNA?<br>a) 80 | b) 120 | c) 160 | d) 200 | e) 240",
+          answer: "b) 120 nucleotídeos de citosina",
+          steps: "<strong>1. Aplicar a Regra de Chargaff em porcentagem (Total = 100%):</strong><br>• Se Adenina (A) = 20%, então Timina (T) = 20% (juntas somam 40%).<br>• Restam 100% - 40% = 60% para dividir igualmente entre Citosina (C) e Guanina (G) ⇒ <strong>C = 30%</strong> e <strong>G = 30%</strong>.<br><br><strong>2. Calcular 30% do total de 400 nucleotídeos:</strong><br>30% de 400 = 0,30 · 400 = <strong>120 nucleotídeos de citosina</strong>.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Quais são os três componentes estruturais que formam um nucleotídeo?",
+          highlight: "Um grupo fosfato, uma pentose (açúcar de 5 carbonos) e uma base nitrogenada",
+          explanation: "No DNA a pentose é a desoxirribose; no RNA a pentose é a ribose."
+        },
+        {
+          front: "Qual é a diferença entre bases nitrogenadas PÚRICAS e PIRIMÍDICAS?",
+          highlight: "Púricas (Adenina e Guanina) têm 2 anéis; Pirimídicas (Citosina, Timina e Uracila) têm 1 anel",
+          explanation: "Macete: 'Água Pura' = Adenina e Guanina são púricas."
+        },
+        {
+          front: "Por que uma região de DNA rica em pares C-G é mais resistente à desnaturação pelo calor do que uma região rica em A-T?",
+          highlight: "Porque C e G se unem por 3 ligações de hidrogênio, enquanto A e T se unem por apenas 2",
+          explanation: "Quanto maior o percentual de C-G, maior a temperatura necessária para separar as duas fitas do DNA."
+        },
+        {
+          front: "Além do núcleo celular, em quais organelas de células eucarióticas encontramos moléculas próprias de DNA?",
+          highlight: "Nas mitocôndrias e nos cloroplastos",
+          explanation: "Esse DNA próprio (circular e sem histonas) é uma das principais evidências da Teoria Endossimbiótica."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Estrutura dos Ácidos Nucleicos",
+          template: "Enquanto o DNA possui a pentose chamada ___ e a base exclusiva timina, o RNA possui a pentose ___ e a base exclusiva ___.",
+          answers: ["desoxirribose", "ribose", "uracila"],
+          distractors: ["glicose", "adenina", "guanina"],
+          explanation: "O DNA diferencia-se quimicamente do RNA pela pentose (desoxirribose vs. ribose) e pela substituição da timina pela uracila."
+        },
+        {
+          type: "Regra de Chargaff",
+          template: "Em uma molécula de DNA dupla fita com 15% de guanina, haverá também 15% de ___ e 35% de ___.",
+          answers: ["citosina", "adenina"],
+          distractors: ["uracila", "ribose", "20%"],
+          explanation: "C = G = 15% (total 30%); os 70% restantes dividem-se igualmente entre A (35%) e T (35%)."
+        }
+      ]
+    },
+    {
+      id: "bio-dogma-central-sintese",
+      title: "Replicação, Transcrição e Tradução (Síntese Proteica)",
+      mindmap: {
+        rootTitle: "Fluxo da Informação Genética",
+        rootSub: "Replicação semiconservativa do DNA, transcrição e splicing do RNA, código genético e tradução nos ribossomos",
+        nodes: [
+          {
+            title: "1. Replicação (Duplicação) do DNA",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Quando Ocorre:</strong> Na <span class=\"term-hl\">fase S da interfase</span>, antes da divisão celular, garantindo que cada célula-filha receba uma cópia idêntica do genoma.",
+              "<strong>Natureza Semiconservativa:</strong> Cada nova molécula de DNA formada conserva <span class=\"term-hl\">uma fita antiga (molde)</span> e sintetiza <span class=\"term-hl\">uma fita nova</span> complementar.",
+              "<strong>Principais Enzimas Envolvidas:</strong><br>• <span class=\"term-hl\">DNA Helicase:</span> rompe as ligações de hidrogênio e abre a dupla hélice (forquilha de replicação).<br>• <span class=\"term-hl\">DNA Polimerase:</span> adiciona novos nucleotídeos complementares sempre no sentido <span class=\"term-hl\">5' → 3'</span> e realiza revisão de erros.<br>• <span class=\"term-hl\">DNA Ligase:</span> une os fragmentos descontínuos (<span class=\"term-hl\">fragmentos de Okazaki</span>) da fita retardada."
+            ]
+          },
+          {
+            title: "2. Transcrição e Processamento do RNA (Splicing)",
+            tone: "tone-amber",
+            items: [
+              "<strong>Transcrição (DNA → RNA):</strong> Síntese de uma molécula de RNA a partir de uma das fitas do DNA (fita molde), catalisada pela enzima <span class=\"term-hl\">RNA polimerase</span> (também no sentido <span class=\"term-hl\">5' → 3'</span>, pareando <span class=\"term-hl\">A do DNA com U no RNA</span>).",
+              "<strong>Splicing (Exclusivo de Eucariontes):</strong> O pré-RNAm recém-transcrito possui trechos não codificantes (<span class=\"term-hl\">íntrons</span>) intercalados com trechos codificantes (<span class=\"term-hl\">éxons</span>). No splicing, os íntrons são removidos e os éxons são unidos para formar o RNAm maduro.",
+              "<strong>Splicing Alternativo (Pegadinha ENEM!):</strong> Um <span class=\"term-hl\">mesmo gene</span> pode gerar <span class=\"term-hl\">diferentes proteínas</span> conforme a combinação de éxons mantida durante o splicing, explicando como humanos produzem muito mais proteínas do que o número total de genes."
+            ]
+          },
+          {
+            title: "3. Tradução (Síntese Proteica) e Código Genético",
+            tone: "tone-emerald",
+            fullWidth: true,
+            items: [
+              "<strong>Tradução (RNAm → Proteína):</strong> Leitura da sequência de nucleotídeos do <span class=\"term-hl\">RNAm</span> pelos <span class=\"term-hl\">ribossomos</span> (RNAr + proteínas) no citoplasma, com auxílio do <span class=\"term-hl\">RNAt (transportador)</span>, que traz cada aminoácido correspondente.",
+              "<strong>Códon vs. Anticódon:</strong> Cada trinca de bases no RNAm chama-se <span class=\"term-hl\">códon</span> (ex.: <span class=\"term-hl\">AUG</span> é o códon de iniciação que codifica Metionina; <span class=\"term-hl\">UAA, UAG e UGA</span> são códons de parada/stop). No RNAt fica a trinca complementar chamada <span class=\"term-hl\">anticódon</span>.",
+              "<strong>Propriedades do Código Genético (4³ = 64 códons para 20 aminoácidos):</strong><br>• <span class=\"term-hl\">Degenerado (ou Redundante):</span> vários códons diferentes podem codificar o <span class=\"term-hl\">mesmo aminoácido</span> (protege contra mutações silenciosas), mas um códon nunca codifica dois aminoácidos diferentes.<br>• <span class=\"term-hl\">Universal:</span> praticamente todos os seres vivos (bactérias, plantas e humanos) usam os mesmos códons para os mesmos aminoácidos (base da <span class=\"term-hl\">transgenia</span>)."
+            ]
+          },
+          {
+            title: "4. Esquema Visual: Dogma Central da Biologia Molecular",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 215' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='207' rx='12' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.5'/><rect x='16' y='14' width='648' height='24' rx='7' fill='#ECE3F5'/><text x='340' y='30' text-anchor='middle' font-size='11.5' font-weight='800' fill='#5E4387'>Fluxo da Informação Genética e Exemplo de Leitura (DNA → RNAm → Proteína)</text><rect x='24' y='52' width='126' height='58' rx='10' fill='#FFFFFF' stroke='#7B5EA7' stroke-width='2'/><text x='87' y='74' text-anchor='middle' font-size='13' font-weight='800' fill='#5E4387'>DNA</text><text x='87' y='92' text-anchor='middle' font-size='9.5' font-weight='700' fill='#35234A'>Fita molde 3'→5'</text><path d='M 44 52 C 44 38, 130 38, 130 50' fill='none' stroke='#B84A4A' stroke-width='1.8'/><polygon points='130,52 126,45 134,45' fill='#B84A4A'/><text x='87' y='46' text-anchor='middle' font-size='8.5' font-weight='800' fill='#B84A4A'>Replicação (DNA Pol.)</text><line x1='154' y1='81' x2='244' y2='81' stroke='#059669' stroke-width='2.2'/><polygon points='248,81 240,76 240,86' fill='#059669'/><text x='200' y='72' text-anchor='middle' font-size='9.5' font-weight='800' fill='#047857'>Transcrição</text><text x='200' y='95' text-anchor='middle' font-size='8.5' font-weight='700' fill='#4B3963'>(RNA Polimerase)</text><rect x='252' y='52' width='146' height='58' rx='10' fill='#E3F7EF' stroke='#059669' stroke-width='2'/><text x='325' y='74' text-anchor='middle' font-size='13' font-weight='800' fill='#047857'>RNAm (Códons)</text><text x='325' y='92' text-anchor='middle' font-size='9.5' font-weight='700' fill='#35234A'>Splicing: tira íntrons</text><line x1='402' y1='81' x2='494' y2='81' stroke='#D97706' stroke-width='2.2'/><polygon points='498,81 490,76 490,86' fill='#D97706'/><text x='448' y='72' text-anchor='middle' font-size='9.5' font-weight='800' fill='#8A5A0A'>Tradução</text><text x='448' y='95' text-anchor='middle' font-size='8.5' font-weight='700' fill='#4B3963'>(Ribossomo + RNAt)</text><rect x='502' y='52' width='154' height='58' rx='10' fill='#FAEECD' stroke='#D97706' stroke-width='2'/><text x='579' y='74' text-anchor='middle' font-size='13' font-weight='800' fill='#8A5A0A'>PROTEÍNA</text><text x='579' y='92' text-anchor='middle' font-size='9.5' font-weight='700' fill='#35234A'>Cadeia de aminoácidos</text><rect x='24' y='124' width='632' height='74' rx='9' fill='#FFFFFF' stroke='#DCD2EB' stroke-width='1.3'/><text x='340' y='143' text-anchor='middle' font-size='10.5' font-weight='800' fill='#35234A'>Exemplo Prático de Conversão de Trincas:</text><text x='130' y='166' text-anchor='middle' font-size='11' font-weight='800' fill='#5E4387'>DNA molde: 3' TAC - GGA - ATT 5'</text><text x='252' y='166' text-anchor='middle' font-size='12' font-weight='800' fill='#047857'>→</text><text x='375' y='166' text-anchor='middle' font-size='11' font-weight='800' fill='#047857'>RNAm: 5' AUG - CCU - UAA 3'</text><text x='496' y='166' text-anchor='middle' font-size='12' font-weight='800' fill='#8F2424'>→</text><text x='580' y='166' text-anchor='middle' font-size='11' font-weight='800' fill='#8F2424'>Met — Pro — STOP</text><text x='340' y='187' text-anchor='middle' font-size='9' font-weight='700' fill='#705B8A'>Atenção: o códon de parada (UAA) encerra a tradução e NÃO adiciona aminoácido!</text></svg></div>"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Em um experimento clássico de Meselson e Stahl, bactérias cultivadas inicialmente em meio contendo nitrogênio pesado (¹⁵N) tiveram todo o seu DNA marcado. Em seguida, foram transferidas para um meio contendo apenas nitrogênio leve (¹⁴N), onde se dividiram por duas gerações sucessivas. Ao final da segunda geração, a proporção de moléculas de DNA totalmente leves (¹⁴N/¹⁴N) e híbridas (¹⁵N/¹⁴N) encontrada foi, respectivamente:<br>a) 100% leves e 0% híbridas.<br>b) 75% leves e 25% híbridas.<br>c) 50% leves e 50% híbridas.<br>d) 25% leves e 75% híbridas.<br>e) 0% leves e 100% híbridas.",
+          answer: "c) 50% leves e 50% híbridas.",
+          steps: "<strong>1. Aplicar a replicação semiconservativa na 1ª geração (de 1 para 2 moléculas):</strong><br>As duas fitas pesadas originais (¹⁵N) se separam e cada uma ganha uma fita nova leve (¹⁴N) ⇒ <strong>2 moléculas híbridas (100% híbridas)</strong>.<br><br><strong>2. Aplicar a replicação na 2ª geração (de 2 para 4 moléculas):</strong><br>• As 2 fitas pesadas originais formam <strong>2 moléculas híbridas</strong>.<br>• As 2 fitas leves da 1ª geração formam <strong>2 moléculas totalmente leves</strong>.<br>• Proporção final: 2 de 4 = <strong>50% leves e 50% híbridas</strong>.<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "(Estilo ENEM) Durante o estudo do genoma humano, surpreendeu aos cientistas o fato de nossa espécie possuir cerca de 20 mil genes codificadores de proteínas, mas produzir mais de 100 mil proteínas diferentes. O mecanismo molecular que explica essa ampliação da diversidade proteica a partir de um mesmo gene é:<br>a) a replicação semiconservativa acelerada pela DNA helicase.<br>b) a substituição da uracila por timina durante a tradução.<br>c) o splicing alternativo, que combina diferentes éxons de um mesmo pré-RNAm.<br>d) a atuação de múltiplos códons de parada no início da cadeia.<br>e) a degeneração do código genético nos ribossomos.",
+          answer: "c) o splicing alternativo, que combina diferentes éxons de um mesmo pré-RNAm.",
+          steps: "<strong>1. Recordar o processamento do RNA em eucariontes:</strong><br>Após a transcrição, o pré-RNAm passa pelo <strong>splicing</strong>, processo em que os íntrons são removidos e os éxons são unidos.<br><br><strong>2. Conectar ao conceito de splicing alternativo:</strong><br>Ao unir diferentes conjuntos de éxons de um mesmo transcrito primário, uma célula pode gerar vários tipos de RNAm maduros e, consequentemente, <strong>diferentes proteínas a partir de um único gene</strong>.<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Considere a sequência de bases de uma fita molde de DNA: <strong>3' TAC - GGG - CTA - ACT 5'</strong>. Sabendo que o códon UGA é um códon de parada (stop), quantos aminoácidos terá o peptídeo formado após a transcrição e tradução completas desse trecho?<br>a) 2 aminoácidos | b) 3 aminoácidos | c) 4 aminoácidos | d) 6 aminoácidos | e) 12 aminoácidos",
+          answer: "b) 3 aminoácidos",
+          steps: "<strong>1. Transcrever o DNA molde (3'→5') para RNAm (5'→3'):</strong><br>• TAC → <strong>AUG</strong> (Metionina — início)<br>• GGG → <strong>CCC</strong> (Prolina)<br>• CTA → <strong>GAU</strong> (Ácido aspártico)<br>• ACT → <strong>UGA</strong> (Códon de parada / STOP)<br><br><strong>2. Contar os aminoácidos traduzidos:</strong><br>O códon de parada (UGA) apenas sinaliza o término da tradução e não incorpora nenhum aminoácido. Portanto, o peptídeo terá <strong>3 aminoácidos</strong>.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Por que se diz que a replicação (duplicação) do DNA é SEMICONSERVATIVA?",
+          highlight: "Porque cada nova molécula de DNA conserva uma fita original (molde) e sintetiza uma fita nova complementar",
+          explanation: "Esse mecanismo garante alta fidelidade na transmissão das informações genéticas entre gerações celulares."
+        },
+        {
+          front: "Qual é a diferença entre ÍNTRONS e ÉXONS durante o splicing do RNAm em eucariontes?",
+          highlight: "Íntrons são trechos não codificantes removidos; Éxons são trechos codificantes unidos para formar o RNAm maduro",
+          explanation: "Graças ao splicing alternativo, um único gene pode originar diferentes proteínas."
+        },
+        {
+          front: "O que significa dizer que o código genético é DEGENERADO (ou redundante) e UNIVERSAL?",
+          highlight: "Degenerado = mais de um códon pode especificar o mesmo aminoácido; Universal = é compartilhado por praticamente todos os seres vivos",
+          explanation: "A universalidade do código genético é o princípio biológico que permite a produção de insulina humana em bactérias transgênicas."
+        },
+        {
+          front: "Qual é a função do códon AUG e dos códons UAA, UAG e UGA na tradução?",
+          highlight: "AUG = códon de iniciação (codifica Metionina); UAA, UAG e UGA = códons de parada (stop, sem aminoácido)",
+          explanation: "Ao encontrar um códon de parada no ribossomo, um fator de liberação encerra a síntese da cadeia polipeptídica."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Dogma Central (Etapas e Enzimas)",
+          template: "Na ___ do DNA atua a enzima DNA polimerase; já na ___, a enzima RNA polimerase sintetiza uma fita de RNA a partir do DNA molde.",
+          answers: ["replicação", "transcrição"],
+          distractors: ["tradução", "splicing", "mutação"],
+          explanation: "Replicação = DNA → DNA (DNA polimerase); Transcrição = DNA → RNA (RNA polimerase)."
+        },
+        {
+          type: "Processamento do RNA (Eucariontes)",
+          template: "Durante o splicing em células eucarióticas, os trechos não codificantes chamados ___ são removidos, enquanto os ___ são unidos para formar o RNAm maduro.",
+          answers: ["íntrons", "éxons"],
+          distractors: ["códons", "anticódons", "ribossomos"],
+          explanation: "Íntrons ficam no núcleo e são degradados; éxons são expressos e seguem para tradução no citoplasma."
+        },
+        {
+          type: "Tradução e Código Genético",
+          template: "Durante a tradução nos ribossomos, cada trinca de bases do RNAm, chamada ___, pareia com a trinca complementar do RNAt, chamada ___.",
+          answers: ["códon", "anticódon"],
+          distractors: ["éxon", "íntron", "nucleotídeo"],
+          explanation: "O RNAt funciona como adaptador molecular, reconhecendo o códon do RNAm por meio do seu anticódon e entregando o aminoácido correspondente."
         }
       ]
     }
