@@ -10,6 +10,382 @@ STUDY_DATA.push({
   accentBg: "#E3F2DD",
   topics: [
     {
+      id: "bio-niveis-metodo",
+      title: "Introdução",
+      mindmap: {
+        rootTitle: "Níveis de Organização",
+        rootSub: "Hierarquia estrutural dos seres vivos e etapas da investigação científica",
+        nodes: [
+          {
+            title: "1. Níveis de Organização da Vida",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Nível Microscópico (Químico e Celular):</strong> <span class=\"term-hl\">Átomo</span> (como H, C, O, P, S, N) → <span class=\"term-hl\">Molécula</span> → <span class=\"term-hl\">Organela</span> → <span class=\"term-hl\">Célula</span> (unidade básica da vida, dividida em <span class=\"term-hl\">procarionte</span> ou <span class=\"term-hl\">eucarionte</span>).",
+              "<strong>Nível Pluricelular e Orgânico:</strong> <span class=\"term-hl\">Tecido</span> (epitelial, conjuntivo, nervoso e muscular) → <span class=\"term-hl\">Órgão</span> → <span class=\"term-hl\">Sistema</span> → <span class=\"term-hl\">Organismo</span> (indivíduo completo).",
+              "<strong>Nível Ecológico (Macroscópico):</strong> <span class=\"term-hl\">População</span> (indivíduos da mesma espécie na mesma área) → <span class=\"term-hl\">Comunidade</span> (conjunto de populações diferentes) → <span class=\"term-hl\">Ecossistema</span> (comunidade + fatores abióticos) → <span class=\"term-hl\">Biosfera</span> (conjunto de todos os ecossistemas da Terra)."
+            ]
+          },
+          {
+            title: "2. Método Científico (Passo a Passo)",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Definição:</strong> Conjunto de regras básicas e procedimentos organizados que produzem o <span class=\"term-hl\">conhecimento científico</span>.",
+              "<strong>1. Observação de um fato:</strong> Identificação de um fenômeno natural (ex.: <em>as plantas murcharam</em>).",
+              "<strong>2. Questionamento:</strong> Formulação de uma pergunta sobre o ocorrido (ex.: <em>Por que elas murcharam?</em>).",
+              "<strong>3. Hipótese:</strong> Possível resposta ou explicação provisória que pode ser <span class=\"term-hl\">verdadeira ou refutada</span> (ex.: <em>Elas murcharam porque falta água</em>).",
+              "<strong>4. Experimento:</strong> Teste prático controlado comparando um grupo experimental (planta que recebe água) com um <span class=\"term-hl\">grupo controle</span> (planta que permanece sem água, nas mesmas condições).",
+              "<strong>5. Resultado e 6. Conclusão:</strong> Análise dos dados obtidos (a planta que recebeu água voltou ao normal) para validar ou rejeitar a hipótese inicial (<em>a hipótese é válida</em>)."
+            ]
+          },
+          {
+            title: "3. Esquema Visual: Escala Biológica e Grupo Controle",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 185' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='177' rx='12' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.5'/><rect x='16' y='12' width='648' height='22' rx='7' fill='#ECE3F5'/><text x='340' y='27' text-anchor='middle' font-size='11' font-weight='800' fill='#5E4387'>Escala Crescente de Complexidade Biológica (Do Átomo à Biosfera)</text><rect x='18' y='46' width='146' height='54' rx='8' fill='#FFFFFF' stroke='#7B5EA7' stroke-width='1.5'/><text x='91' y='67' text-anchor='middle' font-size='10' font-weight='800' fill='#5E4387'>Químico &amp; Celular</text><text x='91' y='85' text-anchor='middle' font-size='8.8' font-weight='700' fill='#1E122B'>Átomo → Molécula → Organela</text><line x1='168' y1='73' x2='184' y2='73' stroke='#7B5EA7' stroke-width='2'/><polygon points='188,73 181,69 181,77' fill='#7B5EA7'/><rect x='192' y='46' width='146' height='54' rx='8' fill='#E3F7EF' stroke='#059669' stroke-width='1.5'/><text x='265' y='67' text-anchor='middle' font-size='10' font-weight='800' fill='#047857'>Unidade Viva</text><text x='265' y='85' text-anchor='middle' font-size='8.8' font-weight='700' fill='#1E122B'>Célula → Tecido → Órgão</text><line x1='342' y1='73' x2='358' y2='73' stroke='#059669' stroke-width='2'/><polygon points='362,73 355,69 355,77' fill='#059669'/><rect x='366' y='46' width='140' height='54' rx='8' fill='#FAEECD' stroke='#D97706' stroke-width='1.5'/><text x='436' y='67' text-anchor='middle' font-size='10' font-weight='800' fill='#8A5A0A'>Indivíduo</text><text x='436' y='85' text-anchor='middle' font-size='8.8' font-weight='700' fill='#1E122B'>Sistema → Organismo</text><line x1='510' y1='73' x2='526' y2='73' stroke='#D97706' stroke-width='2'/><polygon points='530,73 523,69 523,77' fill='#D97706'/><rect x='534' y='46' width='128' height='54' rx='8' fill='#FCEBF3' stroke='#AD2163' stroke-width='1.5'/><text x='598' y='67' text-anchor='middle' font-size='10' font-weight='800' fill='#AD2163'>Ecologia</text><text x='598' y='85' text-anchor='middle' font-size='8.5' font-weight='700' fill='#1E122B'>Pop. → Com. → Ecoss. → Biosfera</text><rect x='18' y='112' width='644' height='56' rx='9' fill='#FFFFFF' stroke='#DCD2EB' stroke-width='1.3'/><text x='340' y='131' text-anchor='middle' font-size='10' font-weight='800' fill='#047857'>Importância do Grupo Controle no Experimento:</text><text x='340' y='148' text-anchor='middle' font-size='9.2' font-weight='700' fill='#1E122B'>Serve como padrão de comparação sem a variável testada (ex.: planta sem rega), provando que foi a água que recuperou a planta.</text></svg></div>"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Em uma investigação científica sobre o murchamento de mudas ornamentais em uma estufa, um pesquisador separou dois lotes idênticos de plantas sob a mesma luminosidade e temperatura. O lote A recebeu irrigação diária, enquanto o lote B permaneceu sem irrigação (grupo controle). Após três dias, apenas as plantas do lote A recuperaram o turgor foliar. No método científico, a função do lote B nesse experimento é:<br>a) aumentar o número de hipóteses formuladas pelo pesquisador.<br>b) servir como parâmetro de comparação para confirmar o efeito da variável testada.<br>c) eliminar a necessidade de observação prévia do fenômeno.<br>d) comprovar que toda hipótese científica é definitiva e irrefutável.<br>e) substituir a etapa de conclusão dos resultados obtidos.",
+          answer: "b) servir como parâmetro de comparação para confirmar o efeito da variável testada.",
+          steps: "<strong>1. Identificar o papel do grupo controle:</strong><br>O grupo controle mantém todas as condições ambientais idênticas ao grupo experimental, exceto o fator que está sendo testado (neste caso, a água).<br><br><strong>2. Concluir sua utilidade:</strong><br>Sem o grupo controle, não seria possível afirmar com segurança se a recuperação das plantas ocorreu pela água ou por outro fator ambiental.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a sequência completa dos níveis de organização biológica, do átomo até a biosfera?",
+          highlight: "Átomo → Molécula → Organela → Célula → Tecido → Órgão → Sistema → Organismo → População → Comunidade → Ecossistema → Biosfera",
+          explanation: "A organização parte do nível submicroscópico até o conjunto de todos os ecossistemas do planeta.",
+          lesson: "Lembre-se da transição entre os níveis: conjuntos de <span class='term-hl'>células</span> semelhantes formam <span class='term-hl'>tecidos</span>; tecidos formam <span class='term-hl'>órgãos</span>; órgãos integrados formam <span class='term-hl'>sistemas</span>. Na ecologia, vários indivíduos da mesma espécie formam uma <span class='term-hl'>população</span>, e populações diferentes formam uma <span class='term-hl'>comunidade</span>."
+        },
+        {
+          front: "Qual é a diferença entre População e Comunidade nos níveis de organização?",
+          highlight: "População = indivíduos da mesma espécie; Comunidade = conjunto de populações de espécies diferentes na mesma área",
+          explanation: "Quando somamos a comunidade aos fatores físicos e químicos (água, solo, luz), temos um ecossistema.",
+          lesson: "Para não confundir na prova: <span class='term-hl'>população</span> envolve apenas uma espécie convivendo no mesmo local e tempo; <span class='term-hl'>comunidade</span> (ou biocenose) reúne todas as populações de espécies diferentes que interagem naquele ambiente."
+        },
+        {
+          front: "Qual é a ordem das etapas do Método Científico e qual o papel do grupo controle?",
+          highlight: "Observação → Questionamento → Hipótese → Experimento (com grupo controle) → Resultado → Conclusão",
+          explanation: "O grupo controle não recebe o fator testado e serve de comparação para validar ou refutar a hipótese.",
+          lesson: "No <span class='term-hl'>método científico</span>, a <span class='term-hl'>hipótese</span> é sempre uma explicação provisória que pode ser confirmada ou refutada pelo <span class='term-hl'>experimento</span>. O <span class='term-hl'>grupo controle</span> isola a variável testada ao servir como referência de comparação."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Hierarquia Biológica",
+          template: "Na organização dos seres vivos, um conjunto de células semelhantes forma um ___, enquanto vários indivíduos da mesma espécie reunidos formam uma ___.",
+          answers: ["tecido", "população"],
+          distractors: ["órgão", "comunidade", "organela"],
+          explanation: "Células formam tecidos; indivíduos da mesma espécie formam uma população.",
+          lesson: "A sequência correta da base celular até a ecologia segue: <span class='term-hl'>célula → tecido → órgão → sistema → organismo → população → comunidade</span>."
+        },
+        {
+          type: "Etapas da Ciência",
+          template: "Após observar um fenômeno e levantar uma dúvida, o cientista formula uma ___, que será testada por meio de um ___ com grupo controle.",
+          answers: ["hipótese", "experimento"],
+          distractors: ["biosfera", "conclusão", "organela"],
+          explanation: "A hipótese é a suposição inicial colocada à prova durante o experimento controlado.",
+          lesson: "No método científico, a <span class='term-hl'>hipótese</span> responde provisoriamente ao questionamento e precisa passar pelo teste prático do <span class='term-hl'>experimento</span> antes de gerar uma conclusão."
+        }
+      ]
+    },
+    {
+      id: "bio-intro-bioquimica",
+      title: "Introdução à Bioquímica",
+      mindmap: {
+        rootTitle: "Introdução à Bioquímica",
+        rootSub: "Substâncias orgânicas e inorgânicas, composição química celular e o papel dos elementos CHONPS",
+        nodes: [
+          {
+            title: "1. Substâncias Orgânicas vs. Inorgânicas",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Substâncias Orgânicas:</strong> Possuem o <span class=\"term-hl\">carbono (C)</span> como elemento principal, geralmente ligado a <span class=\"term-hl\">H, O, N, P e S</span> (nem todos aparecem em todas as moléculas). São elas: <span class=\"term-hl\">proteínas</span>, <span class=\"term-hl\">lipídios</span>, <span class=\"term-hl\">carboidratos</span>, <span class=\"term-hl\">ácidos nucleicos</span> e <span class=\"term-hl\">vitaminas</span>.",
+              "<strong>Substâncias Inorgânicas:</strong> <span class=\"term-hl\">Não possuem cadeias de carbono</span> como elemento estrutural principal. São representadas pela <span class=\"term-hl\">água</span> e pelos <span class=\"term-hl\">sais minerais</span>."
+            ]
+          },
+          {
+            title: "2. Composição Química dos Seres Vivos",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Água (Inorgânica):</strong> <span class=\"term-hl\">75% a 80%</span> (substância mais abundante da matéria viva).",
+              "<strong>Proteínas (Orgânica):</strong> <span class=\"term-hl\">10% a 15%</span> (macromolécula orgânica mais abundante na célula).",
+              "<strong>Lipídios (Orgânica):</strong> <span class=\"term-hl\">2% a 3%</span>.",
+              "<strong>Carboidratos (Orgânica):</strong> <span class=\"term-hl\">1%</span>.",
+              "<strong>Ácidos Nucleicos (Orgânica):</strong> <span class=\"term-hl\">1%</span>.",
+              "<strong>Outras substâncias (Sais minerais e vitaminas):</strong> <span class=\"term-hl\">1%</span>."
+            ]
+          },
+          {
+            title: "3. Extra: Como Funcionam os Elementos CHONPS (98% da Massa Corporal)",
+            tone: "tone-amber",
+            fullWidth: true,
+            items: [
+              "<strong>Por que esses 6 elementos dominam a vida?</strong> <span class=\"term-hl\">Carbono (C)</span>, <span class=\"term-hl\">Hidrogênio (H)</span>, <span class=\"term-hl\">Oxigênio (O)</span>, <span class=\"term-hl\">Nitrogênio (N)</span>, <span class=\"term-hl\">Fósforo (P)</span> e <span class=\"term-hl\">Enxofre (S)</span> são átomos leves que formam <span class=\"term-hl\">ligações covalentes fortes e estáveis</span> por compartilhamento de elétrons."
+            ],
+            table: [
+              ["Elemento", "Como Faz Ligações", "Onde Aparece nos Seres Vivos"],
+              ["<strong>C (Carbono)</strong>", "É <span class=\"term-hl\">tetravalente</span> (faz 4 ligações covalentes) e forma longas cadeias, anéis e ligações simples, duplas ou triplas.", "Esqueleto estrutural de <strong>todas</strong> as moléculas orgânicas (carboidratos, lipídios, proteínas, vitaminas e DNA/RNA)."],
+              ["<strong>H (Hidrogênio)</strong>", "Faz <span class=\"term-hl\">1 ligação covalente</span>; participa das <span class=\"term-hl\">ligações de hidrogênio</span> que estabilizam a água, o DNA e as proteínas.", "Presente na <strong>água (H₂O)</strong> e em praticamente todas as moléculas orgânicas."],
+              ["<strong>O (Oxigênio)</strong>", "Faz <span class=\"term-hl\">2 ligações covalentes</span> e é muito eletronegativo, gerando polaridade nas moléculas.", "Presente na <strong>água</strong>, carboidratos, lipídios, proteínas, ácidos nucleicos e essencial na respiração celular aeróbica."],
+              ["<strong>N (Nitrogênio)</strong>", "Faz <span class=\"term-hl\">3 ligações covalentes</span> (como no grupo amina -NH₂).", "Indispensável nas <span class=\"term-hl\">proteínas</span> (aminoácidos), nos <span class=\"term-hl\">ácidos nucleicos</span> (bases nitrogenadas), no ATP e em muitas vitaminas."],
+              ["<strong>P (Fósforo)</strong>", "Forma grupos <span class=\"term-hl\">fosfato (PO₄³⁻)</span> ricos em energia e com carga negativa.", "Presente nos <span class=\"term-hl\">ácidos nucleicos</span> (DNA e RNA), na moeda energética <span class=\"term-hl\">ATP</span>, nos <span class=\"term-hl\">fosfolipídios</span> das membranas e nos ossos."],
+              ["<strong>S (Enxofre)</strong>", "Faz <span class=\"term-hl\">2 ligações covalentes</span> e forma <span class=\"term-hl\">pontes dissulfeto (-S-S-)</span>.", "Presente em alguns aminoácidos (cisteína e metionina), ajudando a estabilizar a forma tridimensional das <span class=\"term-hl\">proteínas</span> (como a queratina)."]
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Os elementos químicos carbono (C), hidrogênio (H), oxigênio (O), nitrogênio (N), fósforo (P) e enxofre (S) correspondem a cerca de 98% da massa corporal dos seres vivos. Entre as biomoléculas celulares, aquelas que obrigatoriamente apresentam nitrogênio e fósforo em sua composição básica são:<br>a) os triglicerídeos e o amido.<br>b) a celulose e o glicogênio.<br>c) os ácidos nucleicos (DNA e RNA).<br>d) a glicose e a sacarose.<br>e) os sais minerais e a água.",
+          answer: "c) os ácidos nucleicos (DNA e RNA).",
+          steps: "<strong>1. Analisar a composição dos grupos citados:</strong><br>• Carboidratos simples (glicose, amido, celulose, glicogênio) e triglicerídeos são formados basicamente por C, H e O.<br>• Os <strong>ácidos nucleicos</strong> são formados por nucleotídeos, que contêm uma pentose (C, H, O), uma <strong>base nitrogenada (N)</strong> e um <strong>grupo fosfato (P)</strong>.<br><br><strong>Gabarito: C</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Quais são os dois grupos de substâncias INORGÂNICAS e os cinco grupos de substâncias ORGÂNICAS dos seres vivos?",
+          highlight: "Inorgânicas = Água e Sais Minerais  |  Orgânicas = Carboidratos, Lipídios, Proteínas, Ácidos Nucleicos e Vitaminas",
+          explanation: "As orgânicas têm o carbono como elemento estrutural principal; as inorgânicas não.",
+          lesson: "Na bioquímica celular, as substâncias <span class='term-hl'>inorgânicas</span> (água e sais minerais) não possuem cadeias carbônicas estruturais, enquanto as <span class='term-hl'>orgânicas</span> (carboidratos, lipídios, proteínas, ácidos nucleicos e vitaminas) são construídas sobre esqueletos de <span class='term-hl'>carbono</span>."
+        },
+        {
+          front: "Qual é a substância mais abundante na célula no geral e qual é a substância ORGÂNICA mais abundante?",
+          highlight: "No geral = Água (75% a 80%)  |  Orgânica = Proteínas (10% a 15%)",
+          explanation: "Lipídios (2% a 3%), carboidratos (1%), ácidos nucleicos (1%) e outras substâncias (1%) completam a composição.",
+          lesson: "Atenção à pegadinha clássica: a <span class='term-hl'>água</span> representa de 75% a 80% da massa celular, mas é inorgânica. Entre os compostos <span class='term-hl'>orgânicos</span>, as <span class='term-hl'>proteínas</span> ocupam o primeiro lugar (10% a 15%)."
+        },
+        {
+          front: "Por que o Carbono (C) é considerado a base estrutural de todas as moléculas orgânicas?",
+          highlight: "Porque é tetravalente (faz 4 ligações covalentes) e forma longas cadeias e anéis estáveis",
+          explanation: "Ele se une facilmente a H, O, N, P e S para gerar a enorme diversidade das biomoléculas.",
+          lesson: "Por possuir 4 elétrons na camada de valência (<span class='term-hl'>tetravalência</span>), o <span class='term-hl'>carbono</span> estabelece 4 ligações covalentes estáveis, formando cadeias abertas, ramificadas ou fechadas."
+        },
+        {
+          front: "Em quais biomoléculas importantes encontramos o Nitrogênio (N), o Fósforo (P) e o Enxofre (S)?",
+          highlight: "N = Proteínas e DNA/RNA  |  P = DNA/RNA, ATP e Fosfolipídios  |  S = Proteínas (pontes dissulfeto)",
+          explanation: "Esses elementos complementam C, H e O para dar função química específica às biomoléculas.",
+          lesson: "Enquanto carboidratos e triglicerídeos têm apenas C, H e O, o <span class='term-hl'>nitrogênio (N)</span> caracteriza aminoácidos e bases nitrogenadas, o <span class='term-hl'>fósforo (P)</span> compõe nucleotídeos, ATP e fosfolipídios, e o <span class='term-hl'>enxofre (S)</span> estabiliza proteínas."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Substâncias Orgânicas e Inorgânicas",
+          template: "Nos seres vivos, a ___ e os sais minerais são substâncias inorgânicas, enquanto proteínas, lipídios, carboidratos, ácidos nucleicos e vitaminas são substâncias ___.",
+          answers: ["água", "orgânicas"],
+          distractors: ["enzimas", "inorgânicas", "minerais"],
+          explanation: "As substâncias orgânicas têm o carbono como elemento principal; água e sais minerais são inorgânicos.",
+          lesson: "Lembre-se da divisão básica da bioquímica: <span class='term-hl'>inorgânicas</span> (água e sais minerais) versus <span class='term-hl'>orgânicas</span> (carboidratos, lipídios, proteínas, ácidos nucleicos e vitaminas)."
+        },
+        {
+          type: "Elementos CHONPS",
+          template: "Os seis elementos que formam cerca de 98% da massa corporal (CHONPS) são carbono, hidrogênio, oxigênio, ___, ___ e enxofre.",
+          answers: ["nitrogênio", "fósforo"],
+          distractors: ["sódio", "cálcio", "potássio"],
+          explanation: "CHONPS corresponde a Carbono, Hidrogênio, Oxigênio, Nitrogênio (N), Fósforo (P) e Enxofre (S).",
+          lesson: "A sigla <span class='term-hl'>CHONPS</span> reúne os seis principais elementos não metálicos da matéria viva: C (carbono), H (hidrogênio), O (oxigênio), <span class='term-hl'>N (nitrogênio)</span>, <span class='term-hl'>P (fósforo)</span> e S (enxofre)."
+        }
+      ]
+    },
+    {
+      id: "bio-agua",
+      title: "Água: Estrutura e Propriedades",
+      mindmap: {
+        rootTitle: "Água (H₂O)",
+        rootSub: "Polaridade molecular, ligações de hidrogênio, calor específico, coesão, adesão e reações celulares",
+        nodes: [
+          {
+            title: "1. Estrutura Molecular e Ligações de Hidrogênio",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Composto Mais Abundante:</strong> Representa de <span class=\"term-hl\">75% a 80%</span> da massa dos seres vivos (varia conforme a idade, a espécie e a <span class=\"term-hl\">atividade metabólica</span> do tecido).",
+              "<strong>Ligação Intramolecular (Dentro da Molécula):</strong> Os átomos de H e O unem-se por <span class=\"term-hl\">ligação covalente polar</span> (compartilhamento desigual de elétrons: o oxigênio fica com polo negativo δ⁻ e os hidrogênios com polos positivos δ⁺).",
+              "<strong>Ligação Intermolecular (Entre Moléculas):</strong> Uma molécula de H₂O atrai as vizinhas por meio de <span class=\"term-hl\">ligações (pontes) de hidrogênio</span>, conferindo fluidez e coesão à água."
+            ]
+          },
+          {
+            title: "2. Estados Físicos e Anomalia Térmica",
+            tone: "tone-indigo",
+            items: [
+              "<strong>A 0 °C (Estado Sólido / Gelo):</strong> As ligações de hidrogênio organizam as moléculas em uma rede cristalina mais espaçada; por isso, <span class=\"term-hl\">a água expande ao congelar</span> (o gelo fica menos denso e flutua, isolando termicamente a água líquida abaixo).",
+              "<strong>Entre 0 °C e 100 °C (Estado Líquido):</strong> As ligações de hidrogênio se rompem e se refazem continuamente, permitindo o fluxo de nutrientes e reações celulares.",
+              "<strong>Acima de 100 °C (Estado Gasoso / Vapor):</strong> As ligações de hidrogênio se rompem completamente e as moléculas escapam como vapor."
+            ]
+          },
+          {
+            title: "3. Propriedades Físico-Químicas Essenciais",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Solvente Universal:</strong> Por ser polar, dissolve facilmente substâncias polares e iônicas (<span class=\"term-hl\">hidrofílicas</span>), permitindo o transporte de nutrientes e excretas no sangue e na seiva.",
+              "<strong>Alto Calor Específico:</strong> Precisa absorver ou perder muito calor para variar sua temperatura (aquece e esfria devagar). Atua como <span class=\"term-hl\">regulador térmico</span> dos organismos e dos ambientes (ex.: o mar leva até a noite para aquecer e esfria lentamente).",
+              "<strong>Coesão, Adesão e Capilaridade:</strong> A <span class=\"term-hl\">coesão</span> (atração entre moléculas de água) gera a <span class=\"term-hl\">tensão superficial</span>; a <span class=\"term-hl\">adesão</span> é a união da água a outras superfícies polares. Juntas, produzem a <span class=\"term-hl\">capilaridade</span> (subida da água por tubos finos, como o <span class=\"term-hl\">xilema</span> das plantas)."
+            ]
+          },
+          {
+            title: "4. Reações Químicas com Água & Esquema Visual",
+            tone: "tone-amber",
+            items: [
+              "<strong>Hidrólise (Quebra pela Água):</strong> A água entra como <span class=\"term-hl\">reagente</span> para quebrar uma ligação química (ex.: digestão de macromoléculas em unidades menores).",
+              "<strong>Síntese por Desidratação (Formação com Saída de Água):</strong> Duas moléculas se unem formando uma ligação química e liberando uma molécula de H₂O como <span class=\"term-hl\">produto</span>.",
+              "<div style='text-align:center; margin-top:6px;'><svg viewBox='0 0 340 165' style='width:100%; max-width:340px; height:auto; font-family:Nunito, sans-serif;'><rect x='2' y='2' width='336' height='161' rx='10' fill='#FFFDF7' stroke='#EFE0B9' stroke-width='1.5'/><text x='170' y='20' text-anchor='middle' font-size='10' font-weight='800' fill='#5E4387'>Polaridade da H₂O e Ligações de Hidrogênio</text><circle cx='85' cy='62' r='14' fill='#FCEBF3' stroke='#AD2163' stroke-width='1.8'/><text x='85' y='66' text-anchor='middle' font-size='10' font-weight='800' fill='#AD2163'>O (δ⁻)</text><line x1='74' y1='72' x2='56' y2='90' stroke='#35234A' stroke-width='2'/><line x1='96' y1='72' x2='114' y2='90' stroke='#35234A' stroke-width='2'/><circle cx='50' cy='96' r='11' fill='#E9ECFD' stroke='#3D47A8' stroke-width='1.5'/><text x='50' y='100' text-anchor='middle' font-size='9' font-weight='800' fill='#3D47A8'>H⁺</text><circle cx='120' cy='96' r='11' fill='#E9ECFD' stroke='#3D47A8' stroke-width='1.5'/><text x='120' y='100' text-anchor='middle' font-size='9' font-weight='800' fill='#3D47A8'>H⁺</text><line x1='132' y1='96' x2='176' y2='96' stroke='#059669' stroke-width='2' stroke-dasharray='4,3'/><text x='154' y='88' text-anchor='middle' font-size='7.5' font-weight='800' fill='#047857'>Ponte de H</text><circle cx='226' cy='96' r='14' fill='#FCEBF3' stroke='#AD2163' stroke-width='1.8'/><text x='226' y='100' text-anchor='middle' font-size='10' font-weight='800' fill='#AD2163'>O (δ⁻)</text><line x1='240' y1='90' x2='262' y2='76' stroke='#35234A' stroke-width='2'/><line x1='240' y1='102' x2='262' y2='116' stroke='#35234A' stroke-width='2'/><circle cx='270' cy='72' r='10' fill='#E9ECFD' stroke='#3D47A8' stroke-width='1.5'/><text x='270' y='75' text-anchor='middle' font-size='8.5' font-weight='800' fill='#3D47A8'>H⁺</text><circle cx='270' cy='120' r='10' fill='#E9ECFD' stroke='#3D47A8' stroke-width='1.5'/><text x='270' y='123' text-anchor='middle' font-size='8.5' font-weight='800' fill='#3D47A8'>H⁺</text><rect x='14' y='132' width='312' height='24' rx='6' fill='#E3F7EF'/><text x='170' y='148' text-anchor='middle' font-size='8.6' font-weight='800' fill='#047857'>Hidrólise: AB + H₂O → A + B  |  Desidratação: A + B → AB + H₂O</text></svg></div>"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Nas árvores de grande porte, a água absorvida pelas raízes sobe continuamente até as folhas através dos vasos lenhosos (xilema), vencendo a força da gravidade. Esse transporte ascendente depende diretamente de duas propriedades físico-químicas da água associadas às ligações de hidrogênio, denominadas:<br>a) hidrólise e densidade máxima.<br>b) coesão e adesão (capilaridade).<br>c) caráter apolar e baixo calor específico.<br>d) desnaturação e síntese por desidratação.<br>e) tensão superficial e ionização.",
+          answer: "b) coesão e adesão (capilaridade).",
+          steps: "<strong>1. Identificar o fenômeno descrito:</strong><br>A subida da água em tubos muito finos como o xilema é chamada de <strong>capilaridade</strong>.<br><br><strong>2. Relacionar às propriedades da água:</strong><br>Ela ocorre porque as moléculas de água se mantêm unidas entre si (<strong>coesão</strong>) e se atraem pelas paredes polares dos vasos condutores (<strong>adesão</strong>).<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença entre a ligação DENTRO da molécula de água e a ligação ENTRE moléculas de água vizinhas?",
+          highlight: "Dentro = Ligação covalente polar  |  Entre moléculas vizinhas = Ligações (pontes) de hidrogênio",
+          explanation: "O oxigênio atrai mais os elétrons (polo negativo) e os hidrogênios ficam positivos, permitindo a atração entre moléculas.",
+          lesson: "Não confunda: os átomos de H e O dentro da mesma molécula ligam-se por <span class='term-hl'>ligação covalente polar</span>. Já a atração elétrica entre uma molécula de água e outra vizinha ocorre por <span class='term-hl'>ligações (pontes) de hidrogênio</span>."
+        },
+        {
+          front: "Por que a água é fundamental como reguladora térmica dos seres vivos e dos oceanos?",
+          highlight: "Porque possui alto calor específico, absorvendo ou liberando muito calor com pequena variação de temperatura",
+          explanation: "Grande parte do calor recebido é usada para romper ligações de hidrogênio antes de agitar as moléculas.",
+          lesson: "O <span class='term-hl'>alto calor específico</span> significa que a água precisa ganhar ou perder muita energia térmica para alterar sua temperatura, protegendo as células contra choques térmicos."
+        },
+        {
+          front: "Como se diferenciam Coesão, Adesão e Capilaridade na água?",
+          highlight: "Coesão = água ligada à própria água; Adesão = água ligada a superfícies polares; Capilaridade = subida em tubos finos",
+          explanation: "A capilaridade resulta da ação conjunta da coesão e da adesão no xilema das plantas.",
+          lesson: "A <span class='term-hl'>coesão</span> mantém as moléculas de água unidas (gerando tensão superficial); a <span class='term-hl'>adesão</span> prende a água às paredes polares; juntas, promovem a <span class='term-hl'>capilaridade</span>."
+        },
+        {
+          front: "Qual é a diferença entre Hidrólise e Síntese por Desidratação?",
+          highlight: "Hidrólise = usa água como reagente para quebrar ligações; Desidratação = libera água como produto ao unir moléculas",
+          explanation: "A digestão ocorre por hidrólise; a formação de proteínas e polissacarídeos ocorre por desidratação.",
+          lesson: "Na <span class='term-hl'>hidrólise</span> (lise = quebra), a água entra para romper uma ligação química. Na <span class='term-hl'>síntese por desidratação</span>, duas moléculas se unem e liberam H₂O."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Propriedades da Água",
+          template: "Graças ao seu elevado ___, a água absorve grande quantidade de energia térmica com pouca variação de temperatura, atuando como excelente ___.",
+          answers: ["calor específico", "regulador térmico"],
+          distractors: ["ponto de fusão", "solvente apolar", "catalisador"],
+          explanation: "O alto calor específico impede mudanças bruscas de temperatura nos organismos.",
+          lesson: "O <span class='term-hl'>alto calor específico</span> da água exige muita energia para romper suas ligações de hidrogênio, garantindo estabilidade térmica (<span class='term-hl'>regulação térmica</span>)."
+        },
+        {
+          type: "Reações com Água",
+          template: "Na ___, a água atua como reagente promovendo a quebra de ligações; já na ___, a união de moléculas libera água como produto.",
+          answers: ["hidrólise", "síntese por desidratação"],
+          distractors: ["capilaridade", "coesão", "desnaturação"],
+          explanation: "Hidrólise quebra moléculas usando H₂O; síntese por desidratação une moléculas liberando H₂O.",
+          lesson: "Guarde a oposição: <span class='term-hl'>hidrólise</span> consome água para quebrar ligações, enquanto a <span class='term-hl'>síntese por desidratação</span> forma ligações liberando água."
+        }
+      ]
+    },
+    {
+      id: "bio-sais-minerais",
+      title: "Sais Minerais: Funções, Íons e Importância",
+      mindmap: {
+        rootTitle: "Sais Minerais",
+        rootSub: "Micronutrientes inorgânicos, macroelementos, microelementos e funções dos principais íons",
+        nodes: [
+          {
+            title: "1. Conceito, Formas e Classificação",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Obtenção:</strong> São substâncias <span class=\"term-hl\">inorgânicas</span> que <span class=\"term-hl\">não são produzidas pelo organismo</span>, devendo ser obtidas pela alimentação e pela água.",
+              "<strong>Papel Geral:</strong> Atuam como <span class=\"term-hl\">reguladores enzimáticos</span> (cofatores), mantêm o <span class=\"term-hl\">equilíbrio osmótico</span> e o pH celular.",
+              "<strong>Duas Formas no Corpo:</strong><br>• <span class=\"term-hl\">Imobilizados (Estruturais):</span> Sais pouco solúveis que dão rigidez (ex.: fosfato de cálcio nos ossos e dentes).<br>• <span class=\"term-hl\">Dissolvidos em Íons (+ ou −):</span> Cátions e ânions livres na água celular participando do metabolismo.",
+              "<strong>Macroelementos vs. Microelementos:</strong><br>• <span class=\"term-hl\">Macroelementos:</span> Necessários em quantidade <span class=\"term-hl\">maior que 100 mg/dia</span> (ex.: sódio, potássio, cálcio, fósforo, cloro).<br>• <span class=\"term-hl\">Microelementos (Oligoelementos):</span> Necessários em quantidade <span class=\"term-hl\">menor que 20 mg/dia</span> (ex.: ferro, iodo, flúor, zinco)."
+            ]
+          },
+          {
+            title: "2. Bomba de Sódio e Potássio & Esquema Visual",
+            tone: "tone-pink",
+            items: [
+              "<strong>Distribuição Iônica:</strong> O <span class=\"term-hl\">Sódio (Na⁺)</span> é o principal cátion <span class=\"term-hl\">fora da célula</span> (meio extracelular), enquanto o <span class=\"term-hl\">Potássio (K⁺)</span> é o principal cátion <span class=\"term-hl\">dentro da célula</span> (meio intracelular).",
+              "<strong>Transporte Ativo:</strong> A bomba de sódio e potássio gasta ATP para manter essa diferença de concentração, garantindo o <span class=\"term-hl\">impulso nervoso</span> e o equilíbrio osmótico.",
+              "<div style='text-align:center; margin-top:6px;'><svg viewBox='0 0 340 155' style='width:100%; max-width:340px; height:auto; font-family:Nunito, sans-serif;'><rect x='2' y='2' width='336' height='151' rx='10' fill='#FFFDF7' stroke='#F3C2DA' stroke-width='1.5'/><text x='170' y='20' text-anchor='middle' font-size='10' font-weight='800' fill='#AD2163'>Concentração de Íons na Célula (Na⁺ fora × K⁺ dentro)</text><ellipse cx='170' cy='86' rx='84' ry='48' fill='#EFE8F6' stroke='#7B5EA7' stroke-width='2.2'/><text x='170' y='74' text-anchor='middle' font-size='10' font-weight='800' fill='#5E4387'>Meio Intracelular</text><text x='170' y='92' text-anchor='middle' font-size='11' font-weight='800' fill='#047857'>Muito K⁺ (Potássio)</text><text x='170' y='108' text-anchor='middle' font-size='8.5' font-weight='700' fill='#35234A'>Pouco Na⁺</text><rect x='14' y='38' width='68' height='36' rx='7' fill='#FCEBF3' stroke='#AD2163' stroke-width='1.2'/><text x='48' y='54' text-anchor='middle' font-size='9.5' font-weight='800' fill='#AD2163'>Fora: Na⁺</text><text x='48' y='67' text-anchor='middle' font-size='8' font-weight='700' fill='#35234A'>(Extracelular)</text><rect x='258' y='38' width='68' height='36' rx='7' fill='#FCEBF3' stroke='#AD2163' stroke-width='1.2'/><text x='292' y='54' text-anchor='middle' font-size='9.5' font-weight='800' fill='#AD2163'>Fora: Na⁺</text><text x='292' y='67' text-anchor='middle' font-size='8' font-weight='700' fill='#35234A'>(Extracelular)</text><text x='170' y='145' text-anchor='middle' font-size='8.6' font-weight='800' fill='#8A5A0A'>Excesso de Sódio (Na⁺) retém água e favorece a hipertensão arterial</text></svg></div>"
+            ]
+          },
+          {
+            title: "3. Principais Sais Minerais, Funções e Fontes",
+            tone: "tone-emerald",
+            fullWidth: true,
+            table: [
+              ["Sal Mineral (Íon)", "Principais Funções no Organismo", "Fontes Alimentares e Observações"],
+              ["<strong>Sódio (<span class=\"term-hl\">Na⁺</span>)</strong>", "Condução do <span class=\"term-hl\">impulso nervoso</span> (bomba Na⁺/K⁺), equilíbrio osmótico e principal cátion extracelular.", "Sal de cozinha e alimentos em geral. <strong>Excesso:</strong> retenção hídrica e <span class=\"term-hl\">hipertensão</span>."],
+              ["<strong>Potássio (<span class=\"term-hl\">K⁺</span>)</strong>", "Condução do <span class=\"term-hl\">impulso nervoso</span>, contração muscular, equilíbrio osmótico e principal cátion intracelular.", "Carnes, leite, frutas (banana, laranja) e verduras."],
+              ["<strong>Cálcio (<span class=\"term-hl\">Ca²⁺</span>)</strong>", "Compõe <span class=\"term-hl\">ossos e dentes</span>, atua na <span class=\"term-hl\">coagulação sanguínea</span>, na contração muscular e na sinapse nervosa.", "Leite e derivados, vegetais verde-escuros. Depende da vitamina D para absorção."],
+              ["<strong>Ferro (<span class=\"term-hl\">Fe²⁺</span>)</strong>", "Compõe a <span class=\"term-hl\">hemoglobina</span> (afinidade com O₂) e citocromos da <span class=\"term-hl\">respiração celular</span>.", "Carnes vermelhas, fígado, feijão e vegetais verde-escuros. <strong>Carência:</strong> <span class=\"term-hl\">anemia ferropriva</span>."],
+              ["<strong>Fósforo (<span class=\"term-hl\">PO₄³⁻</span>)</strong>", "Componente energético do <span class=\"term-hl\">ATP</span>, estrutura do <span class=\"term-hl\">DNA e RNA</span>, fosfolipídios e ossos/dentes.", "Leite, cereais, carnes, ovos e leguminosas."],
+              ["<strong>Iodo (<span class=\"term-hl\">I⁻</span>)</strong>", "Componente essencial dos <span class=\"term-hl\">hormônios da tireoide</span> (T3 e T4), que regulam o metabolismo.", "Frutos do mar e <span class=\"term-hl\">sal iodado</span>. <strong>Carência:</strong> <span class=\"term-hl\">bócio endêmico</span> (inchaço da tireoide)."],
+              ["<strong>Flúor (<span class=\"term-hl\">F⁻</span>)</strong>", "Fortalece o esmalte dos <span class=\"term-hl\">ossos e dentes</span>, evitando a desmineralização e as <span class=\"term-hl\">cáries</span>.", "Peixes e água fluoretada (abastecimento público)."],
+              ["<strong>Zinco (<span class=\"term-hl\">Zn²⁺</span>)</strong>", "Cofator de dezenas de <span class=\"term-hl\">enzimas</span> (inclusive na digestão e imunidade) e síntese proteica.", "Carnes, fígado, ovos, frutos do mar e cereais integrais."],
+              ["<strong>Cloro (<span class=\"term-hl\">Cl⁻</span>)</strong>", "Principal ânion extracelular; mantém o <span class=\"term-hl\">balanço de líquidos</span> e forma o ácido clorídrico (HCl) do suco gástrico.", "Sal de cozinha (cloreto de sódio, NaCl)."]
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) No Brasil, a legislação obriga a adição de iodato de potássio ao sal de cozinha destinado ao consumo humano. Essa medida de saúde pública tem como objetivo prevenir o bócio endêmico, doença caracterizada pelo aumento de volume da glândula tireoide devido à:<br>a) incapacidade de absorver cálcio nos ossos.<br>b) deficiência de iodo necessário para a síntese dos hormônios tireoidianos.<br>c) falha na condução do impulso nervoso pela bomba de sódio e potássio.<br>d) redução na produção de hemoglobina pelas hemácias.<br>e) perda excessiva de flúor no esmalte dentário.",
+          answer: "b) deficiência de iodo necessário para a síntese dos hormônios tireoidianos.",
+          steps: "<strong>1. Relacionar o mineral à glândula:</strong><br>O <strong>iodo</strong> é matéria-prima indispensável para a glândula tireoide produzir os hormônios T3 e T4.<br><br><strong>2. Explicar o inchaço da glândula (bócio):</strong><br>Na falta de iodo, a hipófise estimula continuamente a tireoide (via TSH), fazendo suas células hipertrofiarem e causarem o <strong>bócio</strong>.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença entre Macroelementos e Microelementos nos sais minerais?",
+          highlight: "Macroelementos = mais de 100 mg/dia (ex.: Na, K, Ca)  |  Microelementos = menos de 20 mg/dia (ex.: Fe, I, F, Zn)",
+          explanation: "Ambos são essenciais e não são sintetizados pelo corpo, devendo vir da dieta.",
+          lesson: "Os <span class='term-hl'>macroelementos</span> são exigidos em doses superiores a 100 mg diários (sódio, potássio, cálcio, fósforo, cloro), enquanto os <span class='term-hl'>microelementos</span> (ferro, iodo, flúor, zinco) atuam em quantidades menores que 20 mg/dia."
+        },
+        {
+          front: "Quais são as três principais funções fisiológicas do Cálcio (Ca²⁺) no organismo?",
+          highlight: "1) Formação de ossos e dentes  |  2) Coagulação sanguínea  |  3) Contração muscular e impulso nervoso",
+          explanation: "O cálcio atua tanto imobilizado no esqueleto quanto dissolvido como íon no sangue e músculos.",
+          lesson: "Além da função estrutural em <span class='term-hl'>ossos e dentes</span>, o íon <span class='term-hl'>Ca²⁺</span> é indispensável para ativar a cascata de <span class='term-hl'>coagulação sanguínea</span> e desencadear a <span class='term-hl'>contração muscular</span>."
+        },
+        {
+          front: "Qual mineral compõe a hemoglobina e qual compõe os hormônios da tireoide?",
+          highlight: "Hemoglobina = Ferro (Fe²⁺)  |  Hormônios da tireoide = Iodo (I⁻)",
+          explanation: "A falta de ferro causa anemia ferropriva; a falta de iodo causa o bócio endêmico.",
+          lesson: "O <span class='term-hl'>ferro</span> liga-se ao oxigênio na <span class='term-hl'>hemoglobina</span> e atua na respiração celular. Já o <span class='term-hl'>iodo</span> integra os hormônios da <span class='term-hl'>tireoide</span>, e sua carência provoca o <span class='term-hl'>bócio</span>."
+        },
+        {
+          front: "Qual íon predomina FORA da célula e qual predomina DENTRO da célula na bomba de sódio e potássio?",
+          highlight: "Fora da célula (extracelular) = Sódio (Na⁺)  |  Dentro da célula (intracelular) = Potássio (K⁺)",
+          explanation: "Essa distribuição mantém o equilíbrio osmótico e permite a propagação do impulso nervoso.",
+          lesson: "Na membrana plasmática, a bomba mantém alta concentração de <span class='term-hl'>sódio (Na⁺) fora</span> e de <span class='term-hl'>potássio (K⁺) dentro</span> da célula, base elétrica do <span class='term-hl'>impulso nervoso</span>."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Principais Íons e Funções",
+          template: "O íon ___ é essencial para o transporte de oxigênio na hemoglobina, enquanto o ___ participa da coagulação sanguínea, da contração muscular e da formação dos ossos.",
+          answers: ["ferro", "cálcio"],
+          distractors: ["iodo", "flúor", "cloro"],
+          explanation: "Ferro compõe a hemoglobina; cálcio atua nos ossos, músculos e coagulação.",
+          lesson: "Associe sempre: <span class='term-hl'>ferro</span> = hemoglobina e respiração celular; <span class='term-hl'>cálcio</span> = ossos, coagulação sanguínea e contração muscular."
+        },
+        {
+          type: "Saúde Pública e Minerais",
+          template: "No Brasil, o sal de cozinha recebe adição de ___ para prevenir o bócio na tireoide, e a água tratada recebe ___ para proteger o esmalte dos dentes contra cáries.",
+          answers: ["iodo", "flúor"],
+          distractors: ["zinco", "potássio", "fósforo"],
+          explanation: "Iodo previne o bócio endêmico; flúor fortalece ossos e dentes contra cáries.",
+          lesson: "O <span class='term-hl'>iodo</span> evita o aumento da tireoide (<span class='term-hl'>bócio</span>), e o <span class='term-hl'>flúor</span> mineraliza os dentes reduzindo a incidência de cáries."
+        }
+      ]
+    },
+     {
       id: "bio-glicidios",
       title: "Glicídios",
       mindmap: {
