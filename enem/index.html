@@ -344,13 +344,22 @@
             <h3 class="summary-title" id="fc-score-headline">Você acertou X de Y cartões!</h3>
             <p class="summary-desc" id="fc-score-feedback"></p>
 
-            <div class="missed-box hidden" id="fc-missed-box">
-              <div class="missed-label">Cartões para revisar (<span id="fc-missed-count">0</span>)</div>
-              <div class="missed-scroll" id="fc-missed-list"></div>
+            <div class="reinforcement-box hidden" id="fc-missed-box">
+              <div class="reinforcement-header">
+                <span class="reinforcement-title">📖 Resumo de Reforço (<span id="fc-missed-count">0</span> erros)</span>
+              </div>
+              <p class="reinforcement-subtitle">
+                Leia com atenção a explicação dos conceitos que você errou antes de refazer os cartões:
+              </p>
+              <div class="reinforcement-scroll" id="fc-missed-list"></div>
+              <div class="reinforcement-ack-row">
+                <span class="reinforcement-lock-hint" id="fc-lock-hint">🔒 Leia o resumo acima para liberar a revisão</span>
+                <button type="button" class="btn-ack-read" id="fc-ack-read-btn">✓ Já li e entendi os conteúdos</button>
+              </div>
             </div>
 
             <div class="summary-btns">
-              <button type="button" class="btn-primary hidden" id="fc-retry-missed-btn">Revisar apenas os que errei</button>
+              <button type="button" class="btn-primary hidden" id="fc-retry-missed-btn" disabled>Revisar apenas os que errei</button>
               <button type="button" class="btn-secondary" id="fc-restart-all-btn">Reiniciar baralho</button>
             </div>
           </div>
@@ -402,7 +411,7 @@
             </div>
           </div>
 
-          <!-- Subtela B: Resultado Final da Rodada -->
+         <!-- Subtela B: Resultado Final da Rodada -->
           <div id="fb-summary-screen" class="fc-summary hidden">
             <div class="summary-top">
               <span class="stat-pill">🧩 Rodada Concluída</span>
@@ -411,7 +420,22 @@
             <h3 class="summary-title" id="fb-score-headline">Você acertou 3 de 3 de primeira!</h3>
             <p class="summary-desc" id="fb-score-feedback"></p>
 
+            <div class="reinforcement-box hidden" id="fb-missed-box">
+              <div class="reinforcement-header">
+                <span class="reinforcement-title">📖 Resumo de Reforço (<span id="fb-missed-count">0</span> erros)</span>
+              </div>
+              <p class="reinforcement-subtitle">
+                Revise a explicação detalhada dos desafios em que houve erro antes de tentar novamente:
+              </p>
+              <div class="reinforcement-scroll" id="fb-missed-list"></div>
+              <div class="reinforcement-ack-row">
+                <span class="reinforcement-lock-hint" id="fb-lock-hint">🔒 Leia o resumo acima para liberar o botão de refazer</span>
+                <button type="button" class="btn-ack-read" id="fb-ack-read-btn">✓ Já li e entendi os conteúdos</button>
+              </div>
+            </div>
+
             <div class="summary-btns">
+              <button type="button" class="btn-primary hidden" id="fb-retry-missed-btn" disabled>Refazer apenas os que errei</button>
               <button type="button" class="btn-primary" id="fb-restart-btn">Jogar novamente</button>
               <button type="button" class="btn-secondary" id="fb-goto-fc-btn">Ir para Flashcards</button>
             </div>
