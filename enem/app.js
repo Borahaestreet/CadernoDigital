@@ -1838,54 +1838,6 @@ function finishFlashcardSession() {
 }
 
 /* ============================================================================
-   CÓPIA E DOWNLOAD DO CÓDIGO HTML COMPLETO (OFF-LINE)
-   ============================================================================ */
-function getFullHtmlSource() {
-  return "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
-}
-
-const copyHtmlBtn = document.getElementById("copy-html-btn");
-const copyHtmlLabel = document.getElementById("copy-html-label");
-
-copyHtmlBtn.addEventListener("click", () => {
-  const fullCode = getFullHtmlSource();
-
-  const markCopied = () => {
-    copyHtmlBtn.classList.add("copied");
-    copyHtmlLabel.textContent = "✓ Código Copiado!";
-    setTimeout(() => {
-      copyHtmlBtn.classList.remove("copied");
-      copyHtmlLabel.textContent = "Copiar Código HTML";
-    }, 2400);
-  };
-
-  const textArea = document.createElement("textarea");
-  textArea.value = fullCode;
-  textArea.style.position = "fixed";
-  textArea.style.opacity = "0";
-  document.body.appendChild(textArea);
-  textArea.select();
-  try {
-    document.execCommand("copy");
-    markCopied();
-  } catch (err) {}
-  document.body.removeChild(textArea);
-});
-
-document.getElementById("download-html-btn").addEventListener("click", () => {
-  const htmlContent = getFullHtmlSource();
-  const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = "caderno_estudos_enem.html";
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  URL.revokeObjectURL(url);
-});
-
-/* ============================================================================
    EVENTOS DE NAVEGAÇÃO E INTERAÇÃO
    ============================================================================ */
 brandHomeBtn.addEventListener("click", showHome);
