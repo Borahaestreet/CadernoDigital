@@ -336,6 +336,8 @@ const tabFillblankBtn = document.getElementById("tab-fillblank");
 const viewMindmapEl = document.getElementById("view-mindmap");
 const viewFlashcardsEl = document.getElementById("view-flashcards");
 const viewFillblankEl = document.getElementById("view-fillblank");
+const tabVestibularBtn = document.getElementById("tab-vestibular");
+const viewVestibularEl = document.getElementById("view-vestibular");
 
 // Elementos do jogo Completar
 const fbStudyScreen = document.getElementById("fb-study-screen");
@@ -824,7 +826,44 @@ function showTopic(subjectId, topicId, mode = "mindmap") {
 
   renderSidebar();
   renderMindmap();
-  setMode(mode);
+  function setMode(mode) {
+  stopTeacherSpeech();
+  const topic = getCurrentTopic();
+  currentMode = topic ? mode : "mindmap";
+
+  tabMindmapBtn.classList.toggle("active", currentMode === "mindmap");
+  tabMindmapBtn.setAttribute("aria-selected", String(currentMode === "mindmap"));
+  tabFlashcardsBtn.classList.toggle("active", currentMode === "flashcards");
+  tabFlashcardsBtn.setAttribute("aria-selected", String(currentMode === "flashcards"));
+  tabFillblankBtn.classList.toggle("active", currentMode === "fillblank");
+  tabFillblankBtn.setAttribute("aria-selected", String(currentMode === "fillblank"));
+  if (tabVestibularBtn) {
+    tabVestibularBtn.classList.toggle("active", currentMode === "vestibular");
+    tabVestibularBtn.setAttribute("aria-selected", String(currentMode === "vestibular"));
+  }
+
+  viewMindmapEl.classList.toggle("hidden", currentMode !== "mindmap");
+  viewFlashcardsEl.classList.toggle("hidden", currentMode !== "flashcards");
+  viewFillblankEl.classList.toggle("hidden", currentMode !== "fillblank");
+  if (viewVestibularEl) {
+    viewVestibularEl.classList.toggle("hidden", currentMode !== "vestibular");
+  }
+
+  updateLayoutForMode();
+
+  if (!topic) return;
+
+  if (currentMode === "mindmap") {
+    requestAnimationFrame(syncActiveMindmapConnectors);
+    setTimeout(syncActiveMindmapConnectors, 260);
+  } else if (currentMode === "flashcards") {
+    resetFlashcardsToWelcome();
+  } else if (currentMode === "fillblank") {
+    startFillBlankSession();
+  } else if (currentMode === "vestibular") {
+    renderVestibular();
+  }
+}
 }
 
 /* ============================================================================
@@ -1937,6 +1976,92 @@ function nextFillBlank() {
     loadFillBlankChallenge();
   } else {
     finishFillBlankSession();
+     /* ============================================================================
+   SEÇÃO DE QUESTÕES DE VESTIBULARES (POR TÓPICO)
+   ============================================================================ */
+function renderVestibular() {
+  if (!viewVestibularEl) return;
+  const topic = getCurrentTopic();
+  const questions = topic && Array.isArray(topic.vestibular) ? topic.vestibular : [];
+
+  if (questions.length === 0) {
+    viewVestibularEl.innerHTML = `
+      <div class="vest-empty-card">
+        <div class="vest-empty-icon">📝</div>
+        <h3 class="vest-empty-title">Questões de Vestibulares em preparação</h3>
+        <p class="vest-empty-desc">
+          Esta seção já está pronta para receber as questões oficiais selecionadas para <strong>${topic ? topic.title : "este tópico"}</strong>. Assim que forem adicionadas, você poderá resolvê-las aqui com gabarito comentado!
+        </p>
+      </div>
+    `;
+    return;
+  }
+
+  const letters = ["A", "B", "C", "D", "E"];
+
+  viewVestibularEl.innerHTML = questions
+    .map((q, qIdx) => {
+      const optionsHtml = q.options
+        .map(
+          (opt, optIdx) => `
+          <button type="button" class="vest-option-btn" data-q-idx="${qIdx}" data-opt-idx="${optIdx}">
+            <span class="vest-option-letter">${letters[optIdx] || optIdx + 1}</span>
+            <span>${opt}</span>
+          </button>
+        `
+        )
+        .join("");
+
+      return `
+        <article class="vest-card" id="vest-card-${qIdx}">
+          <div class="vest-card-top">
+            <span class="vest-exam-badge">${q.exam || "Questão de Vestibular"}</span>
+            <span class="stat-pill">Questão ${qIdx + 1} de ${questions.length}</span>
+          </div>
+          <div class="vest-question-text">${q.statement}</div>
+          <div class="vest-options" id="vest-options-${qIdx}">
+            ${optionsHtml}
+          </div>
+          <div class="vest-explanation hidden" id="vest-exp-${qIdx}">
+            <strong>Resolução comentada:</strong><br>${q.explanation}
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+
+  viewVestibularEl.querySelectorAll(".vest-option-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const qIdx = Number(btn.dataset.qIdx);
+      const chosenIdx = Number(btn.dataset.optIdx);
+      const q = questions[qIdx];
+      const cardEl = document.getElementById(`vest-card-${qIdx}`);
+      const optionsBox = document.getElementById(`vest-options-${qIdx}`);
+      const expBox = document.getElementById(`vest-exp-${qIdx}`);
+      if (!q || !optionsBox || optionsBox.dataset.answered === "true") return;
+
+      optionsBox.dataset.answered = "true";
+      const allBtns = optionsBox.querySelectorAll(".vest-option-btn");
+      allBtns.forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === q.correctIndex) b.classList.add("is-correct");
+        else if (idx === chosenIdx) b.classList.add("is-wrong");
+      });
+
+      userStats.answered++;
+      if (chosenIdx === q.correctIndex) {
+        userStats.right++;
+        triggerSuccessGlitter(cardEl, cardEl);
+      } else {
+        userStats.wrong++;
+        triggerRedMist(cardEl);
+      }
+      saveProgress();
+
+      if (expBox) expBox.classList.remove("hidden");
+    });
+  });
+}
   }
 }
 
@@ -2263,6 +2388,9 @@ topicListEl.addEventListener("click", (e) => {
 tabMindmapBtn.addEventListener("click", () => setMode("mindmap"));
 tabFlashcardsBtn.addEventListener("click", () => setMode("flashcards"));
 tabFillblankBtn.addEventListener("click", () => setMode("fillblank"));
+if (tabVestibularBtn) {
+  tabVestibularBtn.addEventListener("click", () => setMode("vestibular"));
+}
 
 // Eventos dos Flashcards + Confirmação do Resumo de Reforço
 fcStartBtn.addEventListener("click", () => {
