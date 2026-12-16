@@ -229,7 +229,7 @@ body {
   box-shadow: 0 7px 16px rgba(104, 75, 147, 0.32);
 }
 
-/* ==================== LAYOUT PRINCIPAL (4 COLUNAS NA HOME / 2 NOS TÓPICOS) ==================== */
+/* ==================== LAYOUT PRINCIPAL (COLUNA ÚNICA NA HOME / 2 NOS TÓPICOS) ==================== */
 .app-layout {
   max-width: 1180px;
   width: 100%;
@@ -243,10 +243,10 @@ body {
   transition: max-width 0.25s ease, grid-template-columns 0.25s ease;
 }
 
-/* Layout limpo de 3 colunas na Página Inicial (Recado Esq | Miolo Central | Recado Dir) */
+/* Layout limpo centralizado na Página Inicial */
 .app-layout.is-home {
-  max-width: 1420px;
-  grid-template-columns: 250px minmax(0, 1fr) 250px;
+  max-width: 860px;
+  grid-template-columns: 1fr;
   gap: 1.35rem;
 }
 
@@ -273,18 +273,8 @@ body {
 
 @media (max-width: 1120px) {
   .app-layout.is-home {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    max-width: 960px;
-  }
-  .app-layout.is-home .workspace {
-    grid-column: 1 / -1;
-    order: 1;
-  }
-  .app-layout.is-home .side-note-card.left-note {
-    order: 2;
-  }
-  .app-layout.is-home .side-note-card.right-note {
-    order: 3;
+    grid-template-columns: 1fr;
+    max-width: 860px;
   }
 }
 
@@ -295,9 +285,6 @@ body {
     grid-template-columns: 1fr;
     gap: 1.15rem;
     padding: 1rem 1rem 2.5rem;
-  }
-  .app-layout.is-home .workspace {
-    grid-column: auto;
   }
 }
 
@@ -2261,7 +2248,6 @@ body {
   80% { transform: translateX(3px); }
 }
 
-
 /* ==================== BACKUP DO PROGRESSO (EXPORTAR / IMPORTAR) ==================== */
 .backup-desc {
   font-size: 0.86rem;
@@ -2293,9 +2279,38 @@ body {
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
 .mm-list strong,
 .mm-table td strong {
   color: #1C102B;
   font-weight: 800;
 }
-  
+
+/* ==================== RODAPÉ INTERNO DO CADERNO ==================== */
+.notebook-footer {
+  max-width: 860px;
+  width: 100%;
+  margin: 0 auto 2rem;
+  padding: 1.25rem 1.25rem 0;
+  border-top: 1.5px dashed var(--lilac-main);
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.notebook-footer a {
+  color: var(--primary-dark);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.notebook-footer a:hover {
+  text-decoration: underline;
+}
+
+.notebook-footer .footer-back {
+  margin-top: 0.45rem;
+  font-size: 0.84rem;
+}
