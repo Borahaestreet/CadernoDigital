@@ -283,7 +283,6 @@ body {
 .card-bcb .card-action {
   color: var(--bcb-blue);
 }
-
 /* ==========================================================================
    CAIXA DE AVISO / NOTA FINAL
    ========================================================================== */
@@ -347,5 +346,17 @@ body {
 
   .notice-box {
     padding: 1.1rem 1.25rem;
+     /* Caixa de aviso sobre salvamento local no navegador */
+.storage-alert {
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  background-color: #F4EFF8;
+  border: 1.5px solid #C3B3D4;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #35234A;
+  line-height: 1.6;
+}
   }
 }
