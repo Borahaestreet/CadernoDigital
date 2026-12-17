@@ -1,7 +1,42 @@
-/* ============================================================================
-   PORTAL INICIAL — CADERNO DIGITAL (ESTILO VISUAL E LAYOUT EM GRADE)
-   ============================================================================ */
+/* ==========================================================================
+   VARIÁVEIS DE CORES E TIPOGRAFIA
+   ========================================================================== */
+:root {
+  /* Base neutra e atmosfera de papelaria digital */
+  --bg-parchment: #FAF6EE;
+  --bg-lavender-tint: #EDE8ED;
+  --dot-lavender: #DACADD;
+  --card-surface: #FFFDF9;
+  --text-main: #3A2E28;
+  --text-muted: #6B5B53;
 
+  /* Identidade Botão 1: ENEM / Vestibulares */
+  --enem-bg: #EFE8F6;
+  --enem-bg-hover: #E5DAF1;
+  --enem-accent-soft: #C3B3D4;
+  --enem-border: #7B5EA7;
+  --enem-text: #35234A;
+
+  /* Identidade Botões de Concursos */
+  --concurso-bg: #4E3629;
+  --concurso-bg-hover: #3F2B20;
+  --concurso-text: #FAF6EE;
+  --rfb-gold: #E8C872;
+  --bcb-blue: #C9D8E8;
+  --crp-mint: #CBE5D8;
+
+  /* Destaque de termos-chave (.term-hl) */
+  --hl-bg: rgba(232, 200, 114, 0.35);
+  --hl-border: #D4AF4A;
+
+  /* Fontes */
+  --font-title: 'Fredoka', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+}
+
+/* ==========================================================================
+   RESET E CONFIGURAÇÕES GERAIS
+   ========================================================================== */
 *,
 *::before,
 *::after {
@@ -10,154 +45,117 @@
   padding: 0;
 }
 
-html {
-  font-size: 16px;
-  scroll-behavior: smooth;
-}
-
 body {
   min-height: 100vh;
-  background: radial-gradient(circle at top left, #f3eefb 0%, #faf7f2 45%, #eef4f9 100%);
-  color: #261a33;
-  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-body);
+  color: var(--text-main);
   line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
+  /* Combinação do fundo creme (#FAF6EE) com pontilhado lavanda (#DACADD / #EDE8ED) */
+  background-color: var(--bg-parchment);
+  background-image:
+    radial-gradient(var(--dot-lavender) 1.45px, transparent 1.45px),
+    linear-gradient(180deg, rgba(237, 232, 237, 0.55) 0%, rgba(250, 246, 238, 0.85) 100%);
+  background-size: 22px 22px, 100% 100%;
+  background-position: 0 0, 0 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .page-wrapper {
-  max-width: 1120px;
+  width: 100%;
+  max-width: 1080px;
   margin: 0 auto;
-  padding: 2.5rem 1.25rem 3.5rem;
+  padding: 2.75rem 1.25rem 2rem;
+  flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 2rem;
 }
 
-/* Cabeçalho */
+/* ==========================================================================
+   CABEÇALHO
+   ========================================================================== */
 .site-header {
   text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.65rem;
+  margin-bottom: 2rem;
 }
 
-.header-badge {
+.stationery-badge {
   display: inline-block;
-  padding: 0.3rem 0.9rem;
-  border-radius: 9999px;
-  background-color: #ece3f5;
-  color: #5e4387;
-  font-family: 'Fredoka', sans-serif;
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  border: 1px solid #d4c4e8;
+  color: var(--enem-text);
+  background-color: var(--enem-bg);
+  border: 1.5px solid var(--enem-accent-soft);
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
 }
 
 .main-title {
-  font-family: 'Fredoka', sans-serif;
-  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-family: var(--font-title);
+  font-size: clamp(2.15rem, 5vw, 3.1rem);
   font-weight: 700;
-  color: #261a33;
-  letter-spacing: -0.01em;
-  line-height: 1.15;
+  letter-spacing: 0.04em;
+  color: var(--concurso-bg);
+  text-shadow: 0 2px 0 rgba(218, 202, 221, 0.7);
 }
 
 .title-divider {
-  width: 84px;
+  width: 96px;
   height: 5px;
-  border-radius: 9999px;
-  background: linear-gradient(90deg, #7b5ea7 0%, #3b7a9e 55%, #d97706 100%);
+  margin: 0.65rem auto 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--enem-border), var(--rfb-gold), var(--bcb-blue));
 }
 
-.header-subtitle {
-  max-width: 680px;
-  font-size: 1rem;
-  font-weight: 600;
-  color: #554369;
-}
-
-/* Conteúdo principal */
+/* ==========================================================================
+   BLOCO INTRODUTÓRIO
+   ========================================================================== */
 .main-content {
+  flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: 2.25rem;
 }
 
-/* Destaque de conceito/termo-chave */
-.term-hl {
-  background: linear-gradient(120deg, #feefb8 0%, #f9e396 100%);
-  color: #261a33;
-  border: 1px solid rgba(38, 26, 51, 0.22);
-  padding: 0.06rem 0.45rem;
-  border-radius: 0.4rem;
-  font-weight: 800;
-  display: inline;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-
-/* Cartão introdutório */
 .intro-card {
-  background-color: #ffffff;
-  border: 1.5px solid #e2d9ee;
-  border-radius: 1.25rem;
+  max-width: 780px;
+  margin: 0 auto;
+  background-color: var(--card-surface);
+  border: 1.5px solid #EAE0D5;
+  border-radius: 22px;
   padding: 1.75rem 2rem;
-  box-shadow: 0 10px 28px -12px rgba(46, 30, 66, 0.12);
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  font-size: 1rem;
-  color: #322342;
+  box-shadow: 0 10px 28px rgba(78, 54, 41, 0.06);
+  text-align: center;
 }
 
-.storage-alert {
-  margin-top: 0.25rem;
-  padding: 1rem 1.25rem;
-  border-radius: 0.9rem;
-  background-color: #f8f5fc;
-  border-left: 4px solid #7b5ea7;
-  font-size: 0.95rem;
-  color: #2b1d3b;
+.intro-card p {
+  font-size: 1.03rem;
+  font-weight: 600;
+  color: var(--text-main);
 }
 
-/* Seção dos cadernos */
-.notebooks-section {
-  display: flex;
-  flex-direction: column;
-  gap: 1.15rem;
+.intro-card p + p {
+  margin-top: 1rem;
 }
 
-.section-heading-row {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.section-heading {
-  font-family: 'Fredoka', sans-serif;
-  font-size: 1.45rem;
-  font-weight: 700;
-  color: #261a33;
-}
-
-.section-count {
-  font-size: 0.85rem;
+/* Destaque padrão para conceitos e termos principais */
+.term-hl {
+  background-color: var(--hl-bg);
+  border-bottom: 2px solid var(--hl-border);
+  padding: 0.05rem 0.3rem;
+  border-radius: 4px;
   font-weight: 800;
-  color: #5e4387;
-  background-color: #ece3f5;
-  padding: 0.25rem 0.75rem;
-  border-radius: 9999px;
 }
 
-/* Grade de cartões responsiva */
+/* ==========================================================================
+   GRADE E BOTÕES DE SELEÇÃO DOS CADERNOS
+   ========================================================================== */
 .notebooks-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.35rem;
 }
 
@@ -165,160 +163,215 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 0.9rem;
   text-decoration: none;
-  background-color: #ffffff;
-  border: 2px solid #e3daef;
-  border-radius: 1.2rem;
-  padding: 1.5rem;
-  box-shadow: 0 8px 22px -12px rgba(38, 26, 51, 0.14);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  border-radius: 24px;
+  padding: 1.75rem 1.5rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+  position: relative;
+  overflow: hidden;
 }
 
-.notebook-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 30px -12px rgba(38, 26, 51, 0.22);
-}
-
-.card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
+.notebook-card:hover,
+.notebook-card:focus-visible {
+  transform: translateY(-5px);
 }
 
 .card-tag {
-  font-size: 0.72rem;
+  align-self: flex-start;
+  font-size: 0.74rem;
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  padding: 0.25rem 0.65rem;
-  border-radius: 0.5rem;
-}
-
-.card-icon {
-  font-size: 1.35rem;
-  line-height: 1;
+  letter-spacing: 0.07em;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.9rem;
 }
 
 .card-title {
-  font-family: 'Fredoka', sans-serif;
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: #261a33;
+  font-family: var(--font-title);
+  font-size: 1.32rem;
+  font-weight: 600;
   line-height: 1.25;
+  margin-bottom: 0.55rem;
 }
 
 .card-subtitle {
   font-size: 0.92rem;
   font-weight: 600;
-  color: #554369;
-  flex: 1;
+  opacity: 0.88;
+  margin-bottom: 1.35rem;
 }
 
 .card-action {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 800;
+  letter-spacing: 0.02em;
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  margin-top: 0.25rem;
+  margin-top: auto;
 }
 
-/* Temas individuais de cada cartão */
+/* --- Botão 1: ENEM / VESTIBULARES --- */
 .card-enem {
-  border-top: 5px solid #4d8b47;
+  background-color: var(--enem-bg);
+  color: var(--enem-text);
+  border: 2.5px solid var(--enem-border);
+  box-shadow: 0 8px 20px rgba(123, 94, 167, 0.14);
 }
+
+.card-enem:hover,
+.card-enem:focus-visible {
+  background-color: var(--enem-bg-hover);
+  box-shadow: 0 14px 28px rgba(123, 94, 167, 0.24);
+}
+
 .card-enem .card-tag {
-  background-color: #e3f2dd;
-  color: #2b5927;
+  background-color: var(--enem-accent-soft);
+  color: var(--enem-text);
 }
+
 .card-enem .card-action {
-  color: #2b5927;
-}
-.card-enem:hover {
-  border-color: #4d8b47;
+  color: var(--enem-border);
 }
 
+/* --- Botão 2: CONCURSO - RECEITA FEDERAL --- */
 .card-rfb {
-  border-top: 5px solid #3b7a9e;
+  background-color: var(--concurso-bg);
+  color: var(--concurso-text);
+  border: 2.5px solid var(--rfb-gold);
+  box-shadow: 0 8px 20px rgba(78, 54, 41, 0.18);
 }
+
+.card-rfb:hover,
+.card-rfb:focus-visible {
+  background-color: var(--concurso-bg-hover);
+  box-shadow: 0 14px 28px rgba(78, 54, 41, 0.28);
+}
+
 .card-rfb .card-tag {
-  background-color: #dcebf2;
-  color: #224d66;
+  background-color: rgba(232, 200, 114, 0.18);
+  color: var(--rfb-gold);
+  border: 1px solid rgba(232, 200, 114, 0.45);
 }
+
+.card-rfb .card-title,
 .card-rfb .card-action {
-  color: #224d66;
-}
-.card-rfb:hover {
-  border-color: #3b7a9e;
+  color: var(--rfb-gold);
 }
 
+/* --- Botão 3: CONCURSO - BANCO CENTRAL --- */
 .card-bcb {
-  border-top: 5px solid #8a5a0a;
+  background-color: var(--concurso-bg);
+  color: var(--concurso-text);
+  border: 2.5px solid var(--bcb-blue);
+  box-shadow: 0 8px 20px rgba(78, 54, 41, 0.18);
 }
+
+.card-bcb:hover,
+.card-bcb:focus-visible {
+  background-color: var(--concurso-bg-hover);
+  box-shadow: 0 14px 28px rgba(78, 54, 41, 0.28);
+}
+
 .card-bcb .card-tag {
-  background-color: #feefb8;
-  color: #5e3c04;
+  background-color: rgba(201, 216, 232, 0.18);
+  color: var(--bcb-blue);
+  border: 1px solid rgba(201, 216, 232, 0.45);
 }
+
+.card-bcb .card-title,
 .card-bcb .card-action {
-  color: #5e3c04;
-}
-.card-bcb:hover {
-  border-color: #8a5a0a;
+  color: var(--bcb-blue);
 }
 
+/* --- Botão 4: CONCURSO - CRP-RJ --- */
 .card-crp {
-  border-top: 5px solid #7b5ea7;
-}
-.card-crp .card-tag {
-  background-color: #ece3f5;
-  color: #4c3370;
-}
-.card-crp .card-action {
-  color: #4c3370;
-}
-.card-crp:hover {
-  border-color: #7b5ea7;
+  background-color: var(--concurso-bg);
+  color: var(--concurso-text);
+  border: 2.5px solid var(--crp-mint);
+  box-shadow: 0 8px 20px rgba(78, 54, 41, 0.18);
 }
 
-/* Caixa de aviso */
+.card-crp:hover,
+.card-crp:focus-visible {
+  background-color: var(--concurso-bg-hover);
+  box-shadow: 0 14px 28px rgba(78, 54, 41, 0.28);
+}
+
+.card-crp .card-tag {
+  background-color: rgba(203, 229, 216, 0.18);
+  color: var(--crp-mint);
+  border: 1px solid rgba(203, 229, 216, 0.45);
+}
+
+.card-crp .card-title,
+.card-crp .card-action {
+  color: var(--crp-mint);
+}
+
+/* ==========================================================================
+   CAIXA DE AVISO / NOTA FINAL
+   ========================================================================== */
 .notice-box {
-  background-color: #fffdf7;
-  border: 1.5px dashed #cbb9e3;
-  border-radius: 1.1rem;
-  padding: 1.25rem 1.5rem;
+  max-width: 780px;
+  margin: 0 auto;
+  background-color: rgba(237, 232, 237, 0.55);
+  border: 2px dashed var(--enem-accent-soft);
+  border-radius: 18px;
+  padding: 1.25rem 1.75rem;
+  text-align: center;
+}
+
+.notice-box p {
   font-size: 0.94rem;
   font-weight: 600;
-  color: #48365c;
-  text-align: center;
+  color: var(--text-muted);
 }
 
-/* Rodapé */
+/* ==========================================================================
+   RODAPÉ DISCRETO
+   ========================================================================== */
 .site-footer {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(218, 202, 221, 0.7);
   text-align: center;
-  padding-top: 0.5rem;
   font-size: 0.88rem;
   font-weight: 600;
-  color: #5e4b73;
+  color: var(--text-muted);
 }
 
 .site-footer a {
-  color: #5e4387;
+  color: var(--enem-border);
   font-weight: 800;
   text-decoration: none;
-  border-bottom: 1.5px solid currentColor;
+  border-bottom: 1.5px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
 }
 
-.site-footer a:hover {
-  color: #261a33;
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: var(--enem-text);
+  border-bottom-color: var(--enem-border);
 }
 
-@media (max-width: 600px) {
-  .page-wrapper {
-    padding: 1.5rem 1rem 2.5rem;
+/* ==========================================================================
+   RESPONSIVIDADE (SEM CARTÕES ISOLADOS NO GRID)
+   ========================================================================== */
+@media (max-width: 860px) {
+  .notebooks-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: 0 auto;
+    width: 100%;
   }
+
   .intro-card {
-    padding: 1.35rem 1.25rem;
+    padding: 1.4rem 1.35rem;
+  }
+
+  .notice-box {
+    padding: 1.1rem 1.25rem;
   }
 }
