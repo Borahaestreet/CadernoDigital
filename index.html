@@ -3,78 +3,371 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Caderno Digital | Portal de Estudos</title>
-  <meta name="description" content="Portal central do Caderno Digital com resumos para ENEM, Vestibulares, Receita Federal e Banco Central." />
-
+  <title>Caderno Digital - CRP-RJ • Banca FGV</title>
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brandblue: '#c4dae8',
+            brandbutter: '#feefb8',
+            brandchoco: '#432f2e',
+            creamlight: '#fcfaf2',
+            creamcard: '#fffdf7',
+          }
+        }
+      }
+    };
+  </script>
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <div class="page-wrapper">
-    <header class="site-header">
-      <h1 class="main-title">CADERNO DIGITAL</h1>
-      <div class="title-divider" aria-hidden="true"></div>
-    </header>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#c4dae8] selection:text-[#432f2e]">
+  <!-- Cabeçalho Fixo com Paleta Chocopie, Butter e Blue -->
+  <header class="sticky top-0 z-40 bg-[#432f2e] text-[#feefb8] border-b-2 border-[#c4dae8]/40 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+      <!-- Identidade do Caderno -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#feefb8] to-[#c4dae8] text-[#432f2e] font-extrabold text-xs flex items-center justify-center shadow-md shrink-0">
+          CRP
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-base sm:text-lg font-extrabold text-[#feefb8] tracking-tight">
+              Caderno Digital - CRP-RJ (5ª Região)
+            </h1>
+            <span class="px-2.5 py-0.5 rounded-md bg-[#c4dae8] text-[#432f2e] text-[11px] font-extrabold uppercase tracking-wider">
+              Banca FGV • Agente Administrativo
+            </span>
+          </div>
+          <p class="text-xs font-semibold text-[#e5dcc5]">
+            Trilha completa de Conhecimentos Gerais (4) e Específicos (4) • Prova: 28/02/2027
+          </p>
+        </div>
+      </div>
 
-    <main class="main-content">
-      <!-- Bloco introdutório centralizado com aviso de salvamento no navegador -->
-      <section class="intro-card" aria-label="Apresentação e funcionamento do Caderno Digital">
-        <p>
-          Criei este caderno por diversão para os meus próprios estudos e decidi compartilhar porque achei que ficou legal! Como um sistema com contas e banco de dados geraria custos para manter no ar, deixei tudo funcionando <span class="term-hl">100% gratuito direto no seu aparelho</span>.
-        </p>
-        <p>
-          Os conteúdos que estão aqui são frutos dos MEUS próprios resumos e/ou buscas na internet/IA para agilizar os estudos, porém, apesar de eu ter tentado inserir o máximo de informação, <span class="term-hl">NÃO substituem uma pesquisa e estudo intenso</span> dos assuntos: recomendo firmemente que tenha <span class="term-hl">outras formas de estudo ALÉM dessa</span>.
-        </p>
+      <!-- Controles Direitos: Alternador de Etapa, Busca e Progresso -->
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+        <div class="bg-[#2f201f] p-1 rounded-xl border border-[#feefb8]/20 flex items-center gap-1 flex-wrap">
+          <button
+            id="tab-guia"
+            type="button"
+            onclick="openHomePage()"
+            class="flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-extrabold transition-all flex items-center justify-center gap-1.5 bg-[#feefb8] text-[#432f2e] shadow-sm"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+            </svg>
+            <span>Guia Inicial</span>
+          </button>
+          <button
+            id="tab-gerais"
+            type="button"
+            onclick="switchModuleGroup('gerais')"
+            class="flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 text-[#feefb8]/85 hover:text-[#feefb8] hover:bg-[#432f2e]"
+          >
+            <span>Módulo I: Gerais</span>
+            <span id="badge-gerais" class="px-1.5 py-0.5 rounded bg-[#432f2e] text-[#c4dae8] font-mono text-[10px] font-bold">0/4</span>
+          </button>
+          <button
+            id="tab-especificos"
+            type="button"
+            onclick="switchModuleGroup('especificos')"
+            class="flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 text-[#feefb8]/85 hover:text-[#feefb8] hover:bg-[#432f2e]"
+          >
+            <span>Módulo II: Específicos</span>
+            <span id="badge-especificos" class="px-1.5 py-0.5 rounded bg-[#432f2e] text-[#feefb8] font-mono text-[10px] font-bold">0/4</span>
+          </button>
+        </div>
 
-        <div class="storage-alert">
-          <strong>💾 Como funciona o salvamento:</strong> todo o seu desempenho fica salvo <span class="term-hl">apenas no seu navegador</span>, sem precisar criar conta ou fazer login. Para não perder nada ao trocar de aparelho ou limpar o navegador, use o botão <span class="term-hl">Exportar progresso</span> dentro de cada caderno para baixar seu arquivo de segurança (<span class="term-hl">.json</span>).
+        <div class="relative w-full sm:w-64">
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Buscar conceito (ex: Sigilo, Crase, PODC)..."
+            autocomplete="off"
+            class="w-full bg-[#fffdf7] border border-[#c4dae8] focus:border-[#feefb8] focus:outline-none rounded-xl pl-9 pr-3 py-2 text-xs font-semibold text-[#432f2e] placeholder-[#432f2e]/55 transition-colors"
+          />
+          <svg class="w-4 h-4 text-[#432f2e]/70 absolute left-3 top-2.5 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
+          </svg>
+          <div id="search-results" class="hidden absolute right-0 mt-1.5 w-full sm:w-80 bg-[#fffdf7] border-2 border-[#432f2e]/20 rounded-xl shadow-2xl overflow-hidden z-50 max-h-72 overflow-y-auto"></div>
+        </div>
+
+        <div class="bg-[#2f201f] border border-[#feefb8]/20 rounded-xl px-3.5 py-2 flex flex-col justify-center min-w-[155px]">
+          <div class="flex items-center justify-between text-[11px] mb-1">
+            <span class="text-[#e5dcc5] font-semibold">Avanço Total</span>
+            <span id="progress-text" class="text-[#feefb8] font-mono font-bold">0/8 módulos (0%)</span>
+          </div>
+          <div class="w-full h-2 bg-[#432f2e] rounded-full overflow-hidden">
+            <div id="progress-bar" class="h-full bg-gradient-to-r from-[#c4dae8] to-[#feefb8] transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Linha do Tempo Interativa em SVG -->
+  <section id="timeline-section" aria-label="Linha do Tempo Interativa de Estudos" class="hidden border-b border-[#432f2e]/15 bg-[#e6eff5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#432f2e] animate-pulse"></span>
+          <h2 id="timeline-heading" class="text-xs sm:text-sm font-extrabold text-[#432f2e] tracking-wide">
+            Módulo I: Conhecimentos Gerais (4 Módulos Integrados • Banca FGV)
+          </h2>
+        </div>
+        <span class="text-xs font-semibold text-[#432f2e]/80">
+          Clique nos círculos da trilha abaixo para alternar entre os módulos
+        </span>
+      </div>
+
+      <div class="w-full overflow-x-auto pb-1">
+        <div class="min-w-[880px]">
+          <svg id="timeline-svg" viewBox="0 0 1160 212" class="w-full h-auto select-none">
+            <g id="svg-blocks-bg"></g>
+            <line id="svg-track-bg" x1="155" y1="95" x2="1005" y2="95" stroke="#c4dae8" stroke-width="6" stroke-linecap="round" />
+            <line id="svg-track-fg" x1="155" y1="95" x2="1005" y2="95" stroke="#432f2e" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.45" />
+            <g id="svg-nodes-container"></g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Área Principal -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <!-- PÁGINA 1: GUIA INICIAL E CHECKLIST COMPLETO DO EDITAL -->
+    <div id="home-page-container" class="animate-content space-y-6">
+      <section class="bg-gradient-to-br from-[#fffdf7] via-[#fcfaf2] to-[#edf4f8] border-2 border-[#c4dae8] rounded-2xl p-6 sm:p-9 shadow-lg relative overflow-hidden">
+        <div class="max-w-4xl space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-[#c4dae8]/65 border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold uppercase tracking-wider">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+            <span>Bem-vinda ao Caderno Digital - CRP-RJ • Banca FGV</span>
+          </div>
+
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-[#432f2e] tracking-tight leading-tight">
+            Guia Estratégico: Agente Administrativo (CRP-RJ)
+          </h2>
+
+          <p class="text-sm sm:text-base font-medium text-[#432f2e]/90 leading-relaxed">
+            Este caderno digital foi estruturado como um <span class="term-hl">roteiro de engenharia reversa do Edital nº 01/2026</span> do Conselho Regional de Psicologia do Rio de Janeiro (5ª Região), organizado pela banca <span class="term-hl">FGV</span>. Ele condensa a teoria direcionada à rotina administrativa da autarquia, esquemas visuais em SVG, pegadinhas recorrentes e questões inéditas comentadas, com leitura em áudio pela professora.
+          </p>
+
+          <p class="text-sm sm:text-base font-medium text-[#432f2e]/90 leading-relaxed">
+            A avaliação objetiva é composta por <span class="term-hl">60 questões de múltipla escolha</span> (30 de Conhecimentos Gerais e 30 de Conhecimentos Específicos) somadas a <span class="term-hl">1 prova discursiva (redação dissertativo-argumentativa de até 30 linhas, valendo 10 pontos)</span>. Data oficial da prova: <span class="term-hl">28 de fevereiro de 2027, das 13h às 17h</span>.
+          </p>
+
+          <div class="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <button
+              type="button"
+              onclick="switchModuleGroup('gerais')"
+              class="px-6 py-3.5 rounded-xl bg-[#c4dae8] hover:bg-[#b2cde0] border-2 border-[#432f2e]/25 text-[#432f2e] font-extrabold text-sm transition-all shadow-md flex items-center justify-center gap-2.5"
+            >
+              <span>Começar pelo Módulo I: Conhecimentos Gerais (4 Módulos)</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              onclick="switchModuleGroup('especificos')"
+              class="px-6 py-3.5 rounded-xl bg-[#432f2e] hover:bg-[#573e3d] text-[#feefb8] font-extrabold text-sm transition-all shadow-md flex items-center justify-center gap-2.5"
+            >
+              <span>Ir para o Módulo II: Conhecimentos Específicos (4 Módulos)</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </button>
+          </div>
         </div>
       </section>
 
-      <!-- Área de seleção dos cadernos -->
-      <section class="notebooks-section" aria-label="Escolha um caderno de estudos">
-        <div class="notebooks-grid">
-          <a href="enem/index.html" class="notebook-card card-enem">
-            <div class="card-tag">Vestibulares</div>
-            <h2 class="card-title">ENEM / VESTIBULARES</h2>
-            <p class="card-subtitle">Ciências da Natureza • Humanas • Linguagens • Matemática</p>
-            <span class="card-action">Abrir caderno &rarr;</span>
-          </a>
+      <!-- Tutorial em 3 Passos -->
+      <section class="space-y-4">
+        <div class="flex items-center gap-2.5">
+          <span class="w-2.5 h-6 rounded-full bg-[#432f2e]"></span>
+          <h3 class="text-lg sm:text-xl font-extrabold text-[#432f2e] tracking-tight">
+            Tutorial: Como Utilizar a Plataforma em 3 Passos
+          </h3>
+        </div>
 
-          <a href="receita-federal/index.html" class="notebook-card card-rfb">
-            <div class="card-tag">Concurso Público</div>
-            <h2 class="card-title">CONCURSO: RECEITA FEDERAL</h2>
-            <p class="card-subtitle">Banca FGV • Auditor e Analista</p>
-            <span class="card-action">Abrir caderno &rarr;</span>
-          </a>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="bg-[#fffdf7] border-2 border-[#432f2e]/15 rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-[#feefb8] border border-[#432f2e]/25 text-[#432f2e] font-mono text-base font-extrabold flex items-center justify-center shrink-0">1</span>
+                <h4 class="text-base font-extrabold text-[#432f2e] leading-snug">Estudo Ativo e Áudio</h4>
+              </div>
+              <p class="text-sm font-medium text-[#432f2e]/90 leading-relaxed">
+                Alterne entre os módulos pela <span class="term-hl">linha do tempo interativa em SVG</span>, ouça a <span class="term-hl">explicação em áudio</span> da professora e analise os esquemas visuais. Ao concluir, clique em <span class="term-hl">Marcar Módulo como Concluído</span>.
+              </p>
+            </div>
+            <div class="pt-2.5 border-t border-[#432f2e]/15 text-xs text-[#432f2e] font-bold">
+              Foco: Assimilação rápida das regras da FGV.
+            </div>
+          </div>
 
-          <a href="banco-central/index.html" class="notebook-card card-bcb">
-            <div class="card-tag">Concurso Público</div>
-            <h2 class="card-title">CONCURSO: BANCO CENTRAL</h2>
-            <p class="card-subtitle">Banca Cebraspe • Analista e Técnico</p>
-            <span class="card-action">Abrir caderno &rarr;</span>
-          </a>
+          <div class="bg-[#fffdf7] border-2 border-[#c4dae8] rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-[#c4dae8] border border-[#432f2e]/25 text-[#432f2e] font-mono text-base font-extrabold flex items-center justify-center shrink-0">2</span>
+                <h4 class="text-base font-extrabold text-[#432f2e] leading-snug">Letra da Lei e Resoluções</h4>
+              </div>
+              <p class="text-sm font-medium text-[#432f2e]/90 leading-relaxed">
+                Para as 10 questões de Legislação Institucional e Ética, complemente com a leitura da <span class="term-hl">Lei nº 5.766/1971</span>, do <span class="term-hl">Decreto nº 79.822/1977</span>, do <span class="term-hl">Código de Ética (Res. 010/2005)</span> e das resoluções do CFP cobradas no edital.
+              </p>
+            </div>
+            <div class="pt-2.5 border-t border-[#432f2e]/15 text-xs text-[#432f2e] font-bold">
+              Foco: Prazos, competências e vedações éticas.
+            </div>
+          </div>
+
+          <div class="bg-[#fffdf7] border-2 border-[#432f2e]/15 rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-[#432f2e] text-[#feefb8] font-mono text-base font-extrabold flex items-center justify-center shrink-0">3</span>
+                <h4 class="text-base font-extrabold text-[#432f2e] leading-snug">Checklist e Questões</h4>
+              </div>
+              <p class="text-sm font-medium text-[#432f2e]/90 leading-relaxed">
+                Marque seu avanço tópico por tópico no <span class="term-hl">checklist logo abaixo</span> e resolva os <span class="term-hl">estudos de caso comentados</span> ao final de cada módulo.
+              </p>
+            </div>
+            <div class="pt-2.5 border-t border-[#432f2e]/15 text-xs text-[#432f2e] font-bold">
+              Foco: Controle completo do edital e velocidade de prova.
+            </div>
+          </div>
         </div>
       </section>
 
-      <!-- Bloco de aviso / nota final -->
-      <aside class="notice-box" aria-label="Aviso importante">
-        <p>
-          Deixo claro que não sou nenhuma expert em TI ou IA, fiz isso tudo apenas para mim e porque acho divertido. Não me odeiem se tiver algo errado; aceito dicas e críticas. Caso queiram algum outro concurso ou vestibular específico, podem pedir!
-        </p>
-      </aside>
-    </main>
+      <!-- Mapa Rápido dos 8 Módulos -->
+      <section class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="bg-[#fffdf7] border-2 border-[#c4dae8] rounded-2xl p-5 sm:p-6 space-y-3 shadow-sm">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-lg bg-[#c4dae8] text-[#432f2e] text-xs font-extrabold">MÓDULO I • GERAIS</span>
+            <span class="text-xs text-[#432f2e]/75 font-mono font-bold">30 Questões</span>
+          </div>
+          <h4 class="text-base font-extrabold text-[#432f2e]">Conhecimentos Gerais (G1 a G4)</h4>
+          <ul class="text-xs sm:text-sm font-medium text-[#432f2e]/90 space-y-1.5 list-disc list-inside">
+            <li><span class="font-extrabold text-[#432f2e]">G1:</span> Língua Portuguesa FGV (15 questões)</li>
+            <li><span class="font-extrabold text-[#432f2e]">G2:</span> Raciocínio Lógico (5 questões)</li>
+            <li><span class="font-extrabold text-[#432f2e]">G3:</span> Legislação Conselhos, Cadastro e Documentos</li>
+            <li><span class="font-extrabold text-[#432f2e]">G4:</span> Ética, CPD, Estatutos, Estágio e Mediação (10 q.)</li>
+          </ul>
+          <button type="button" onclick="switchModuleGroup('gerais')" class="w-full mt-2 py-2.5 rounded-xl bg-[#c4dae8]/60 hover:bg-[#c4dae8] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold transition-colors">
+            Abrir Trilha do Módulo I →
+          </button>
+        </div>
 
-    <!-- Rodapé discreto -->
-    <footer class="site-footer">
-      <p>
-        Em caso de erros comunicar no meu twitter/X:
-        <a href="https://x.com/borahaestreet" target="_blank" rel="noopener noreferrer">@borahaestreet</a>
-      </p>
-    </footer>
+        <div class="bg-[#fffdf7] border-2 border-[#f2dc94] rounded-2xl p-5 sm:p-6 space-y-3 shadow-sm">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-lg bg-[#feefb8] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold">MÓDULO II • ESPECÍFICOS</span>
+            <span class="text-xs text-[#432f2e]/75 font-mono font-bold">30 Questões</span>
+          </div>
+          <h4 class="text-base font-extrabold text-[#432f2e]">Conhecimentos Específicos (E1 a E4)</h4>
+          <ul class="text-xs sm:text-sm font-medium text-[#432f2e]/90 space-y-1.5 list-disc list-inside">
+            <li><span class="font-extrabold text-[#432f2e]">E1:</span> Administração Geral e Pública (PODC e Atos)</li>
+            <li><span class="font-extrabold text-[#432f2e]">E2:</span> Arquivologia, Protocolo, Redação Oficial e Atendimento</li>
+            <li><span class="font-extrabold text-[#432f2e]">E3:</span> Materiais, Patrimônio, Finanças e Lei nº 14.133/2021</li>
+            <li><span class="font-extrabold text-[#432f2e]">E4:</span> Informática Aplicada e Rotinas do CRP-RJ</li>
+          </ul>
+          <button type="button" onclick="switchModuleGroup('especificos')" class="w-full mt-2 py-2.5 rounded-xl bg-[#feefb8] hover:bg-[#f9e396] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold transition-colors">
+            Abrir Trilha do Módulo II →
+          </button>
+        </div>
+
+        <div class="bg-[#432f2e] text-[#feefb8] border-2 border-[#432f2e] rounded-2xl p-5 sm:p-6 flex flex-col justify-between space-y-4 shadow-md">
+          <div class="space-y-3">
+            <div class="flex items-center gap-2 text-[#c4dae8] text-xs font-extrabold uppercase tracking-wider">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span>Raio-X do Certame (CRP-RJ)</span>
+            </div>
+            <h4 class="text-base font-extrabold text-[#feefb8]">Distribuição de Peso e Estratégia</h4>
+            <p class="text-xs sm:text-sm font-medium text-[#f5ecd2] leading-relaxed">
+              Na prova de <span class="px-1.5 py-0.5 rounded bg-[#feefb8] text-[#432f2e] font-bold">Agente Administrativo (Nível Médio)</span>, cada questão objetiva vale 1,0 ponto (60 pontos no total), e a <span class="px-1.5 py-0.5 rounded bg-[#c4dae8] text-[#432f2e] font-bold">Prova Discursiva</span> vale até 10 pontos (mínimo de 5,0 para aprovação).
+            </p>
+            <p class="text-xs sm:text-sm font-medium text-[#e5dcc5] leading-relaxed">
+              Critério de aprovação na objetiva: acertar no mínimo <strong class="text-[#feefb8]">50% da prova</strong> e <strong class="text-[#feefb8]">não zerar nenhuma disciplina</strong>.
+            </p>
+          </div>
+          <div class="text-[11px] font-semibold text-[#c4dae8] border-t border-[#feefb8]/20 pt-3">
+            Remuneração: <strong class="text-[#feefb8]">R$ 3.077,42</strong> • Jornada: 40h semanais (CLT).
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 4: CHECKLIST VERTICALIZADO DO EDITAL (ABRIR E FECHAR) -->
+      <section id="edital-checklist-section" class="space-y-4 mt-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#fffdf7] border-2 border-[#432f2e]/15 rounded-2xl p-5 shadow-sm">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2.5">
+              <span class="w-2.5 h-6 rounded-full bg-[#432f2e]"></span>
+              <h3 class="text-lg sm:text-xl font-extrabold text-[#432f2e] tracking-tight">
+                Checklist Completo do Edital (Tópico por Tópico)
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm font-medium text-[#432f2e]/80">
+              Clique em uma disciplina para abrir ou fechar os tópicos. Seu progresso fica salvo automaticamente no navegador.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:items-end gap-1.5 min-w-[220px]">
+            <div class="flex items-center justify-between sm:justify-end gap-3 text-xs w-full">
+              <span class="font-bold text-[#432f2e]/75">Progresso do Edital:</span>
+              <span id="checklist-progress-text" class="font-mono font-extrabold text-[#432f2e]">0/0 (0%)</span>
+            </div>
+            <div class="w-full h-2.5 bg-[#e6eff5] rounded-full overflow-hidden border border-[#432f2e]/15">
+              <div id="checklist-progress-bar" class="h-full bg-[#432f2e] transition-all duration-300" style="width: 0%"></div>
+            </div>
+            <div class="flex items-center gap-2 pt-1">
+              <button type="button" onclick="toggleAllAccordions(true)" class="text-[11px] font-extrabold text-[#432f2e] hover:underline">
+                Abrir todos
+              </button>
+              <span class="text-[#432f2e]/40">•</span>
+              <button type="button" onclick="toggleAllAccordions(false)" class="text-[11px] font-extrabold text-[#432f2e] hover:underline">
+                Fechar todos
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="edital-accordion-container" class="space-y-3"></div>
+      </section>
+    </div>
+
+    <!-- PÁGINA 2: CONTEÚDO DETALHADO DO MÓDULO SELECIONADO -->
+    <div id="study-container" class="hidden animate-content space-y-6"></div>
+  </main>
+
+  <footer class="border-t-2 border-[#432f2e]/15 bg-[#f3ede0] py-5 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-semibold text-[#432f2e]/80">
+      <p>Caderno Digital - CRP-RJ (5ª Região) • Cargo: Agente Administrativo • Banca FGV • Edital nº 01/2026.</p>
+      <button id="reset-progress-btn" type="button" class="text-[#432f2e] hover:text-rose-700 font-bold transition-colors underline underline-offset-4">
+        Reiniciar progresso salvo
+      </button>
+    </div>
+  </footer>
+
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div id="toast-inner" class="bg-[#432f2e] border-2 border-[#feefb8] text-[#feefb8] px-4 py-3 rounded-xl shadow-2xl text-xs font-bold flex items-center gap-2.5">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#c4dae8]"></span>
+      <span id="toast-msg">Progresso atualizado!</span>
+    </div>
   </div>
+
+  <script src="roteiros.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
