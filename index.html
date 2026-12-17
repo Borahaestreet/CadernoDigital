@@ -5,93 +5,81 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Caderno Digital | Portal de Estudos</title>
   <meta name="description" content="Portal central do Caderno Digital com resumos para ENEM, Vestibulares, Receita Federal, Banco Central e CRP-RJ." />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="page-wrapper">
     <header class="site-header">
-      <div class="header-badge">Caderno Digital</div>
-      <h1 class="main-title">Portal de Estudos</h1>
+      <span class="stationery-badge">Papelaria Digital de Estudos</span>
+      <h1 class="main-title">CADERNO DIGITAL</h1>
       <div class="title-divider" aria-hidden="true"></div>
-      <p class="header-subtitle">Resumos estruturados, mapas mentais, questões e roteiros de áudio para vestibulares e concursos públicos.</p>
     </header>
 
     <main class="main-content">
+      <!-- Bloco introdutório centralizado com aviso de salvamento no navegador -->
       <section class="intro-card" aria-label="Apresentação e funcionamento do Caderno Digital">
         <p>
-          Criei este caderno para os meus próprios estudos e decidi compartilhar porque achei que ficou bem funcional. Como um sistema com contas e banco de dados geraria custos para manter no ar, deixei tudo funcionando <span class="term-hl">100% gratuito direto no seu aparelho</span>.
+          Criei este caderno por diversão para os meus próprios estudos e decidi compartilhar porque achei que ficou legal! Como um sistema com contas e banco de dados geraria custos para manter no ar, deixei tudo funcionando <span class="term-hl">100% gratuito direto no seu aparelho</span>.
         </p>
         <p>
-          Os conteúdos reunidos aqui são fruto dos meus próprios resumos e pesquisas para agilizar os estudos; porém, apesar de buscar reunir o máximo de informação, eles <span class="term-hl">não substituem uma pesquisa e estudo aprofundado</span> dos assuntos, sendo recomendável manter <span class="term-hl">outras frentes de estudo além desta</span>.
+          Os conteúdos que estão aqui são frutos dos MEUS próprios resumos e/ou buscas na internet/IA para agilizar os estudos, porém, apesar de eu ter tentado inserir o máximo de informação, <span class="term-hl">NÃO substituem uma pesquisa e estudo intenso</span> dos assuntos: recomendo firmemente que tenha <span class="term-hl">outras formas de estudo ALÉM dessa</span>.
         </p>
 
         <div class="storage-alert">
-          <strong>Como funciona o salvamento:</strong> todo o seu desempenho fica salvo <span class="term-hl">apenas no seu navegador</span>, sem necessidade de criar conta ou fazer login. Para não perder nada ao trocar de aparelho ou limpar o navegador, use a opção de <span class="term-hl">exportar progresso</span> dentro de cada caderno e guarde seu arquivo de segurança (<span class="term-hl">.json</span>).
+          <strong>💾 Como funciona o salvamento:</strong> todo o seu desempenho fica salvo <span class="term-hl">apenas no seu navegador</span>, sem precisar criar conta ou fazer login. Para não perder nada ao trocar de aparelho ou limpar o navegador, use o botão <span class="term-hl">Exportar progresso</span> dentro de cada caderno para baixar seu arquivo de segurança (<span class="term-hl">.json</span>).
         </div>
       </section>
 
+      <!-- Área de seleção dos cadernos -->
       <section class="notebooks-section" aria-label="Escolha um caderno de estudos">
-        <div class="section-heading-row">
-          <h2 class="section-heading">Escolha o seu caderno</h2>
-          <span class="section-count">4 cadernos disponíveis</span>
-        </div>
-
         <div class="notebooks-grid">
           <a href="enem/index.html" class="notebook-card card-enem">
-            <div class="card-top">
-              <span class="card-tag">Vestibulares</span>
-              <span class="card-icon" aria-hidden="true">📚</span>
-            </div>
-            <h3 class="card-title">ENEM e Vestibulares</h3>
-            <p class="card-subtitle">Ciências da Natureza, Humanas, Linguagens e Matemática com mapas mentais e áudio.</p>
-            <span class="card-action">Abrir caderno →</span>
+            <div class="card-tag">Vestibulares</div>
+            <h2 class="card-title">ENEM / VESTIBULARES</h2>
+            <p class="card-subtitle">Ciências da Natureza • Humanas • Linguagens • Matemática</p>
+            <span class="card-action">Abrir caderno &rarr;</span>
           </a>
 
           <a href="receita-federal/index.html" class="notebook-card card-rfb">
-            <div class="card-top">
-              <span class="card-tag">Concurso Público</span>
-              <span class="card-icon" aria-hidden="true">🏛️</span>
-            </div>
-            <h3 class="card-title">Receita Federal (RFB)</h3>
-            <p class="card-subtitle">Banca FGV: Contabilidade, Direito Tributário, Legislação, Dados e IA.</p>
-            <span class="card-action">Abrir caderno →</span>
+            <div class="card-tag">Concurso Público</div>
+            <h2 class="card-title">CONCURSO: RECEITA FEDERAL</h2>
+            <p class="card-subtitle">Banca FGV • Auditor e Analista</p>
+            <span class="card-action">Abrir caderno &rarr;</span>
           </a>
 
           <a href="banco-central/index.html" class="notebook-card card-bcb">
-            <div class="card-top">
-              <span class="card-tag">Concurso Público</span>
-              <span class="card-icon" aria-hidden="true">🏦</span>
-            </div>
-            <h3 class="card-title">Banco Central (BCB)</h3>
-            <p class="card-subtitle">Banca FGV: Sistema Financeiro Nacional, Economia, Política Monetária e Finanças.</p>
-            <span class="card-action">Abrir caderno →</span>
+            <div class="card-tag">Concurso Público</div>
+            <h2 class="card-title">CONCURSO: BANCO CENTRAL</h2>
+            <p class="card-subtitle">Banca FGV • Analista e Técnico</p>
+            <span class="card-action">Abrir caderno &rarr;</span>
           </a>
 
           <a href="crp-rj/index.html" class="notebook-card card-crp">
-            <div class="card-top">
-              <span class="card-tag">Concurso Público</span>
-              <span class="card-icon" aria-hidden="true">📋</span>
-            </div>
-            <h3 class="card-title">CRP-RJ (5ª Região)</h3>
-            <p class="card-subtitle">Banca FGV: Agente Administrativo, Legislação Institucional, Ética e Rotinas.</p>
-            <span class="card-action">Abrir caderno →</span>
+            <div class="card-tag">Concurso Público</div>
+            <h2 class="card-title">CONCURSO: CRP-RJ</h2>
+            <p class="card-subtitle">Banca FGV • Agente Administrativo</p>
+            <span class="card-action">Abrir caderno &rarr;</span>
           </a>
         </div>
       </section>
 
+      <!-- Bloco de aviso / nota final -->
       <aside class="notice-box" aria-label="Aviso importante">
         <p>
-          Este projeto foi construído para apoiar minha própria rotina de estudos e pode conter ajustes pontuais. Dicas, correções e sugestões de novos cadernos são sempre bem-vindas.
+          Deixo claro que não sou nenhuma expert em TI ou IA, fiz isso tudo apenas para mim e porque acho divertido. Não me odeiem se tiver algo errado; aceito dicas e críticas. Caso queiram algum outro concurso ou vestibular específico, podem pedir!
         </p>
       </aside>
     </main>
 
+    <!-- Rodapé discreto -->
     <footer class="site-footer">
       <p>
-        Em caso de erros, comunique no meu perfil no X:
+        Em caso de erros comunicar no meu twitter/X:
         <a href="https://x.com/borahaestreet" target="_blank" rel="noopener noreferrer">@borahaestreet</a>
       </p>
     </footer>
