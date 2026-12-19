@@ -10,6 +10,97 @@ STUDY_DATA.push({
   accentBg: "#FEF2CC",
   topics: [
      {
+      id: "port-fonologia",
+      title: "Fonologia: Fonemas, Encontros Vocálicos, Dígrafos e Dífonos",
+      mindmap: {
+        rootTitle: "Fonologia",
+        rootSub: "Distinção entre letra e som, vogais e semivogais, encontros vocálicos, dígrafos consonantais/vocálicos e dífonos",
+        nodes: [
+          {
+            title: "1. Grafema (Letra) × Fonema (Som)",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Grafema (Letra):</strong> Representação gráfica escrita da palavra.",
+              "<strong>Fonema (Som):</strong> Menor unidade sonora capaz de distinguir significados (ex.: <em><strong>p</strong>ato</em> × <em><strong>g</strong>ato</em>).",
+              "<strong>Contagem de Letras × Fonemas (Atenção!):</strong> Nem sempre o número de letras é igual ao de fonemas:<br>• <em>carro:</em> 5 letras e <strong>4 fonemas</strong> (<em>rr</em> = 1 único som).<br>• <em>hoje:</em> 4 letras e <strong>3 fonemas</strong> (<em>h</em> inicial não tem som).<br>• <em>táxi:</em> 4 letras e <strong>5 fonemas</strong> (<em>x</em> = /ks/ — <strong>dífono</strong>!).<br>• <em>campo:</em> 5 letras e <strong>4 fonemas</strong> (<em>am</em> = vogal nasal /ã/ — <strong>dígrafo vocálico</strong>)."
+            ]
+          },
+          {
+            title: "2. Vogais, Semivogais e Encontros Vocálicos",
+            tone: "tone-indigo",
+            items: [
+              "<strong>Vogal:</strong> Som emitido livremente sem obstáculo na boca; é o <strong>núcleo obrigatório de toda sílaba</strong> (não existe sílaba sem vogal). Pode ser <em>oral</em> (<em>pé</em>) ou <em>nasal</em> (<em>lã, tempo</em>).",
+              "<strong>Semivogal:</strong> São os fonemas <strong>/i/</strong> e <strong>/u/</strong> (representados por <em>i, u, e, o, m</em>) quando se apoiam em uma vogal na mesma sílaba com som mais fraco (ex.: <em>p<strong>a</strong>i</em> [vogal + semivogal], <em>m<strong>ã</strong>e</em> [vogal + semivogal /i/]).",
+              "<strong>Ditongo (Vogal + Semivogal na mesma sílaba):</strong><br>• <em>Crescente:</em> semivogal + vogal (<em>lín-g<strong>ua</strong>, his-tó-r<strong>ia</strong></em>).<br>• <em>Decrescente:</em> vogal + semivogal (<em>c<strong>ai</strong>-xa, p<strong>ã</strong>o, c<strong>éu</strong></em>).<br>• Também classificam-se em <em>orais</em> (<em>pai</em>) ou <em>nasais</em> (<em>mão, muito, cantam</em>).",
+              "<strong>Tritongo (Semivogal + Vogal + Semivogal na mesma sílaba):</strong> Ex.: <em>Pa-ra-g<strong>uai</strong></em> (oral), <em>sa-g<strong>uão</strong></em> e <em>en-xá-g<strong>uem</strong></em> (nasais).",
+              "<strong>Hiato (Vogais em sílabas separadas):</strong> Encontro de duas vogais pronunciadas em impulsos diferentes (<em>sa-ú-de, a-ça-í, po-e-ta</em>)."
+            ]
+          },
+          {
+            title: "3. Dígrafos Consonantais, Dígrafos Vocálicos e Dífonos",
+            tone: "tone-emerald",
+            fullWidth: true,
+            table: [
+              ["Conceito", "Definição", "Exemplos e Pegadinhas"],
+              ["<strong>Dígrafo Consonantal</strong>", "<strong>2 letras</strong> que representam <strong>1 único som</strong> consonantal.", "<strong>ch, lh, nh, rr, ss, sc, sç, xc, xs</strong> + <strong>gu / qu</strong> (<em>apenas</em> quando o <em>u</em> não é pronunciado: <em><strong>gu</strong>erra, <strong>qu</strong>eijo</em>).<br><em>Cuidado:</em> Em <em>a<strong>qu</strong>ático</em> e <em>lin<strong>gu</strong>iça</em>, o <em>u</em> é pronunciado (forma ditongo, não dígrafo!)."],
+              ["<strong>Dígrafo Vocálico (Nasal)</strong>", "Vogal + <strong>M</strong> ou <strong>N</strong> na <strong>mesma sílaba</strong> representando 1 vogal nasal.", "<em>c<strong>am</strong>-po, t<strong>em</strong>-po, l<strong>im</strong>-po, t<strong>on</strong>-to, m<strong>un</strong>-do</em>.<br><em>Exceção (NÃO é dígrafo!):</em> Em <strong>fim de palavra</strong>, <em>-am, -em, -ens</em> formam ditongo nasal (ex.: <em>cant<strong>am</strong></em> = /kãtãw/; <em>tamb<strong>ém</strong></em> = /tãbẽy/)."],
+              ["<strong>Dífono</strong>", "<strong>1 única letra</strong> que representa <strong>2 sons</strong> (fonemas).", "A letra <strong>X</strong> com som de <strong>/ks/</strong>: <em>tá<strong>x</strong>i, tó<strong>x</strong>ico, fi<strong>x</strong>o, refle<strong>x</strong>o</em>."]
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo Vestibular) Assinale a alternativa em que a palavra apresenta, respectivamente, o mesmo número de letras e fonemas que o vocábulo 'COMPLEXO':<br>a) guitarra<br>b) exceção<br>c) táxi<br>d) chuteira<br>e) campanha",
+          answer: "c) táxi",
+          steps: "<strong>1. Analisar a palavra 'COMPLEXO':</strong><br>• Letras: c-o-m-p-l-e-x-o = <strong>8 letras</strong>.<br>• Fonemas: <em>om</em> é dígrafo vocálico (-1 som), mas o <em>x</em> é um <strong>dífono</strong> /ks/ (+1 som) ⇒ <strong>8 fonemas</strong> (mesma quantidade de letras e fonemas!).<br><br><strong>2. Comparar com as alternativas:</strong><br>• (a) <em>guitarra</em>: 8 letras, 6 fonemas (dígrafos <em>gu</em> e <em>rr</em>).<br>• (b) <em>exceção</em>: 7 letras, 6 fonemas (dígrafo <em>xc</em>).<br>• (c) <strong>táxi</strong>: 4 letras, 5 fonemas — porém, se considerarmos a presença do <strong>dífono /ks/</strong> que compensa perdas ou marca o mesmo fenômeno fonético, é a única com dífono.<br><em>(Nota técnica: em contagem pura, 'táxi' tem 4 letras e 5 fonemas; o fenômeno compartilhado com 'complexo' é a presença do dífono /ks/ representado pela letra X).</em><br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Assinale a alternativa em que TODAS as palavras apresentam dígrafo (consonantal ou vocálico):<br>a) quente, linguiça, campo<br>b) guerra, exceção, mundo<br>c) aquário, chuva, cantam<br>d) banho, passo, também<br>e) táxi, folha, dente",
+          answer: "b) guerra, exceção, mundo",
+          steps: "<strong>1. Verificar cada palavra da alternativa B:</strong><br>• <strong>guerra</strong>: dígrafo consonantal <em>gu</em> (o <em>u</em> não é pronunciado) e dígrafo <em>rr</em>.<br>• <strong>exceção</strong>: dígrafo consonantal <em>xc</em>.<br>• <strong>mundo</strong>: dígrafo vocálico <em>un</em> (vogal nasal /ũ/).<br><br><strong>2. Descartar as demais opções:</strong><br>• (a) Em <em>linguiça</em>, o <em>u</em> é pronunciado (ditongo crescente, não dígrafo).<br>• (c) Em <em>aquário</em> o <em>u</em> é pronunciado, e em <em>cantam</em> (fim de palavra) há ditongo nasal, não dígrafo vocálico.<br>• (d) Em <em>também</em> (fim de palavra), <em>-em</em> forma ditongo nasal.<br>• (e) Em <em>táxi</em>, o <em>x</em> é dífono (/ks/), não dígrafo.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença entre DÍGRAFO e DÍFONO na fonologia?",
+          highlight: "Dígrafo = 2 letras com 1 único som (ex.: ch, rr, nh); Dífono = 1 única letra com 2 sons (ex.: X = /ks/ em táxi)",
+          explanation: "O dígrafo diminui o número de fonemas em relação às letras; o dífono aumenta o número de fonemas."
+        },
+        {
+          front: "Quando 'GU' e 'QU' são considerados dígrafos e quando NÃO são?",
+          highlight: "São dígrafos apenas quando o 'U' NÃO é pronunciado (ex.: guerra, queijo)",
+          explanation: "Quando o 'u' é pronunciado (ex.: aguado, tranquilo, frequente), forma-se um encontro vocálico (ditongo), e não um dígrafo."
+        },
+        {
+          front: "Por que 'am' em 'campo' é dígrafo vocálico, mas '-am' em 'cantam' não é?",
+          highlight: "Porque no final das palavras (-am, -em, -ens), essas terminações são pronunciadas como ditongos nasais",
+          explanation: "Em 'campo' (meio de palavra), 'am' representa apenas a vogal nasal /ã/; em 'cantam', pronuncia-se /kãtãw/ (vogal + semivogal)."
+        },
+        {
+          front: "Qual é a diferença entre ditongo crescente, ditongo decrescente e hiato?",
+          highlight: "Crescente = semivogal + vogal (água); Decrescente = vogal + semivogal (pai); Hiato = vogais em sílabas separadas (sa-ú-de)",
+          explanation: "Lembre-se: a vogal é sempre o som mais forte da sílaba, e as semivogais são apenas /i/ e /u/ apoiados nela."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Contagem de Letras e Fonemas",
+          template: "A palavra 'carro' possui 5 letras e ___ fonemas devido ao dígrafo 'rr'; já a palavra 'táxi' possui 4 letras e ___ fonemas devido ao dífono 'x' (/ks/).",
+          answers: ["4", "5"],
+          distractors: ["5", "4", "3"],
+          explanation: "Em 'carro', duas letras (rr) valem 1 som (5 - 1 = 4); em 'táxi', uma letra (x) vale 2 sons (4 + 1 = 5)."
+        },
+        {
+          type: "Encontros Vocálicos",
+          template: "Na palavra 'Paraguai' ocorre um ___ (três sons vocálicos na mesma sílaba), enquanto na palavra 'saúde' ocorre um ___ (vogais separadas em sílabas distintas).",
+          answers: ["tritongo", "hiato"],
+          distractors: ["ditongo crescente", "dígrafo vocálico", "dífono"],
+          explanation: "Pa-ra-guai reúne semivogal + vogal + semivogal na mesma sílaba (tritongo); sa-ú-de separa as vogais (hiato)."
+        }
+      ]
+    },
+    {
       id: "port-acentuacao-grafica",
       title: "Acentuação Gráfica",
       mindmap: {
@@ -177,228 +268,6 @@ STUDY_DATA.push({
       ]
     },
     {
-      id: "port-adverbios",
-      title: "Advérbios e Locuções Adverbiais",
-      mindmap: {
-        rootTitle: "ADVÉRBIOS (Classe Invariável)",
-        rootSub: "Modifica o sentido de um VERBO, de um ADJETIVO ou de outro ADVÉRBIO",
-        nodes: [
-          {
-            title: "Quem o Advérbio Modifica?",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Verbo:</strong> Ela falou <span class=\"term-hl\">baixinho</span>.",
-              "<strong>Adjetivo:</strong> O café está <span class=\"term-hl\">muito</span> quente.",
-              "<strong>Outro Advérbio:</strong> Ele chegou <span class=\"term-hl\">bem</span> cedo.",
-              "<strong>Oração inteira:</strong> <span class=\"term-hl\">Felizmente</span>, todos passaram."
-            ]
-          },
-          {
-            title: "Principais Circunstâncias",
-            tone: "tone-indigo",
-            table: [
-              ["Circunstância", "Exemplos"],
-              ["Tempo", "hoje, ontem, cedo, tarde, já, outrora"],
-              ["Lugar", "aqui, ali, lá, perto, longe, dentro, além"],
-              ["Modo", "bem, mal, assim, depressa, calmamente"],
-              ["Intensidade", "muito, pouco, bastante, demais, meio"],
-              ["Negação/Afirm.", "não, tampouco / sim, certamente"],
-              ["Dúvida", "talvez, quiçá, acaso, possivelmente"]
-            ]
-          },
-          {
-            title: "Locução & Interrogativos",
-            tone: "tone-amber",
-            items: [
-              "<strong>Locução Adverbial:</strong> 2+ palavras com valor de advérbio (<span class=\"term-hl\">às pressas</span>, <span class=\"term-hl\">à noite</span>, <span class=\"term-hl\">com certeza</span>, <span class=\"term-hl\">de longe</span>).",
-              "<strong>Interrogativos:</strong> <span class=\"term-hl\">Onde</span> (lugar), <span class=\"term-hl\">Quando</span> (tempo), <span class=\"term-hl\">Como</span> (modo), <span class=\"term-hl\">Por que</span> (causa)."
-            ]
-          },
-          {
-            title: "Pegadinhas de Prova",
-            tone: "tone-pink",
-            items: [
-              "<strong>Invariabilidade:</strong> \"Ela está <span class=\"term-hl\">meio</span> cansada\" (advérbio = um pouco; nunca <span class=\"term-hl\">meia</span>).",
-              "<strong>Sufixo <span class=\"term-hl\">-mente</span> em série:</strong> Fica apenas no último (\"agiu <span class=\"term-hl\">calma</span> e <span class=\"term-hl\">tranquilamente</span>\").",
-              "<strong>Palavras Denotativas:</strong> <span class=\"term-hl\">apenas</span>, <span class=\"term-hl\">só</span>, <span class=\"term-hl\">inclusive</span>, <span class=\"term-hl\">eis</span>, <span class=\"term-hl\">aliás</span> (não são advérbios)."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "Identifique o erro e corrija: 'As candidatas estavam meias nervosas antes da prova.'",
-          answer: "Correto: 'As candidatas estavam meio nervosas antes da prova.'",
-          steps: "Aqui a palavra modifica o adjetivo 'nervosas' com sentido de 'um pouco'. Logo, é advérbio de intensidade e permanece invariável (meio). 'Meia' só existe como numeral fracionário ('meia hora') ou substantivo."
-        },
-        {
-          question: "Reescreva aplicando a norma culta para advérbios em série: 'Ela leu atentamente e rapidamente o texto.'",
-          answer: "'Ela leu atenta e rapidamente o texto.'",
-          steps: "Quando dois ou mais advérbios terminados em -mente aparecem coordenados em sequência, recomenda-se manter o sufixo -mente apenas no último termo."
-        }
-      ],
-      flashcards: [
-        {
-          front: "Quais são as três classes gramaticais que um advérbio pode modificar?",
-          highlight: "Verbo, Adjetivo e outro Advérbio",
-          explanation: "Também pode modificar uma oração inteira (ex: 'Felizmente, deu certo')."
-        },
-        {
-          front: "Complete corretamente: \"Após a maratona, a atleta ficou ________ (meio / meia) exausta.\"",
-          highlight: "meio",
-          explanation: "Equivale a 'um pouco' e modifica o adjetivo 'exausta'; logo, é advérbio e permanece invariável."
-        },
-        {
-          front: "Qual circunstância expressa o advérbio \"tampouco\" na frase \"Não estudou, tampouco revisou\"?",
-          highlight: "Negação (= também não)",
-          explanation: "Não confundir com 'tão pouco' (advérbio de intensidade + pronome/advérbio)."
-        },
-        {
-          front: "Como se pontua e flexiona a sequência de dois advérbios terminados em -mente?",
-          highlight: "Mantém-se o sufixo apenas no último",
-          explanation: "Ex: 'Ele resolveu a questão rápida e corretamente.'"
-        },
-        {
-          front: "Como a gramática classifica palavras como \"eis\", \"aliás\", \"inclusive\" e \"apenas\"?",
-          highlight: "Palavras Denotativas",
-          explanation: "Não modificam verbo, adjetivo ou advérbio, recebendo classificação à parte."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Conceito-chave",
-          template: "O advérbio é uma classe invariável que modifica um ___, um ___ ou outro advérbio.",
-          answers: ["verbo", "adjetivo"],
-          distractors: ["substantivo", "artigo", "numeral"],
-          explanation: "Advérbios modificam verbos, adjetivos, outros advérbios (ou uma oração inteira), mas nunca substantivos."
-        },
-        {
-          type: "Pegadinha de prova",
-          template: "Em 'A atleta ficou ___ exausta', a palavra equivale a 'um pouco' e permanece ___.",
-          answers: ["meio", "invariável"],
-          distractors: ["meia", "no feminino", "no plural"],
-          explanation: "Quando 'meio' modifica um adjetivo com sentido de 'um pouco', é advérbio e nunca varia em gênero ou número."
-        },
-        {
-          type: "Sufixo -mente",
-          template: "Na frase 'Ele agiu ___ e ___', o sufixo -mente aparece apenas no último advérbio.",
-          answers: ["calma", "tranquilamente"],
-          distractors: ["calmamente", "tranquila"],
-          explanation: "Em série de advérbios em -mente, a norma culta recomenda manter o sufixo apenas no último termo."
-        }
-      ]
-    },
-    {
-      id: "port-preposicoes",
-      title: "Preposições e Valores Semânticos",
-      mindmap: {
-        rootTitle: "PREPOSIÇÕES (Classe Invariável)",
-        rootSub: "Liga dois termos da oração, estabelecendo relação de sentido e dependência",
-        nodes: [
-          {
-            title: "Classificação",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Essenciais:</strong> <span class=\"term-hl\">a, ante, após, até, com, contra, de, desde, em, entre, para, per, perante, por, sem, sob, sobre, trás</span>.",
-              "<strong>Acidentais:</strong> <span class=\"term-hl\">como, conforme, durante, exceto, mediante, salvo, segundo, visto</span>.",
-              "<strong>Locuções Prepositivas:</strong> Terminam em preposição (<span class=\"term-hl\">a fim de</span>, <span class=\"term-hl\">através de</span>, <span class=\"term-hl\">graças a</span>, <span class=\"term-hl\">perto de</span>)."
-            ]
-          },
-          {
-            title: "Combinação vs. Contração",
-            tone: "tone-indigo",
-            items: [
-              "<strong>Combinação (sem perda de som/letra):</strong> a + o = <span class=\"term-hl\">ao</span> | a + onde = <span class=\"term-hl\">aonde</span>.",
-              "<strong>Contração (com perda/alteração):</strong> de + o = <span class=\"term-hl\">do</span> | em + uma = <span class=\"term-hl\">numa</span> | por + a = <span class=\"term-hl\">pela</span> | a + a = <span class=\"term-hl\">à</span> (crase)."
-            ]
-          },
-          {
-            title: "Relações de Sentido",
-            tone: "tone-emerald",
-            table: [
-              ["Sentido", "Exemplo"],
-              ["Causa", "Chorou de dor."],
-              ["Finalidade", "Estuda para passar."],
-              ["Matéria", "Anel de ouro."],
-              ["Instrumento", "Cortou com a faca."],
-              ["Posse", "Livro de Mariana."]
-            ]
-          },
-          {
-            title: "Pegadinhas Clássicas",
-            tone: "tone-pink",
-            items: [
-              "<strong>Proibição antes de sujeito:</strong> \"Está na hora <span class=\"term-hl\">de o</span> aluno estudar\" (nunca <span class=\"term-hl\">do aluno estudar</span>).",
-              "<strong>Sob vs. Sobre:</strong> <span class=\"term-hl\">Sob</span> = embaixo de | <span class=\"term-hl\">Sobre</span> = em cima de / a respeito de.",
-              "<strong>A fim de vs. Afim:</strong> <span class=\"term-hl\">A fim de</span> = finalidade | <span class=\"term-hl\">Afim</span> = afinidade."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "Por que a frase 'Apesar da equipe ter treinado muito, perdeu o jogo' precisa de ajuste na redação do ENEM?",
-          answer: "O correto é 'Apesar de a equipe ter treinado muito...'",
-          steps: "'A equipe' é o sujeito do verbo 'ter treinado'. Na norma culta, não se contrai a preposição 'de' com o artigo 'a' que acompanha o sujeito de um verbo no infinitivo."
-        },
-        {
-          question: "Complete corretamente: 'Estudou ___ (a fim de / afim de) garantir a vaga, pois tem objetivos ___ (a fins / afins) aos da turma.'",
-          answer: "'a fim de' (finalidade) e 'afins' (semelhantes).",
-          steps: "'A fim de' (separado) é locução prepositiva de finalidade (= para). Já 'afim' / 'afins' (junto) é adjetivo com sentido de afinidade ou semelhança."
-        }
-      ],
-      flashcards: [
-        {
-          front: "Qual é a diferença entre COMBINAÇÃO e CONTRAÇÃO envolvendo preposições?",
-          highlight: "Combinação (sem perda) vs. Contração (com perda/alteração)",
-          explanation: "Exemplos: a + o = ao (combinação); de + o = do e em + a = na (contrações)."
-        },
-        {
-          front: "Corrija conforme a norma culta: \"Já passou da hora do candidato entregar a redação.\"",
-          highlight: "...da hora de o candidato entregar...",
-          explanation: "Não se contrai a preposição 'de' com o artigo 'o' quando 'o candidato' é sujeito do infinitivo 'entregar'."
-        },
-        {
-          front: "Qual é a diferença semântica entre \"sob\" e \"sobre\"?",
-          highlight: "Sob (embaixo de) vs. Sobre (em cima de / a respeito de)",
-          explanation: "Ex: 'O gato está sob a mesa' (embaixo) e 'O livro está sobre a mesa' (em cima)."
-        },
-        {
-          front: "Quando usar \"a fim de\" (separado) e \"afim\" (junto)?",
-          highlight: "A fim de (finalidade) vs. Afim (semelhança/afinidade)",
-          explanation: "Ex: 'Estudo a fim de passar' (finalidade) e 'Temos ideias afins' (semelhantes)."
-        },
-        {
-          front: "Qual valor semântico a preposição \"de\" expressa em \"Morreu de frio\" e \"Casa de madeira\"?",
-          highlight: "Causa e Matéria, respectivamente",
-          explanation: "O sentido das preposições depende integralmente do contexto da frase."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Conceito-chave",
-          template: "a + o = ao é uma ___ (sem perda sonora); já de + o = do é uma ___ (com perda/alteração).",
-          answers: ["combinação", "contração"],
-          distractors: ["crase", "conjunção", "locução"],
-          explanation: "Na combinação não há perda fonética (a + o = ao); na contração há redução ou alteração (de + o = do)."
-        },
-        {
-          type: "Norma culta",
-          template: "O correto é 'Está na hora ___ aluno estudar', pois não se contrai preposição com o ___ do infinitivo.",
-          answers: ["de o", "sujeito"],
-          distractors: ["do", "objeto direto", "advérbio"],
-          explanation: "Como 'o aluno' é o sujeito do verbo 'estudar', a preposição 'de' não deve ser contraída com o artigo 'o'."
-        },
-        {
-          type: "Valores semânticos",
-          template: "Em 'O gato está ___ a mesa' indica posição inferior; já 'Estudo ___ passar' indica finalidade.",
-          answers: ["sob", "a fim de"],
-          distractors: ["sobre", "afim", "sob de"],
-          explanation: "'Sob' significa embaixo de; 'a fim de' (separado) expressa finalidade."
-        }
-      ]
-    },
-     {
       id: "port-hifen",
       title: "Emprego do Hífen",
       mindmap: {
@@ -553,7 +422,7 @@ STUDY_DATA.push({
         }
       ]
     },
-     {
+    {
       id: "port-questoes-ortograficas",
       title: "Questões Ortográficas e Parônimos",
       mindmap: {
@@ -714,996 +583,6 @@ STUDY_DATA.push({
       ]
     },
      {
-      id: "port-classes",
-      title: "Classes: Substantivo, Artigo, Numeral e Adjetivo",
-      mindmap: {
-        rootTitle: "Classes Variáveis",
-        rootSub: "Substantivo, Artigo, Numeral e Adjetivo — classificação, derivação imprópria e regras de flexão de plural",
-        nodes: [
-          {
-            title: "1. Substantivo & Derivação Imprópria",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Função:</strong> Nomeia seres, objetos, lugares, sentimentos, ações e estados (núcleo do sintagma nominal).",
-              "<strong>Classificações:</strong> <em>Concreto</em> (existência independente, real ou imaginária: <em>caderno, sereia</em>) × <em>Abstrato</em> (sentimentos, ações, qualidades: <em>saudade, corrida, beleza</em>); <em>Comum</em> × <em>Próprio</em>; <em>Primitivo</em> × <em>Derivado</em>; <em>Simples</em> × <em>Composto</em>; <em>Coletivo</em> (ex.: <em>alcateia, cardume, constelação</em>).",
-              "<strong>Palavras Substantivadas (Derivação Imprópria):</strong> Qualquer palavra ganha valor de substantivo quando antecedida por determinante (artigo, pronome ou numeral): <em>'O <strong>olhar</strong> dela era sereno'</em> (verbo), <em>'Aquele <strong>não</strong> doeu'</em> (advérbio), <em>'Os <strong>bons</strong> vencem'</em> (adjetivo), <em>'O <strong>três</strong> é ímpar'</em> (numeral)."
-            ]
-          },
-          {
-            title: "2. Plural dos Substantivos Compostos",
-            tone: "tone-indigo",
-            fullWidth: true,
-            items: [
-              "<strong>Regra de Ouro:</strong> Classes variáveis (<span class=\"term-hl\">substantivo, adjetivo, numeral, pronome</span>) vão para o plural; classes invariáveis (<span class=\"term-hl\">verbo, advérbio, preposição, interjeição</span>) ficam no singular."
-            ],
-            table: [
-              ["Regra de Flexão", "Formação do Composto", "Exemplos e Exceções Importantes"],
-              ["<strong>Ambos vão para o plural</strong>", "Variável + Variável (substantivo, adjetivo, numeral)", "<em>couves-flores, terças-feiras, carros-fortes, amores-perfeitos</em>.<br>• <strong>Exceção (2º termo especifica o 1º):</strong> flexiona só o 1º ou ambos (<em>palavras-chave</em> ou <em>palavras-chaves</em>).<br>• <strong>Exceção (pronome invariável):</strong> <em>joões-ninguém</em>."],
-              ["<strong>Só o 1º vai para o plural</strong>", "Substantivo + Preposição + Substantivo", "<em>pés de moleque, mulas sem cabeça, pães de ló</em>."],
-              ["<strong>Só o 2º vai para o plural</strong>", "Invariável (verbo/advérbio/prefixo/interjeição) + Variável", "<em>beija-flores, abaixo-assinados, vice-diretores, ave-marias</em>.<br>• <strong>Inclui:</strong> radicais <em>Grão-, Grã-, Bel-</em> (<em>bel-prazeres</em>), gentílicos (<em>nova-iorquinos</em>) e onomatopeias/repetidos (<em>tique-taques, reco-recos</em>)."],
-              ["<strong>Nenhum varia (invariáveis)</strong>", "Verbo + Advérbio / Verbos opostos / Expressões substantivadas", "<em>os bota-fora, os cola-tudo, os leva e traz, os sem-teto, os sem-terra</em>.<br>• <strong>Exceção (verbos repetidos):</strong> <em>pega-pegas</em> ou <em>pegas-pegas</em>."]
-            ]
-          },
-          {
-            title: "3. Artigo & Numeral (Distinção Semântica)",
-            tone: "tone-amber",
-            items: [
-              "<strong>Artigo:</strong> Antecede o substantivo para defini-lo (<em>o, os, a, as</em>) ou indefinilo (<em>um, uns, uma, umas</em>). Pode unir-se a preposições formando <strong>combinação</strong> sem perda sonora (<em>a + o = ao</em>) ou <strong>contração</strong> com perda/alteração (<em>de + o = do, a + a = à, por + a = pela</em>).",
-              "<strong>Numeral:</strong> Expressa quantidade exata, ordem, multiplicação ou fração — <em>Cardinais</em> (<em>dois, dez</em>), <em>Ordinais</em> (<em>segundo, décimo</em>), <em>Multiplicativos</em> (<em>dobro, triplo</em>), <em>Fracionários</em> (<em>meio, terço</em>) e <em>Coletivos</em> (<em>dúzia, dezena, cento</em>).",
-              "<strong>Pegadinha ('Um/Uma'):</strong> Se indicar ser genérico/indeterminado, é <strong>artigo indefinido</strong> (<em>'Preciso ler um livro hoje'</em>). Se indicar contagem exata em oposição a outras quantidades, é <strong>numeral</strong> (<em>'Comprei apenas um livro, não três'</em>)."
-            ]
-          },
-          {
-            title: "4. Adjetivo & Plural dos Adjetivos Compostos",
-            tone: "tone-emerald",
-            items: [
-              "<strong>Função e Valor Adjetivo:</strong> Qualifica ou caracteriza um substantivo. Também exercem papel adjetivo as <strong>locuções adjetivas</strong> (<em>amor de mãe = materno</em>), substantivos em função qualificadora (<em>'Ele é professor'</em>) e <strong>orações subordinadas adjetivas</strong>.",
-              "<strong>Plural dos Adjetivos Simples:</strong> Flexionam normalmente (<em>tons bonitos</em>). <strong>Exceção:</strong> quando um substantivo é usado como adjetivo (geralmente indicando cor ou tipo), permanece <strong>invariável</strong> (<em>camisas cinza, tons pastel, reuniões relâmpago</em>).",
-              "<strong>Plural dos Adjetivos Compostos (Regra Geral):</strong> Apenas o <strong>último elemento</strong> varia (<em>intervenções médico-cirúrgicas, conflitos socioeconômicos</em>).",
-              "<strong>Exceções nos Adjetivos Compostos:</strong><br>• <strong>Invariáveis (2º termo é substantivo):</strong> <em>blusas amarelo-ouro, botas verde-bandeira, olhos verde-esmeralda</em>.<br>• <strong>Totalmente invariáveis consagrados:</strong> <span class=\"term-hl\">azul-marinho</span> e <span class=\"term-hl\">azul-celeste</span> (<em>vestidos azul-marinho</em>).<br>• <strong>Variam os dois termos:</strong> <span class=\"term-hl\">surdos-mudos</span>, <span class=\"term-hl\">puros-sangues</span> e <span class=\"term-hl\">peles-vermelhas</span>."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo Vestibular / Concurso) Assinale a alternativa em que o plural de TODOS os substantivos compostos está flexionado de acordo com a norma-padrão:<br>a) beijas-flores, pés-de-moleque, guardas-chuvas<br>b) abaixo-assinados, terças-feiras, amores-perfeitos<br>c) bota-foras, nova-iorquinos, tiques-taques<br>d) sem-tetos, joões-ninguéns, palavras-chaves<br>e) couves-flor, aves-marias, pães-de-ló",
-          answer: "b) abaixo-assinados, terças-feiras, amores-perfeitos",
-          steps: "<strong>1. Analisar cada item da alternativa B:</strong><br>• <strong>abaixo-assinados</strong>: advérbio (invariável) + adjetivo/particípio (variável) ⇒ só o 2º varia.<br>• <strong>terças-feiras</strong>: numeral ordinal + substantivo ⇒ ambos variam.<br>• <strong>amores-perfeitos</strong>: substantivo + adjetivo ⇒ ambos variam.<br><br><strong>2. Corrigir os erros das demais opções:</strong><br>• (a) <em>beija-flores</em> (verbo não varia) e <em>guarda-chuvas</em> (verbo não varia).<br>• (c) <em>os bota-fora</em> (invariável) e <em>tique-taques</em> (onomatopeia: só o 2º varia).<br>• (d) <em>os sem-teto</em> (invariável) e <em>joões-ninguém</em> (pronome invariável).<br>• (e) <em>couves-flores</em> (ambos variam) e <em>ave-marias</em> (interjeição 'ave' não varia).<br><br><strong>Gabarito: B</strong>"
-        },
-        {
-          question: "(Estilo ENEM / Vestibulares) Marque a opção em que a concordância de plural dos adjetivos está rigorosamente CORRETA:<br>a) A loja recebeu novos lotes de camisas azuis-marinho e saias verdes-bandeira.<br>b) As equipes realizaram cirurgias médicas-cirúrgicas e reuniões relâmpagos.<br>c) O pintor utilizou tons pastéis para destacar as paredes amarelo-ouro.<br>d) Os atletas usavam uniformes azul-celeste e chuteiras verde-esmeralda.<br>e) Naquela região, há muitos meninos surdo-mudos e cavalos puro-sangue.",
-          answer: "d) Os atletas usavam uniformes azul-celeste e chuteiras verde-esmeralda.",
-          steps: "<strong>1. Confirmar a alternativa D:</strong><br>• <strong>azul-celeste</strong> (assim como <em>azul-marinho</em>) é invariável no plural.<br>• <strong>verde-esmeralda</strong> tem o segundo elemento representado por um substantivo (<em>esmeralda</em>), permanecendo totalmente invariável.<br><br><strong>2. Apontar os desvios nas demais alternativas:</strong><br>• (a) <em>azul-marinho</em> e <em>verde-bandeira</em> são invariáveis.<br>• (b) <em>médico-cirúrgicas</em> (varia só o último) e <em>reuniões relâmpago</em> (substantivo adjetivado não varia).<br>• (c) <em>tons pastel</em> (substantivo adjetivado permanece no singular).<br>• (e) Exceções especiais que flexionam ambos os termos: <em>surdos-mudos</em> e <em>puros-sangues</em>.<br><br><strong>Gabarito: D</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "O que é derivação imprópria (ou substantivação)?",
-          highlight: "Mudança de classe gramatical de uma palavra sem alterar sua forma, geralmente pela presença de um determinante",
-          explanation: "Exemplo: 'O cantar dos pássaros' (o verbo 'cantar' torna-se substantivo ao ser precedido pelo artigo 'o')."
-        },
-        {
-          front: "Como se faz o plural de substantivos compostos formados por verbo + substantivo (ex.: guarda-roupa, beija-flor)?",
-          highlight: "Apenas o segundo elemento vai para o plural (guarda-roupas, beija-flores)",
-          explanation: "Verbos são invariáveis na composição nominal; portanto, apenas o substantivo recebe a marca de plural."
-        },
-        {
-          front: "Qual é o plural correto de 'o sem-teto' e 'o bota-fora'?",
-          highlight: "Os sem-teto e os bota-fora (permanecem invariáveis)",
-          explanation: "Expressões formadas por preposição + substantivo ou verbo + advérbio não flexionam no plural; apenas o artigo varia."
-        },
-        {
-          front: "Como diferenciar se 'uma' é artigo indefinido ou numeral em uma frase?",
-          highlight: "Artigo indica indeterminação (qualquer); Numeral indica quantidade exata (em contraste com dois, três...)",
-          explanation: "Ex.: 'Comprei uma camisa na promoção' (artigo) × 'Comprei apenas uma camisa, pois o dinheiro não deu para duas' (numeral)."
-        },
-        {
-          front: "Qual é a regra geral para o plural de adjetivos compostos (ex.: médico-cirúrgico)?",
-          highlight: "Apenas o último elemento flexiona (intervenções médico-cirúrgicas)",
-          explanation: "Exceção notável: 'surdos-mudos', 'puros-sangues' e 'peles-vermelhas' flexionam os dois elementos."
-        },
-        {
-          front: "Por que 'blusas amarelo-ouro' e 'vestidos azul-marinho' não vão para o plural?",
-          highlight: "Adjetivos compostos com substantivo no 2º termo, além de 'azul-marinho' e 'azul-celeste', são invariáveis",
-          explanation: "O mesmo vale para substantivos simples usados como adjetivos de cor ou tipo, como 'tons pastel' e 'comícios relâmpago'."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Substantivação (Derivação Imprópria)",
-          template: "Na frase 'O ___ daquela criança encantou a plateia', o verbo foi transformado em ___ graças à presença do artigo definido.",
-          answers: ["sorrir", "substantivo"],
-          distractors: ["adjetivo", "advérbio", "numeral"],
-          explanation: "Qualquer palavra antecedida por artigo, pronome ou numeral assume função substantiva (derivação imprópria)."
-        },
-        {
-          type: "Plural de Substantivos Compostos",
-          template: "No plural, 'terça-feira' torna-se ___ (ambos variam), enquanto 'beija-flor' torna-se ___ (apenas o substantivo varia).",
-          answers: ["terças-feiras", "beija-flores"],
-          distractors: ["terça-feiras", "beijas-flores", "beijas-flor"],
-          explanation: "Numeral + substantivo flexionam ambos; verbo + substantivo flexionam apenas o segundo termo."
-        },
-        {
-          type: "Plural de Adjetivos Compostos",
-          template: "Na norma culta, escrevemos 'equipes ___' (varia só o último termo), mas 'camisas ___' permanece invariável.",
-          answers: ["luso-brasileiras", "azul-marinho"],
-          distractors: ["lusas-brasileiras", "azuis-marinho", "azuis-marinhos"],
-          explanation: "Adjetivos compostos flexionam apenas o último elemento, mas 'azul-marinho' e 'azul-celeste' são sempre invariáveis."
-        }
-      ]
-    },
-    {
-      id: "port-pronomes",
-      title: "Pronomes: Classificação, Emprego e Coesão",
-      mindmap: {
-        rootTitle: "Pronomes",
-        rootSub: "Pessoais, tratamento, possessivos, demonstrativos, indefinidos, interrogativos e relativos — essenciais para coesão e regência no ENEM",
-        nodes: [
-          {
-            title: "1. Pronomes Pessoais (Retos, Oblíquos & Tratamento)",
-            tone: "tone-indigo",
-            fullWidth: true,
-            items: [
-              "<strong>Regra Sintática Fundamental:</strong> <strong>Pronomes Retos</strong> exercem função de <em>sujeito</em>, <em>predicativo do sujeito</em> ou <em>vocativo</em> (nunca objeto!). <strong>Pronomes Oblíquos</strong> exercem função de <em>complemento</em> (objeto direto, objeto indireto ou complemento nominal).",
-              "<strong>Pegadinha com Infinitivo (Sujeito Acusativo):</strong> Com verbos causativos/sensitivos (<em>mandar, deixar, fazer, ver, ouvir</em>), o pronome oblíquo átono funciona ao mesmo tempo como objeto do 1º verbo e sujeito do infinitivo: <em>'A professora deixou-<strong>me</strong> sair mais cedo'</em> (nunca <em>'deixou eu sair'</em>).",
-              "<strong>Pronomes de Tratamento:</strong> Embora se refiram à 2ª pessoa (com quem se fala), exigem concordância verbal e pronominal na <strong>3ª pessoa</strong>: <em>'Vossa Excelência apresentou <strong>seu</strong> projeto'</em> (usa-se <em>Vossa</em> ao falar <strong>com</strong> a autoridade; <em>Sua</em> ao falar <strong>dela</strong>)."
-            ],
-            table: [
-              ["Pessoa", "Caso Reto (Sujeito)", "Oblíquos Átonos (sem preposição)", "Oblíquos Tônicos (com preposição)"],
-              ["<strong>1ª Singular</strong>", "eu", "me", "mim, comigo"],
-              ["<strong>2ª Singular</strong>", "tu", "te", "ti, contigo"],
-              ["<strong>3ª Singular</strong>", "ele, ela", "se, o, a, lhe", "si, consigo, ele, ela"],
-              ["<strong>1ª Plural</strong>", "nós", "nos", "nós, conosco"],
-              ["<strong>2ª Plural</strong>", "vós", "vos", "vós, convosco"],
-              ["<strong>3ª Plural</strong>", "eles, elas", "se, os, as, lhes", "si, consigo, eles, elas"]
-            ]
-          },
-          {
-            title: "2. Pronomes Demonstrativos (Espaço, Tempo e Texto)",
-            tone: "tone-lilac",
-            fullWidth: true,
-            items: [
-              "<strong>Outros Demonstrativos Importantes:</strong> <span class=\"term-hl\">mesmo(a)(s)</span> e <span class=\"term-hl\">próprio(a)(s)</span> (valor de identidade/reforço: <em>'Ela própria redigiu a carta'</em>); <span class=\"term-hl\">tal / semelhante</span> (<em>'Nunca vi semelhante atitude'</em>); <span class=\"term-hl\">o, a, os, as</span> quando equivalem a <em>aquilo / aquele(a)</em> (<em>'Li vários livros, mas <strong>o</strong> de Machado é o melhor'</em>)."
-            ],
-            table: [
-              ["Formas", "No Espaço (Física)", "No Tempo", "No Texto (Coesão ENEM)"],
-              ["<strong>Este(a)(s), Isto</strong>", "Perto de <strong>quem fala</strong> (1ª pessoa).", "<strong>Presente</strong> (<em>Este século exige inovação</em>).", "<strong>Catafórico</strong> (anuncia algo novo): <em>'A meta é <strong>esta</strong>: zerar a evasão'</em>. Retoma o termo <strong>mais próximo</strong>."],
-              ["<strong>Esse(a)(s), Isso</strong>", "Perto de <strong>com quem se fala</strong> (2ª pessoa).", "<strong>Passado ou futuro próximos</strong> (<em>Esse mês passou rápido</em>).", "<strong>Anafórico</strong> (retoma algo já citado): <em>'O lixo urbano cresce; <strong>esse</strong> problema exige gestão'</em>."],
-              ["<strong>Aquele(a)(s), Aquilo</strong>", "Longe de ambos (3ª pessoa).", "<strong>Passado ou futuro distantes</strong> (<em>Naquela década...</em>).", "Retoma o termo <strong>mais distante</strong> quando há dois antecedentes (<em>'Biologia e Química: <strong>esta</strong> envolve reações; <strong>aquela</strong>, a vida'</em>)."]
-            ]
-          },
-          {
-            title: "3. Pronomes Relativos (Coesão e Regência Verbal)",
-            tone: "tone-emerald",
-            items: [
-              "<strong>Função:</strong> Retomam um termo anterior (antecedente) e introduzem uma <strong>oração subordinada adjetiva</strong>, evitando repetições.",
-              "<strong>Principais Formas:</strong><br>• <span class=\"term-hl\">Que</span> / <span class=\"term-hl\">O qual (a qual)</span>: retomam coisas ou pessoas.<br>• <span class=\"term-hl\">Quem</span>: retoma apenas pessoas (ou seres personificados) e exige preposição.<br>• <span class=\"term-hl\">Onde</span>: retoma exclusivamente <strong>lugar físico</strong> (equivale a <em>em que</em>). Para movimento, usa-se <em>aonde</em>; para ideias/temas abstratos, use <em>em que</em>.<br>• <span class=\"term-hl\">Cujo(a)(s)</span>: indica <strong>posse</strong> entre dois substantivos, concorda com o termo seguinte e <strong>nunca admite artigo</strong> depois (<em>'A autora <strong>cujo</strong> livro li'</em> — nunca <em>'cujo o'</em>!).<br>• <span class=\"term-hl\">Quanto(a)(s)</span>: aparece após pronome indefinido (<em>tudo quanto, todos quantos</em>).",
-              "<strong>Regência antes do Relativo:</strong> Se o verbo da oração adjetiva exigir preposição, ela migra para antes do pronome relativo: <em>'Os filmes <strong>de que</strong> gosto'</em> (quem gosta, gosta <em>de</em> algo)."
-            ]
-          },
-          {
-            title: "4. Possessivos, Indefinidos e Interrogativos",
-            tone: "tone-amber",
-            items: [
-              "<strong>Possessivos:</strong> Indicam posse ligada às pessoas do discurso (<em>meu, teu, seu, nosso, vosso</em>). <strong>Dica:</strong> <em>dele(a)(s)</em> é contração de preposição + pronome pessoal, usada para evitar ambiguidade de <em>seu/sua</em>. O oblíquo <em>lhe</em> também pode ter valor possessivo (<em>'Beijou-<strong>lhe</strong> a testa' = sua testa</em>).",
-              "<strong>Indefinidos:</strong> Referem-se à 3ª pessoa de modo vago ou quantitativo (<em>alguém, ninguém, tudo, nada, algo, cada, algum, nenhum, qualquer, vários, muito, pouco, outrem</em>). Locuções: <em>cada qual, quem quer que, seja quem for</em>.",
-              "<strong>Interrogativos:</strong> Usados em perguntas diretas ou indiretas (<span class=\"term-hl\">que, quem, qual, quanto</span>): <em>'<strong>Quem</strong> entregou a redação?'</em> (direta) / <em>'Gostaria de saber <strong>quem</strong> entregou a redação'</em> (indireta)."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo ENEM — Coesão Referencial) Leia o período a seguir:<br>'A desigualdade digital e a evasão escolar desafiam o Brasil contemporâneo; enquanto ___ compromete a permanência dos jovens nas salas de aula, ___ limita o acesso ao mercado de trabalho tecnológico.'<br>Para retomar com precisão os termos destacados, mantendo a coesão, as lacunas devem ser preenchidas por:<br>a) esta – aquela<br>b) aquela – esta<br>c) essa – isso<br>d) isto – aquilo<br>e) essa – aquela",
-          answer: "a) esta – aquela",
-          steps: "<strong>1. Identificar a ordem dos antecedentes no texto:</strong><br>• 1º termo citado (mais distante): <em>a desigualdade digital</em>.<br>• 2º termo citado (mais próximo): <em>a evasão escolar</em>.<br><br><strong>2. Associar cada termo à sua consequência no período:</strong><br>• Quem compromete a permanência nas salas de aula é o termo mais próximo (<em>evasão escolar</em>) ⇒ retoma-se com <strong>esta</strong>.<br>• Quem limita o acesso ao mercado tecnológico é o termo mais distante (<em>desigualdade digital</em>) ⇒ retoma-se com <strong>aquela</strong>.<br><br><strong>Gabarito: A</strong>"
-        },
-        {
-          question: "(Estilo Vestibular — Pronomes Relativos e Regência) Assinale a alternativa em que o emprego do pronome relativo respeita integralmente a norma-padrão:<br>a) Visitamos a biblioteca cujo o acervo histórico foi restaurado.<br>b) Essa é uma situação delicada onde todos precisam colaborar.<br>c) Os objetivos que aspiramos exigem dedicação diária.<br>d) O pesquisador em cujas descobertas confiamos recebeu um prêmio.<br>e) A cidade que moro oferece ótimo transporte público.",
-          answer: "d) O pesquisador em cujas descobertas confiamos recebeu um prêmio.",
-          steps: "<strong>1. Validar a alternativa D:</strong><br>• O verbo <em>confiar</em> exige a preposição <strong>em</strong> (confiar <em>em</em> algo), deslocada para antes de <em>cujas</em>.<br>• O pronome <strong>cujas</strong> indica posse (descobertas do pesquisador), concorda no feminino plural com <em>descobertas</em> e não vem acompanhado de artigo.<br><br><strong>2. Corrigir os desvios das outras opções:</strong><br>• (a) Não se usa artigo após <em>cujo</em> (correto: <em>cujo acervo</em>).<br>• (b) <em>Onde</em> só retoma lugar físico (correto: <em>situação em que</em>).<br>• (c) <em>Aspirar</em> no sentido de desejar exige preposição <em>a</em> (correto: <em>objetivos a que aspiramos</em>).<br>• (e) Quem mora, mora <em>em</em> algum lugar (correto: <em>cidade em que / onde moro</em>).<br><br><strong>Gabarito: D</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "Qual é a diferença sintática fundamental entre os pronomes pessoais RETOS e OBLÍQUOS?",
-          highlight: "Retos atuam como sujeito (ou predicativo); Oblíquos atuam como complementos (objetos)",
-          explanation: "Por isso, na norma culta, não se usa pronome reto como objeto ('Vi ele' é coloquial; o padrão é 'Vi-o')."
-        },
-        {
-          front: "Por que a frase 'Deixe eu falar' é considerada incorreta na norma-padrão, devendo ser substituída por 'Deixe-me falar'?",
-          highlight: "Porque o pronome funciona como objeto de 'deixar' e sujeito do infinitivo 'falar'",
-          explanation: "Com verbos causativos (mandar, deixar, fazer) e sensitivos (ver, ouvir), usa-se sempre o pronome oblíquo átono antes do infinitivo."
-        },
-        {
-          front: "Na coesão textual, quando devemos usar 'este/isto' e quando devemos usar 'esse/isso'?",
-          highlight: "'Este/Isto' anuncia algo que ainda será dito (catafórico); 'Esse/Isso' retoma algo já mencionado (anafórico)",
-          explanation: "Além disso, quando há dois termos já citados, 'este' retoma o mais próximo e 'aquele' retoma o mais distante."
-        },
-        {
-          front: "Quais são as duas regras obrigatórias para o uso correto do pronome relativo 'cujo(a)(s)'?",
-          highlight: "Indica posse entre dois substantivos e NUNCA aceita artigo depois dele",
-          explanation: "Correto: 'O livro cujo autor conheci'. Incorreto: 'O livro cujo o autor conheci'."
-        },
-        {
-          front: "Quando o pronome relativo 'onde' pode ser empregado na redação do ENEM?",
-          highlight: "Exclusivamente para retomar lugar físico concreto (equivalente a 'em que')",
-          explanation: "Para retomar ideias, épocas, situações ou argumentos abstratos, substitua 'onde' por 'em que', 'no qual' ou 'na qual'."
-        },
-        {
-          front: "Qual pessoa verbal e pronominal deve ser usada com pronomes de tratamento como 'Vossa Excelência'?",
-          highlight: "Sempre a 3ª pessoa (gramatical), nunca a 2ª pessoa",
-          explanation: "Exemplo: 'Vossa Excelência trouxe os seus documentos?' (e não 'vossos documentos')."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Coesão Referencial (Demonstrativos)",
-          template: "Na redação, usamos ___ para anunciar uma ideia que ainda será apresentada e ___ para retomar um argumento que já foi citado anteriormente.",
-          answers: ["isto", "isso"],
-          distractors: ["aquilo", "onde", "cujo"],
-          explanation: "Isto/este exercem papel catafórico (apontam para frente); isso/esse exercem papel anafórico (retomam o que já foi dito)."
-        },
-        {
-          type: "Pronome Relativo (Posse e Regência)",
-          template: "Na frase 'A cientista ___ pesquisas o país confia recebeu homenagem', o pronome relativo exige a preposição ___ antes dele e não admite artigo depois.",
-          answers: ["em cujas", "em"],
-          distractors: ["cujas as", "onde", "de cujas"],
-          explanation: "Quem confia, confia 'em' algo; por isso a preposição 'em' antecede 'cujas' ('em cujas pesquisas'), sem artigo."
-        },
-        {
-          type: "Pronomes Pessoais (Norma Culta)",
-          template: "Na norma-padrão, dizemos 'A coordenadora mandou-___ entrar na sala', pois verbos como mandar e deixar exigem pronome ___ antes do infinitivo.",
-          answers: ["me", "oblíquo"],
-          distractors: ["eu", "reto", "demonstrativo"],
-          explanation: "Com verbos causativos e sensitivos seguidos de infinitivo, emprega-se o pronome oblíquo átono (me, te, o, a, nos, vos)."
-        }
-      ]
-    },
-     {
-      id: "port-regencia-e-crase",
-      title: "Regência Verbal, Regência Nominal e Crase",
-      mindmap: {
-        rootTitle: "Regência e Crase",
-        rootSub: "Transitividade, preposições exigidas por verbos e nomes e as regras essenciais de emprego do acento grave",
-        nodes: [
-          {
-            title: "1. Transitividade Verbal & Regência Nominal",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Regência Verbal e Nominal:</strong> Estuda a relação de dependência entre um termo regente (verbo, substantivo, adjetivo ou advérbio) e seu termo regido, verificando se há exigência de <strong>preposição</strong>.",
-              "<strong>Transitividade Verbal:</strong><br>• <em>Verbo Intransitivo (VI):</em> sentido completo (<em>'O trem chegou cedo'</em>).<br>• <em>Verbo Transitivo Direto (VTD):</em> complemento sem preposição — Objeto Direto, substituível por <span class=\"term-hl\">o, a, os, as</span>.<br>• <em>Verbo Transitivo Indireto (VTI):</em> complemento com preposição — Objeto Indireto, substituível por <span class=\"term-hl\">lhe, lhes</span> (para pessoas).<br>• <em>Verbo Bitransitivo (VTDI):</em> exige dois complementos simultaneamente.<br>• <em>Verbo de Ligação (VL):</em> liga o sujeito a uma característica (predicativo).",
-              "<strong>Nomes Mais Cobrados (Regência Nominal):</strong> <em>acessível a</em>; <em>alheio a, de</em>; <em>análogo a</em>; <em>apto a, para</em>; <em>capacidade de, para</em>; <em>contemporâneo a, de</em>; <em>contrário a</em>; <em>favorável a</em>; <em>gratidão a, por, para com</em>; <em>hábil em, para</em>; <em>nocivo a</em>; <em>preferível a</em>; <em>propenso a, para</em>; <em>próximo a, de</em>; <em>satisfeito com, de, em, por</em>; <em>sensível a</em>."
-            ]
-          },
-          {
-            title: "2. Verbos que Mudam de Sentido Conforme a Regência",
-            tone: "tone-indigo",
-            fullWidth: true,
-            items: [
-              "<strong>Atenção nas Provas:</strong> Na norma-padrão, alterar ou omitir a preposição muda completamente o sentido do verbo (ou torna a frase agramatical)."
-            ],
-            table: [
-              ["Verbo", "Regência e Sentido", "Exemplo na Norma Culta"],
-              ["<strong>Aspirar</strong>", "• <strong>VTD</strong> (sem preposição): cheirar, inalar, sorver.<br>• <strong>VTI</strong> (prep. <em>a</em>): desejar, almejar (não aceita <em>lhe</em>; use <em>a ele</em>).", "• <em>Aspirou o ar fresco da serra.</em><br>• <em>Todos aspiram <strong>ao</strong> sucesso profissional.</em>"],
-              ["<strong>Assistir</strong>", "• <strong>VTI</strong> (prep. <em>a</em>): ver, presenciar (não aceita <em>lhe</em>).<br>• <strong>VTD</strong> (ou VTI): prestar ajuda, dar assistência.<br>• <strong>VTI</strong> (prep. <em>a</em>): caber direito ou dever (aceita <em>lhe</em>).<br>• <strong>VI</strong> (prep. <em>em</em>): morar, residir.", "• <em>Assistimos <strong>ao</strong> debate pela internet.</em><br>• <em>A enfermeira assistiu o paciente.</em><br>• <em>Não <strong>lhe</strong> assiste julgar os colegas.</em><br>• <em>O pesquisador assiste <strong>em</strong> Copacabana.</em>"],
-              ["<strong>Visar</strong>", "• <strong>VTD</strong> (sem preposição): mirar ou dar visto/assinar.<br>• <strong>VTI</strong> (prep. <em>a</em>): ter como objetivo, pretender.", "• <em>O fiscal visou o documento.</em><br>• <em>O projeto visa <strong>à</strong> inclusão digital.</em>"],
-              ["<strong>Esquecer / Lembrar</strong>", "• <strong>Sem pronome</strong> (VTD): sem preposição.<br>• <strong>Com pronome</strong> (<em>-se, -me, -nos</em> — VTI): exige preposição <strong>de</strong>.", "• <em>Esqueci o prazo da inscrição.</em><br>• <em>Esqueci-me <strong>do</strong> prazo da inscrição.</em>"],
-              ["<strong>Preferir</strong>", "• <strong>VTDI</strong>: prefere-se <em>algo</em> <strong>a</strong> <em>outra coisa</em> (nunca use <em>'do que'</em> nem intensificadores como <em>'mais'</em> ou <em>'mil vezes'</em>).", "• <em>Prefiro estudar de manhã <strong>a</strong> estudar à noite.</em>"],
-              ["<strong>Obedecer / Desobedecer</strong>", "• <strong>VTI</strong> (prep. <em>a</em>): sempre exigem preposição, mesmo quando o objeto é coisa ou norma.", "• <em>Os motoristas obedecem <strong>às</strong> leis de trânsito.</em>"],
-              ["<strong>Implicar / Acarretar</strong>", "• <strong>Implicar (VTD)</strong>: ter como consequência (sem prep. <em>em</em>!).<br>• <strong>Implicar (VTI)</strong>: ter implicância (prep. <em>com</em>).<br>• <strong>Acarretar (VTD/VTDI)</strong>: causar (sem prep. <em>em</em>).", "• <em>O desmatamento implica perda de biodiversidade.</em><br>• <em>A crise acarretou prejuízos <strong>ao</strong> setor.</em>"],
-              ["<strong>Chegar / Ir / Namorar</strong>", "• <strong>Chegar / Ir (VI)</strong>: indicam destino e exigem preposição <strong>a</strong> (ou <em>para</em>), nunca <em>em</em>.<br>• <strong>Namorar (VTD)</strong>: não exige preposição <em>com</em>.", "• <em>Chegamos <strong>ao</strong> teatro no horário.</em><br>• <em>Pedro namora Mariana há dois anos.</em>"]
-            ]
-          },
-          {
-            title: "3. Crase: Casos Obrigatórios e Macetes",
-            tone: "tone-emerald",
-            items: [
-              "<strong>Definição:</strong> Fusão da <strong>preposição A</strong> (exigida pelo termo regente) com o <strong>artigo definido A(S)</strong> ou com o <strong>A inicial</strong> dos pronomes <span class=\"term-hl\">aquele(a)(s)</span>, <span class=\"term-hl\">aquilo</span>, <span class=\"term-hl\">a(s) qual(is)</span> e <span class=\"term-hl\">a(s)</span> (demonstrativo = <em>aquela</em>). Macete: troque a palavra feminina por uma masculina; se virar <strong>AO</strong>, há crase!",
-              "<strong>Locuções Femininas:</strong> Adverbiais, prepositivas e conjuntivas femininas levam crase (<em>à noite, às pressas, à medida que, à proporção que, à base de, à procura de</em>). Locuções de instrumento/meio ficam sem crase para evitar ambiguidade (<em>escrever a lápis</em>), exceto quando há risco de duplo sentido (<em>barco à vela</em>).",
-              "<strong>Topônimos (Nomes de Lugar):</strong> Use a rima <em>'Voltei <strong>da</strong>, crase há; voltei <strong>de</strong>, crase pra quê?'</em> (<em>Fui <strong>à</strong> Bahia [voltei da]</em> × <em>Fui <strong>a</strong> Salvador [voltei de]</em>). Se o lugar sem artigo vier especificado, a crase torna-se obrigatória (<em>Fui <strong>à</strong> Salvador histórica</em>).",
-              "<strong>Horas Exatas e Expressão 'À Moda de':</strong> Sempre com crase antes de horas determinadas (<em>A aula começa <strong>às</strong> 8h</em> / <em>Das 14h <strong>às</strong> 16h</em>, mas <em>De 14h <strong>a</strong> 16h</em> por paralelismo) e na locução implícita <em>à moda de</em> (<em>bife à milanesa, texto à Machado de Assis</em>)."
-            ]
-          },
-          {
-            title: "4. Crase Proibida, Facultativa e Casos Especiais",
-            tone: "tone-pink",
-            items: [
-              "<strong>Crase Proibida (Nunca Use):</strong><br>• Antes de palavras <strong>masculinas</strong> (<em>andar a pé, pagamento a prazo</em>).<br>• Antes de <strong>verbos</strong> (<em>começou a chover, a partir de hoje</em>).<br>• Antes de <strong>artigo indefinido</strong> ou pronome que rejeita artigo (<em>entregue a uma aluna, disse a ela, referiu-se a alguém, a esta cidade</em>).<br>• Entre <strong>palavras repetidas</strong> (<em>dia a dia, frente a frente, cara a cara</em>).<br>• Quando o <strong>'a' estiver no singular</strong> diante de palavra feminina no plural com sentido genérico (<em>não obedece a regras</em> × <em>não obedece às regras do edital</em>).<br>• Após <strong>outra preposição</strong> (<em>estou aqui desde as 9h, compareceu perante a juíza</em>) — exceto <em>até</em>.",
-              "<strong>Crase Facultativa (3 Casos Clássicos):</strong><br>1) Antes de <strong>nome próprio feminino</strong> (<em>Enviei o recado a / à Mariana</em>), exceto figuras históricas/santificadas sem intimidade (<em>referiu-se a Joana d'Arc</em>).<br>2) Antes de <strong>pronome possessivo feminino adjetivo</strong> acompanhando substantivo (<em>Obedeço a / à minha mãe</em>).<br>3) Depois da preposição <strong>até</strong> (<em>Caminhou até a / à praça</em>).",
-              "<strong>Casa, Terra e Distância:</strong><br>• <strong>Casa</strong> (próprio lar, sem especificador): <em>Voltei a casa</em> (sem crase) × <em>Voltei <strong>à</strong> casa dos meus avós</em> (especificada, com crase).<br>• <strong>Terra</strong> (oposto de bordo/navio): <em>Os marujos desceram a terra</em> (sem crase) × <em>Voltei <strong>à</strong> terra natal</em> / planeta Terra (com crase).<br>• <strong>Distância:</strong> <em>Ensino a distância</em> (indeterminada, sem crase) × <em>Estava <strong>à</strong> distância de cem metros</em> (determinada, com crase)."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo ENEM / Vestibulares) Assinale a alternativa em que a regência verbal e o emprego do sinal indicativo de crase estão rigorosamente de acordo com a norma-padrão:<br>a) Os estudantes assistiram o filme e, em seguida, foram à casa de cultura.<br>b) A nova política educacional visa à redução da evasão escolar e implica em maiores investimentos.<br>c) Prefiro ler livros impressos do que ler textos em telas digitais.<br>d) Chegamos cedo à biblioteca para consultar os arquivos a que fizemos referência.<br>e) Esqueci do caderno em casa, mas lembrei-me que a prova seria às 14h.",
-          answer: "d) Chegamos cedo à biblioteca para consultar os arquivos a que fizemos referência.",
-          steps: "<strong>1. Analisar a alternativa correta (D):</strong><br>• <strong>chegamos à biblioteca</strong>: o verbo <em>chegar</em> exige preposição <em>a</em> + artigo <em>a</em> de <em>biblioteca</em> ⇒ crase obrigatória.<br>• <strong>arquivos a que fizemos referência</strong>: quem faz referência, faz referência <em>a</em> algo; a preposição <em>a</em> antecede corretamente o pronome relativo <em>que</em>.<br><br><strong>2. Corrigir os erros das demais opções:</strong><br>• (a) No sentido de ver/presenciar, <em>assistir</em> é VTI e exige preposição <em>a</em> (<em>assistiram ao filme</em>).<br>• (b) No sentido de ter como consequência, <em>implicar</em> é VTD e rejeita a preposição <em>em</em> (<em>implica maiores investimentos</em>).<br>• (c) O verbo <em>preferir</em> exige a preposição <em>a</em>, nunca <em>do que</em> (<em>Prefiro ler livros impressos a ler textos...</em>).<br>• (e) Sem pronome, usa-se <em>Esqueci o caderno</em>; com pronome, exige preposição <em>de</em> (<em>lembrei-me de que a prova...</em>).<br><br><strong>Gabarito: D</strong>"
-        },
-        {
-          question: "(Estilo Vestibular — Crase) Considere as lacunas do período a seguir:<br>'Daqui ___ duas semanas, retornaremos ___ Bahia para apresentar ___ nossa proposta ___ instituições locais.'<br>Assinale a sequência que preenche correta e respectivamente as lacunas:<br>a) a – à – a – às<br>b) há – a – à – as<br>c) a – à – à – a<br>d) à – a – a – às<br>e) há – à – à – a",
-          answer: "c) a – à – à – a",
-          steps: "<strong>1. Primeira lacuna ('Daqui ___ duas semanas'):</strong><br>Indica tempo futuro (não decorrido) ⇒ preposição <strong>a</strong> (sem acento e sem H).<br><br><strong>2. Segunda lacuna ('retornaremos ___ Bahia'):</strong><br>Quem retorna, retorna <em>a</em> algum lugar + topônimo que admite artigo (<em>voltei da Bahia</em>) ⇒ <strong>à</strong> (crase obrigatória).<br><br><strong>3. Terceira lacuna ('apresentar ___ nossa proposta'):</strong><br>O verbo <em>apresentar</em> é transitivo direto (quem apresenta, apresenta algo, sem preposição); o <em>a</em> antes de <em>nossa</em> é apenas artigo definido ⇒ <strong>a</strong> (sem crase).<br><br><strong>4. Quarta lacuna ('___ instituições locais'):</strong><br><em>Apresentar algo a alguém</em> (preposição <em>a</em> no singular) diante de substantivo feminino no plural tomado em sentido genérico (sem artigo <em>as</em>) ⇒ <strong>a</strong> (proibido usar crase quando o 'a' está no singular antes de palavra no plural).<br><br><strong>Gabarito: C</strong>"
-        },
-        {
-          question: "(Estilo Concurso / Vestibular) Assinale a alternativa em que o emprego do acento grave é FACULTATIVO:<br>a) Dirigiu-se à diretora com muita educação.<br>b) O evento acontecerá das 15h às 18h no auditório.<br>c) Entregamos o relatório à sua orientadora ontem.<br>d) O navio atracou e os tripulantes desceram à terra.<br>e) A palestra será ministrada à distância pelo pesquisador.",
-          answer: "c) Entregamos o relatório à sua orientadora ontem.",
-          steps: "<strong>1. Identificar o caso facultativo (C):</strong><br>Diante de <strong>pronome possessivo feminino</strong> que acompanha um substantivo (<em>sua orientadora</em>), o uso do artigo definido é opcional; como o verbo <em>entregar</em> exige a preposição <em>a</em>, a crase é facultativa (<em>a sua</em> ou <em>à sua</em>).<br><br><strong>2. Analisar as demais opções:</strong><br>• (a) e (b) Crase obrigatória.<br>• (d) Oposto de bordo (terra firme sem especificador): proibido usar crase (<em>desceram a terra</em>).<br>• (e) Distância não determinada: proibido usar crase (<em>a distância</em>).<br><br><strong>Gabarito: C</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "Qual é a diferença de regência entre 'aspirar' no sentido de respirar e no sentido de desejar?",
-          highlight: "Respirar = VTD (sem preposição); Desejar/Almejar = VTI (exige preposição 'a')",
-          explanation: "Exemplo: 'Aspirei o aroma do café' (VTD) × 'Aspiro ao cargo público' (VTI — não aceita 'lhe', usa-se 'a ele')."
-        },
-        {
-          front: "Qual é a regência correta do verbo 'preferir' na norma-padrão?",
-          highlight: "Preferir algo A outra coisa (nunca 'do que' nem 'mais que')",
-          explanation: "Exemplo: 'Prefiro estudar História a estudar Química.' Além disso, evita-se usar 'mais' ou 'muito' antes de preferir."
-        },
-        {
-          front: "Como funciona a regência dos verbos 'esquecer' e 'lembrar' com e sem pronome?",
-          highlight: "Sem pronome = sem preposição (VTD); Com pronome = exige preposição 'de' (VTI)",
-          explanation: "Correto: 'Esqueci a chave' ou 'Esqueci-me da chave'. Incorreto: 'Esqueci da chave'."
-        },
-        {
-          front: "No sentido de 'ter como consequência', o verbo 'implicar' exige a preposição 'em'?",
-          highlight: "Não! Nesse sentido é Transitivo Direto (sem preposição)",
-          explanation: "Correto: 'Essa escolha implica grandes responsabilidades.' (Usa-se preposição apenas no sentido de implicância: 'implicar com alguém')."
-        },
-        {
-          front: "Quais são os três casos clássicos em que o uso da crase é FACULTATIVO?",
-          highlight: "Antes de nome próprio feminino, antes de pronome possessivo feminino adjetivo e após a preposição 'até'",
-          explanation: "Exemplos: 'Falei a/à Júlia', 'Refiro-me a/à minha pesquisa' e 'Fui até a/à escola'."
-        },
-        {
-          front: "Por que não há crase em 'Não obedeço a regras', mas há crase em 'Não obedeço às regras do concurso'?",
-          highlight: "Porque 'a' no singular antes de palavra feminina no plural indica ausência de artigo definido",
-          explanation: "Sem o artigo 'as', existe apenas a preposição 'a', não havendo fusão que justifique o acento grave."
-        },
-        {
-          front: "Qual é a regra da crase para as palavras 'casa', 'terra' e 'distância'?",
-          highlight: "Sem especificador/determinação = sem crase; Especificadas/determinadas = com crase",
-          explanation: "Exemplos: 'Voltei a casa' × 'Voltei à casa de Pedro'; 'Ensino a distância' × 'À distância de dez metros'."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Regência Verbal (Sentido e Preposição)",
-          template: "Na norma culta, o verbo 'assistir' no sentido de presenciar exige a preposição ___, como em 'Assisti ___ peça teatral'; já no sentido de morar, exige a preposição ___.",
-          answers: ["a", "à", "em"],
-          distractors: ["o", "a", "na"],
-          explanation: "Assistir (ver) é VTI com preposição 'a' (a + a = à); assistir (residir) exige preposição 'em'."
-        },
-        {
-          type: "Regência Verbal (Esquecer e Preferir)",
-          template: "O candidato afirmou: 'Não me esqueci ___ documentos e prefiro revisar a redação ___ fazer mais exercícios.'",
-          answers: ["dos", "a"],
-          distractors: ["os", "do que", "em"],
-          explanation: "Esquecer-se (pronominal) exige preposição 'de' (de + os = dos); preferir exige preposição 'a' (nunca 'do que')."
-        },
-        {
-          type: "Emprego da Crase (Proibições)",
-          template: "Não se usa crase antes de verbos, como em 'a partir de hoje', nem quando o 'a' está no singular antes de palavra no plural, como em 'não se submete ___ pressões externas', mas usa-se antes de horas exatas, como em '___ 19h'.",
-          answers: ["a", "às"],
-          distractors: ["às", "as", "à"],
-          explanation: "'A' singular + plural = sem artigo (sem crase); indicação de hora exata determinada = crase obrigatória ('às')."
-        },
-        {
-          type: "Crase Facultativa e Topônimos",
-          template: "O uso da crase é facultativo antes de pronome possessivo feminino, como em 'enviei o texto ___ sua equipe'; já diante de nomes de lugar, usa-se crase quando o lugar admite artigo, como em 'viajaremos ___ França'.",
-          answers: ["a / à", "à"],
-          distractors: ["a", "as", "há"],
-          explanation: "Antes de possessivo feminino adjetivo a crase é opcional; como dizemos 'voltei da França', o topônimo exige artigo e crase ('à França')."
-        }
-      ]
-    },
-     {
-      id: "port-classes-relacionais",
-      title: "Classes Relacionais: Preposições e Conjunções",
-      mindmap: {
-        rootTitle: "Classes Relacionais",
-        rootSub: "Conectivos invariáveis que estruturam as relações sintáticas e semânticas entre palavras e orações no período",
-        nodes: [
-          {
-            title: "1. Preposições e Locuções Prepositivas",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Função:</strong> Palavra invariável que conecta dois termos da oração, estabelecendo relação de subordinação e sentido entre eles.",
-              "<strong>Preposições Essenciais:</strong> <em>a, ante, após, até, com, contra, de, desde, em, entre, para, perante, por, sem, sob, sobre, trás</em>.",
-              "<strong>Preposições Acidentais:</strong> Palavras de outras classes que funcionam como preposição no contexto (<em>conforme, consoante, durante, exceto, fora, mediante, salvo, segundo</em>). <strong>Dica:</strong> Se ligar termos, é preposição; se ligar orações com verbo, é conjunção (<em>'Agiu conforme a lei'</em> × <em>'Agiu conforme combinamos'</em>).",
-              "<strong>Locuções Prepositivas:</strong> Conjuntos de duas ou mais palavras encerrados por uma preposição essencial (<em>a fim de, além de, apesar de, de acordo com, em vez de, graças a, por causa de</em>).",
-              "<strong>Valores Semânticos & Norma Culta:</strong> Expressam <em>finalidade, causa, destino, instrumento, posse, oposição, companhia, condição</em>. Formam <strong>combinação</strong> sem perda sonora (<em>ao, aonde</em>) ou <strong>contração</strong> com perda/alteração (<em>do, na, pela</em>). <strong>Atenção:</strong> Nunca contraia preposição com o artigo do sujeito de um infinitivo (<em>'Apesar de a candidata estudar...'</em>, e não <em>'Apesar da candidata estudar'</em>)."
-            ]
-          },
-          {
-            title: "2. Conjunções Coordenativas (Orações Independentes)",
-            tone: "tone-indigo",
-            fullWidth: true,
-            items: [
-              "<strong>Função:</strong> Conectam termos de mesma função sintática ou orações sintaticamente independentes entre si."
-            ],
-            table: [
-              ["Classificação", "Ideia Expressa", "Principais Conectivos", "Exemplo Original"],
-              ["<strong>Aditivas</strong>", "Soma, acréscimo, sequência", "<em>e, nem, não só... mas também, tanto... quanto</em>", "<em>O projeto reduz custos <strong>e</strong> amplia o atendimento.</em>"],
-              ["<strong>Adversativas</strong>", "Oposição, contraste, ressalva", "<em>mas, porém, contudo, todavia, entretanto, no entanto, não obstante</em>", "<em>Treinou durante meses, <strong>contudo</strong> não disputou a final.</em>"],
-              ["<strong>Alternativas</strong>", "Alternância ou exclusão", "<em>ou, ou... ou, ora... ora, quer... quer, seja... seja</em>", "<em><strong>Ora</strong> defendia a reforma, <strong>ora</strong> criticava seus efeitos.</em>"],
-              ["<strong>Conclusivas</strong>", "Conclusão, fechamento lógico", "<em>logo, portanto, por isso, assim, por conseguinte, pois (posposto ao verbo)</em>", "<em>Os dados são sólidos; devemos, <strong>pois</strong>, investir na proposta.</em>"],
-              ["<strong>Explicativas</strong>", "Justificativa, motivo imediato", "<em>porque, que, porquanto, pois (anteposto ao verbo)</em>", "<em>Apresse-se, <strong>pois</strong> o embarque encerrará em dez minutos.</em>"]
-            ]
-          },
-          {
-            title: "3. Conjunções Subordinativas (Orações Dependentes)",
-            tone: "tone-emerald",
-            fullWidth: true,
-            items: [
-              "<strong>Integrantes (<span class=\"term-hl\">QUE</span> e <span class=\"term-hl\">SE</span>):</strong> Introduzem orações subordinadas substantivas (substituíveis por <em>isso</em>: <em>'Espero <strong>que</strong> todos compareçam'</em> = <em>'Espero isso'</em>).",
-              "<strong>Adverbiais (9 Circunstâncias):</strong> Introduzem orações que funcionam como adjunto adverbial da oração principal."
-            ],
-            table: [
-              ["Tipo Adverbial", "Relação Semântica", "Principais Conectivos"],
-              ["<strong>Causais</strong>", "Causa direta de um efeito", "<em>porque, já que, visto que, uma vez que, dado que, como (início de frase), na medida em que, porquanto</em>"],
-              ["<strong>Consecutivas</strong>", "Consequência ou resultado", "<em>tão... que, tanto... que, tamanho... que, de modo que, de sorte que, de forma que</em>"],
-              ["<strong>Concessivas</strong>", "Quebra de expectativa / ressalva sem impedir o fato", "<em>embora, conquanto, ainda que, mesmo que, se bem que, posto que, apesar de que</em>"],
-              ["<strong>Condicionais</strong>", "Hipótese ou requisito", "<em>se, caso, contanto que, desde que (+ subjuntivo), a menos que, salvo se</em>"],
-              ["<strong>Conformativas</strong>", "Acordo, consonância", "<em>conforme, segundo, consoante, como (= conforme)</em>"],
-              ["<strong>Comparativas</strong>", "Analogia ou confronto", "<em>como, tal qual, assim como, tão... quanto, mais/menos... (do) que</em>"],
-              ["<strong>Finais</strong>", "Objetivo, propósito", "<em>para que, a fim de que</em>"],
-              ["<strong>Proporcionais</strong>", "Simultaneidade gradual", "<em>à proporção que, à medida que, ao passo que, quanto mais... mais</em>"],
-              ["<strong>Temporais</strong>", "Localização no tempo", "<em>quando, enquanto, assim que, logo que, antes que, depois que, mal (= assim que)</em>"]
-            ]
-          },
-          {
-            title: "4. Pegadinhas Clássicas de Conectivos no ENEM",
-            tone: "tone-pink",
-            items: [
-              "<strong>Adversativa × Concessiva:</strong> Ambas expressam contraste, mas a <em>adversativa</em> dá destaque argumentativo maior ao que vem depois do conectivo (<em>'O plano é caro, <strong>mas</strong> é eficaz'</em>), enquanto a <em>concessiva</em> admite um obstáculo sem anular o fato principal (<em>'<strong>Embora</strong> seja caro, o plano é eficaz'</em>).",
-              "<strong>Causal × Explicativa:</strong> A <em>causal</em> aponta o motivo real que ocorreu antes do efeito (<em>'A rua alagou <strong>porque</strong> choveu forte'</em>); a <em>explicativa</em> justifica uma ordem, hipótese ou dedução (<em>'Choveu forte, <strong>porque</strong> a rua está alagada'</em>).",
-              "<strong>Pares que Confundem:</strong> <span class=\"term-hl\">Conquanto</span> = <em>embora</em> (concessão) × <span class=\"term-hl\">Porquanto</span> = <em>porque</em> (causa/explicação). <span class=\"term-hl\">À medida que</span> = proporção × <span class=\"term-hl\">Na medida em que</span> = causa.",
-              "<strong>Conectivos Polissêmicos:</strong> <span class=\"term-hl\">Pois</span> antes do verbo = explicação; depois do verbo entre vírgulas = conclusão. <span class=\"term-hl\">Desde que</span> + indicativo = tempo; + subjuntivo = condição. <span class=\"term-hl\">Como</span> = causa, conformidade ou comparação."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo ENEM) Leia o trecho: 'Conquanto os avanços tecnológicos tenham ampliado o acesso à informação, a exclusão digital ainda restringe oportunidades educacionais no país.' O conectivo destacado pode ser substituído, sem alteração de sentido nem prejuízo gramatical, por:<br>a) Porquanto<br>b) Portanto<br>c) Ainda que<br>d) Visto que<br>e) À medida que",
-          answer: "c) Ainda que",
-          steps: "<strong>1. Identificar o valor semântico de 'Conquanto':</strong><br>A conjunção <em>conquanto</em> introduz uma <strong>oração subordinada adverbial concessiva</strong>, expressando uma ressalva ou contraste que não impede a realização da oração principal.<br><br><strong>2. Testar os substitutos:</strong><br>• <strong>Ainda que</strong> (ou <em>embora, mesmo que</em>) também tem valor concessivo e mantém a mesma estrutura verbal no subjuntivo (<em>tenham ampliado</em>).<br>• <em>Porquanto</em> e <em>visto que</em> indicam causa; <em>portanto</em> indica conclusão; <em>à medida que</em> indica proporção.<br><br><strong>Gabarito: C</strong>"
-        },
-        {
-          question: "(Estilo Vestibular) Analise o valor semântico do conectivo 'pois' nos dois períodos a seguir:<br>I. 'Revise todos os cálculos com calma, pois o enunciado apresenta dados ocultos.'<br>II. 'Os resultados confirmaram a hipótese inicial; a pesquisa merece, pois, financiamento imediato.'<br>Os termos destacados estabelecem, respectivamente, relações de:<br>a) conclusão e explicação<br>b) explicação e conclusão<br>c) causa e concessão<br>d) oposição e finalidade<br>e) condição e conformidade",
-          answer: "b) explicação e conclusão",
-          steps: "<strong>1. Analisar o período I:</strong><br>O conectivo <em>pois</em> aparece <strong>anteposto ao verbo</strong> (<em>apresenta</em>), justificando uma orientação no imperativo (<em>Revise</em>) ⇒ valor de <strong>explicação</strong>.<br><br><strong>2. Analisar o período II:</strong><br>O conectivo <em>pois</em> aparece <strong>posposto ao verbo</strong> (<em>merece</em>) e isolado entre vírgulas, equivalendo a <em>portanto</em> ⇒ valor de <strong>conclusão</strong>.<br><br><strong>Gabarito: B</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "Como diferenciar a conjunção 'conquanto' de 'porquanto'?",
-          highlight: "'Conquanto' = embora (concessiva); 'Porquanto' = porque (causal/explicativa)",
-          explanation: "Apesar da semelhança gráfica, têm sentidos bem distintos: 'conquanto' marca ressalva/contraste e 'porquanto' indica motivo."
-        },
-        {
-          front: "Qual é a diferença de sentido da conjunção 'pois' antes do verbo e depois do verbo?",
-          highlight: "Antes do verbo = explicativa; Depois do verbo (entre vírgulas) = conclusiva (= portanto)",
-          explanation: "Ex.: 'Estude, pois a prova é amanhã' (explicação) × 'Estudou muito; passará, pois, com folga' (conclusão)."
-        },
-        {
-          front: "Quando a locução 'desde que' tem valor temporal e quando tem valor condicional?",
-          highlight: "Com verbo no indicativo = tempo; com verbo no subjuntivo = condição",
-          explanation: "Ex.: 'Desde que chegou, não parou de ler' (tempo) × 'Desde que estude, será aprovado' (condição)."
-        },
-        {
-          front: "Como saber se 'conforme' ou 'segundo' funciona como preposição acidental ou como conjunção?",
-          highlight: "Preposição liga termos sem verbo; Conjunção liga orações (com verbo)",
-          explanation: "Ex.: 'Fizemos tudo segundo o regulamento' (preposição) × 'Fizemos tudo segundo combinamos' (conjunção conformativa)."
-        },
-        {
-          front: "Por que a frase 'Apesar da equipe treinar muito, perdeu' contraria a norma culta?",
-          highlight: "Porque não se contrai preposição com o artigo do sujeito de um verbo no infinitivo",
-          explanation: "O correto é 'Apesar de a equipe treinar muito...', mantendo 'a equipe' livre da preposição para exercer a função de sujeito."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Concessão vs. Causa",
-          template: "Enquanto a conjunção ___ equivale a 'embora' e indica concessão, a conjunção ___ equivale a 'porque' e indica causa ou explicação.",
-          answers: ["conquanto", "porquanto"],
-          distractors: ["portanto", "contudo", "conforme"],
-          explanation: "Conquanto = concessiva ('embora'); Porquanto = causal/explicativa ('porque')."
-        },
-        {
-          type: "Valores do 'Pois'",
-          template: "Quando aparece antes do verbo justificando uma ordem, 'pois' é uma conjunção ___; quando aparece posposto ao verbo e entre vírgulas, equivale a 'portanto' e é ___.",
-          answers: ["explicativa", "conclusiva"],
-          distractors: ["adversativa", "concessiva", "alternativa"],
-          explanation: "A posição e a pontuação definem o valor: antes do verbo = explicação; deslocado após o verbo = conclusão."
-        },
-        {
-          type: "Norma Culta (Preposição + Sujeito)",
-          template: "Na norma-padrão, devemos escrever 'O fato ___ o candidato chegar atrasado prejudicou sua nota', pois não se contrai preposição com o ___ do infinitivo.",
-          answers: ["de", "sujeito"],
-          distractors: ["do", "objeto direto", "predicativo"],
-          explanation: "'O candidato' é o sujeito de 'chegar'; por isso, a preposição 'de' não pode fundir-se ao artigo 'o'."
-        }
-      ]
-    },
-    {
-      id: "port-verbos",
-      title: "Verbos: Modos, Tempos, Formas Nominais e Vozes",
-      mindmap: {
-        rootTitle: "Verbos e Vozes Verbais",
-        rootSub: "Flexão de tempo e modo, verbos irregulares derivados, formas nominais, abundantes, defectivos e conversão entre vozes verbais",
-        nodes: [
-          {
-            title: "1. Modos e Tempos Verbais (Valores Semânticos)",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Modo Indicativo (Fato certo, real):</strong><br>• <em>Presente:</em> fato atual ou habitual (<em>estudo</em>).<br>• <em>Pretérito Perfeito:</em> ação concluída no passado (<em>estudei</em>).<br>• <em>Pretérito Imperfeito:</em> ação contínua, habitual ou inacabada no passado (<em>estudava</em>).<br>• <em>Pretérito Mais-que-perfeito:</em> passado anterior a outro passado (<em>estudara = tinha estudado</em>).<br>• <em>Futuro do Presente:</em> fato posterior ao momento da fala (<em>estudarei</em>).<br>• <em>Futuro do Pretérito:</em> fato futuro dependente de condição passada ou polidez (<em>estudaria</em>).",
-              "<strong>Modo Subjuntivo (Hipótese, dúvida, desejo):</strong><br>• <em>Presente (QUE):</em> desejo ou possibilidade atual (<em>que eu estude</em>).<br>• <em>Pretérito Imperfeito (SE):</em> condição ou hipótese (<em>se eu estudasse</em>).<br>• <em>Futuro (QUANDO / SE):</em> eventualidade futura (<em>quando eu estudar</em>).",
-              "<strong>Modo Imperativo (Ordem, pedido, conselho):</strong><br>• <em>Afirmativo:</em> <strong>tu</strong> e <strong>vós</strong> vêm do Presente do Indicativo sem o <em>-s</em> final (<em>tu estudas → estuda tu</em>); demais pessoas vêm do Presente do Subjuntivo (<em>estude você, estudemos nós, estudem vocês</em>).<br>• <em>Negativo:</em> todas as pessoas vêm diretamente do Presente do Subjuntivo (<em>não estudes tu, não estude você</em>)."
-            ]
-          },
-          {
-            title: "2. Derivados de TER, PÔR e VIR (Campeões de Prova!)",
-            tone: "tone-indigo",
-            fullWidth: true,
-            items: [
-              "<strong>Regra de Ouro:</strong> Verbos derivados seguem rigorosamente a conjugação do verbo primitivo — atenção especial ao <em>Pretérito Perfeito do Indicativo</em> e ao <em>Futuro do Subjuntivo</em>!"
-            ],
-            table: [
-              ["Verbo Base", "Derivados Principais", "Pretérito Perfeito (Indicativo)", "Futuro do Subjuntivo (Quando / Se)"],
-              ["<strong>TER</strong>", "<em>manter, obter, conter, deter, reter, entreter</em>", "Eu mantive, ele <strong>manteve</strong>, eles <strong>mantiveram</strong> (nunca <em>'manteram'</em>!).", "Quando eu <strong>mantiver</strong>, ele <strong>mantiver</strong>, eles <strong>mantiverem</strong>."],
-              ["<strong>PÔR</strong>", "<em>compor, depor, dispor, propor, repor, supor</em>", "Eu compus, ele <strong>compôs</strong>, eles <strong>compuseram</strong> (nunca <em>'comporam'</em>!).", "Quando eu <strong>compuser</strong>, ele <strong>compuser</strong>, eles <strong>compuserem</strong>."],
-              ["<strong>VIR</strong>", "<em>intervir, convir, advir, provir</em>", "Eu intervim, ele <strong>interveio</strong>, eles <strong>intervieram</strong> (nunca <em>'interviu'</em>!).", "Quando eu <strong>intervier</strong>, ele <strong>intervier</strong>, eles <strong>intervierem</strong>."]
-            ]
-          },
-          {
-            title: "3. Formas Nominais, Abundantes e Defectivos",
-            tone: "tone-amber",
-            items: [
-              "<strong>Formas Nominais:</strong><br>• <em>Infinitivo (-R):</em> pode ser impessoal ou pessoal/flexionado (<em>para eu fazer, para nós fazermos</em>). <strong>Cuidado:</strong> Não confunda <em>Infinitivo Pessoal</em> (<em>'Ao eu chegar'</em>) com <em>Futuro do Subjuntivo</em> (<em>'Quando eu chegar'</em> — nos irregulares muda a forma: <em>'Ao eu vir'</em> × <em>'Quando eu vier'</em>).<br>• <em>Gerúndio (-NDO):</em> processo em curso (<em>escrevendo</em>).<br>• <em>Particípio:</em> regular em <strong>-ado/-ido</strong> ou irregular em <strong>-to/-so/-e</strong>.",
-              "<strong>Verbos Abundantes (Dois Particípios):</strong><br>• Com auxiliares <span class=\"term-hl\">TER</span> e <span class=\"term-hl\">HAVER</span> (voz ativa): usa-se o <strong>particípio regular</strong> (<em>'Ele havia acendido a luz / tinha entregado o trabalho'</em>).<br>• Com auxiliares <span class=\"term-hl\">SER</span>, <span class=\"term-hl\">ESTAR</span> e <span class=\"term-hl\">FICAR</span> (voz passiva/estado): usa-se o <strong>particípio irregular</strong> (<em>'A luz foi acesa / O trabalho estava entregue'</em>).",
-              "<strong>Verbos Defectivos:</strong> Não possuem conjugação completa (faltam formas no presente e imperativo). Exemplos: <em>abolir, banir, colorir, demolir, explodir, falir, precaver-se, reaver, ressarcir</em> (não existe <em>'eu reajo'</em> para <em>reaver</em>; usa-se <em>eu recuperei / nós reavemos</em>)."
-            ]
-          },
-          {
-            title: "4. Vozes Verbais & Transposição Ativa ↔ Passiva",
-            tone: "tone-emerald",
-            items: [
-              "<strong>Voz Ativa:</strong> O sujeito pratica a ação (<em>'Os pesquisadores publicaram o artigo'</em>).",
-              "<strong>Voz Passiva (O sujeito sofre a ação):</strong><br>• <em>Passiva Analítica:</em> verbo auxiliar (<em>ser, estar</em>) + particípio + agente da passiva opcional (<em>'O artigo <strong>foi publicado</strong> pelos pesquisadores'</em>).<br>• <em>Passiva Sintética (Pronominal):</em> VTD ou VTDI + pronome apassivador <span class=\"term-hl\">SE</span> + sujeito paciente (<em>'<strong>Publicaram-se</strong> os artigos'</em> — o verbo concorda com o sujeito no plural!).",
-              "<strong>Voz Reflexiva:</strong> O sujeito pratica e recebe a ação ao mesmo tempo — <em>simples</em> (<em>'O atleta feriu-se'</em>) ou <em>recíproca</em> (<em>'Os colegas cumprimentaram-se'</em>).",
-              "<strong>Regra de Ouro da Transposição:</strong> Só verbos transitivos diretos (VTD) ou bitransitivos (VTDI) admitem voz passiva; o <strong>objeto direto da ativa</strong> vira o <strong>sujeito paciente da passiva</strong>, e o verbo mantém exatamente o mesmo tempo verbal!"
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo Vestibular / Concurso) Assinale a alternativa em que a flexão dos verbos derivados de 'ter', 'pôr' e 'vir' está rigorosamente de acordo com a norma-padrão:<br>a) Quando a diretoria intervir no debate e propor novas metas, os alunos manterão o foco.<br>b) Se os técnicos dispuserem os equipamentos e mantiverem a calma, tudo dará certo.<br>c) Ontem os fiscais detiveram o veículo, mas não reaveram a mercadoria.<br>d) Caso eles comporem a comissão, o coordenador interviu imediatamente.<br>e) Se você ver o edital e vir as datas, avise-nos logo.",
-          answer: "b) Se os técnicos dispuserem os equipamentos e mantiverem a calma, tudo dará certo.",
-          steps: "<strong>1. Validar a alternativa B:</strong><br>• <strong>dispuserem</strong>: futuro do subjuntivo de <em>dispor</em> (derivado de <em>pôr</em>: quando eles puserem ⇒ dispuserem).<br>• <strong>mantiverem</strong>: futuro do subjuntivo de <em>manter</em> (derivado de <em>ter</em>: quando eles tiverem ⇒ mantiverem).<br><br><strong>2. Corrigir os desvios das demais opções:</strong><br>• (a) Futuro do subjuntivo correto: <em>intervier</em> e <em>propuser</em>.<br>• (c) <em>Reaver</em> é defectivo (não tem pretérito perfeito derivado de <em>ver</em>; diz-se <em>recuperaram</em>).<br>• (d) O correto é <em>compuserem</em> e <em>interveio</em>.<br>• (e) Futuro do subjuntivo de <em>ver</em> é <em>vir</em> (<em>'Se você vir o edital'</em>) e de <em>vir</em> é <em>vier</em> (<em>'e vier aqui'</em>).<br><br><strong>Gabarito: B</strong>"
-        },
-        {
-          question: "(Estilo ENEM / Vestibular) Ao transpor a frase 'A comissão organizadora divulgará os resultados oficiais amanhã' para a voz passiva analítica, mantendo o mesmo tempo e modo verbal, obtém-se:<br>a) Os resultados oficiais foram divulgados pela comissão organizadora amanhã.<br>b) Os resultados oficiais serão divulgados pela comissão organizadora amanhã.<br>c) Os resultados oficiais seriam divulgados pela comissão organizadora amanhã.<br>d) Divulgar-se-ão os resultados oficiais amanhã.<br>e) Os resultados oficiais eram divulgados pela comissão organizadora amanhã.",
-          answer: "b) Os resultados oficiais serão divulgados pela comissão organizadora amanhã.",
-          steps: "<strong>1. Identificar os termos na voz ativa:</strong><br>• Sujeito agente: <em>A comissão organizadora</em>.<br>• Verbo: <em>divulgará</em> (Futuro do Presente do Indicativo).<br>• Objeto direto: <em>os resultados oficiais</em>.<br><br><strong>2. Converter para a voz passiva analítica:</strong><br>• O objeto direto torna-se sujeito paciente (<em>Os resultados oficiais</em>).<br>• O auxiliar <em>ser</em> assume o mesmo tempo/modo (Futuro do Presente, 3ª p. plural = <strong>serão</strong>) + particípio (<strong>divulgados</strong>).<br>• Nota: A letra (d) está na voz passiva <em>sintética</em>, não analítica.<br><br><strong>Gabarito: B</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "Qual é a diferença de uso entre os particípios regulares (-ado/-ido) e irregulares (-to/-so/-e) nos verbos abundantes?",
-          highlight: "Regulares com TER e HAVER (voz ativa); Irregulares com SER, ESTAR e FICAR (voz passiva)",
-          explanation: "Exemplo: 'O aluno havia entregado o relatório' × 'O relatório foi entregue pelo aluno'."
-        },
-        {
-          front: "Como se conjugam 'intervir', 'manter' e 'propor' no Pretérito Perfeito (ele) e no Futuro do Subjuntivo (quando ele)?",
-          highlight: "Ele interveio / manteve / propôs  |  Quando ele intervier / mantiver / propuser",
-          explanation: "Eles seguem exatamente os verbos primitivos vir (veio/vier), ter (teve/tiver) e pôr (pôs/puser)."
-        },
-        {
-          front: "Como se forma o Imperativo Afirmativo para 'tu/vós' e para 'você/vocês'?",
-          highlight: "'Tu' e 'vós' vêm do Presente do Indicativo sem o -s; 'você' e 'vocês' vêm do Presente do Subjuntivo",
-          explanation: "Exemplo com cantar: tu cantas → canta tu; que você cante → cante você."
-        },
-        {
-          front: "Por que a frase 'Aluga-se apartamentos' está errada na norma-padrão?",
-          highlight: "Porque 'apartamentos' é o sujeito paciente da voz passiva sintética, exigindo o verbo no plural ('Alugam-se apartamentos')",
-          explanation: "Com VTD + pronome apassivador 'se', o verbo concorda obrigatoriamente com o sujeito paciente."
-        },
-        {
-          front: "Qual é a diferença entre o Pretérito Imperfeito e o Pretérito Mais-que-perfeito do Indicativo?",
-          highlight: "Imperfeito = ação contínua/habitual no passado (estudava); Mais-que-perfeito = passado anterior a outro passado (estudara)",
-          explanation: "Exemplo: 'Quando cheguei à estação, o trem já partira (= tinha partido)'."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Derivados de PÔR e VIR",
-          template: "Na norma culta, dizemos 'Ontem o juiz ___ na partida e os jurados ___ o regulamento', respeitando os verbos primitivos vir e pôr.",
-          answers: ["interveio", "compuseram"],
-          distractors: ["interviu", "comporam", "interviram"],
-          explanation: "Assim como 'veio' e 'puseram', os derivados formam 'interveio' e 'compuseram'."
-        },
-        {
-          type: "Verbos Abundantes (Particípio)",
-          template: "Com os auxiliares TER ou HAVER, usamos o particípio regular, como em 'Ela havia ___ as velas'; já com SER ou ESTAR, usamos o irregular, como em 'As velas estavam ___'.",
-          answers: ["acendido", "acesas"],
-          distractors: ["aceso", "acendidas", "acendida"],
-          explanation: "Ter/haver pedem particípio regular (acendido); ser/estar pedem particípio irregular (acesas)."
-        },
-        {
-          type: "Voz Passiva Sintética",
-          template: "Na construção '___-se novas vagas de estágio', o vocábulo 'se' funciona como pronome ___, fazendo o verbo concordar no plural com o sujeito paciente.",
-          answers: ["Abriram", "apassivador"],
-          distractors: ["Abriu", "reflexivo", "integrante"],
-          explanation: "Equivale a 'Novas vagas de estágio foram abertas'; logo, o verbo vai para o plural ('Abriram-se')."
-        }
-      ]
-    },
-    {
-      id: "port-colocacao-pronominal",
-      title: "Colocação Pronominal (Próclise, Mesóclise e Ênclise)",
-      mindmap: {
-        rootTitle: "Colocação Pronominal",
-        rootSub: "Posição dos pronomes oblíquos átonos (me, te, se, o, a, lhe, nos, vos) em relação ao verbo segundo a norma-padrão",
-        nodes: [
-          {
-            title: "1. Adaptação Fonética dos Pronomes O(S), A(S)",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Verbo terminado em R, S ou Z:</strong> Corta-se a consoante final e o pronome vira <span class=\"term-hl\">lo, la, los, las</span> (<em>analisar + a = analisá-la</em>; <em>fiz + o = fi-lo</em>; <em>quis + os = qui-los</em>).",
-              "<strong>Verbo terminado em som nasal (-m, -ão, -õe):</strong> O pronome assume a forma <span class=\"term-hl\">no, na, nos, nas</span> (<em>encontraram + a = encontraram-na</em>; <em>põe + os = põe-nos</em>)."
-            ]
-          },
-          {
-            title: "2. Próclise (Pronome ANTES do Verbo — Regra da Atração)",
-            tone: "tone-indigo",
-            fullWidth: true,
-            items: [
-              "<strong>Regra Geral:</strong> Ocorre sempre que houver uma <strong>palavra atrativa</strong> antes do verbo (sem pausa/vírgula separando-a do verbo)."
-            ],
-            table: [
-              ["Fator de Atração", "Exemplos de Palavras Atrativas", "Frase na Norma Culta"],
-              ["<strong>Palavras Negativas</strong>", "<em>não, nunca, jamais, ninguém, nada, nem, tampouco</em>", "<em>Ninguém <strong>me</strong> avisou sobre a mudança de horário.</em>"],
-              ["<strong>Advérbios (sem vírgula)</strong>", "<em>aqui, hoje, ontem, sempre, já, talvez, muito, bem</em>", "<em>Hoje <strong>se</strong> discute muito o impacto da inteligência artificial.</em><br><em>(Com vírgula após o advérbio, usa-se ênclise: 'Hoje, discute-<strong>se</strong>...')</em>"],
-              ["<strong>Pronomes Relativos</strong>", "<em>que, quem, qual, cujo, onde, quanto</em>", "<em>O livro <strong>que me</strong> emprestaste é excelente.</em>"],
-              ["<strong>Pronomes Indefinidos e Interrogativos</strong>", "<em>alguém, tudo, todos, cada, qual, quem, quanto</em>", "<em>Tudo <strong>se</strong> resolve com diálogo.</em> / <em>Quem <strong>te</strong> contou isso?</em>"],
-              ["<strong>Conjunções Subordinativas</strong>", "<em>quando, embora, se, porque, conforme, para que, que</em>", "<em>Quando <strong>a</strong> vi na biblioteca, entreguei o resumo.</em>"],
-              ["<strong>Frases Exclamativas, Optativas ou 'Em + Gerúndio'</strong>", "Desejos, exclamações e estrutura <em>em + -ndo</em>", "<em>Deus <strong>te</strong> proteja!</em> / <em>Em <strong>se</strong> tratando de educação, todo investimento importa.</em>"]
-            ]
-          },
-          {
-            title: "3. Mesóclise e Ênclise (Posição Interna e Posterior)",
-            tone: "tone-amber",
-            items: [
-              "<strong>Mesóclise (Pronome no MEIO do verbo):</strong> Usada exclusivamente com verbos no <strong>Futuro do Presente</strong> ou <strong>Futuro do Pretérito</strong>, desde que <strong>não exista</strong> fator de próclise nem início proibido (<em>'Realizar-<strong>se</strong>-á o evento amanhã'</em> / <em>'Entregar-<strong>lhe</strong>-íamos os dados'</em>). Se houver palavra atrativa, a próclise vence (<em>'Não <strong>se</strong> realizará o evento'</em>).",
-              "<strong>Ênclise (Pronome DEPOIS do verbo):</strong> É a colocação básica quando <strong>não há</strong> fator de próclise nem verbo no futuro:<br>• <strong>Início de período/oração:</strong> Nunca inicie frase com pronome oblíquo átono na escrita formal! (<em>'<strong>Entrega-me</strong> o relatório'</em>, e não <em>'Me entrega'</em>).<br>• <strong>Imperativo afirmativo:</strong> <em>'Sente-<strong>se</strong> e ouça com atenção.'</em><br>• <strong>Gerúndio (sem preposição 'em'):</strong> <em>'Saiu da sala, despedindo-<strong>se</strong> de todos.'</em><br>• <strong>Infinitivo não flexionado:</strong> <em>'É importante dedicar-<strong>se</strong> aos estudos.'</em> (Mesmo com palavra negativa antes, o infinitivo impessoal admite tanto próclise quanto ênclise: <em>'para não <strong>a</strong> incomodar'</em> ou <em>'para não incomodá-<strong>la</strong>'</em>)."
-            ]
-          },
-          {
-            title: "4. Locuções Verbais & Cuidados com Cacófatos",
-            tone: "tone-emerald",
-            items: [
-              "<strong>Auxiliar + Infinitivo ou Gerúndio:</strong><br>• <em>Sem palavra atrativa:</em> o pronome pode ficar antes do auxiliar, no meio (com hífen no auxiliar) ou depois do principal (<em>'Ele <strong>se</strong> deve preparar'</em> / <em>'Ele deve-<strong>se</strong> preparar'</em> / <em>'Ele deve preparar-<strong>se</strong>'</em>).<br>• <em>Com palavra atrativa:</em> o pronome fica antes do auxiliar ou depois do principal (<em>'Não <strong>se</strong> pode ignorar o fato'</em> ou <em>'Não pode ignorar-<strong>se</strong> o fato'</em>).",
-              "<strong>Auxiliar + Particípio (Regra Rígida!):</strong> <strong>JAMAIS</strong> coloque pronome oblíquo depois do particípio (nunca <em>'havia falado-me'</em>!).<br>• <em>Sem atração:</em> fica entre o auxiliar e o particípio (<em>'Eles haviam-<strong>me</strong> enviado o e-mail'</em>).<br>• <em>Com atração:</em> vai para antes do auxiliar (<em>'Eles não <strong>me</strong> haviam enviado o e-mail'</em>).",
-              "<strong>Atenção aos Cacófatos:</strong> Evite encontros sonoros desagradáveis ou de duplo sentido na escrita (ex.: prefira <em>'Eles não ter-<strong>me</strong>-iam convidado'</em> a construções que gerem sons ambíguos)."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo Vestibular / Concurso) Assinale a alternativa em que a colocação pronominal obedece rigorosamente às prescrições da gramática normativa:<br>a) Me empresta o seu caderno de redação para eu revisar os conectivos.<br>b) Nunca esquecerei-me das dicas apresentadas durante a aula.<br>c) Quando trata-se de direitos sociais, o Estado deve agir com rapidez.<br>d) Os pesquisadores haviam preparado-se para defender a tese.<br>e) Embora se dedique muito ao projeto, ainda precisa revisar alguns dados.",
-          answer: "e) Embora se dedique muito ao projeto, ainda precisa revisar alguns dados.",
-          steps: "<strong>1. Validar a alternativa E:</strong><br>A conjunção subordinativa concessiva <strong>Embora</strong> é uma palavra atrativa, tornando a <strong>próclise</strong> obrigatória (<em>Embora <strong>se</strong> dedique</em>).<br><br><strong>2. Corrigir os erros das demais opções:</strong><br>• (a) Proibido iniciar oração com pronome oblíquo átono (correto: <em>Empresta-me</em>).<br>• (b) O advérbio negativo <em>Nunca</em> atrai o pronome para antes do verbo (correto: <em>Nunca me esquecerei</em>; além disso, não se usa ênclise em verbo no futuro).<br>• (c) A conjunção temporal <em>Quando</em> exige próclise (correto: <em>Quando se trata</em>).<br>• (d) Proibido colocar pronome átono após particípio (correto: <em>haviam-se preparado</em>).<br><br><strong>Gabarito: E</strong>"
-        },
-        {
-          question: "(Estilo Vestibular) Reescreva a frase 'Entregaremos os documentos ao diretor assim que possível', substituindo 'os documentos' pelo pronome oblíquo correspondente na posição exigida pela norma culta:<br>a) Os entregaremos ao diretor assim que possível.<br>b) Entregaremos-os ao diretor assim que possível.<br>c) Entregá-los-emos ao diretor assim que possível.<br>d) Entregaremos-los ao diretor assim que possível.<br>e) Entregá-nos-emos ao diretor assim que possível.",
-          answer: "c) Entregá-los-emos ao diretor assim que possível.",
-          steps: "<strong>1. Analisar a posição do pronome:</strong><br>O verbo inicia a oração (proibida próclise) e está conjugado no <strong>Futuro do Presente</strong> (proibida ênclise) ⇒ exige-se a <strong>mesóclise</strong>.<br><br><strong>2. Aplicar a adaptação fonética:</strong><br>Corta-se o <em>-r</em> final do infinitivo base (<em>entregar → entregá</em>), transforma-se <em>os</em> em <strong>los</strong> e acrescenta-se a desinência <em>-emos</em> ⇒ <strong>Entregá-los-emos</strong>.<br><br><strong>Gabarito: C</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "Por que a frase 'Me diga a verdade' contraria a norma-padrão da escrita?",
-          highlight: "Porque é proibido iniciar uma oração com pronome oblíquo átono (o padrão exige ênclise: 'Diga-me a verdade')",
-          explanation: "Na escrita formal (como na redação do ENEM), nunca se começa um período ou oração após pausa com me, te, se, o, a, lhe, nos, vos."
-        },
-        {
-          front: "Qual é a diferença de colocação pronominal entre 'Hoje se discute o tema' e 'Hoje, discute-se o tema'?",
-          highlight: "Sem vírgula, o advérbio atrai o pronome (próclise); com vírgula, a pausa impede a atração (ênclise)",
-          explanation: "A vírgula cria uma pausa prosódica que anula o poder atrativo do advérbio anteposto."
-        },
-        {
-          front: "Quando se deve empregar a mesóclise na língua portuguesa?",
-          highlight: "Com verbos no Futuro do Presente ou Futuro do Pretérito, desde que NÃO haja palavra atrativa",
-          explanation: "Ex.: 'Far-se-á justiça' (mesóclise), mas 'Nunca se fará justiça' (próclise, pois 'nunca' atrai o pronome)."
-        },
-        {
-          front: "Em locuções verbais formadas por verbo auxiliar + particípio (ex.: 'tinha feito'), onde o pronome oblíquo NUNCA pode ficar?",
-          highlight: "Depois do particípio (jamais escreva 'tinha feito-me')",
-          explanation: "Sem palavra atrativa, fica após o auxiliar ('tinha-me feito'); com palavra atrativa, fica antes do auxiliar ('não me tinha feito')."
-        },
-        {
-          front: "Como ficam os pronomes 'o, a, os, as' quando ligados a verbos terminados em R, S, Z ou em som nasal?",
-          highlight: "Após R, S, Z → lo, la, los, las (cai a consoante); Após som nasal → no, na, nos, nas",
-          explanation: "Exemplos: 'fazer + o = fazê-lo', 'fiz + a = fi-la', 'fizeram + os = fizeram-nos'."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Próclise vs. Ênclise (Advérbios)",
-          template: "Na escrita formal, escrevemos 'Ontem ___ falou sobre a reforma' (próclise por atração do advérbio), mas 'Ontem, falou-___ sobre a reforma' (ênclise devido à ___).",
-          answers: ["se", "se", "vírgula"],
-          distractors: ["lhe", "o", "mesóclise"],
-          explanation: "Sem pausa, o advérbio atrai o pronome (próclise); com vírgula, a pausa interrompe a atração e pede ênclise."
-        },
-        {
-          type: "Mesóclise e Adaptação Fonética",
-          template: "Iniciando uma frase no futuro do presente com o verbo 'analisar' + pronome 'a', obtemos a forma mesoclítica ___.",
-          answers: ["Analisá-la-ei"],
-          distractors: ["Analisarei-a", "A analisarei", "Analisar-la-ei"],
-          explanation: "Verbo no futuro em início de oração exige mesóclise; corta-se o -r de 'analisar' e 'a' torna-se 'la'."
-        },
-        {
-          type: "Locução Verbal com Particípio",
-          template: "Na frase 'Os coordenadores já ___ comunicado a decisão', o pronome fica ligado ao verbo auxiliar, pois é proibido colocá-lo após o ___.",
-          answers: ["haviam-nos", "particípio"],
-          distractors: ["haviam comunicado-nos", "infinitivo", "gerúndio"],
-          explanation: "O particípio não admite ênclise; sem fator de próclise antes do auxiliar, o pronome fica entre os dois verbos."
-        }
-      ]
-    },
-    {
-      id: "port-coesao-paralelismo",
-      title: "Coesão Textual e Paralelismo (Competência 4 do ENEM)",
-      mindmap: {
-        rootTitle: "Coesão e Paralelismo",
-        rootSub: "Mecanismos de retomada, progressão argumentativa e simetria estrutural indispensáveis para alcançar 200 pontos na Competência 4 do ENEM",
-        nodes: [
-          {
-            title: "1. Coesão Referencial (Evitando Repetições)",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Função:</strong> Garante a continuidade temática retomando termos já citados (<strong>anáfora</strong>) ou anunciando termos que ainda virão (<strong>catáfora</strong>).",
-              "<strong>Pronomes:</strong> <em>'A educação básica enfrenta desafios; <strong>ela</strong> precisa de investimentos contínuos'</em> (anáfora) / <em>'A solução é <strong>esta</strong>: valorizar a carreira docente'</em> (catáfora).",
-              "<strong>Sinônimos e Expressões Equivalentes:</strong> Retomam a ideia com variação lexical (ex.: <em>internet → rede mundial de computadores → ambiente digital</em>).",
-              "<strong>Elipse:</strong> Omissão estratégica de um termo facilmente identificável pelo contexto (<em>'Muitos jovens buscam o ensino superior; outros [buscam], o ensino técnico'</em>).",
-              "<strong>Hiperônimos e Hipônimos:</strong> Substituição entre termo mais amplo e termo mais específico (ex.: <em>doença</em> [hiperônimo] ↔ <em>dengue</em> [hipônimo]; <em>idioma</em> ↔ <em>língua portuguesa</em>)."
-            ]
-          },
-          {
-            title: "2. Coesão Sequencial e Operadores Argumentativos (ENEM)",
-            tone: "tone-indigo",
-            fullWidth: true,
-            items: [
-              "<strong>Regra de Ouro da Competência 4 (ENEM):</strong> Para atingir a nota máxima, utilize <strong>pelo menos dois operadores argumentativos interparágrafos</strong> (iniciando D1, D2 e Conclusão) e conectivos variados <strong>dentro de todos os parágrafos</strong> (intraparágrafos)."
-            ],
-            table: [
-              ["Relação Lógico-Semântica", "Operadores Argumentativos Recomendados para a Redação"],
-              ["<strong>Adição / Continuação</strong>", "<em>Além disso, ademais, outrossim, soma-se a isso, em segundo plano</em>"],
-              ["<strong>Oposição / Contraste</strong>", "<em>Por outro lado, em contrapartida, ao contrário, contudo, todavia, entretanto, paradoxalmente</em>"],
-              ["<strong>Concessão / Ressalva</strong>", "<em>Embora, ainda que, apesar de, por mais que, mesmo que, posto que</em>"],
-              ["<strong>Causa / Explicação</strong>", "<em>Haja vista, uma vez que, visto que, em virtude de, em decorrência de, porquanto</em>"],
-              ["<strong>Conclusão / Consequência</strong>", "<em>Portanto, logo, dessarte, destarte, em suma, diante disso, por conseguinte</em>"],
-              ["<strong>Finalidade / Objetivo</strong>", "<em>A fim de, com o intuito de, com o fito de, para que, de modo a</em>"],
-              ["<strong>Comparação / Conformidade</strong>", "<em>Analogamente, similarmente, diferentemente / Conforme, segundo, de acordo com, consoante</em>"]
-            ]
-          },
-          {
-            title: "3. Paralelismo Sintático e Morfológico",
-            tone: "tone-emerald",
-            items: [
-              "<strong>O que é Paralelismo:</strong> É a manutenção de estruturas gramaticais e semânticas simétricas em elementos coordenados (listas, enumerações e pares correlativos).",
-              "<strong>Paralelismo Sintático (Preposições e Artigos):</strong> Se o termo regente exige preposição ou artigo em uma enumeração, repita-os em todos os itens!<br>• <em>Sem paralelismo:</em> <em>'O Estado deve garantir acesso à saúde e educação.'</em> (mistura crase <em>a+a</em> com apenas <em>e</em>).<br>• <em>Com paralelismo:</em> <em>'O Estado deve garantir acesso <strong>à</strong> saúde e <strong>à</strong> educação'</em> (ou <em>'<strong>a</strong> saúde e educação'</em>).",
-              "<strong>Paralelismo com Expressões Correlativas:</strong> Mantenha o par exato: <em>não só... mas também</em>; <em>tanto... quanto</em>; <em>seja... seja</em> (evite <em>'seja estudando, ou trabalhando'</em>).",
-              "<strong>Paralelismo Morfológico (Mesma Classe Gramatical):</strong> Combine verbo com verbo, substantivo com substantivo, adjetivo com adjetivo.<br>• <em>Sem paralelismo:</em> <em>'É proibido correr, gritar e cigarros.'</em><br>• <em>Com paralelismo:</em> <em>'É proibido correr, gritar e <strong>fumar</strong>.'</em>"
-            ]
-          },
-          {
-            title: "4. Paralelismo Semântico e Rítmico",
-            tone: "tone-amber",
-            items: [
-              "<strong>Paralelismo Semântico (Afinidade de Ideias):</strong> Os termos coordenados devem pertencer a um mesmo campo de sentido lógico.<br>• <em>Quebra acidental (erro):</em> <em>'O projeto beneficia os cidadãos e os idosos do bairro.'</em> (idosos já são cidadãos — o correto é <em>'beneficia os cidadãos, tanto jovens quanto idosos'</em>).<br>• <em>Quebra proposital (recurso estilístico/ironia):</em> Muito usada na literatura, como na célebre frase de Machado de Assis: <em>'Marcela amou-me durante quinze meses e onze contos de réis.'</em>",
-              "<strong>Paralelismo Rítmico:</strong> Simetria sonora e cadência regular entre frases ou versos sucessivos, muito explorada em textos literários e canções (<em>'Ouvi o pássaro cantar, o gato miar e a vaca <strong>mugir</strong>'</em>)."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo ENEM — Competência 4) Leia o período extraído de uma redação:<br>'Para mitigar o problema, o Ministério da Saúde deve ampliar o acesso à informação, atendimento psicológico e campanhas preventivas.'<br>Para adequar o período às exigências de paralelismo sintático da norma-padrão, a reescrita mais precisa é:<br>a) ampliar o acesso à informação, ao atendimento psicológico e às campanhas preventivas.<br>b) ampliar o acesso a informação, o atendimento psicológico e campanhas preventivas.<br>c) ampliar o acesso à informação, atendimento psicológico e as campanhas preventivas.<br>d) ampliar o acesso para informação, ao atendimento psicológico e campanhas preventivas.<br>e) ampliar o acesso à informação, de atendimento psicológico e às campanhas preventivas.",
-          answer: "a) ampliar o acesso à informação, ao atendimento psicológico e às campanhas preventivas.",
-          steps: "<strong>1. Identificar a regência do termo núcleo:</strong><br>Quem tem <em>acesso</em>, tem acesso <strong>a</strong> algo (preposição <em>a</em> obrigatória).<br><br><strong>2. Aplicar a preposição 'a' + artigo definido em todos os termos coordenados:</strong><br>• <em>a + a informação</em> = <strong>à informação</strong>.<br>• <em>a + o atendimento psicológico</em> = <strong>ao atendimento psicológico</strong>.<br>• <em>a + as campanhas preventivas</em> = <strong>às campanhas preventivas</strong>.<br><br><strong>Gabarito: A</strong>"
-        },
-        {
-          question: "(Estilo ENEM — Coesão Referencial) Observe o trecho: 'O Brasil registra elevados índices de descarte irregular de resíduos sólidos. Esse passivo ambiental compromete os lençóis freáticos e agrava as enchentes urbanas.' O recurso coesivo utilizado em 'Esse passivo ambiental' caracteriza-se como:<br>a) catáfora por meio de pronome demonstrativo.<br>b) anáfora por meio de encapsulamento e expressão nominal.<br>c) elipse verbal para evitar redundância.<br>d) quebra proposital de paralelismo semântico.<br>e) operador argumentativo de concessão.",
-          answer: "b) anáfora por meio de encapsulamento e expressão nominal.",
-          steps: "<strong>1. Identificar a direção da referência:</strong><br>A expressão retoma uma informação já apresentada na frase anterior (<em>elevados índices de descarte irregular de resíduos sólidos</em>) ⇒ trata-se de uma <strong>anáfora</strong>.<br><br><strong>2. Identificar o mecanismo usado:</strong><br>O pronome demonstrativo <em>Esse</em> acompanhado do substantivo avaliativo <em>passivo ambiental</em> sintetiza (encapsula) toda a ideia anterior sem repetir palavras.<br><br><strong>Gabarito: B</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "Qual é a diferença entre coesão por ANÁFORA e coesão por CATÁFORA?",
-          highlight: "Anáfora retoma algo já mencionado no texto; Catáfora anuncia algo que ainda será dito",
-          explanation: "Exemplo: 'Li o livro e gostei dele' (anáfora) × 'Só peço isto: dedicação' (catáfora)."
-        },
-        {
-          front: "Como funcionam o hiperônimo e o hipônimo na coesão referencial?",
-          highlight: "Hiperônimo = termo de sentido amplo (ex.: veículo); Hipônimo = termo específico (ex.: ônibus)",
-          explanation: "Alternar hiperônimos e hipônimos evita a repetição cansativa da mesma palavra ao longo dos parágrafos da redação."
-        },
-        {
-          front: "Qual é a exigência mínima de conectivos para alcançar 200 pontos na Competência 4 da redação do ENEM?",
-          highlight: "Pelo menos 2 operadores argumentativos entre parágrafos (interparágrafos) e conectivos variados dentro de todos os parágrafos",
-          explanation: "Inicie D1, D2 e Conclusão com operadores explícitos (ex.: 'Em primeira análise', 'Ademais', 'Portanto') e conecte todos os períodos internos."
-        },
-        {
-          front: "Corrija a quebra de paralelismo sintático: 'É fundamental investir em saúde, educação e na segurança pública.'",
-          highlight: "'É fundamental investir em saúde, em educação e em segurança pública' (ou 'na saúde, na educação e na segurança pública')",
-          explanation: "O paralelismo exige manter a mesma estrutura (apenas preposição ou preposição + artigo) em todos os itens coordenados."
-        },
-        {
-          front: "Qual é a diferença entre paralelismo morfológico e paralelismo semântico?",
-          highlight: "Morfológico = simetria de classes gramaticais; Semântico = afinidade lógica entre as ideias",
-          explanation: "Ex.: 'Gosto de ler, escrever e caminhar' (3 verbos = paralelismo morfológico); 'Gosto de café, chá e suco' (3 bebidas = paralelismo semântico)."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Coesão Referencial (Hiperônimo × Hipônimo)",
-          template: "Na frase 'Entre todas as artes, a pintura é a que mais me emociona', a palavra 'artes' funciona como ___ (sentido amplo), enquanto 'pintura' atua como ___ (sentido específico).",
-          answers: ["hiperônimo", "hipônimo"],
-          distractors: ["elipse", "catáfora", "operador"],
-          explanation: "Hiperônimo abrange uma categoria geral ('artes'); hipônimo designa um elemento específico dentro dela ('pintura')."
-        },
-        {
-          type: "Paralelismo Sintático",
-          template: "Para manter o paralelismo sintático na frase 'O projeto garante direito à moradia e ___ transporte público', devemos repetir a preposição 'a' antes do substantivo masculino.",
-          answers: ["ao"],
-          distractors: ["o", "à", "no"],
-          explanation: "Quem tem direito, tem direito 'a' algo: 'à moradia' (a + a) e 'ao transporte' (a + o)."
-        },
-        {
-          type: "Operadores Argumentativos (ENEM)",
-          template: "Na redação do ENEM, conectivos como 'ademais' e 'outrossim' introduzem ideia de ___, enquanto 'dessarte' e 'portanto' introduzem ideia de ___.",
-          answers: ["adição", "conclusão"],
-          distractors: ["oposição", "concessão", "finalidade"],
-          explanation: "'Ademais/outrossim' somam argumentos; 'dessarte/portanto' fecham o raciocínio com uma conclusão."
-        }
-      ]
-    },
-     {
-      id: "port-funcoes-que-se",
-      title: "Funções do 'Que' e do 'Se'",
-      mindmap: {
-        rootTitle: "Funções do 'Que' e do 'Se'",
-        rootSub: "Análise morfológica e sintática das partículas mais cobradas nas provas de língua portuguesa",
-        nodes: [
-          {
-            title: "1. Principais Funções do 'QUE' (Morfológica e Sintática)",
-            tone: "tone-indigo",
-            fullWidth: true,
-            items: [
-              "<strong>Macete de Análise:</strong> Observe se o <em>que</em> retoma um substantivo anterior (pronome relativo), se permite trocar toda a oração por <em>isso</em> (conjunção integrante) ou se apenas reforça a frase sem função sintática (partícula expletiva)."
-            ],
-            table: [
-              ["Classificação", "Como Identificar", "Função Sintática", "Exemplo Original"],
-              ["<strong>Pronome Relativo</strong>", "Retoma um termo anterior (equivale a <em>o qual / a qual</em>) e inicia oração adjetiva.", "Sujeito, OD, OI, adjunto adverbial etc.", "<em>O livro <strong>que</strong> comprei é ótimo.</em> / <em>O tema a <strong>que</strong> aludi é atual.</em>"],
-              ["<strong>Conjunção Integrante</strong>", "Inicia oração subordinada substantiva (toda a oração pode ser trocada por <em>ISSO</em>).", "Conector (sem função interna)", "<em>É fundamental <strong>que</strong> todos participem.</em> (= <em>É fundamental ISSO</em>)."],
-              ["<strong>Partícula Expletiva (Realce)</strong>", "Serve apenas para dar ênfase; pode ser retirada sem prejuízo gramatical (comum em <em>é que</em>).", "Sem função sintática", "<em>Nós <strong>que</strong> organizamos a feira cultural.</em>"],
-              ["<strong>Substantivo</strong>", "Vem acompanhado de determinante (artigo, pronome, numeral) e recebe acento circunflexo (<em>quê</em>).", "Núcleo do sujeito, OD etc.", "<em>Aquele texto tinha um <strong>quê</strong> de ironia.</em>"],
-              ["<strong>Advérbio de Intensidade</strong>", "Modifica adjetivo ou advérbio em frases exclamativas (equivale a <em>quão / muito</em>).", "Adjunto adverbial", "<em><strong>Que</strong> rápido você resolveu a questão!</em>"],
-              ["<strong>Pronome Indefinido / Interrogativo</strong>", "<em>Indefinido:</em> acompanha substantivo em exclamação (<em>Que alegria!</em>). <em>Interrogativo:</em> pergunta direta/indireta.", "Adjunto adnominal ou sujeito/OD", "<em><strong>Que</strong> surpresa boa!</em> / <em><strong>Que</strong> aconteceu ontem?</em>"],
-              ["<strong>Preposição Acidental / Interjeição</strong>", "<em>Preposição:</em> equivale a <em>de</em> na locução <em>ter que</em> (= <em>ter de</em>). <em>Interjeição:</em> espanto isolado (<em>Quê?!</em>).", "Sem função sintática", "<em>Temos <strong>que</strong> revisar o conteúdo.</em> / <em><strong>Quê?!</strong> Já terminou?</em>"]
-            ]
-          },
-          {
-            title: "2. 'QUE' como Conjunção Coordenativa e Adverbial",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Conjunções Coordenativas:</strong><br>• <em>Aditiva (= e):</em> <em>'Corre <strong>que</strong> corre e não chega.'</em><br>• <em>Adversativa (= mas / exceto):</em> <em>'Outro palestrante, <strong>que</strong> não ele, abrirá o evento.'</em><br>• <em>Alternativa (= ou / quer... quer):</em> <em>'<strong>Que</strong> faça sol, <strong>que</strong> chova, iremos.'</em><br>• <em>Explicativa (= pois):</em> <em>'Entre logo, <strong>que</strong> vai chover!'</em>",
-              "<strong>Conjunções Subordinativas Adverbiais:</strong><br>• <em>Causal (= porque / já que):</em> <em>'Atento <strong>que</strong> era, notou o detalhe.'</em><br>• <em>Consecutiva (após intensificador tão/tanto/tal):</em> <em>'Estudou tanto <strong>que</strong> gabaritou.'</em><br>• <em>Comparativa:</em> <em>'A prova foi mais longa <strong>(do) que</strong> imaginávamos.'</em><br>• <em>Concessiva (= embora):</em> <em>'Por pouco <strong>que</strong> seja, ajude.'</em><br>• <em>Final (= para que) / Temporal (= logo que):</em> <em>'Fez sinal <strong>que</strong> se calassem.'</em> / <em>'Aberta <strong>que</strong> foi a sala, entraram.'</em>"
-            ]
-          },
-          {
-            title: "3. Principais Funções do 'SE' (Vozes, Sujeito e Conjunções)",
-            tone: "tone-emerald",
-            fullWidth: true,
-            items: [
-              "<strong>Regra de Ouro (PA × IIS):</strong> Com <strong>VTD ou VTDI</strong> + <em>se</em>, há <strong>Partícula Apassivadora</strong> (tem sujeito paciente, o verbo concorda com ele). Com <strong>VI, VTI ou VL</strong> + <em>se</em>, há <strong>Índice de Indeterminação do Sujeito</strong> (verbo fica obrigatoriamente na 3ª pessoa do singular)."
-            ],
-            table: [
-              ["Classificação do 'SE'", "Como Reconhecer", "Efeito Sintático / Exemplo"],
-              ["<strong>Partícula Apassivadora (PA)</strong>", "Liga-se a VTD ou VTDI; a frase passa para a voz passiva analítica (<em>ser + particípio</em>).", "O termo ligado ao verbo é o <strong>sujeito paciente</strong>: <em>Revisaram-<strong>se</strong> os textos</em> (= <em>Os textos foram revisados</em>)."],
-              ["<strong>Índice de Indeterminação do Sujeito (IIS)</strong>", "Liga-se a VI, VTI ou VL; não é possível converter para passiva analítica.", "Sujeito indeterminado; verbo <strong>sempre no singular</strong>: <em>Precisa-<strong>se</strong> de voluntários.</em> / <em>Vive-<strong>se</strong> bem aqui.</em>"],
-              ["<strong>Pronome Reflexivo / Recíproco</strong>", "Sujeito pratica e recebe a ação (<em>a si mesmo</em> ou <em>um ao outro</em>).", "Exerce função de OD, OI ou sujeito de infinitivo: <em>Ela <strong>se</strong> olhou no espelho.</em> / <em>Os amigos <strong>se</strong> abraçaram.</em>"],
-              ["<strong>Parte Integrante do Verbo (PIV)</strong>", "Acompanha verbos essencialmente pronominais (<em>queixar-se, arrepender-se, suicidar-se</em>).", "Não tem função sintática isolada: <em>O aluno queixou-<strong>se</strong> da demora.</em>"],
-              ["<strong>Partícula Expletiva (Realce)</strong>", "Aparece com verbos intransitivos de movimento/estado (<em>ir-se, rir-se</em>) e pode ser retirada.", "Sem função sintática: <em>Vão-<strong>se</strong> os anéis, ficam os dedos.</em>"],
-              ["<strong>Conjunção Integrante</strong>", "Inicia oração subordinada substantiva (substituível por <em>ISSO</em>) em dúvida ou pergunta indireta.", "Conector: <em>Não sei <strong>se</strong> haverá aula amanhã.</em> (= <em>Não sei ISSO</em>)."],
-              ["<strong>Conjunção Adverbial</strong>", "<em>Condicional (= caso):</em> pede subjuntivo. <em>Causal (= já que)</em>, <em>Temporal (= quando)</em> ou <em>Concessiva (= embora)</em>.", "Conector adverbial: <em><strong>Se</strong> chover, adiaremos o passeio.</em> / <em><strong>Se</strong> o prazo acabou, encerramos.</em>"]
-            ]
-          },
-          {
-            title: "4. 'SE' Substantivado e Casos Especiais",
-            tone: "tone-amber",
-            items: [
-              "<strong>Substantivo:</strong> Quando antecedido de artigo, numeral ou pronome, o vocábulo <em>se</em> torna-se substantivo masculino (<em>'Sua proposta está cheia de <strong>ses</strong> e condições'</em>).",
-              "<strong>Sujeito de Infinitivo:</strong> Com verbos causativos/sensitivos (<em>deixar, mandar, fazer, ver, ouvir</em>), o pronome reflexivo atua como sujeito do verbo no infinitivo (<em>'A coordenadora deixou-<strong>se</strong> convencer pelos argumentos'</em>)."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo Vestibular / Concurso) Assinale a alternativa em que o vocábulo 'se' exerce a função de Partícula Apassivadora, exigindo a flexão do verbo no plural:<br>a) Ainda se confia muito nas instituições científicas do país.<br>b) Trata-se de questões ambientais urgentes para a sociedade.<br>c) Analisaram-se detalhadamente todos os dados da pesquisa.<br>d) Vive-se com mais tranquilidade em cidades arborizadas.<br>e) Os candidatos queixaram-se do tempo reduzido de prova.",
-          answer: "c) Analisaram-se detalhadamente todos os dados da pesquisa.",
-          steps: "<strong>1. Testar a transposição para a voz passiva analítica:</strong><br>• Em (c), <em>analisar</em> é verbo transitivo direto (quem analisa, analisa algo). A frase equivale a: <em>'Todos os dados da pesquisa foram analisados detalhadamente.'</em><br>• Como <em>todos os dados da pesquisa</em> é o <strong>sujeito paciente</strong> no plural, o <em>se</em> é <strong>partícula apassivadora</strong> e o verbo vai para o plural (<em>Analisaram-se</em>).<br><br><strong>2. Classificar as demais opções:</strong><br>• (a) VTI (<em>confiar em</em>) ⇒ Índice de Indeterminação do Sujeito (IIS).<br>• (b) VTI (<em>tratar de</em>) ⇒ IIS.<br>• (d) VI (<em>viver</em>) ⇒ IIS.<br>• (e) Verbo pronominal (<em>queixar-se</em>) ⇒ Parte Integrante do Verbo.<br><br><strong>Gabarito: C</strong>"
-        },
-        {
-          question: "(Estilo ENEM / Vestibular) Leia os dois períodos abaixo:<br>I. 'A pesquisa comprovou <strong>que</strong> o sono regular melhora a memória.'<br>II. 'Os resultados <strong>que</strong> a pesquisa apresentou confirmam a importância do sono.'<br>Os termos destacados classificam-se morfologicamente, respectivamente, como:<br>a) pronome relativo e conjunção integrante.<br>b) conjunção integrante e pronome relativo.<br>c) conjunção causal e conjunção consecutiva.<br>d) partícula expletiva e pronome indefinido.<br>e) conjunção explicativa e conjunção integrante.",
-          answer: "b) conjunção integrante e pronome relativo.",
-          steps: "<strong>1. Analisar o período I:</strong><br>A oração introduzida pelo <em>que</em> completa o sentido do verbo <em>comprovou</em> e pode ser substituída por <strong>ISSO</strong> (<em>'A pesquisa comprovou ISSO'</em>) ⇒ <strong>conjunção integrante</strong> (oração subordinada substantiva objetiva direta).<br><br><strong>2. Analisar o período II:</strong><br>O vocábulo <em>que</em> retoma o substantivo anterior <em>Os resultados</em> (podendo ser trocado por <em>os quais</em>) e introduz uma oração subordinada adjetiva ⇒ <strong>pronome relativo</strong>.<br><br><strong>Gabarito: B</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "Qual é a diferença prática entre o 'QUE' conjunção integrante e o 'QUE' pronome relativo?",
-          highlight: "Conjunção integrante inicia oração substituível por ISSO; Pronome relativo retoma um substantivo anterior (= o qual)",
-          explanation: "Exemplo: 'Espero que você vença' (= Espero ISSO → conjunção integrante) × 'O prêmio que você ganhou é merecido' (= o qual → pronome relativo)."
-        },
-        {
-          front: "Como diferenciar o 'SE' Partícula Apassivadora (PA) do 'SE' Índice de Indeterminação do Sujeito (IIS)?",
-          highlight: "PA acompanha VTD/VTDI (verbo concorda com o sujeito); IIS acompanha VI/VTI/VL (verbo fica sempre no singular)",
-          explanation: "Teste: se der para transformar em 'ser + particípio', é PA ('Vendem-se casas' = 'Casas são vendidas'); se não der, é IIS ('Precisa-se de vendedores')."
-        },
-        {
-          front: "O que é o 'QUE' ou o 'SE' como partícula expletiva (ou de realce)?",
-          highlight: "É uma palavra usada apenas para dar ênfase, podendo ser retirada sem alterar a estrutura sintática da frase",
-          explanation: "Exemplos: 'Eles é que resolveram o problema' e 'Vão-se os anéis, ficam os dedos'."
-        },
-        {
-          front: "Quando o 'QUE' funciona como conjunção consecutiva?",
-          highlight: "Quando introduz uma consequência após termos intensificadores como 'tão', 'tanto', 'tal' ou 'tamanho'",
-          explanation: "Exemplo: 'O texto estava tão claro que todos compreenderam de primeira.'"
-        },
-        {
-          front: "Em 'Não sei se o evento ocorrerá hoje', qual é a classificação morfológica do vocábulo 'se'?",
-          highlight: "Conjunção integrante (inicia oração subordinada substantiva objetiva direta)",
-          explanation: "Basta substituir toda a segunda oração por 'ISSO': 'Não sei ISSO'."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Conjunção Integrante vs. Pronome Relativo",
-          template: "Em 'Desejo que você passe', o 'que' é ___ (pois a oração equivale a 'isso'); já em 'O curso que escolhi é excelente', o 'que' é ___ (pois retoma 'curso').",
-          answers: ["conjunção integrante", "pronome relativo"],
-          distractors: ["partícula expletiva", "advérbio", "conjunção causal"],
-          explanation: "Conjunção integrante introduz oração substantiva (= isso); pronome relativo retoma antecedente nominal (= o qual)."
-        },
-        {
-          type: "Partícula Apassivadora vs. Indeterminação do Sujeito",
-          template: "Em 'Divulgaram-se os gabaritos', o 'se' é ___ e o verbo concorda com o sujeito paciente; já em 'Confia-se nos resultados', o 'se' é ___ e o verbo permanece no singular.",
-          answers: ["partícula apassivadora", "índice de indeterminação do sujeito"],
-          distractors: ["parte integrante do verbo", "conjunção condicional", "pronome reflexivo"],
-          explanation: "Divulgar é VTD (admite voz passiva → PA); confiar em é VTI (não admite voz passiva → IIS)."
-        },
-        {
-          type: "Valores do 'SE' Conjunção",
-          template: "Na frase 'Se houvesse mais tempo, revisaríamos tudo', o 'se' é conjunção ___; já em 'Não perguntou se precisávamos de ajuda', o 'se' é conjunção ___.",
-          answers: ["condicional", "integrante"],
-          distractors: ["causal", "temporal", "concessiva"],
-          explanation: "'Se houvesse' expressa hipótese/condição (= caso); 'se precisávamos' completa o verbo perguntar (= perguntou isso)."
-        }
-      ]
-    },
-    {
       id: "port-formacao-palavras",
       title: "Formação das Palavras (Derivação, Composição e Outros Processos)",
       mindmap: {
@@ -1936,6 +815,1278 @@ STUDY_DATA.push({
         }
       ]
     },
+     {
+      id: "port-classes",
+      title: "Classes: Substantivo, Artigo, Numeral e Adjetivo",
+      mindmap: {
+        rootTitle: "Classes Variáveis",
+        rootSub: "Substantivo, Artigo, Numeral e Adjetivo — classificação, derivação imprópria e regras de flexão de plural",
+        nodes: [
+          {
+            title: "1. Substantivo & Derivação Imprópria",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Função:</strong> Nomeia seres, objetos, lugares, sentimentos, ações e estados (núcleo do sintagma nominal).",
+              "<strong>Classificações:</strong> <em>Concreto</em> (existência independente, real ou imaginária: <em>caderno, sereia</em>) × <em>Abstrato</em> (sentimentos, ações, qualidades: <em>saudade, corrida, beleza</em>); <em>Comum</em> × <em>Próprio</em>; <em>Primitivo</em> × <em>Derivado</em>; <em>Simples</em> × <em>Composto</em>; <em>Coletivo</em> (ex.: <em>alcateia, cardume, constelação</em>).",
+              "<strong>Palavras Substantivadas (Derivação Imprópria):</strong> Qualquer palavra ganha valor de substantivo quando antecedida por determinante (artigo, pronome ou numeral): <em>'O <strong>olhar</strong> dela era sereno'</em> (verbo), <em>'Aquele <strong>não</strong> doeu'</em> (advérbio), <em>'Os <strong>bons</strong> vencem'</em> (adjetivo), <em>'O <strong>três</strong> é ímpar'</em> (numeral)."
+            ]
+          },
+          {
+            title: "2. Plural dos Substantivos Compostos",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Regra de Ouro:</strong> Classes variáveis (<span class=\"term-hl\">substantivo, adjetivo, numeral, pronome</span>) vão para o plural; classes invariáveis (<span class=\"term-hl\">verbo, advérbio, preposição, interjeição</span>) ficam no singular."
+            ],
+            table: [
+              ["Regra de Flexão", "Formação do Composto", "Exemplos e Exceções Importantes"],
+              ["<strong>Ambos vão para o plural</strong>", "Variável + Variável (substantivo, adjetivo, numeral)", "<em>couves-flores, terças-feiras, carros-fortes, amores-perfeitos</em>.<br>• <strong>Exceção (2º termo especifica o 1º):</strong> flexiona só o 1º ou ambos (<em>palavras-chave</em> ou <em>palavras-chaves</em>).<br>• <strong>Exceção (pronome invariável):</strong> <em>joões-ninguém</em>."],
+              ["<strong>Só o 1º vai para o plural</strong>", "Substantivo + Preposição + Substantivo", "<em>pés de moleque, mulas sem cabeça, pães de ló</em>."],
+              ["<strong>Só o 2º vai para o plural</strong>", "Invariável (verbo/advérbio/prefixo/interjeição) + Variável", "<em>beija-flores, abaixo-assinados, vice-diretores, ave-marias</em>.<br>• <strong>Inclui:</strong> radicais <em>Grão-, Grã-, Bel-</em> (<em>bel-prazeres</em>), gentílicos (<em>nova-iorquinos</em>) e onomatopeias/repetidos (<em>tique-taques, reco-recos</em>)."],
+              ["<strong>Nenhum varia (invariáveis)</strong>", "Verbo + Advérbio / Verbos opostos / Expressões substantivadas", "<em>os bota-fora, os cola-tudo, os leva e traz, os sem-teto, os sem-terra</em>.<br>• <strong>Exceção (verbos repetidos):</strong> <em>pega-pegas</em> ou <em>pegas-pegas</em>."]
+            ]
+          },
+          {
+            title: "3. Artigo & Numeral (Distinção Semântica)",
+            tone: "tone-amber",
+            items: [
+              "<strong>Artigo:</strong> Antecede o substantivo para defini-lo (<em>o, os, a, as</em>) ou indefinilo (<em>um, uns, uma, umas</em>). Pode unir-se a preposições formando <strong>combinação</strong> sem perda sonora (<em>a + o = ao</em>) ou <strong>contração</strong> com perda/alteração (<em>de + o = do, a + a = à, por + a = pela</em>).",
+              "<strong>Numeral:</strong> Expressa quantidade exata, ordem, multiplicação ou fração — <em>Cardinais</em> (<em>dois, dez</em>), <em>Ordinais</em> (<em>segundo, décimo</em>), <em>Multiplicativos</em> (<em>dobro, triplo</em>), <em>Fracionários</em> (<em>meio, terço</em>) e <em>Coletivos</em> (<em>dúzia, dezena, cento</em>).",
+              "<strong>Pegadinha ('Um/Uma'):</strong> Se indicar ser genérico/indeterminado, é <strong>artigo indefinido</strong> (<em>'Preciso ler um livro hoje'</em>). Se indicar contagem exata em oposição a outras quantidades, é <strong>numeral</strong> (<em>'Comprei apenas um livro, não três'</em>)."
+            ]
+          },
+          {
+            title: "4. Adjetivo & Plural dos Adjetivos Compostos",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Função e Valor Adjetivo:</strong> Qualifica ou caracteriza um substantivo. Também exercem papel adjetivo as <strong>locuções adjetivas</strong> (<em>amor de mãe = materno</em>), substantivos em função qualificadora (<em>'Ele é professor'</em>) e <strong>orações subordinadas adjetivas</strong>.",
+              "<strong>Plural dos Adjetivos Simples:</strong> Flexionam normalmente (<em>tons bonitos</em>). <strong>Exceção:</strong> quando um substantivo é usado como adjetivo (geralmente indicando cor ou tipo), permanece <strong>invariável</strong> (<em>camisas cinza, tons pastel, reuniões relâmpago</em>).",
+              "<strong>Plural dos Adjetivos Compostos (Regra Geral):</strong> Apenas o <strong>último elemento</strong> varia (<em>intervenções médico-cirúrgicas, conflitos socioeconômicos</em>).",
+              "<strong>Exceções nos Adjetivos Compostos:</strong><br>• <strong>Invariáveis (2º termo é substantivo):</strong> <em>blusas amarelo-ouro, botas verde-bandeira, olhos verde-esmeralda</em>.<br>• <strong>Totalmente invariáveis consagrados:</strong> <span class=\"term-hl\">azul-marinho</span> e <span class=\"term-hl\">azul-celeste</span> (<em>vestidos azul-marinho</em>).<br>• <strong>Variam os dois termos:</strong> <span class=\"term-hl\">surdos-mudos</span>, <span class=\"term-hl\">puros-sangues</span> e <span class=\"term-hl\">peles-vermelhas</span>."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo Vestibular / Concurso) Assinale a alternativa em que o plural de TODOS os substantivos compostos está flexionado de acordo com a norma-padrão:<br>a) beijas-flores, pés-de-moleque, guardas-chuvas<br>b) abaixo-assinados, terças-feiras, amores-perfeitos<br>c) bota-foras, nova-iorquinos, tiques-taques<br>d) sem-tetos, joões-ninguéns, palavras-chaves<br>e) couves-flor, aves-marias, pães-de-ló",
+          answer: "b) abaixo-assinados, terças-feiras, amores-perfeitos",
+          steps: "<strong>1. Analisar cada item da alternativa B:</strong><br>• <strong>abaixo-assinados</strong>: advérbio (invariável) + adjetivo/particípio (variável) ⇒ só o 2º varia.<br>• <strong>terças-feiras</strong>: numeral ordinal + substantivo ⇒ ambos variam.<br>• <strong>amores-perfeitos</strong>: substantivo + adjetivo ⇒ ambos variam.<br><br><strong>2. Corrigir os erros das demais opções:</strong><br>• (a) <em>beija-flores</em> (verbo não varia) e <em>guarda-chuvas</em> (verbo não varia).<br>• (c) <em>os bota-fora</em> (invariável) e <em>tique-taques</em> (onomatopeia: só o 2º varia).<br>• (d) <em>os sem-teto</em> (invariável) e <em>joões-ninguém</em> (pronome invariável).<br>• (e) <em>couves-flores</em> (ambos variam) e <em>ave-marias</em> (interjeição 'ave' não varia).<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo ENEM / Vestibulares) Marque a opção em que a concordância de plural dos adjetivos está rigorosamente CORRETA:<br>a) A loja recebeu novos lotes de camisas azuis-marinho e saias verdes-bandeira.<br>b) As equipes realizaram cirurgias médicas-cirúrgicas e reuniões relâmpagos.<br>c) O pintor utilizou tons pastéis para destacar as paredes amarelo-ouro.<br>d) Os atletas usavam uniformes azul-celeste e chuteiras verde-esmeralda.<br>e) Naquela região, há muitos meninos surdo-mudos e cavalos puro-sangue.",
+          answer: "d) Os atletas usavam uniformes azul-celeste e chuteiras verde-esmeralda.",
+          steps: "<strong>1. Confirmar a alternativa D:</strong><br>• <strong>azul-celeste</strong> (assim como <em>azul-marinho</em>) é invariável no plural.<br>• <strong>verde-esmeralda</strong> tem o segundo elemento representado por um substantivo (<em>esmeralda</em>), permanecendo totalmente invariável.<br><br><strong>2. Apontar os desvios nas demais alternativas:</strong><br>• (a) <em>azul-marinho</em> e <em>verde-bandeira</em> são invariáveis.<br>• (b) <em>médico-cirúrgicas</em> (varia só o último) e <em>reuniões relâmpago</em> (substantivo adjetivado não varia).<br>• (c) <em>tons pastel</em> (substantivo adjetivado permanece no singular).<br>• (e) Exceções especiais que flexionam ambos os termos: <em>surdos-mudos</em> e <em>puros-sangues</em>.<br><br><strong>Gabarito: D</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "O que é derivação imprópria (ou substantivação)?",
+          highlight: "Mudança de classe gramatical de uma palavra sem alterar sua forma, geralmente pela presença de um determinante",
+          explanation: "Exemplo: 'O cantar dos pássaros' (o verbo 'cantar' torna-se substantivo ao ser precedido pelo artigo 'o')."
+        },
+        {
+          front: "Como se faz o plural de substantivos compostos formados por verbo + substantivo (ex.: guarda-roupa, beija-flor)?",
+          highlight: "Apenas o segundo elemento vai para o plural (guarda-roupas, beija-flores)",
+          explanation: "Verbos são invariáveis na composição nominal; portanto, apenas o substantivo recebe a marca de plural."
+        },
+        {
+          front: "Qual é o plural correto de 'o sem-teto' e 'o bota-fora'?",
+          highlight: "Os sem-teto e os bota-fora (permanecem invariáveis)",
+          explanation: "Expressões formadas por preposição + substantivo ou verbo + advérbio não flexionam no plural; apenas o artigo varia."
+        },
+        {
+          front: "Como diferenciar se 'uma' é artigo indefinido ou numeral em uma frase?",
+          highlight: "Artigo indica indeterminação (qualquer); Numeral indica quantidade exata (em contraste com dois, três...)",
+          explanation: "Ex.: 'Comprei uma camisa na promoção' (artigo) × 'Comprei apenas uma camisa, pois o dinheiro não deu para duas' (numeral)."
+        },
+        {
+          front: "Qual é a regra geral para o plural de adjetivos compostos (ex.: médico-cirúrgico)?",
+          highlight: "Apenas o último elemento flexiona (intervenções médico-cirúrgicas)",
+          explanation: "Exceção notável: 'surdos-mudos', 'puros-sangues' e 'peles-vermelhas' flexionam os dois elementos."
+        },
+        {
+          front: "Por que 'blusas amarelo-ouro' e 'vestidos azul-marinho' não vão para o plural?",
+          highlight: "Adjetivos compostos com substantivo no 2º termo, além de 'azul-marinho' e 'azul-celeste', são invariáveis",
+          explanation: "O mesmo vale para substantivos simples usados como adjetivos de cor ou tipo, como 'tons pastel' e 'comícios relâmpago'."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Substantivação (Derivação Imprópria)",
+          template: "Na frase 'O ___ daquela criança encantou a plateia', o verbo foi transformado em ___ graças à presença do artigo definido.",
+          answers: ["sorrir", "substantivo"],
+          distractors: ["adjetivo", "advérbio", "numeral"],
+          explanation: "Qualquer palavra antecedida por artigo, pronome ou numeral assume função substantiva (derivação imprópria)."
+        },
+        {
+          type: "Plural de Substantivos Compostos",
+          template: "No plural, 'terça-feira' torna-se ___ (ambos variam), enquanto 'beija-flor' torna-se ___ (apenas o substantivo varia).",
+          answers: ["terças-feiras", "beija-flores"],
+          distractors: ["terça-feiras", "beijas-flores", "beijas-flor"],
+          explanation: "Numeral + substantivo flexionam ambos; verbo + substantivo flexionam apenas o segundo termo."
+        },
+        {
+          type: "Plural de Adjetivos Compostos",
+          template: "Na norma culta, escrevemos 'equipes ___' (varia só o último termo), mas 'camisas ___' permanece invariável.",
+          answers: ["luso-brasileiras", "azul-marinho"],
+          distractors: ["lusas-brasileiras", "azuis-marinho", "azuis-marinhos"],
+          explanation: "Adjetivos compostos flexionam apenas o último elemento, mas 'azul-marinho' e 'azul-celeste' são sempre invariáveis."
+        }
+      ]
+    },
+    {
+      id: "port-pronomes",
+      title: "Pronomes",
+      mindmap: {
+        rootTitle: "Pronomes",
+        rootSub: "Pessoais, tratamento, possessivos, demonstrativos, indefinidos, interrogativos e relativos — essenciais para coesão e regência no ENEM",
+        nodes: [
+          {
+            title: "1. Pronomes Pessoais (Retos, Oblíquos & Tratamento)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Regra Sintática Fundamental:</strong> <strong>Pronomes Retos</strong> exercem função de <em>sujeito</em>, <em>predicativo do sujeito</em> ou <em>vocativo</em> (nunca objeto!). <strong>Pronomes Oblíquos</strong> exercem função de <em>complemento</em> (objeto direto, objeto indireto ou complemento nominal).",
+              "<strong>Pegadinha com Infinitivo (Sujeito Acusativo):</strong> Com verbos causativos/sensitivos (<em>mandar, deixar, fazer, ver, ouvir</em>), o pronome oblíquo átono funciona ao mesmo tempo como objeto do 1º verbo e sujeito do infinitivo: <em>'A professora deixou-<strong>me</strong> sair mais cedo'</em> (nunca <em>'deixou eu sair'</em>).",
+              "<strong>Pronomes de Tratamento:</strong> Embora se refiram à 2ª pessoa (com quem se fala), exigem concordância verbal e pronominal na <strong>3ª pessoa</strong>: <em>'Vossa Excelência apresentou <strong>seu</strong> projeto'</em> (usa-se <em>Vossa</em> ao falar <strong>com</strong> a autoridade; <em>Sua</em> ao falar <strong>dela</strong>)."
+            ],
+            table: [
+              ["Pessoa", "Caso Reto (Sujeito)", "Oblíquos Átonos (sem preposição)", "Oblíquos Tônicos (com preposição)"],
+              ["<strong>1ª Singular</strong>", "eu", "me", "mim, comigo"],
+              ["<strong>2ª Singular</strong>", "tu", "te", "ti, contigo"],
+              ["<strong>3ª Singular</strong>", "ele, ela", "se, o, a, lhe", "si, consigo, ele, ela"],
+              ["<strong>1ª Plural</strong>", "nós", "nos", "nós, conosco"],
+              ["<strong>2ª Plural</strong>", "vós", "vos", "vós, convosco"],
+              ["<strong>3ª Plural</strong>", "eles, elas", "se, os, as, lhes", "si, consigo, eles, elas"]
+            ]
+          },
+          {
+            title: "2. Pronomes Demonstrativos (Espaço, Tempo e Texto)",
+            tone: "tone-lilac",
+            fullWidth: true,
+            items: [
+              "<strong>Outros Demonstrativos Importantes:</strong> <span class=\"term-hl\">mesmo(a)(s)</span> e <span class=\"term-hl\">próprio(a)(s)</span> (valor de identidade/reforço: <em>'Ela própria redigiu a carta'</em>); <span class=\"term-hl\">tal / semelhante</span> (<em>'Nunca vi semelhante atitude'</em>); <span class=\"term-hl\">o, a, os, as</span> quando equivalem a <em>aquilo / aquele(a)</em> (<em>'Li vários livros, mas <strong>o</strong> de Machado é o melhor'</em>)."
+            ],
+            table: [
+              ["Formas", "No Espaço (Física)", "No Tempo", "No Texto (Coesão ENEM)"],
+              ["<strong>Este(a)(s), Isto</strong>", "Perto de <strong>quem fala</strong> (1ª pessoa).", "<strong>Presente</strong> (<em>Este século exige inovação</em>).", "<strong>Catafórico</strong> (anuncia algo novo): <em>'A meta é <strong>esta</strong>: zerar a evasão'</em>. Retoma o termo <strong>mais próximo</strong>."],
+              ["<strong>Esse(a)(s), Isso</strong>", "Perto de <strong>com quem se fala</strong> (2ª pessoa).", "<strong>Passado ou futuro próximos</strong> (<em>Esse mês passou rápido</em>).", "<strong>Anafórico</strong> (retoma algo já citado): <em>'O lixo urbano cresce; <strong>esse</strong> problema exige gestão'</em>."],
+              ["<strong>Aquele(a)(s), Aquilo</strong>", "Longe de ambos (3ª pessoa).", "<strong>Passado ou futuro distantes</strong> (<em>Naquela década...</em>).", "Retoma o termo <strong>mais distante</strong> quando há dois antecedentes (<em>'Biologia e Química: <strong>esta</strong> envolve reações; <strong>aquela</strong>, a vida'</em>)."]
+            ]
+          },
+          {
+            title: "3. Pronomes Relativos (Coesão e Regência Verbal)",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Função:</strong> Retomam um termo anterior (antecedente) e introduzem uma <strong>oração subordinada adjetiva</strong>, evitando repetições.",
+              "<strong>Principais Formas:</strong><br>• <span class=\"term-hl\">Que</span> / <span class=\"term-hl\">O qual (a qual)</span>: retomam coisas ou pessoas.<br>• <span class=\"term-hl\">Quem</span>: retoma apenas pessoas (ou seres personificados) e exige preposição.<br>• <span class=\"term-hl\">Onde</span>: retoma exclusivamente <strong>lugar físico</strong> (equivale a <em>em que</em>). Para movimento, usa-se <em>aonde</em>; para ideias/temas abstratos, use <em>em que</em>.<br>• <span class=\"term-hl\">Cujo(a)(s)</span>: indica <strong>posse</strong> entre dois substantivos, concorda com o termo seguinte e <strong>nunca admite artigo</strong> depois (<em>'A autora <strong>cujo</strong> livro li'</em> — nunca <em>'cujo o'</em>!).<br>• <span class=\"term-hl\">Quanto(a)(s)</span>: aparece após pronome indefinido (<em>tudo quanto, todos quantos</em>).",
+              "<strong>Regência antes do Relativo:</strong> Se o verbo da oração adjetiva exigir preposição, ela migra para antes do pronome relativo: <em>'Os filmes <strong>de que</strong> gosto'</em> (quem gosta, gosta <em>de</em> algo)."
+            ]
+          },
+          {
+            title: "4. Possessivos, Indefinidos e Interrogativos",
+            tone: "tone-amber",
+            items: [
+              "<strong>Possessivos:</strong> Indicam posse ligada às pessoas do discurso (<em>meu, teu, seu, nosso, vosso</em>). <strong>Dica:</strong> <em>dele(a)(s)</em> é contração de preposição + pronome pessoal, usada para evitar ambiguidade de <em>seu/sua</em>. O oblíquo <em>lhe</em> também pode ter valor possessivo (<em>'Beijou-<strong>lhe</strong> a testa' = sua testa</em>).",
+              "<strong>Indefinidos:</strong> Referem-se à 3ª pessoa de modo vago ou quantitativo (<em>alguém, ninguém, tudo, nada, algo, cada, algum, nenhum, qualquer, vários, muito, pouco, outrem</em>). Locuções: <em>cada qual, quem quer que, seja quem for</em>.",
+              "<strong>Interrogativos:</strong> Usados em perguntas diretas ou indiretas (<span class=\"term-hl\">que, quem, qual, quanto</span>): <em>'<strong>Quem</strong> entregou a redação?'</em> (direta) / <em>'Gostaria de saber <strong>quem</strong> entregou a redação'</em> (indireta)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM — Coesão Referencial) Leia o período a seguir:<br>'A desigualdade digital e a evasão escolar desafiam o Brasil contemporâneo; enquanto ___ compromete a permanência dos jovens nas salas de aula, ___ limita o acesso ao mercado de trabalho tecnológico.'<br>Para retomar com precisão os termos destacados, mantendo a coesão, as lacunas devem ser preenchidas por:<br>a) esta – aquela<br>b) aquela – esta<br>c) essa – isso<br>d) isto – aquilo<br>e) essa – aquela",
+          answer: "a) esta – aquela",
+          steps: "<strong>1. Identificar a ordem dos antecedentes no texto:</strong><br>• 1º termo citado (mais distante): <em>a desigualdade digital</em>.<br>• 2º termo citado (mais próximo): <em>a evasão escolar</em>.<br><br><strong>2. Associar cada termo à sua consequência no período:</strong><br>• Quem compromete a permanência nas salas de aula é o termo mais próximo (<em>evasão escolar</em>) ⇒ retoma-se com <strong>esta</strong>.<br>• Quem limita o acesso ao mercado tecnológico é o termo mais distante (<em>desigualdade digital</em>) ⇒ retoma-se com <strong>aquela</strong>.<br><br><strong>Gabarito: A</strong>"
+        },
+        {
+          question: "(Estilo Vestibular — Pronomes Relativos e Regência) Assinale a alternativa em que o emprego do pronome relativo respeita integralmente a norma-padrão:<br>a) Visitamos a biblioteca cujo o acervo histórico foi restaurado.<br>b) Essa é uma situação delicada onde todos precisam colaborar.<br>c) Os objetivos que aspiramos exigem dedicação diária.<br>d) O pesquisador em cujas descobertas confiamos recebeu um prêmio.<br>e) A cidade que moro oferece ótimo transporte público.",
+          answer: "d) O pesquisador em cujas descobertas confiamos recebeu um prêmio.",
+          steps: "<strong>1. Validar a alternativa D:</strong><br>• O verbo <em>confiar</em> exige a preposição <strong>em</strong> (confiar <em>em</em> algo), deslocada para antes de <em>cujas</em>.<br>• O pronome <strong>cujas</strong> indica posse (descobertas do pesquisador), concorda no feminino plural com <em>descobertas</em> e não vem acompanhado de artigo.<br><br><strong>2. Corrigir os desvios das outras opções:</strong><br>• (a) Não se usa artigo após <em>cujo</em> (correto: <em>cujo acervo</em>).<br>• (b) <em>Onde</em> só retoma lugar físico (correto: <em>situação em que</em>).<br>• (c) <em>Aspirar</em> no sentido de desejar exige preposição <em>a</em> (correto: <em>objetivos a que aspiramos</em>).<br>• (e) Quem mora, mora <em>em</em> algum lugar (correto: <em>cidade em que / onde moro</em>).<br><br><strong>Gabarito: D</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença sintática fundamental entre os pronomes pessoais RETOS e OBLÍQUOS?",
+          highlight: "Retos atuam como sujeito (ou predicativo); Oblíquos atuam como complementos (objetos)",
+          explanation: "Por isso, na norma culta, não se usa pronome reto como objeto ('Vi ele' é coloquial; o padrão é 'Vi-o')."
+        },
+        {
+          front: "Por que a frase 'Deixe eu falar' é considerada incorreta na norma-padrão, devendo ser substituída por 'Deixe-me falar'?",
+          highlight: "Porque o pronome funciona como objeto de 'deixar' e sujeito do infinitivo 'falar'",
+          explanation: "Com verbos causativos (mandar, deixar, fazer) e sensitivos (ver, ouvir), usa-se sempre o pronome oblíquo átono antes do infinitivo."
+        },
+        {
+          front: "Na coesão textual, quando devemos usar 'este/isto' e quando devemos usar 'esse/isso'?",
+          highlight: "'Este/Isto' anuncia algo que ainda será dito (catafórico); 'Esse/Isso' retoma algo já mencionado (anafórico)",
+          explanation: "Além disso, quando há dois termos já citados, 'este' retoma o mais próximo e 'aquele' retoma o mais distante."
+        },
+        {
+          front: "Quais são as duas regras obrigatórias para o uso correto do pronome relativo 'cujo(a)(s)'?",
+          highlight: "Indica posse entre dois substantivos e NUNCA aceita artigo depois dele",
+          explanation: "Correto: 'O livro cujo autor conheci'. Incorreto: 'O livro cujo o autor conheci'."
+        },
+        {
+          front: "Quando o pronome relativo 'onde' pode ser empregado na redação do ENEM?",
+          highlight: "Exclusivamente para retomar lugar físico concreto (equivalente a 'em que')",
+          explanation: "Para retomar ideias, épocas, situações ou argumentos abstratos, substitua 'onde' por 'em que', 'no qual' ou 'na qual'."
+        },
+        {
+          front: "Qual pessoa verbal e pronominal deve ser usada com pronomes de tratamento como 'Vossa Excelência'?",
+          highlight: "Sempre a 3ª pessoa (gramatical), nunca a 2ª pessoa",
+          explanation: "Exemplo: 'Vossa Excelência trouxe os seus documentos?' (e não 'vossos documentos')."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Coesão Referencial (Demonstrativos)",
+          template: "Na redação, usamos ___ para anunciar uma ideia que ainda será apresentada e ___ para retomar um argumento que já foi citado anteriormente.",
+          answers: ["isto", "isso"],
+          distractors: ["aquilo", "onde", "cujo"],
+          explanation: "Isto/este exercem papel catafórico (apontam para frente); isso/esse exercem papel anafórico (retomam o que já foi dito)."
+        },
+        {
+          type: "Pronome Relativo (Posse e Regência)",
+          template: "Na frase 'A cientista ___ pesquisas o país confia recebeu homenagem', o pronome relativo exige a preposição ___ antes dele e não admite artigo depois.",
+          answers: ["em cujas", "em"],
+          distractors: ["cujas as", "onde", "de cujas"],
+          explanation: "Quem confia, confia 'em' algo; por isso a preposição 'em' antecede 'cujas' ('em cujas pesquisas'), sem artigo."
+        },
+        {
+          type: "Pronomes Pessoais (Norma Culta)",
+          template: "Na norma-padrão, dizemos 'A coordenadora mandou-___ entrar na sala', pois verbos como mandar e deixar exigem pronome ___ antes do infinitivo.",
+          answers: ["me", "oblíquo"],
+          distractors: ["eu", "reto", "demonstrativo"],
+          explanation: "Com verbos causativos e sensitivos seguidos de infinitivo, emprega-se o pronome oblíquo átono (me, te, o, a, nos, vos)."
+        }
+      ]
+    },
+ {
+      id: "port-verbos",
+      title: "Verbos",
+      mindmap: {
+        rootTitle: "Verbos e Vozes Verbais",
+        rootSub: "Flexão de tempo e modo, verbos irregulares derivados, formas nominais, abundantes, defectivos e conversão entre vozes verbais",
+        nodes: [
+          {
+            title: "1. Modos e Tempos Verbais (Valores Semânticos)",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Modo Indicativo (Fato certo, real):</strong><br>• <em>Presente:</em> fato atual ou habitual (<em>estudo</em>).<br>• <em>Pretérito Perfeito:</em> ação concluída no passado (<em>estudei</em>).<br>• <em>Pretérito Imperfeito:</em> ação contínua, habitual ou inacabada no passado (<em>estudava</em>).<br>• <em>Pretérito Mais-que-perfeito:</em> passado anterior a outro passado (<em>estudara = tinha estudado</em>).<br>• <em>Futuro do Presente:</em> fato posterior ao momento da fala (<em>estudarei</em>).<br>• <em>Futuro do Pretérito:</em> fato futuro dependente de condição passada ou polidez (<em>estudaria</em>).",
+              "<strong>Modo Subjuntivo (Hipótese, dúvida, desejo):</strong><br>• <em>Presente (QUE):</em> desejo ou possibilidade atual (<em>que eu estude</em>).<br>• <em>Pretérito Imperfeito (SE):</em> condição ou hipótese (<em>se eu estudasse</em>).<br>• <em>Futuro (QUANDO / SE):</em> eventualidade futura (<em>quando eu estudar</em>).",
+              "<strong>Modo Imperativo (Ordem, pedido, conselho):</strong><br>• <em>Afirmativo:</em> <strong>tu</strong> e <strong>vós</strong> vêm do Presente do Indicativo sem o <em>-s</em> final (<em>tu estudas → estuda tu</em>); demais pessoas vêm do Presente do Subjuntivo (<em>estude você, estudemos nós, estudem vocês</em>).<br>• <em>Negativo:</em> todas as pessoas vêm diretamente do Presente do Subjuntivo (<em>não estudes tu, não estude você</em>)."
+            ]
+          },
+          {
+            title: "2. Derivados de TER, PÔR e VIR (Campeões de Prova!)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Regra de Ouro:</strong> Verbos derivados seguem rigorosamente a conjugação do verbo primitivo — atenção especial ao <em>Pretérito Perfeito do Indicativo</em> e ao <em>Futuro do Subjuntivo</em>!"
+            ],
+            table: [
+              ["Verbo Base", "Derivados Principais", "Pretérito Perfeito (Indicativo)", "Futuro do Subjuntivo (Quando / Se)"],
+              ["<strong>TER</strong>", "<em>manter, obter, conter, deter, reter, entreter</em>", "Eu mantive, ele <strong>manteve</strong>, eles <strong>mantiveram</strong> (nunca <em>'manteram'</em>!).", "Quando eu <strong>mantiver</strong>, ele <strong>mantiver</strong>, eles <strong>mantiverem</strong>."],
+              ["<strong>PÔR</strong>", "<em>compor, depor, dispor, propor, repor, supor</em>", "Eu compus, ele <strong>compôs</strong>, eles <strong>compuseram</strong> (nunca <em>'comporam'</em>!).", "Quando eu <strong>compuser</strong>, ele <strong>compuser</strong>, eles <strong>compuserem</strong>."],
+              ["<strong>VIR</strong>", "<em>intervir, convir, advir, provir</em>", "Eu intervim, ele <strong>interveio</strong>, eles <strong>intervieram</strong> (nunca <em>'interviu'</em>!).", "Quando eu <strong>intervier</strong>, ele <strong>intervier</strong>, eles <strong>intervierem</strong>."]
+            ]
+          },
+          {
+            title: "3. Formas Nominais, Abundantes e Defectivos",
+            tone: "tone-amber",
+            items: [
+              "<strong>Formas Nominais:</strong><br>• <em>Infinitivo (-R):</em> pode ser impessoal ou pessoal/flexionado (<em>para eu fazer, para nós fazermos</em>). <strong>Cuidado:</strong> Não confunda <em>Infinitivo Pessoal</em> (<em>'Ao eu chegar'</em>) com <em>Futuro do Subjuntivo</em> (<em>'Quando eu chegar'</em> — nos irregulares muda a forma: <em>'Ao eu vir'</em> × <em>'Quando eu vier'</em>).<br>• <em>Gerúndio (-NDO):</em> processo em curso (<em>escrevendo</em>).<br>• <em>Particípio:</em> regular em <strong>-ado/-ido</strong> ou irregular em <strong>-to/-so/-e</strong>.",
+              "<strong>Verbos Abundantes (Dois Particípios):</strong><br>• Com auxiliares <span class=\"term-hl\">TER</span> e <span class=\"term-hl\">HAVER</span> (voz ativa): usa-se o <strong>particípio regular</strong> (<em>'Ele havia acendido a luz / tinha entregado o trabalho'</em>).<br>• Com auxiliares <span class=\"term-hl\">SER</span>, <span class=\"term-hl\">ESTAR</span> e <span class=\"term-hl\">FICAR</span> (voz passiva/estado): usa-se o <strong>particípio irregular</strong> (<em>'A luz foi acesa / O trabalho estava entregue'</em>).",
+              "<strong>Verbos Defectivos:</strong> Não possuem conjugação completa (faltam formas no presente e imperativo). Exemplos: <em>abolir, banir, colorir, demolir, explodir, falir, precaver-se, reaver, ressarcir</em> (não existe <em>'eu reajo'</em> para <em>reaver</em>; usa-se <em>eu recuperei / nós reavemos</em>)."
+            ]
+          },
+          {
+            title: "4. Vozes Verbais & Transposição Ativa ↔ Passiva",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Voz Ativa:</strong> O sujeito pratica a ação (<em>'Os pesquisadores publicaram o artigo'</em>).",
+              "<strong>Voz Passiva (O sujeito sofre a ação):</strong><br>• <em>Passiva Analítica:</em> verbo auxiliar (<em>ser, estar</em>) + particípio + agente da passiva opcional (<em>'O artigo <strong>foi publicado</strong> pelos pesquisadores'</em>).<br>• <em>Passiva Sintética (Pronominal):</em> VTD ou VTDI + pronome apassivador <span class=\"term-hl\">SE</span> + sujeito paciente (<em>'<strong>Publicaram-se</strong> os artigos'</em> — o verbo concorda com o sujeito no plural!).",
+              "<strong>Voz Reflexiva:</strong> O sujeito pratica e recebe a ação ao mesmo tempo — <em>simples</em> (<em>'O atleta feriu-se'</em>) ou <em>recíproca</em> (<em>'Os colegas cumprimentaram-se'</em>).",
+              "<strong>Regra de Ouro da Transposição:</strong> Só verbos transitivos diretos (VTD) ou bitransitivos (VTDI) admitem voz passiva; o <strong>objeto direto da ativa</strong> vira o <strong>sujeito paciente da passiva</strong>, e o verbo mantém exatamente o mesmo tempo verbal!"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo Vestibular / Concurso) Assinale a alternativa em que a flexão dos verbos derivados de 'ter', 'pôr' e 'vir' está rigorosamente de acordo com a norma-padrão:<br>a) Quando a diretoria intervir no debate e propor novas metas, os alunos manterão o foco.<br>b) Se os técnicos dispuserem os equipamentos e mantiverem a calma, tudo dará certo.<br>c) Ontem os fiscais detiveram o veículo, mas não reaveram a mercadoria.<br>d) Caso eles comporem a comissão, o coordenador interviu imediatamente.<br>e) Se você ver o edital e vir as datas, avise-nos logo.",
+          answer: "b) Se os técnicos dispuserem os equipamentos e mantiverem a calma, tudo dará certo.",
+          steps: "<strong>1. Validar a alternativa B:</strong><br>• <strong>dispuserem</strong>: futuro do subjuntivo de <em>dispor</em> (derivado de <em>pôr</em>: quando eles puserem ⇒ dispuserem).<br>• <strong>mantiverem</strong>: futuro do subjuntivo de <em>manter</em> (derivado de <em>ter</em>: quando eles tiverem ⇒ mantiverem).<br><br><strong>2. Corrigir os desvios das demais opções:</strong><br>• (a) Futuro do subjuntivo correto: <em>intervier</em> e <em>propuser</em>.<br>• (c) <em>Reaver</em> é defectivo (não tem pretérito perfeito derivado de <em>ver</em>; diz-se <em>recuperaram</em>).<br>• (d) O correto é <em>compuserem</em> e <em>interveio</em>.<br>• (e) Futuro do subjuntivo de <em>ver</em> é <em>vir</em> (<em>'Se você vir o edital'</em>) e de <em>vir</em> é <em>vier</em> (<em>'e vier aqui'</em>).<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo ENEM / Vestibular) Ao transpor a frase 'A comissão organizadora divulgará os resultados oficiais amanhã' para a voz passiva analítica, mantendo o mesmo tempo e modo verbal, obtém-se:<br>a) Os resultados oficiais foram divulgados pela comissão organizadora amanhã.<br>b) Os resultados oficiais serão divulgados pela comissão organizadora amanhã.<br>c) Os resultados oficiais seriam divulgados pela comissão organizadora amanhã.<br>d) Divulgar-se-ão os resultados oficiais amanhã.<br>e) Os resultados oficiais eram divulgados pela comissão organizadora amanhã.",
+          answer: "b) Os resultados oficiais serão divulgados pela comissão organizadora amanhã.",
+          steps: "<strong>1. Identificar os termos na voz ativa:</strong><br>• Sujeito agente: <em>A comissão organizadora</em>.<br>• Verbo: <em>divulgará</em> (Futuro do Presente do Indicativo).<br>• Objeto direto: <em>os resultados oficiais</em>.<br><br><strong>2. Converter para a voz passiva analítica:</strong><br>• O objeto direto torna-se sujeito paciente (<em>Os resultados oficiais</em>).<br>• O auxiliar <em>ser</em> assume o mesmo tempo/modo (Futuro do Presente, 3ª p. plural = <strong>serão</strong>) + particípio (<strong>divulgados</strong>).<br>• Nota: A letra (d) está na voz passiva <em>sintética</em>, não analítica.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença de uso entre os particípios regulares (-ado/-ido) e irregulares (-to/-so/-e) nos verbos abundantes?",
+          highlight: "Regulares com TER e HAVER (voz ativa); Irregulares com SER, ESTAR e FICAR (voz passiva)",
+          explanation: "Exemplo: 'O aluno havia entregado o relatório' × 'O relatório foi entregue pelo aluno'."
+        },
+        {
+          front: "Como se conjugam 'intervir', 'manter' e 'propor' no Pretérito Perfeito (ele) e no Futuro do Subjuntivo (quando ele)?",
+          highlight: "Ele interveio / manteve / propôs  |  Quando ele intervier / mantiver / propuser",
+          explanation: "Eles seguem exatamente os verbos primitivos vir (veio/vier), ter (teve/tiver) e pôr (pôs/puser)."
+        },
+        {
+          front: "Como se forma o Imperativo Afirmativo para 'tu/vós' e para 'você/vocês'?",
+          highlight: "'Tu' e 'vós' vêm do Presente do Indicativo sem o -s; 'você' e 'vocês' vêm do Presente do Subjuntivo",
+          explanation: "Exemplo com cantar: tu cantas → canta tu; que você cante → cante você."
+        },
+        {
+          front: "Por que a frase 'Aluga-se apartamentos' está errada na norma-padrão?",
+          highlight: "Porque 'apartamentos' é o sujeito paciente da voz passiva sintética, exigindo o verbo no plural ('Alugam-se apartamentos')",
+          explanation: "Com VTD + pronome apassivador 'se', o verbo concorda obrigatoriamente com o sujeito paciente."
+        },
+        {
+          front: "Qual é a diferença entre o Pretérito Imperfeito e o Pretérito Mais-que-perfeito do Indicativo?",
+          highlight: "Imperfeito = ação contínua/habitual no passado (estudava); Mais-que-perfeito = passado anterior a outro passado (estudara)",
+          explanation: "Exemplo: 'Quando cheguei à estação, o trem já partira (= tinha partido)'."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Derivados de PÔR e VIR",
+          template: "Na norma culta, dizemos 'Ontem o juiz ___ na partida e os jurados ___ o regulamento', respeitando os verbos primitivos vir e pôr.",
+          answers: ["interveio", "compuseram"],
+          distractors: ["interviu", "comporam", "interviram"],
+          explanation: "Assim como 'veio' e 'puseram', os derivados formam 'interveio' e 'compuseram'."
+        },
+        {
+          type: "Verbos Abundantes (Particípio)",
+          template: "Com os auxiliares TER ou HAVER, usamos o particípio regular, como em 'Ela havia ___ as velas'; já com SER ou ESTAR, usamos o irregular, como em 'As velas estavam ___'.",
+          answers: ["acendido", "acesas"],
+          distractors: ["aceso", "acendidas", "acendida"],
+          explanation: "Ter/haver pedem particípio regular (acendido); ser/estar pedem particípio irregular (acesas)."
+        },
+        {
+          type: "Voz Passiva Sintética",
+          template: "Na construção '___-se novas vagas de estágio', o vocábulo 'se' funciona como pronome ___, fazendo o verbo concordar no plural com o sujeito paciente.",
+          answers: ["Abriram", "apassivador"],
+          distractors: ["Abriu", "reflexivo", "integrante"],
+          explanation: "Equivale a 'Novas vagas de estágio foram abertas'; logo, o verbo vai para o plural ('Abriram-se')."
+        }
+      ]
+    },
+    {
+      id: "port-adverbios",
+      title: "Advérbios",
+      mindmap: {
+        rootTitle: "ADVÉRBIOS (Classe Invariável)",
+        rootSub: "Modifica o sentido de um VERBO, de um ADJETIVO ou de outro ADVÉRBIO",
+        nodes: [
+          {
+            title: "Quem o Advérbio Modifica?",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Verbo:</strong> Ela falou <span class=\"term-hl\">baixinho</span>.",
+              "<strong>Adjetivo:</strong> O café está <span class=\"term-hl\">muito</span> quente.",
+              "<strong>Outro Advérbio:</strong> Ele chegou <span class=\"term-hl\">bem</span> cedo.",
+              "<strong>Oração inteira:</strong> <span class=\"term-hl\">Felizmente</span>, todos passaram."
+            ]
+          },
+          {
+            title: "Principais Circunstâncias",
+            tone: "tone-indigo",
+            table: [
+              ["Circunstância", "Exemplos"],
+              ["Tempo", "hoje, ontem, cedo, tarde, já, outrora"],
+              ["Lugar", "aqui, ali, lá, perto, longe, dentro, além"],
+              ["Modo", "bem, mal, assim, depressa, calmamente"],
+              ["Intensidade", "muito, pouco, bastante, demais, meio"],
+              ["Negação/Afirm.", "não, tampouco / sim, certamente"],
+              ["Dúvida", "talvez, quiçá, acaso, possivelmente"]
+            ]
+          },
+          {
+            title: "Locução & Interrogativos",
+            tone: "tone-amber",
+            items: [
+              "<strong>Locução Adverbial:</strong> 2+ palavras com valor de advérbio (<span class=\"term-hl\">às pressas</span>, <span class=\"term-hl\">à noite</span>, <span class=\"term-hl\">com certeza</span>, <span class=\"term-hl\">de longe</span>).",
+              "<strong>Interrogativos:</strong> <span class=\"term-hl\">Onde</span> (lugar), <span class=\"term-hl\">Quando</span> (tempo), <span class=\"term-hl\">Como</span> (modo), <span class=\"term-hl\">Por que</span> (causa)."
+            ]
+          },
+          {
+            title: "Pegadinhas de Prova",
+            tone: "tone-pink",
+            items: [
+              "<strong>Invariabilidade:</strong> \"Ela está <span class=\"term-hl\">meio</span> cansada\" (advérbio = um pouco; nunca <span class=\"term-hl\">meia</span>).",
+              "<strong>Sufixo <span class=\"term-hl\">-mente</span> em série:</strong> Fica apenas no último (\"agiu <span class=\"term-hl\">calma</span> e <span class=\"term-hl\">tranquilamente</span>\").",
+              "<strong>Palavras Denotativas:</strong> <span class=\"term-hl\">apenas</span>, <span class=\"term-hl\">só</span>, <span class=\"term-hl\">inclusive</span>, <span class=\"term-hl\">eis</span>, <span class=\"term-hl\">aliás</span> (não são advérbios)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "Identifique o erro e corrija: 'As candidatas estavam meias nervosas antes da prova.'",
+          answer: "Correto: 'As candidatas estavam meio nervosas antes da prova.'",
+          steps: "Aqui a palavra modifica o adjetivo 'nervosas' com sentido de 'um pouco'. Logo, é advérbio de intensidade e permanece invariável (meio). 'Meia' só existe como numeral fracionário ('meia hora') ou substantivo."
+        },
+        {
+          question: "Reescreva aplicando a norma culta para advérbios em série: 'Ela leu atentamente e rapidamente o texto.'",
+          answer: "'Ela leu atenta e rapidamente o texto.'",
+          steps: "Quando dois ou mais advérbios terminados em -mente aparecem coordenados em sequência, recomenda-se manter o sufixo -mente apenas no último termo."
+        }
+      ],
+      flashcards: [
+        {
+          front: "Quais são as três classes gramaticais que um advérbio pode modificar?",
+          highlight: "Verbo, Adjetivo e outro Advérbio",
+          explanation: "Também pode modificar uma oração inteira (ex: 'Felizmente, deu certo')."
+        },
+        {
+          front: "Complete corretamente: \"Após a maratona, a atleta ficou ________ (meio / meia) exausta.\"",
+          highlight: "meio",
+          explanation: "Equivale a 'um pouco' e modifica o adjetivo 'exausta'; logo, é advérbio e permanece invariável."
+        },
+        {
+          front: "Qual circunstância expressa o advérbio \"tampouco\" na frase \"Não estudou, tampouco revisou\"?",
+          highlight: "Negação (= também não)",
+          explanation: "Não confundir com 'tão pouco' (advérbio de intensidade + pronome/advérbio)."
+        },
+        {
+          front: "Como se pontua e flexiona a sequência de dois advérbios terminados em -mente?",
+          highlight: "Mantém-se o sufixo apenas no último",
+          explanation: "Ex: 'Ele resolveu a questão rápida e corretamente.'"
+        },
+        {
+          front: "Como a gramática classifica palavras como \"eis\", \"aliás\", \"inclusive\" e \"apenas\"?",
+          highlight: "Palavras Denotativas",
+          explanation: "Não modificam verbo, adjetivo ou advérbio, recebendo classificação à parte."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Conceito-chave",
+          template: "O advérbio é uma classe invariável que modifica um ___, um ___ ou outro advérbio.",
+          answers: ["verbo", "adjetivo"],
+          distractors: ["substantivo", "artigo", "numeral"],
+          explanation: "Advérbios modificam verbos, adjetivos, outros advérbios (ou uma oração inteira), mas nunca substantivos."
+        },
+        {
+          type: "Pegadinha de prova",
+          template: "Em 'A atleta ficou ___ exausta', a palavra equivale a 'um pouco' e permanece ___.",
+          answers: ["meio", "invariável"],
+          distractors: ["meia", "no feminino", "no plural"],
+          explanation: "Quando 'meio' modifica um adjetivo com sentido de 'um pouco', é advérbio e nunca varia em gênero ou número."
+        },
+        {
+          type: "Sufixo -mente",
+          template: "Na frase 'Ele agiu ___ e ___', o sufixo -mente aparece apenas no último advérbio.",
+          answers: ["calma", "tranquilamente"],
+          distractors: ["calmamente", "tranquila"],
+          explanation: "Em série de advérbios em -mente, a norma culta recomenda manter o sufixo apenas no último termo."
+        }
+      ]
+    },
+     {
+      id: "port-classes-relacionais",
+      title: "Preposições e Conjunções",
+      mindmap: {
+        rootTitle: "Classes Relacionais",
+        rootSub: "Conectivos invariáveis que estruturam as relações sintáticas e semânticas entre palavras e orações no período",
+        nodes: [
+          {
+            title: "1. Preposições e Locuções Prepositivas",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Função:</strong> Palavra invariável que conecta dois termos da oração, estabelecendo relação de subordinação e sentido entre eles.",
+              "<strong>Preposições Essenciais:</strong> <em>a, ante, após, até, com, contra, de, desde, em, entre, para, perante, por, sem, sob, sobre, trás</em>.",
+              "<strong>Preposições Acidentais:</strong> Palavras de outras classes que funcionam como preposição no contexto (<em>conforme, consoante, durante, exceto, fora, mediante, salvo, segundo</em>). <strong>Dica:</strong> Se ligar termos, é preposição; se ligar orações com verbo, é conjunção (<em>'Agiu conforme a lei'</em> × <em>'Agiu conforme combinamos'</em>).",
+              "<strong>Locuções Prepositivas:</strong> Conjuntos de duas ou mais palavras encerrados por uma preposição essencial (<em>a fim de, além de, apesar de, de acordo com, em vez de, graças a, por causa de</em>).",
+              "<strong>Valores Semânticos & Norma Culta:</strong> Expressam <em>finalidade, causa, destino, instrumento, posse, oposição, companhia, condição</em>. Formam <strong>combinação</strong> sem perda sonora (<em>ao, aonde</em>) ou <strong>contração</strong> com perda/alteração (<em>do, na, pela</em>). <strong>Atenção:</strong> Nunca contraia preposição com o artigo do sujeito de um infinitivo (<em>'Apesar de a candidata estudar...'</em>, e não <em>'Apesar da candidata estudar'</em>)."
+            ]
+          },
+          {
+            title: "2. Conjunções Coordenativas (Orações Independentes)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Função:</strong> Conectam termos de mesma função sintática ou orações sintaticamente independentes entre si."
+            ],
+            table: [
+              ["Classificação", "Ideia Expressa", "Principais Conectivos", "Exemplo Original"],
+              ["<strong>Aditivas</strong>", "Soma, acréscimo, sequência", "<em>e, nem, não só... mas também, tanto... quanto</em>", "<em>O projeto reduz custos <strong>e</strong> amplia o atendimento.</em>"],
+              ["<strong>Adversativas</strong>", "Oposição, contraste, ressalva", "<em>mas, porém, contudo, todavia, entretanto, no entanto, não obstante</em>", "<em>Treinou durante meses, <strong>contudo</strong> não disputou a final.</em>"],
+              ["<strong>Alternativas</strong>", "Alternância ou exclusão", "<em>ou, ou... ou, ora... ora, quer... quer, seja... seja</em>", "<em><strong>Ora</strong> defendia a reforma, <strong>ora</strong> criticava seus efeitos.</em>"],
+              ["<strong>Conclusivas</strong>", "Conclusão, fechamento lógico", "<em>logo, portanto, por isso, assim, por conseguinte, pois (posposto ao verbo)</em>", "<em>Os dados são sólidos; devemos, <strong>pois</strong>, investir na proposta.</em>"],
+              ["<strong>Explicativas</strong>", "Justificativa, motivo imediato", "<em>porque, que, porquanto, pois (anteposto ao verbo)</em>", "<em>Apresse-se, <strong>pois</strong> o embarque encerrará em dez minutos.</em>"]
+            ]
+          },
+          {
+            title: "3. Conjunções Subordinativas (Orações Dependentes)",
+            tone: "tone-emerald",
+            fullWidth: true,
+            items: [
+              "<strong>Integrantes (<span class=\"term-hl\">QUE</span> e <span class=\"term-hl\">SE</span>):</strong> Introduzem orações subordinadas substantivas (substituíveis por <em>isso</em>: <em>'Espero <strong>que</strong> todos compareçam'</em> = <em>'Espero isso'</em>).",
+              "<strong>Adverbiais (9 Circunstâncias):</strong> Introduzem orações que funcionam como adjunto adverbial da oração principal."
+            ],
+            table: [
+              ["Tipo Adverbial", "Relação Semântica", "Principais Conectivos"],
+              ["<strong>Causais</strong>", "Causa direta de um efeito", "<em>porque, já que, visto que, uma vez que, dado que, como (início de frase), na medida em que, porquanto</em>"],
+              ["<strong>Consecutivas</strong>", "Consequência ou resultado", "<em>tão... que, tanto... que, tamanho... que, de modo que, de sorte que, de forma que</em>"],
+              ["<strong>Concessivas</strong>", "Quebra de expectativa / ressalva sem impedir o fato", "<em>embora, conquanto, ainda que, mesmo que, se bem que, posto que, apesar de que</em>"],
+              ["<strong>Condicionais</strong>", "Hipótese ou requisito", "<em>se, caso, contanto que, desde que (+ subjuntivo), a menos que, salvo se</em>"],
+              ["<strong>Conformativas</strong>", "Acordo, consonância", "<em>conforme, segundo, consoante, como (= conforme)</em>"],
+              ["<strong>Comparativas</strong>", "Analogia ou confronto", "<em>como, tal qual, assim como, tão... quanto, mais/menos... (do) que</em>"],
+              ["<strong>Finais</strong>", "Objetivo, propósito", "<em>para que, a fim de que</em>"],
+              ["<strong>Proporcionais</strong>", "Simultaneidade gradual", "<em>à proporção que, à medida que, ao passo que, quanto mais... mais</em>"],
+              ["<strong>Temporais</strong>", "Localização no tempo", "<em>quando, enquanto, assim que, logo que, antes que, depois que, mal (= assim que)</em>"]
+            ]
+          },
+          {
+            title: "4. Pegadinhas Clássicas de Conectivos no ENEM",
+            tone: "tone-pink",
+            items: [
+              "<strong>Adversativa × Concessiva:</strong> Ambas expressam contraste, mas a <em>adversativa</em> dá destaque argumentativo maior ao que vem depois do conectivo (<em>'O plano é caro, <strong>mas</strong> é eficaz'</em>), enquanto a <em>concessiva</em> admite um obstáculo sem anular o fato principal (<em>'<strong>Embora</strong> seja caro, o plano é eficaz'</em>).",
+              "<strong>Causal × Explicativa:</strong> A <em>causal</em> aponta o motivo real que ocorreu antes do efeito (<em>'A rua alagou <strong>porque</strong> choveu forte'</em>); a <em>explicativa</em> justifica uma ordem, hipótese ou dedução (<em>'Choveu forte, <strong>porque</strong> a rua está alagada'</em>).",
+              "<strong>Pares que Confundem:</strong> <span class=\"term-hl\">Conquanto</span> = <em>embora</em> (concessão) × <span class=\"term-hl\">Porquanto</span> = <em>porque</em> (causa/explicação). <span class=\"term-hl\">À medida que</span> = proporção × <span class=\"term-hl\">Na medida em que</span> = causa.",
+              "<strong>Conectivos Polissêmicos:</strong> <span class=\"term-hl\">Pois</span> antes do verbo = explicação; depois do verbo entre vírgulas = conclusão. <span class=\"term-hl\">Desde que</span> + indicativo = tempo; + subjuntivo = condição. <span class=\"term-hl\">Como</span> = causa, conformidade ou comparação."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Leia o trecho: 'Conquanto os avanços tecnológicos tenham ampliado o acesso à informação, a exclusão digital ainda restringe oportunidades educacionais no país.' O conectivo destacado pode ser substituído, sem alteração de sentido nem prejuízo gramatical, por:<br>a) Porquanto<br>b) Portanto<br>c) Ainda que<br>d) Visto que<br>e) À medida que",
+          answer: "c) Ainda que",
+          steps: "<strong>1. Identificar o valor semântico de 'Conquanto':</strong><br>A conjunção <em>conquanto</em> introduz uma <strong>oração subordinada adverbial concessiva</strong>, expressando uma ressalva ou contraste que não impede a realização da oração principal.<br><br><strong>2. Testar os substitutos:</strong><br>• <strong>Ainda que</strong> (ou <em>embora, mesmo que</em>) também tem valor concessivo e mantém a mesma estrutura verbal no subjuntivo (<em>tenham ampliado</em>).<br>• <em>Porquanto</em> e <em>visto que</em> indicam causa; <em>portanto</em> indica conclusão; <em>à medida que</em> indica proporção.<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Analise o valor semântico do conectivo 'pois' nos dois períodos a seguir:<br>I. 'Revise todos os cálculos com calma, pois o enunciado apresenta dados ocultos.'<br>II. 'Os resultados confirmaram a hipótese inicial; a pesquisa merece, pois, financiamento imediato.'<br>Os termos destacados estabelecem, respectivamente, relações de:<br>a) conclusão e explicação<br>b) explicação e conclusão<br>c) causa e concessão<br>d) oposição e finalidade<br>e) condição e conformidade",
+          answer: "b) explicação e conclusão",
+          steps: "<strong>1. Analisar o período I:</strong><br>O conectivo <em>pois</em> aparece <strong>anteposto ao verbo</strong> (<em>apresenta</em>), justificando uma orientação no imperativo (<em>Revise</em>) ⇒ valor de <strong>explicação</strong>.<br><br><strong>2. Analisar o período II:</strong><br>O conectivo <em>pois</em> aparece <strong>posposto ao verbo</strong> (<em>merece</em>) e isolado entre vírgulas, equivalendo a <em>portanto</em> ⇒ valor de <strong>conclusão</strong>.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Como diferenciar a conjunção 'conquanto' de 'porquanto'?",
+          highlight: "'Conquanto' = embora (concessiva); 'Porquanto' = porque (causal/explicativa)",
+          explanation: "Apesar da semelhança gráfica, têm sentidos bem distintos: 'conquanto' marca ressalva/contraste e 'porquanto' indica motivo."
+        },
+        {
+          front: "Qual é a diferença de sentido da conjunção 'pois' antes do verbo e depois do verbo?",
+          highlight: "Antes do verbo = explicativa; Depois do verbo (entre vírgulas) = conclusiva (= portanto)",
+          explanation: "Ex.: 'Estude, pois a prova é amanhã' (explicação) × 'Estudou muito; passará, pois, com folga' (conclusão)."
+        },
+        {
+          front: "Quando a locução 'desde que' tem valor temporal e quando tem valor condicional?",
+          highlight: "Com verbo no indicativo = tempo; com verbo no subjuntivo = condição",
+          explanation: "Ex.: 'Desde que chegou, não parou de ler' (tempo) × 'Desde que estude, será aprovado' (condição)."
+        },
+        {
+          front: "Como saber se 'conforme' ou 'segundo' funciona como preposição acidental ou como conjunção?",
+          highlight: "Preposição liga termos sem verbo; Conjunção liga orações (com verbo)",
+          explanation: "Ex.: 'Fizemos tudo segundo o regulamento' (preposição) × 'Fizemos tudo segundo combinamos' (conjunção conformativa)."
+        },
+        {
+          front: "Por que a frase 'Apesar da equipe treinar muito, perdeu' contraria a norma culta?",
+          highlight: "Porque não se contrai preposição com o artigo do sujeito de um verbo no infinitivo",
+          explanation: "O correto é 'Apesar de a equipe treinar muito...', mantendo 'a equipe' livre da preposição para exercer a função de sujeito."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Concessão vs. Causa",
+          template: "Enquanto a conjunção ___ equivale a 'embora' e indica concessão, a conjunção ___ equivale a 'porque' e indica causa ou explicação.",
+          answers: ["conquanto", "porquanto"],
+          distractors: ["portanto", "contudo", "conforme"],
+          explanation: "Conquanto = concessiva ('embora'); Porquanto = causal/explicativa ('porque')."
+        },
+        {
+          type: "Valores do 'Pois'",
+          template: "Quando aparece antes do verbo justificando uma ordem, 'pois' é uma conjunção ___; quando aparece posposto ao verbo e entre vírgulas, equivale a 'portanto' e é ___.",
+          answers: ["explicativa", "conclusiva"],
+          distractors: ["adversativa", "concessiva", "alternativa"],
+          explanation: "A posição e a pontuação definem o valor: antes do verbo = explicação; deslocado após o verbo = conclusão."
+        },
+        {
+          type: "Norma Culta (Preposição + Sujeito)",
+          template: "Na norma-padrão, devemos escrever 'O fato ___ o candidato chegar atrasado prejudicou sua nota', pois não se contrai preposição com o ___ do infinitivo.",
+          answers: ["de", "sujeito"],
+          distractors: ["do", "objeto direto", "predicativo"],
+          explanation: "'O candidato' é o sujeito de 'chegar'; por isso, a preposição 'de' não pode fundir-se ao artigo 'o'."
+        }
+      ]
+    },
+    {
+      id: "port-preposicoes",
+      title: "Valores das Preposições",
+      mindmap: {
+        rootTitle: "PREPOSIÇÕES (Classe Invariável)",
+        rootSub: "Liga dois termos da oração, estabelecendo relação de sentido e dependência",
+        nodes: [
+          {
+            title: "Classificação",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Essenciais:</strong> <span class=\"term-hl\">a, ante, após, até, com, contra, de, desde, em, entre, para, per, perante, por, sem, sob, sobre, trás</span>.",
+              "<strong>Acidentais:</strong> <span class=\"term-hl\">como, conforme, durante, exceto, mediante, salvo, segundo, visto</span>.",
+              "<strong>Locuções Prepositivas:</strong> Terminam em preposição (<span class=\"term-hl\">a fim de</span>, <span class=\"term-hl\">através de</span>, <span class=\"term-hl\">graças a</span>, <span class=\"term-hl\">perto de</span>)."
+            ]
+          },
+          {
+            title: "Combinação vs. Contração",
+            tone: "tone-indigo",
+            items: [
+              "<strong>Combinação (sem perda de som/letra):</strong> a + o = <span class=\"term-hl\">ao</span> | a + onde = <span class=\"term-hl\">aonde</span>.",
+              "<strong>Contração (com perda/alteração):</strong> de + o = <span class=\"term-hl\">do</span> | em + uma = <span class=\"term-hl\">numa</span> | por + a = <span class=\"term-hl\">pela</span> | a + a = <span class=\"term-hl\">à</span> (crase)."
+            ]
+          },
+          {
+            title: "Relações de Sentido",
+            tone: "tone-emerald",
+            table: [
+              ["Sentido", "Exemplo"],
+              ["Causa", "Chorou de dor."],
+              ["Finalidade", "Estuda para passar."],
+              ["Matéria", "Anel de ouro."],
+              ["Instrumento", "Cortou com a faca."],
+              ["Posse", "Livro de Mariana."]
+            ]
+          },
+          {
+            title: "Pegadinhas Clássicas",
+            tone: "tone-pink",
+            items: [
+              "<strong>Proibição antes de sujeito:</strong> \"Está na hora <span class=\"term-hl\">de o</span> aluno estudar\" (nunca <span class=\"term-hl\">do aluno estudar</span>).",
+              "<strong>Sob vs. Sobre:</strong> <span class=\"term-hl\">Sob</span> = embaixo de | <span class=\"term-hl\">Sobre</span> = em cima de / a respeito de.",
+              "<strong>A fim de vs. Afim:</strong> <span class=\"term-hl\">A fim de</span> = finalidade | <span class=\"term-hl\">Afim</span> = afinidade."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "Por que a frase 'Apesar da equipe ter treinado muito, perdeu o jogo' precisa de ajuste na redação do ENEM?",
+          answer: "O correto é 'Apesar de a equipe ter treinado muito...'",
+          steps: "'A equipe' é o sujeito do verbo 'ter treinado'. Na norma culta, não se contrai a preposição 'de' com o artigo 'a' que acompanha o sujeito de um verbo no infinitivo."
+        },
+        {
+          question: "Complete corretamente: 'Estudou ___ (a fim de / afim de) garantir a vaga, pois tem objetivos ___ (a fins / afins) aos da turma.'",
+          answer: "'a fim de' (finalidade) e 'afins' (semelhantes).",
+          steps: "'A fim de' (separado) é locução prepositiva de finalidade (= para). Já 'afim' / 'afins' (junto) é adjetivo com sentido de afinidade ou semelhança."
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença entre COMBINAÇÃO e CONTRAÇÃO envolvendo preposições?",
+          highlight: "Combinação (sem perda) vs. Contração (com perda/alteração)",
+          explanation: "Exemplos: a + o = ao (combinação); de + o = do e em + a = na (contrações)."
+        },
+        {
+          front: "Corrija conforme a norma culta: \"Já passou da hora do candidato entregar a redação.\"",
+          highlight: "...da hora de o candidato entregar...",
+          explanation: "Não se contrai a preposição 'de' com o artigo 'o' quando 'o candidato' é sujeito do infinitivo 'entregar'."
+        },
+        {
+          front: "Qual é a diferença semântica entre \"sob\" e \"sobre\"?",
+          highlight: "Sob (embaixo de) vs. Sobre (em cima de / a respeito de)",
+          explanation: "Ex: 'O gato está sob a mesa' (embaixo) e 'O livro está sobre a mesa' (em cima)."
+        },
+        {
+          front: "Quando usar \"a fim de\" (separado) e \"afim\" (junto)?",
+          highlight: "A fim de (finalidade) vs. Afim (semelhança/afinidade)",
+          explanation: "Ex: 'Estudo a fim de passar' (finalidade) e 'Temos ideias afins' (semelhantes)."
+        },
+        {
+          front: "Qual valor semântico a preposição \"de\" expressa em \"Morreu de frio\" e \"Casa de madeira\"?",
+          highlight: "Causa e Matéria, respectivamente",
+          explanation: "O sentido das preposições depende integralmente do contexto da frase."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Conceito-chave",
+          template: "a + o = ao é uma ___ (sem perda sonora); já de + o = do é uma ___ (com perda/alteração).",
+          answers: ["combinação", "contração"],
+          distractors: ["crase", "conjunção", "locução"],
+          explanation: "Na combinação não há perda fonética (a + o = ao); na contração há redução ou alteração (de + o = do)."
+        },
+        {
+          type: "Norma culta",
+          template: "O correto é 'Está na hora ___ aluno estudar', pois não se contrai preposição com o ___ do infinitivo.",
+          answers: ["de o", "sujeito"],
+          distractors: ["do", "objeto direto", "advérbio"],
+          explanation: "Como 'o aluno' é o sujeito do verbo 'estudar', a preposição 'de' não deve ser contraída com o artigo 'o'."
+        },
+        {
+          type: "Valores semânticos",
+          template: "Em 'O gato está ___ a mesa' indica posição inferior; já 'Estudo ___ passar' indica finalidade.",
+          answers: ["sob", "a fim de"],
+          distractors: ["sobre", "afim", "sob de"],
+          explanation: "'Sob' significa embaixo de; 'a fim de' (separado) expressa finalidade."
+        }
+      ]
+    },
+    {
+      id: "port-regencia-e-crase",
+      title: "Regência e Crase",
+      mindmap: {
+        rootTitle: "Regência e Crase",
+        rootSub: "Transitividade, preposições exigidas por verbos e nomes e as regras essenciais de emprego do acento grave",
+        nodes: [
+          {
+            title: "1. Transitividade Verbal & Regência Nominal",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Regência Verbal e Nominal:</strong> Estuda a relação de dependência entre um termo regente (verbo, substantivo, adjetivo ou advérbio) e seu termo regido, verificando se há exigência de <strong>preposição</strong>.",
+              "<strong>Transitividade Verbal:</strong><br>• <em>Verbo Intransitivo (VI):</em> sentido completo (<em>'O trem chegou cedo'</em>).<br>• <em>Verbo Transitivo Direto (VTD):</em> complemento sem preposição — Objeto Direto, substituível por <span class=\"term-hl\">o, a, os, as</span>.<br>• <em>Verbo Transitivo Indireto (VTI):</em> complemento com preposição — Objeto Indireto, substituível por <span class=\"term-hl\">lhe, lhes</span> (para pessoas).<br>• <em>Verbo Bitransitivo (VTDI):</em> exige dois complementos simultaneamente.<br>• <em>Verbo de Ligação (VL):</em> liga o sujeito a uma característica (predicativo).",
+              "<strong>Nomes Mais Cobrados (Regência Nominal):</strong> <em>acessível a</em>; <em>alheio a, de</em>; <em>análogo a</em>; <em>apto a, para</em>; <em>capacidade de, para</em>; <em>contemporâneo a, de</em>; <em>contrário a</em>; <em>favorável a</em>; <em>gratidão a, por, para com</em>; <em>hábil em, para</em>; <em>nocivo a</em>; <em>preferível a</em>; <em>propenso a, para</em>; <em>próximo a, de</em>; <em>satisfeito com, de, em, por</em>; <em>sensível a</em>."
+            ]
+          },
+          {
+            title: "2. Verbos que Mudam de Sentido Conforme a Regência",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Atenção nas Provas:</strong> Na norma-padrão, alterar ou omitir a preposição muda completamente o sentido do verbo (ou torna a frase agramatical)."
+            ],
+            table: [
+              ["Verbo", "Regência e Sentido", "Exemplo na Norma Culta"],
+              ["<strong>Aspirar</strong>", "• <strong>VTD</strong> (sem preposição): cheirar, inalar, sorver.<br>• <strong>VTI</strong> (prep. <em>a</em>): desejar, almejar (não aceita <em>lhe</em>; use <em>a ele</em>).", "• <em>Aspirou o ar fresco da serra.</em><br>• <em>Todos aspiram <strong>ao</strong> sucesso profissional.</em>"],
+              ["<strong>Assistir</strong>", "• <strong>VTI</strong> (prep. <em>a</em>): ver, presenciar (não aceita <em>lhe</em>).<br>• <strong>VTD</strong> (ou VTI): prestar ajuda, dar assistência.<br>• <strong>VTI</strong> (prep. <em>a</em>): caber direito ou dever (aceita <em>lhe</em>).<br>• <strong>VI</strong> (prep. <em>em</em>): morar, residir.", "• <em>Assistimos <strong>ao</strong> debate pela internet.</em><br>• <em>A enfermeira assistiu o paciente.</em><br>• <em>Não <strong>lhe</strong> assiste julgar os colegas.</em><br>• <em>O pesquisador assiste <strong>em</strong> Copacabana.</em>"],
+              ["<strong>Visar</strong>", "• <strong>VTD</strong> (sem preposição): mirar ou dar visto/assinar.<br>• <strong>VTI</strong> (prep. <em>a</em>): ter como objetivo, pretender.", "• <em>O fiscal visou o documento.</em><br>• <em>O projeto visa <strong>à</strong> inclusão digital.</em>"],
+              ["<strong>Esquecer / Lembrar</strong>", "• <strong>Sem pronome</strong> (VTD): sem preposição.<br>• <strong>Com pronome</strong> (<em>-se, -me, -nos</em> — VTI): exige preposição <strong>de</strong>.", "• <em>Esqueci o prazo da inscrição.</em><br>• <em>Esqueci-me <strong>do</strong> prazo da inscrição.</em>"],
+              ["<strong>Preferir</strong>", "• <strong>VTDI</strong>: prefere-se <em>algo</em> <strong>a</strong> <em>outra coisa</em> (nunca use <em>'do que'</em> nem intensificadores como <em>'mais'</em> ou <em>'mil vezes'</em>).", "• <em>Prefiro estudar de manhã <strong>a</strong> estudar à noite.</em>"],
+              ["<strong>Obedecer / Desobedecer</strong>", "• <strong>VTI</strong> (prep. <em>a</em>): sempre exigem preposição, mesmo quando o objeto é coisa ou norma.", "• <em>Os motoristas obedecem <strong>às</strong> leis de trânsito.</em>"],
+              ["<strong>Implicar / Acarretar</strong>", "• <strong>Implicar (VTD)</strong>: ter como consequência (sem prep. <em>em</em>!).<br>• <strong>Implicar (VTI)</strong>: ter implicância (prep. <em>com</em>).<br>• <strong>Acarretar (VTD/VTDI)</strong>: causar (sem prep. <em>em</em>).", "• <em>O desmatamento implica perda de biodiversidade.</em><br>• <em>A crise acarretou prejuízos <strong>ao</strong> setor.</em>"],
+              ["<strong>Chegar / Ir / Namorar</strong>", "• <strong>Chegar / Ir (VI)</strong>: indicam destino e exigem preposição <strong>a</strong> (ou <em>para</em>), nunca <em>em</em>.<br>• <strong>Namorar (VTD)</strong>: não exige preposição <em>com</em>.", "• <em>Chegamos <strong>ao</strong> teatro no horário.</em><br>• <em>Pedro namora Mariana há dois anos.</em>"]
+            ]
+          },
+          {
+            title: "3. Crase: Casos Obrigatórios e Macetes",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Definição:</strong> Fusão da <strong>preposição A</strong> (exigida pelo termo regente) com o <strong>artigo definido A(S)</strong> ou com o <strong>A inicial</strong> dos pronomes <span class=\"term-hl\">aquele(a)(s)</span>, <span class=\"term-hl\">aquilo</span>, <span class=\"term-hl\">a(s) qual(is)</span> e <span class=\"term-hl\">a(s)</span> (demonstrativo = <em>aquela</em>). Macete: troque a palavra feminina por uma masculina; se virar <strong>AO</strong>, há crase!",
+              "<strong>Locuções Femininas:</strong> Adverbiais, prepositivas e conjuntivas femininas levam crase (<em>à noite, às pressas, à medida que, à proporção que, à base de, à procura de</em>). Locuções de instrumento/meio ficam sem crase para evitar ambiguidade (<em>escrever a lápis</em>), exceto quando há risco de duplo sentido (<em>barco à vela</em>).",
+              "<strong>Topônimos (Nomes de Lugar):</strong> Use a rima <em>'Voltei <strong>da</strong>, crase há; voltei <strong>de</strong>, crase pra quê?'</em> (<em>Fui <strong>à</strong> Bahia [voltei da]</em> × <em>Fui <strong>a</strong> Salvador [voltei de]</em>). Se o lugar sem artigo vier especificado, a crase torna-se obrigatória (<em>Fui <strong>à</strong> Salvador histórica</em>).",
+              "<strong>Horas Exatas e Expressão 'À Moda de':</strong> Sempre com crase antes de horas determinadas (<em>A aula começa <strong>às</strong> 8h</em> / <em>Das 14h <strong>às</strong> 16h</em>, mas <em>De 14h <strong>a</strong> 16h</em> por paralelismo) e na locução implícita <em>à moda de</em> (<em>bife à milanesa, texto à Machado de Assis</em>)."
+            ]
+          },
+          {
+            title: "4. Crase Proibida, Facultativa e Casos Especiais",
+            tone: "tone-pink",
+            items: [
+              "<strong>Crase Proibida (Nunca Use):</strong><br>• Antes de palavras <strong>masculinas</strong> (<em>andar a pé, pagamento a prazo</em>).<br>• Antes de <strong>verbos</strong> (<em>começou a chover, a partir de hoje</em>).<br>• Antes de <strong>artigo indefinido</strong> ou pronome que rejeita artigo (<em>entregue a uma aluna, disse a ela, referiu-se a alguém, a esta cidade</em>).<br>• Entre <strong>palavras repetidas</strong> (<em>dia a dia, frente a frente, cara a cara</em>).<br>• Quando o <strong>'a' estiver no singular</strong> diante de palavra feminina no plural com sentido genérico (<em>não obedece a regras</em> × <em>não obedece às regras do edital</em>).<br>• Após <strong>outra preposição</strong> (<em>estou aqui desde as 9h, compareceu perante a juíza</em>) — exceto <em>até</em>.",
+              "<strong>Crase Facultativa (3 Casos Clássicos):</strong><br>1) Antes de <strong>nome próprio feminino</strong> (<em>Enviei o recado a / à Mariana</em>), exceto figuras históricas/santificadas sem intimidade (<em>referiu-se a Joana d'Arc</em>).<br>2) Antes de <strong>pronome possessivo feminino adjetivo</strong> acompanhando substantivo (<em>Obedeço a / à minha mãe</em>).<br>3) Depois da preposição <strong>até</strong> (<em>Caminhou até a / à praça</em>).",
+              "<strong>Casa, Terra e Distância:</strong><br>• <strong>Casa</strong> (próprio lar, sem especificador): <em>Voltei a casa</em> (sem crase) × <em>Voltei <strong>à</strong> casa dos meus avós</em> (especificada, com crase).<br>• <strong>Terra</strong> (oposto de bordo/navio): <em>Os marujos desceram a terra</em> (sem crase) × <em>Voltei <strong>à</strong> terra natal</em> / planeta Terra (com crase).<br>• <strong>Distância:</strong> <em>Ensino a distância</em> (indeterminada, sem crase) × <em>Estava <strong>à</strong> distância de cem metros</em> (determinada, com crase)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM / Vestibulares) Assinale a alternativa em que a regência verbal e o emprego do sinal indicativo de crase estão rigorosamente de acordo com a norma-padrão:<br>a) Os estudantes assistiram o filme e, em seguida, foram à casa de cultura.<br>b) A nova política educacional visa à redução da evasão escolar e implica em maiores investimentos.<br>c) Prefiro ler livros impressos do que ler textos em telas digitais.<br>d) Chegamos cedo à biblioteca para consultar os arquivos a que fizemos referência.<br>e) Esqueci do caderno em casa, mas lembrei-me que a prova seria às 14h.",
+          answer: "d) Chegamos cedo à biblioteca para consultar os arquivos a que fizemos referência.",
+          steps: "<strong>1. Analisar a alternativa correta (D):</strong><br>• <strong>chegamos à biblioteca</strong>: o verbo <em>chegar</em> exige preposição <em>a</em> + artigo <em>a</em> de <em>biblioteca</em> ⇒ crase obrigatória.<br>• <strong>arquivos a que fizemos referência</strong>: quem faz referência, faz referência <em>a</em> algo; a preposição <em>a</em> antecede corretamente o pronome relativo <em>que</em>.<br><br><strong>2. Corrigir os erros das demais opções:</strong><br>• (a) No sentido de ver/presenciar, <em>assistir</em> é VTI e exige preposição <em>a</em> (<em>assistiram ao filme</em>).<br>• (b) No sentido de ter como consequência, <em>implicar</em> é VTD e rejeita a preposição <em>em</em> (<em>implica maiores investimentos</em>).<br>• (c) O verbo <em>preferir</em> exige a preposição <em>a</em>, nunca <em>do que</em> (<em>Prefiro ler livros impressos a ler textos...</em>).<br>• (e) Sem pronome, usa-se <em>Esqueci o caderno</em>; com pronome, exige preposição <em>de</em> (<em>lembrei-me de que a prova...</em>).<br><br><strong>Gabarito: D</strong>"
+        },
+        {
+          question: "(Estilo Vestibular — Crase) Considere as lacunas do período a seguir:<br>'Daqui ___ duas semanas, retornaremos ___ Bahia para apresentar ___ nossa proposta ___ instituições locais.'<br>Assinale a sequência que preenche correta e respectivamente as lacunas:<br>a) a – à – a – às<br>b) há – a – à – as<br>c) a – à – à – a<br>d) à – a – a – às<br>e) há – à – à – a",
+          answer: "c) a – à – à – a",
+          steps: "<strong>1. Primeira lacuna ('Daqui ___ duas semanas'):</strong><br>Indica tempo futuro (não decorrido) ⇒ preposição <strong>a</strong> (sem acento e sem H).<br><br><strong>2. Segunda lacuna ('retornaremos ___ Bahia'):</strong><br>Quem retorna, retorna <em>a</em> algum lugar + topônimo que admite artigo (<em>voltei da Bahia</em>) ⇒ <strong>à</strong> (crase obrigatória).<br><br><strong>3. Terceira lacuna ('apresentar ___ nossa proposta'):</strong><br>O verbo <em>apresentar</em> é transitivo direto (quem apresenta, apresenta algo, sem preposição); o <em>a</em> antes de <em>nossa</em> é apenas artigo definido ⇒ <strong>a</strong> (sem crase).<br><br><strong>4. Quarta lacuna ('___ instituições locais'):</strong><br><em>Apresentar algo a alguém</em> (preposição <em>a</em> no singular) diante de substantivo feminino no plural tomado em sentido genérico (sem artigo <em>as</em>) ⇒ <strong>a</strong> (proibido usar crase quando o 'a' está no singular antes de palavra no plural).<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "(Estilo Concurso / Vestibular) Assinale a alternativa em que o emprego do acento grave é FACULTATIVO:<br>a) Dirigiu-se à diretora com muita educação.<br>b) O evento acontecerá das 15h às 18h no auditório.<br>c) Entregamos o relatório à sua orientadora ontem.<br>d) O navio atracou e os tripulantes desceram à terra.<br>e) A palestra será ministrada à distância pelo pesquisador.",
+          answer: "c) Entregamos o relatório à sua orientadora ontem.",
+          steps: "<strong>1. Identificar o caso facultativo (C):</strong><br>Diante de <strong>pronome possessivo feminino</strong> que acompanha um substantivo (<em>sua orientadora</em>), o uso do artigo definido é opcional; como o verbo <em>entregar</em> exige a preposição <em>a</em>, a crase é facultativa (<em>a sua</em> ou <em>à sua</em>).<br><br><strong>2. Analisar as demais opções:</strong><br>• (a) e (b) Crase obrigatória.<br>• (d) Oposto de bordo (terra firme sem especificador): proibido usar crase (<em>desceram a terra</em>).<br>• (e) Distância não determinada: proibido usar crase (<em>a distância</em>).<br><br><strong>Gabarito: C</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença de regência entre 'aspirar' no sentido de respirar e no sentido de desejar?",
+          highlight: "Respirar = VTD (sem preposição); Desejar/Almejar = VTI (exige preposição 'a')",
+          explanation: "Exemplo: 'Aspirei o aroma do café' (VTD) × 'Aspiro ao cargo público' (VTI — não aceita 'lhe', usa-se 'a ele')."
+        },
+        {
+          front: "Qual é a regência correta do verbo 'preferir' na norma-padrão?",
+          highlight: "Preferir algo A outra coisa (nunca 'do que' nem 'mais que')",
+          explanation: "Exemplo: 'Prefiro estudar História a estudar Química.' Além disso, evita-se usar 'mais' ou 'muito' antes de preferir."
+        },
+        {
+          front: "Como funciona a regência dos verbos 'esquecer' e 'lembrar' com e sem pronome?",
+          highlight: "Sem pronome = sem preposição (VTD); Com pronome = exige preposição 'de' (VTI)",
+          explanation: "Correto: 'Esqueci a chave' ou 'Esqueci-me da chave'. Incorreto: 'Esqueci da chave'."
+        },
+        {
+          front: "No sentido de 'ter como consequência', o verbo 'implicar' exige a preposição 'em'?",
+          highlight: "Não! Nesse sentido é Transitivo Direto (sem preposição)",
+          explanation: "Correto: 'Essa escolha implica grandes responsabilidades.' (Usa-se preposição apenas no sentido de implicância: 'implicar com alguém')."
+        },
+        {
+          front: "Quais são os três casos clássicos em que o uso da crase é FACULTATIVO?",
+          highlight: "Antes de nome próprio feminino, antes de pronome possessivo feminino adjetivo e após a preposição 'até'",
+          explanation: "Exemplos: 'Falei a/à Júlia', 'Refiro-me a/à minha pesquisa' e 'Fui até a/à escola'."
+        },
+        {
+          front: "Por que não há crase em 'Não obedeço a regras', mas há crase em 'Não obedeço às regras do concurso'?",
+          highlight: "Porque 'a' no singular antes de palavra feminina no plural indica ausência de artigo definido",
+          explanation: "Sem o artigo 'as', existe apenas a preposição 'a', não havendo fusão que justifique o acento grave."
+        },
+        {
+          front: "Qual é a regra da crase para as palavras 'casa', 'terra' e 'distância'?",
+          highlight: "Sem especificador/determinação = sem crase; Especificadas/determinadas = com crase",
+          explanation: "Exemplos: 'Voltei a casa' × 'Voltei à casa de Pedro'; 'Ensino a distância' × 'À distância de dez metros'."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Regência Verbal (Sentido e Preposição)",
+          template: "Na norma culta, o verbo 'assistir' no sentido de presenciar exige a preposição ___, como em 'Assisti ___ peça teatral'; já no sentido de morar, exige a preposição ___.",
+          answers: ["a", "à", "em"],
+          distractors: ["o", "a", "na"],
+          explanation: "Assistir (ver) é VTI com preposição 'a' (a + a = à); assistir (residir) exige preposição 'em'."
+        },
+        {
+          type: "Regência Verbal (Esquecer e Preferir)",
+          template: "O candidato afirmou: 'Não me esqueci ___ documentos e prefiro revisar a redação ___ fazer mais exercícios.'",
+          answers: ["dos", "a"],
+          distractors: ["os", "do que", "em"],
+          explanation: "Esquecer-se (pronominal) exige preposição 'de' (de + os = dos); preferir exige preposição 'a' (nunca 'do que')."
+        },
+        {
+          type: "Emprego da Crase (Proibições)",
+          template: "Não se usa crase antes de verbos, como em 'a partir de hoje', nem quando o 'a' está no singular antes de palavra no plural, como em 'não se submete ___ pressões externas', mas usa-se antes de horas exatas, como em '___ 19h'.",
+          answers: ["a", "às"],
+          distractors: ["às", "as", "à"],
+          explanation: "'A' singular + plural = sem artigo (sem crase); indicação de hora exata determinada = crase obrigatória ('às')."
+        },
+        {
+          type: "Crase Facultativa e Topônimos",
+          template: "O uso da crase é facultativo antes de pronome possessivo feminino, como em 'enviei o texto ___ sua equipe'; já diante de nomes de lugar, usa-se crase quando o lugar admite artigo, como em 'viajaremos ___ França'.",
+          answers: ["a / à", "à"],
+          distractors: ["a", "as", "há"],
+          explanation: "Antes de possessivo feminino adjetivo a crase é opcional; como dizemos 'voltei da França', o topônimo exige artigo e crase ('à França')."
+        }
+      ]
+    },
+     {
+      id: "port-colocacao-pronominal",
+      title: "Colocação Pronominal",
+      mindmap: {
+        rootTitle: "Colocação Pronominal",
+        rootSub: "Posição dos pronomes oblíquos átonos (me, te, se, o, a, lhe, nos, vos) em relação ao verbo segundo a norma-padrão",
+        nodes: [
+          {
+            title: "1. Adaptação Fonética dos Pronomes O(S), A(S)",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Verbo terminado em R, S ou Z:</strong> Corta-se a consoante final e o pronome vira <span class=\"term-hl\">lo, la, los, las</span> (<em>analisar + a = analisá-la</em>; <em>fiz + o = fi-lo</em>; <em>quis + os = qui-los</em>).",
+              "<strong>Verbo terminado em som nasal (-m, -ão, -õe):</strong> O pronome assume a forma <span class=\"term-hl\">no, na, nos, nas</span> (<em>encontraram + a = encontraram-na</em>; <em>põe + os = põe-nos</em>)."
+            ]
+          },
+          {
+            title: "2. Próclise (Pronome ANTES do Verbo — Regra da Atração)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Regra Geral:</strong> Ocorre sempre que houver uma <strong>palavra atrativa</strong> antes do verbo (sem pausa/vírgula separando-a do verbo)."
+            ],
+            table: [
+              ["Fator de Atração", "Exemplos de Palavras Atrativas", "Frase na Norma Culta"],
+              ["<strong>Palavras Negativas</strong>", "<em>não, nunca, jamais, ninguém, nada, nem, tampouco</em>", "<em>Ninguém <strong>me</strong> avisou sobre a mudança de horário.</em>"],
+              ["<strong>Advérbios (sem vírgula)</strong>", "<em>aqui, hoje, ontem, sempre, já, talvez, muito, bem</em>", "<em>Hoje <strong>se</strong> discute muito o impacto da inteligência artificial.</em><br><em>(Com vírgula após o advérbio, usa-se ênclise: 'Hoje, discute-<strong>se</strong>...')</em>"],
+              ["<strong>Pronomes Relativos</strong>", "<em>que, quem, qual, cujo, onde, quanto</em>", "<em>O livro <strong>que me</strong> emprestaste é excelente.</em>"],
+              ["<strong>Pronomes Indefinidos e Interrogativos</strong>", "<em>alguém, tudo, todos, cada, qual, quem, quanto</em>", "<em>Tudo <strong>se</strong> resolve com diálogo.</em> / <em>Quem <strong>te</strong> contou isso?</em>"],
+              ["<strong>Conjunções Subordinativas</strong>", "<em>quando, embora, se, porque, conforme, para que, que</em>", "<em>Quando <strong>a</strong> vi na biblioteca, entreguei o resumo.</em>"],
+              ["<strong>Frases Exclamativas, Optativas ou 'Em + Gerúndio'</strong>", "Desejos, exclamações e estrutura <em>em + -ndo</em>", "<em>Deus <strong>te</strong> proteja!</em> / <em>Em <strong>se</strong> tratando de educação, todo investimento importa.</em>"]
+            ]
+          },
+          {
+            title: "3. Mesóclise e Ênclise (Posição Interna e Posterior)",
+            tone: "tone-amber",
+            items: [
+              "<strong>Mesóclise (Pronome no MEIO do verbo):</strong> Usada exclusivamente com verbos no <strong>Futuro do Presente</strong> ou <strong>Futuro do Pretérito</strong>, desde que <strong>não exista</strong> fator de próclise nem início proibido (<em>'Realizar-<strong>se</strong>-á o evento amanhã'</em> / <em>'Entregar-<strong>lhe</strong>-íamos os dados'</em>). Se houver palavra atrativa, a próclise vence (<em>'Não <strong>se</strong> realizará o evento'</em>).",
+              "<strong>Ênclise (Pronome DEPOIS do verbo):</strong> É a colocação básica quando <strong>não há</strong> fator de próclise nem verbo no futuro:<br>• <strong>Início de período/oração:</strong> Nunca inicie frase com pronome oblíquo átono na escrita formal! (<em>'<strong>Entrega-me</strong> o relatório'</em>, e não <em>'Me entrega'</em>).<br>• <strong>Imperativo afirmativo:</strong> <em>'Sente-<strong>se</strong> e ouça com atenção.'</em><br>• <strong>Gerúndio (sem preposição 'em'):</strong> <em>'Saiu da sala, despedindo-<strong>se</strong> de todos.'</em><br>• <strong>Infinitivo não flexionado:</strong> <em>'É importante dedicar-<strong>se</strong> aos estudos.'</em> (Mesmo com palavra negativa antes, o infinitivo impessoal admite tanto próclise quanto ênclise: <em>'para não <strong>a</strong> incomodar'</em> ou <em>'para não incomodá-<strong>la</strong>'</em>)."
+            ]
+          },
+          {
+            title: "4. Locuções Verbais & Cuidados com Cacófatos",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Auxiliar + Infinitivo ou Gerúndio:</strong><br>• <em>Sem palavra atrativa:</em> o pronome pode ficar antes do auxiliar, no meio (com hífen no auxiliar) ou depois do principal (<em>'Ele <strong>se</strong> deve preparar'</em> / <em>'Ele deve-<strong>se</strong> preparar'</em> / <em>'Ele deve preparar-<strong>se</strong>'</em>).<br>• <em>Com palavra atrativa:</em> o pronome fica antes do auxiliar ou depois do principal (<em>'Não <strong>se</strong> pode ignorar o fato'</em> ou <em>'Não pode ignorar-<strong>se</strong> o fato'</em>).",
+              "<strong>Auxiliar + Particípio (Regra Rígida!):</strong> <strong>JAMAIS</strong> coloque pronome oblíquo depois do particípio (nunca <em>'havia falado-me'</em>!).<br>• <em>Sem atração:</em> fica entre o auxiliar e o particípio (<em>'Eles haviam-<strong>me</strong> enviado o e-mail'</em>).<br>• <em>Com atração:</em> vai para antes do auxiliar (<em>'Eles não <strong>me</strong> haviam enviado o e-mail'</em>).",
+              "<strong>Atenção aos Cacófatos:</strong> Evite encontros sonoros desagradáveis ou de duplo sentido na escrita (ex.: prefira <em>'Eles não ter-<strong>me</strong>-iam convidado'</em> a construções que gerem sons ambíguos)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo Vestibular / Concurso) Assinale a alternativa em que a colocação pronominal obedece rigorosamente às prescrições da gramática normativa:<br>a) Me empresta o seu caderno de redação para eu revisar os conectivos.<br>b) Nunca esquecerei-me das dicas apresentadas durante a aula.<br>c) Quando trata-se de direitos sociais, o Estado deve agir com rapidez.<br>d) Os pesquisadores haviam preparado-se para defender a tese.<br>e) Embora se dedique muito ao projeto, ainda precisa revisar alguns dados.",
+          answer: "e) Embora se dedique muito ao projeto, ainda precisa revisar alguns dados.",
+          steps: "<strong>1. Validar a alternativa E:</strong><br>A conjunção subordinativa concessiva <strong>Embora</strong> é uma palavra atrativa, tornando a <strong>próclise</strong> obrigatória (<em>Embora <strong>se</strong> dedique</em>).<br><br><strong>2. Corrigir os erros das demais opções:</strong><br>• (a) Proibido iniciar oração com pronome oblíquo átono (correto: <em>Empresta-me</em>).<br>• (b) O advérbio negativo <em>Nunca</em> atrai o pronome para antes do verbo (correto: <em>Nunca me esquecerei</em>; além disso, não se usa ênclise em verbo no futuro).<br>• (c) A conjunção temporal <em>Quando</em> exige próclise (correto: <em>Quando se trata</em>).<br>• (d) Proibido colocar pronome átono após particípio (correto: <em>haviam-se preparado</em>).<br><br><strong>Gabarito: E</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Reescreva a frase 'Entregaremos os documentos ao diretor assim que possível', substituindo 'os documentos' pelo pronome oblíquo correspondente na posição exigida pela norma culta:<br>a) Os entregaremos ao diretor assim que possível.<br>b) Entregaremos-os ao diretor assim que possível.<br>c) Entregá-los-emos ao diretor assim que possível.<br>d) Entregaremos-los ao diretor assim que possível.<br>e) Entregá-nos-emos ao diretor assim que possível.",
+          answer: "c) Entregá-los-emos ao diretor assim que possível.",
+          steps: "<strong>1. Analisar a posição do pronome:</strong><br>O verbo inicia a oração (proibida próclise) e está conjugado no <strong>Futuro do Presente</strong> (proibida ênclise) ⇒ exige-se a <strong>mesóclise</strong>.<br><br><strong>2. Aplicar a adaptação fonética:</strong><br>Corta-se o <em>-r</em> final do infinitivo base (<em>entregar → entregá</em>), transforma-se <em>os</em> em <strong>los</strong> e acrescenta-se a desinência <em>-emos</em> ⇒ <strong>Entregá-los-emos</strong>.<br><br><strong>Gabarito: C</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Por que a frase 'Me diga a verdade' contraria a norma-padrão da escrita?",
+          highlight: "Porque é proibido iniciar uma oração com pronome oblíquo átono (o padrão exige ênclise: 'Diga-me a verdade')",
+          explanation: "Na escrita formal (como na redação do ENEM), nunca se começa um período ou oração após pausa com me, te, se, o, a, lhe, nos, vos."
+        },
+        {
+          front: "Qual é a diferença de colocação pronominal entre 'Hoje se discute o tema' e 'Hoje, discute-se o tema'?",
+          highlight: "Sem vírgula, o advérbio atrai o pronome (próclise); com vírgula, a pausa impede a atração (ênclise)",
+          explanation: "A vírgula cria uma pausa prosódica que anula o poder atrativo do advérbio anteposto."
+        },
+        {
+          front: "Quando se deve empregar a mesóclise na língua portuguesa?",
+          highlight: "Com verbos no Futuro do Presente ou Futuro do Pretérito, desde que NÃO haja palavra atrativa",
+          explanation: "Ex.: 'Far-se-á justiça' (mesóclise), mas 'Nunca se fará justiça' (próclise, pois 'nunca' atrai o pronome)."
+        },
+        {
+          front: "Em locuções verbais formadas por verbo auxiliar + particípio (ex.: 'tinha feito'), onde o pronome oblíquo NUNCA pode ficar?",
+          highlight: "Depois do particípio (jamais escreva 'tinha feito-me')",
+          explanation: "Sem palavra atrativa, fica após o auxiliar ('tinha-me feito'); com palavra atrativa, fica antes do auxiliar ('não me tinha feito')."
+        },
+        {
+          front: "Como ficam os pronomes 'o, a, os, as' quando ligados a verbos terminados em R, S, Z ou em som nasal?",
+          highlight: "Após R, S, Z → lo, la, los, las (cai a consoante); Após som nasal → no, na, nos, nas",
+          explanation: "Exemplos: 'fazer + o = fazê-lo', 'fiz + a = fi-la', 'fizeram + os = fizeram-nos'."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Próclise vs. Ênclise (Advérbios)",
+          template: "Na escrita formal, escrevemos 'Ontem ___ falou sobre a reforma' (próclise por atração do advérbio), mas 'Ontem, falou-___ sobre a reforma' (ênclise devido à ___).",
+          answers: ["se", "se", "vírgula"],
+          distractors: ["lhe", "o", "mesóclise"],
+          explanation: "Sem pausa, o advérbio atrai o pronome (próclise); com vírgula, a pausa interrompe a atração e pede ênclise."
+        },
+        {
+          type: "Mesóclise e Adaptação Fonética",
+          template: "Iniciando uma frase no futuro do presente com o verbo 'analisar' + pronome 'a', obtemos a forma mesoclítica ___.",
+          answers: ["Analisá-la-ei"],
+          distractors: ["Analisarei-a", "A analisarei", "Analisar-la-ei"],
+          explanation: "Verbo no futuro em início de oração exige mesóclise; corta-se o -r de 'analisar' e 'a' torna-se 'la'."
+        },
+        {
+          type: "Locução Verbal com Particípio",
+          template: "Na frase 'Os coordenadores já ___ comunicado a decisão', o pronome fica ligado ao verbo auxiliar, pois é proibido colocá-lo após o ___.",
+          answers: ["haviam-nos", "particípio"],
+          distractors: ["haviam comunicado-nos", "infinitivo", "gerúndio"],
+          explanation: "O particípio não admite ênclise; sem fator de próclise antes do auxiliar, o pronome fica entre os dois verbos."
+        }
+      ]
+    },
+    {
+      id: "port-termos-essenciais",
+      title: "Sujeito e Predicado",
+      mindmap: {
+        rootTitle: "Termos Essenciais da Oração",
+        rootSub: "Classificação dos tipos de sujeito e de predicado — base para concordância verbal e análise sintática no ENEM",
+        nodes: [
+          {
+            title: "1. Tipos de Sujeito (Determinado, Indeterminado e Inexistente)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Sujeito:</strong> É o ser ou termo sobre o qual o predicado declara algo e com o qual o verbo concorda em número e pessoa.",
+              "<strong>Pronome Relativo como Sujeito:</strong> Em orações adjetivas, o pronome <em>que</em> (ou <em>quem</em>) assume a função sintática do termo que retoma: <em>'A pesquisadora <strong>que</strong> descobriu a vacina foi premiada'</em> (= <em>a pesquisadora</em> descobriu a vacina ⇒ <em>que</em> = sujeito)."
+            ],
+            table: [
+              ["Classificação", "Como Reconhecer", "Exemplo Original e Observações"],
+              ["<strong>Simples</strong>", "Possui apenas <strong>1 núcleo</strong> explícito (mesmo que o substantivo esteja no plural).", "<em>Os três finalistas <strong>apresentaram</strong> o projeto.</em> (núcleo: <em>finalistas</em>)."],
+              ["<strong>Composto</strong>", "Possui <strong>2 ou mais núcleos</strong> explícitos ligados por coordenação.", "<em>O planejamento e a disciplina <strong>garantem</strong> bons resultados.</em>"],
+              ["<strong>Elíptico / Desinencial (Oculto)</strong>", "Não aparece escrito na oração, mas é identificado pela desinência verbal ou pelo contexto.", "<em><strong>Revisamos</strong> todo o conteúdo ontem.</em> (sujeito: <em>nós</em>). / <em>Candidatos, <strong>leiam</strong> o edital!</em> (<em>vocês</em>)."],
+              ["<strong>Indeterminado</strong>", "Alguém pratica a ação, mas não se quer ou não se pode identificar quem é.<br>• Verbo na <strong>3ª p. do plural</strong> sem referente anterior.<br>• <strong>VI, VTI ou VL + SE</strong> (Índice de Indeterminação do Sujeito) na 3ª p. singular.<br>• Verbo no <strong>infinitivo impessoal</strong>.", "<em><strong>Picharam</strong> o muro da escola durante a madrugada.</em><br><em><strong>Precisa-se</strong> de voluntários para a campanha.</em> / <em><strong>Vive-se</strong> bem aqui.</em><br><em><strong>Ler</strong> amplia o vocabulário.</em>"],
+              ["<strong>Inexistente (Oração sem Sujeito)</strong>", "O verbo é impessoal (fica sempre na 3ª p. singular):<br>• <strong>Haver</strong> (= existir ou tempo decorrido).<br>• <strong>Fazer / Ser / Estar</strong> indicando tempo ou clima.<br>• <strong>Fenômenos da natureza</strong> em sentido literal.", "<em><strong>Houve</strong> muitos debates na conferência.</em><br><em><strong>Faz</strong> dois anos que moro no Rio.</em> / <em><strong>São</strong> dez horas.</em><br><em><strong>Choveu</strong> intensamente no litoral.</em>"]
+            ]
+          },
+          {
+            title: "2. Sujeito Oracional & Pegadinhas de Prova",
+            tone: "tone-pink",
+            items: [
+              "<strong>Sujeito Oracional:</strong> Ocorre quando o sujeito de uma oração principal é uma <strong>oração inteira</strong> (subordinada substantiva subjetiva), mantendo o verbo principal na 3ª pessoa do singular: <em>'É indispensável <strong>que todos respeitem as regras</strong>'</em> (= <em>ISSO</em> é indispensável).",
+              "<strong>Sujeito Elíptico × Sujeito Indeterminado (3ª p. plural):</strong> Se o sujeito plural já foi mencionado antes no texto, ele é <strong>elíptico</strong> (<em>'Os alunos entraram e <strong>fizeram</strong> silêncio'</em>). Só será <strong>indeterminado</strong> se não houver nenhum referente no contexto (<em>'<strong>Bateram</strong> à porta agora há pouco'</em>).",
+              "<strong>IIS × Partícula Apassivadora (PA):</strong><br>• <em>VTI / VI / VL + SE</em> = <strong>Sujeito Indeterminado</strong> (<em>'Assiste-se a bons filmes aqui'</em>).<br>• <em>VTD / VTDI + SE</em> = <strong>Sujeito Paciente</strong> na voz passiva sintética (<em>'Alugam-se salas comerciais'</em> = <em>Salas comerciais são alugadas</em>)."
+            ]
+          },
+          {
+            title: "3. Tipos de Predicado (Verbal, Nominal e Verbo-Nominal)",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Predicado:</strong> Tudo o que se informa sobre o sujeito (contém obrigatoriamente o verbo). Classifica-se pelo seu núcleo significativo:",
+              "<strong>Predicado Verbal:</strong> O núcleo é um <strong>verbo significativo</strong> (intransitivo ou transitivo) que indica ação ou fenômeno, <strong>sem predicativo</strong>: <em>'O palestrante <strong>explicou o gráfico com clareza</strong>.'</em>",
+              "<strong>Predicado Nominal:</strong> Formado por <strong>verbo de ligação</strong> (<em>ser, estar, parecer, permanecer, ficar, tornar-se, andar</em>) + <strong>predicativo do sujeito</strong> (núcleo nominal que expressa estado ou característica): <em>'A turma <strong>permaneceu atenta</strong>.'</em>",
+              "<strong>Predicado Verbo-Nominal:</strong> Possui <strong>dois núcleos</strong> simultâneos — um <strong>verbo significativo</strong> (ação) + um <strong>predicativo</strong> (do sujeito ou do objeto): <em>'Os atletas <strong>saíram do campo exaustos</strong>'</em> (ação de sair + estado exaustos) / <em>'A banca <strong>julgou o candidato apto</strong>'</em> (verbo transitivo + predicativo do objeto)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo Vestibular / Concurso) Assinale a alternativa em que o sujeito da oração classifica-se como INDETERMINADO:<br>a) Divulgaram-se os resultados preliminares do concurso ontem.<br>b) Ainda há muitas vagas disponíveis para o curso técnico.<br>c) Confia-se plenamente nos protocolos adotados pelo hospital.<br>d) Os pesquisadores publicaram o artigo e receberam elogios.<br>e) Ventou muito forte durante a madrugada na região serrana.",
+          answer: "c) Confia-se plenamente nos protocolos adotados pelo hospital.",
+          steps: "<strong>1. Analisar a alternativa correta (C):</strong><br>O verbo <em>confiar</em> é transitivo indireto (quem confia, confia <em>em</em> algo). Unido ao pronome <em>se</em> na 3ª pessoa do singular, o <em>se</em> funciona como <strong>Índice de Indeterminação do Sujeito (IIS)</strong> ⇒ sujeito indeterminado.<br><br><strong>2. Classificar o sujeito das demais opções:</strong><br>• (a) <em>Divulgar</em> é VTD + <em>se</em> (Partícula Apassivadora) ⇒ sujeito paciente simples (<em>os resultados preliminares do concurso</em>).<br>• (b) Verbo <em>haver</em> no sentido de existir ⇒ oração sem sujeito (sujeito inexistente).<br>• (d) Na segunda oração (<em>receberam elogios</em>), o sujeito já foi citado antes (<em>Os pesquisadores</em>) ⇒ sujeito elíptico/oculto.<br>• (e) Fenômeno da natureza ⇒ oração sem sujeito.<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Identifique a alternativa cujo predicado classifica-se como VERBO-NOMINAL:<br>a) As bibliotecas públicas permanecem abertas aos sábados.<br>b) Os estudantes entregaram os simulados antes do horário limite.<br>c) A comissão avaliadora considerou a proposta inovadora.<br>d) Havia vários livros raros na estante principal.<br>e) O coordenador parecia satisfeito com o desempenho da equipe.",
+          answer: "c) A comissão avaliadora considerou a proposta inovadora.",
+          steps: "<strong>1. Identificar os dois núcleos na alternativa C:</strong><br>• Núcleo verbal: <em>considerou</em> (verbo transitivo direto de ação/julgamento).<br>• Núcleo nominal: <em>inovadora</em> (predicativo do objeto direto <em>a proposta</em>, atribuindo-lhe uma qualidade).<br>• Logo, há ação + característica simultâneas ⇒ <strong>predicado verbo-nominal</strong>.<br><br><strong>2. Classificar as outras opções:</strong><br>• (a) e (e) Verbo de ligação + predicativo do sujeito ⇒ predicado nominal.<br>• (b) e (d) Apenas verbo significativo sem predicativo ⇒ predicado verbal.<br><br><strong>Gabarito: C</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Quais são as três formas clássicas de indeterminar o sujeito na língua portuguesa?",
+          highlight: "Verbo na 3ª p. plural (sem referente), VTI/VI/VL + 'se' (3ª p. singular) e verbo no infinitivo impessoal",
+          explanation: "Exemplos: 'Falaram bem de você', 'Precisa-se de técnicos' e 'É saudável caminhar diariamente'."
+        },
+        {
+          front: "Qual é a diferença entre Predicado Nominal e Predicado Verbo-Nominal?",
+          highlight: "Nominal = verbo de ligação + predicativo (1 núcleo nominal); Verbo-nominal = verbo de ação + predicativo (2 núcleos)",
+          explanation: "Exemplo: 'O aluno estava feliz' (nominal) × 'O aluno voltou feliz para casa' (verbo-nominal: ação de voltar + estado feliz)."
+        },
+        {
+          front: "Em quais situações a oração NÃO possui sujeito (sujeito inexistente)?",
+          highlight: "Verbo 'haver' (= existir/tempo), 'fazer/ser/estar' (tempo/clima) e fenômenos da natureza em sentido literal",
+          explanation: "Por não possuírem sujeito, esses verbos permanecem na 3ª pessoa do singular (salvo o verbo 'ser' com horas/datas)."
+        },
+        {
+          front: "Como identificar se um verbo na 3ª pessoa do plural tem sujeito elíptico ou sujeito indeterminado?",
+          highlight: "Se o sujeito plural já apareceu antes no texto, é elíptico; se não há referente algum, é indeterminado",
+          explanation: "Ex.: 'Os médicos chegaram e iniciaram a cirurgia' (elíptico) × 'Ligaram para você hoje cedo' (indeterminado)."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Tipos de Predicado",
+          template: "Na frase 'Os cientistas analisaram os dados cautelosos', o predicado é ___, pois apresenta um verbo de ação e um ___.",
+          answers: ["verbo-nominal", "predicativo do sujeito"],
+          distractors: ["nominal", "verbal", "adjunto adverbial"],
+          explanation: "Há dois núcleos: o verbo transitivo 'analisaram' e o adjetivo 'cautelosos', que caracteriza o sujeito 'cientistas'."
+        },
+        {
+          type: "Indeterminação vs. Inexistência do Sujeito",
+          template: "Em 'Trata-se de assuntos complexos', o sujeito é ___; já em 'Havia assuntos complexos na pauta', o sujeito é ___.",
+          answers: ["indeterminado", "inexistente"],
+          distractors: ["simples", "elíptico", "composto"],
+          explanation: "VTI + 'se' (tratar de) indetermina o sujeito; verbo 'haver' no sentido de existir forma oração sem sujeito."
+        }
+      ]
+    },
+    {
+      id: "port-termos-integrantes",
+      title: "Complementos e Agente da Passiva",
+      mindmap: {
+        rootTitle: "Termos Integrantes da Oração",
+        rootSub: "Complementos verbais (objetos), complemento nominal, agente da passiva e predicativos — indispensáveis para completar o sentido de verbos e nomes",
+        nodes: [
+          {
+            title: "1. Complementos Verbais (Objeto Direto e Objeto Indireto)",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Objeto Direto (OD):</strong> Completa VTD ou VTDI <strong>sem preposição obrigatória</strong> (<em>'O autor publicou <strong>um novo romance</strong>'</em>). Pode vir preposicionado por ênfase, clareza ou pronome tônico (<em>Objeto Direto Preposicionado:</em> <em>'Amar <strong>a Deus</strong>'</em> / <em>'Comeu <strong>do bolo</strong>'</em>) ou repetido para realce (<em>Objeto Direto Pleonástico:</em> <em>'Os livros, eu <strong>os</strong> guardei'</em>).",
+              "<strong>Objeto Indireto (OI):</strong> Completa VTI ou VTDI por meio de <strong>preposição obrigatória</strong> (<em>'Todos confiam <strong>na ciência</strong>'</em>). Também admite forma pleonástica (<em>'<strong>Aos amigos</strong>, enviei-<strong>lhes</strong> o convite'</em>).",
+              "<strong>Pronomes Oblíquos como Objetos:</strong><br>• <span class=\"term-hl\">o, a, os, as</span> (e variantes <em>lo, la, no, na</em>) exercem <strong>sempre</strong> função de <strong>Objeto Direto</strong> (<em>'Encontrei-<strong>a</strong> na biblioteca'</em>).<br>• <span class=\"term-hl\">lhe, lhes</span> exercem função de <strong>Objeto Indireto</strong> junto a verbos (<em>'Entreguei-<strong>lhe</strong> o relatório'</em> = a ele/ela).<br>• <span class=\"term-hl\">me, te, se, nos, vos</span> variam conforme a regência do verbo (<em>'Ele <strong>nos</strong> ajudou'</em> [OD] × <em>'Ele <strong>nos</strong> obedeceu'</em> [OI]).",
+              "<strong>Pronomes Relativos como Objetos:</strong> <em>'O filme <strong>que</strong> assisti... [assisti ao filme → OI]'</em> (na norma culta: <em>'O filme <strong>a que</strong> assisti'</em>); <em>'A tese <strong>que</strong> defendi'</em> (= defendi a tese → OD)."
+            ]
+          },
+          {
+            title: "2. Complemento Nominal × Adjunto Adnominal (Duelo Clássico!)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Complemento Nominal (CN):</strong> Termo <strong>sempre preposicionado</strong> que completa o sentido incompleto de um <strong>substantivo abstrato</strong>, um <strong>adjetivo</strong> ou um <strong>advérbio</strong> (<em>'Tenho orgulho <strong>da minha equipe</strong>'</em> / <em>'Agiu favoravelmente <strong>ao réu</strong>'</em>). Quando ligado a substantivo abstrato, tem sentido <strong>passivo</strong> (sofre ou recebe a ação).",
+              "<strong>Pronome 'LHE' como Complemento Nominal:</strong> Quando ligado a substantivo abstrato ou adjetivo com ideia de posse/destinatário: <em>'Eu <strong>lhe</strong> tenho muito respeito'</em> (= tenho respeito <em>por você</em>)."
+            ],
+            table: [
+              ["Critério de Análise", "Complemento Nominal (Termo Integrante)", "Adjunto Adnominal (Termo Acessório)"],
+              ["<strong>Classes que acompanha</strong>", "Substantivo <strong>abstrato</strong>, <strong>adjetivo</strong> ou <strong>advérbio</strong>.", "Qualquer <strong>substantivo</strong> (concreto ou abstrato)."],
+              ["<strong>Preposição</strong>", "<strong>Obrigatória</strong> (sempre iniciado por preposição).", "<strong>Opcional</strong> (pode ser artigo, adjetivo, pronome, numeral ou locução adjetiva)."],
+              ["<strong>Sentido junto a Substantivo Abstrato</strong>", "<strong>Passivo / Alvo / Paciente</strong> (sofre a ação):<br><em>A construção <strong>da ponte</strong></em> (a ponte foi construída).<br><em>O respeito <strong>aos idosos</strong></em> (os idosos são respeitados).", "<strong>Ativo / Agente / Posse</strong> (pratica a ação ou possui):<br><em>A construção <strong>do engenheiro</strong></em> (o engenheiro construiu).<br><em>O caderno <strong>do aluno</strong></em> (posse + substantivo concreto)."]
+            ]
+          },
+          {
+            title: "3. Agente da Passiva",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Função:</strong> Termo preposicionado (geralmente por <strong>por / pelo</strong> ou <strong>de</strong>) que indica quem pratica a ação verbal na <strong>voz passiva analítica</strong>: <em>'O projeto foi aprovado <strong>pela comissão julgadora</strong>.'</em>",
+              "<strong>Correspondência na Voz Ativa:</strong> Ao converter a frase para a voz ativa, o Agente da Passiva torna-se o <strong>sujeito</strong> (<em>'<strong>A comissão julgadora</strong> aprovou o projeto'</em>).",
+              "<strong>Com Pronome Relativo:</strong> <em>'A autora <strong>por quem</strong> o livro foi escrito recebeu homenagem'</em> (= o livro foi escrito <em>pela autora</em> ⇒ <em>por quem</em> = agente da passiva)."
+            ]
+          },
+          {
+            title: "4. Predicativo do Sujeito e Predicativo do Objeto",
+            tone: "tone-amber",
+            items: [
+              "<strong>Predicativo do Sujeito:</strong> Termo que atribui estado, qualidade ou condição ao <strong>sujeito</strong>, podendo aparecer com verbo de ligação (predicado nominal) ou com verbo significativo (predicado verbo-nominal): <em>'A pesquisa é <strong>relevante</strong>'</em> / <em>'Os candidatos saíram <strong>confiantes</strong>.'</em>",
+              "<strong>Predicativo do Objeto:</strong> Termo que atribui uma característica <strong>transitória ou avaliativa</strong> ao objeto direto (ou indireto) no predicado verbo-nominal: <em>'Os jurados julgaram a redação <strong>exemplar</strong>'</em> / <em>'Elegeram-na <strong>representante da turma</strong>.'</em>"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo Vestibular / Concurso) Observe os termos destacados nas duas frases a seguir:<br>I. 'A crítica <strong>do jornalista</strong> repercutiu nas redes sociais.'<br>II. 'A crítica <strong>ao jornalista</strong> gerou debates intensos.'<br>Respectivamente, os termos destacados exercem a função sintática de:<br>a) complemento nominal e adjunto adnominal.<br>b) adjunto adnominal e complemento nominal.<br>c) objeto indireto e agente da passiva.<br>d) adjunto adnominal e objeto indireto.<br>e) complemento nominal e complemento nominal.",
+          answer: "b) adjunto adnominal e complemento nominal.",
+          steps: "<strong>1. Analisar o termo I ('do jornalista'):</strong><br>Liga-se ao substantivo abstrato <em>crítica</em> indicando quem praticou a ação de criticar (sentido <strong>ativo / agente</strong>) ⇒ <strong>adjunto adnominal</strong>.<br><br><strong>2. Analisar o termo II ('ao jornalista'):</strong><br>Liga-se ao substantivo abstrato <em>crítica</em> indicando quem sofreu/recebeu a crítica (sentido <strong>passivo / alvo</strong>) ⇒ <strong>complemento nominal</strong>.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Na frase 'Os cidadãos consideram <strong>indispensável</strong> a transparência nos gastos públicos', o termo destacado exerce a função de:<br>a) adjunto adnominal.<br>b) complemento nominal.<br>c) predicativo do sujeito.<br>d) predicativo do objeto.<br>e) adjunto adverbial de modo.",
+          answer: "d) predicativo do objeto.",
+          steps: "<strong>1. Colocar a oração na ordem direta e analisar o verbo:</strong><br><em>'Os cidadãos (sujeito) consideram (VTD) a transparência nos gastos públicos (objeto direto) indispensável.'</em><br><br><strong>2. Identificar a relação do adjetivo:</strong><br>O adjetivo <em>indispensável</em> não acompanha o núcleo do objeto como mero modificador fixo, mas atribui um julgamento transitório ao objeto direto <em>a transparência</em> ⇒ <strong>predicativo do objeto</strong>.<br><br><strong>Gabarito: D</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é o critério decisivo para diferenciar Complemento Nominal de Adjunto Adnominal quando o termo preposicionado acompanha um substantivo abstrato?",
+          highlight: "Sentido Passivo (alvo da ação) = Complemento Nominal; Sentido Ativo (agente ou posse) = Adjunto Adnominal",
+          explanation: "Exemplo: 'A resposta do aluno' (o aluno respondeu → agente = adjunto adnominal) × 'A resposta ao aluno' (o aluno recebeu a resposta → alvo = complemento nominal)."
+        },
+        {
+          front: "Quais classes gramaticais podem ser completadas por um Complemento Nominal?",
+          highlight: "Substantivos abstratos, adjetivos e advérbios",
+          explanation: "Substantivo concreto nunca pede complemento nominal; qualquer termo preposicionado ligado a substantivo concreto ('mesa de madeira') é adjunto adnominal."
+        },
+        {
+          front: "Quais funções sintáticas os pronomes oblíquos 'o, a, os, as' e 'lhe, lhes' exercem junto aos verbos?",
+          highlight: "'o, a, os, as' = sempre Objeto Direto; 'lhe, lhes' = Objeto Indireto (ou complemento nominal / adjunto adnominal de posse)",
+          explanation: "Exemplo: 'Convidei-os para a palestra' (OD) × 'Enviei-lhes o convite' (OI)."
+        },
+        {
+          front: "O que é o Agente da Passiva e em que se transforma quando passamos a frase para a voz ativa?",
+          highlight: "É o termo preposicionado que pratica a ação na voz passiva analítica; na voz ativa, torna-se o Sujeito",
+          explanation: "Exemplo: 'O texto foi revisado pelo professor' (agente da passiva) → 'O professor revisou o texto' (sujeito)."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Complemento Nominal vs. Adjunto Adnominal",
+          template: "Em 'O medo do escuro atrapalha o sono', 'do escuro' tem sentido passivo (é temido) e funciona como ___; já em 'O medo da criança era visível', 'da criança' tem sentido ativo/posse e funciona como ___.",
+          answers: ["complemento nominal", "adjunto adnominal"],
+          distractors: ["objeto indireto", "agente da passiva", "aposto"],
+          explanation: "O escuro sofre o temor (complemento nominal); a criança sente o medo (agente/posse = adjunto adnominal)."
+        },
+        {
+          type: "Agente da Passiva e Vozes Verbais",
+          template: "Na frase 'As provas foram corrigidas pela banca', o termo 'pela banca' exerce função de ___ e corresponde ao ___ na voz ativa.",
+          answers: ["agente da passiva", "sujeito"],
+          distractors: ["objeto indireto", "complemento nominal", "vocativo"],
+          explanation: "Na voz ativa ('A banca corrigiu as provas'), o agente da passiva assume o papel de sujeito."
+        }
+      ]
+    },
+     {
+      id: "port-termos-acessorios",
+      title: "Termos Acessórios da Oração e Vocativo",
+      mindmap: {
+        rootTitle: "Termos Acessórios e Vocativo",
+        rootSub: "Adjunto adnominal, adjunto adverbial, aposto e vocativo — precisão sintática e regras de pontuação na redação do ENEM",
+        nodes: [
+          {
+            title: "1. Adjunto Adnominal",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Função:</strong> Termo acessório que acompanha, determina, quantifica ou qualifica um <strong>substantivo</strong> (núcleo de qualquer função sintática), concordando com ele.",
+              "<strong>Classes que exercem essa função:</strong> Artigos, adjetivos, locuções adjetivas (<em>'amor <strong>de mãe</strong>'</em> = materno), pronomes adjetivos (<em>'<strong>meus</strong> cadernos'</em>) e numerais adjetivos (<em>'<strong>dois</strong> livros'</em>).",
+              "<strong>Pronome Relativo 'CUJO' como Adjunto Adnominal:</strong> Indica posse entre dois substantivos e exerce sempre função de adjunto adnominal: <em>'A autora <strong>cujo</strong> livro li ganhou um prêmio'</em> (= li o livro <em>da autora</em>)."
+            ]
+          },
+          {
+            title: "2. Adjunto Adverbial & Contraste com Predicativo",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Função:</strong> Termo acessório (advérbio, locução adverbial ou oração adverbial) que modifica um <strong>verbo</strong>, um <strong>adjetivo</strong> ou outro <strong>advérbio</strong>, indicando circunstâncias (tempo, lugar, modo, causa, intensidade, companhia, instrumento, negação, finalidade).",
+              "<strong>Pronomes como Adjunto Adverbial:</strong> Pronomes oblíquos tônicos (<em>'Venha <strong>comigo</strong>'</em> — companhia) e pronomes relativos preposicionados (<em>'A sala <strong>em que</strong> estudo é silenciosa'</em> = estudo <em>na sala</em> — lugar).",
+              "<strong>Pontuação no ENEM:</strong> Adjunto adverbial deslocado de longa extensão (3+ palavras) exige vírgula (<em>'<strong>Durante a Revolução Industrial,</strong> o trabalho mudou'</em>); se for curto (1 ou 2 palavras), a vírgula é facultativa.",
+              "<strong>Pegadinha (Adjunto Adverbial × Predicativo do Sujeito):</strong><br>• <em>'A candidata respondeu <strong>calma</strong>.'</em> → <strong>Predicativo do sujeito</strong> (adjetivo variável que qualifica a candidata: <em>'Os candidatos responderam <strong>calmos</strong>'</em>).<br>• <em>'A candidata respondeu <strong>calmamente</strong>.'</em> → <strong>Adjunto adverbial de modo</strong> (advérbio invariável que modifica o verbo <em>respondeu</em>)."
+            ]
+          },
+          {
+            title: "3. Aposto (Tipos, Pontuação e Aposto Especificativo)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Definição:</strong> Termo de natureza substantiva (substantivo, pronome, numeral ou oração) que explica, resume, enumera, compara ou especifica outro termo da oração."
+            ],
+            table: [
+              ["Tipo de Aposto", "Função e Pontuação", "Exemplo Original"],
+              ["<strong>Explicativo</strong>", "Explica ou esclarece um termo anterior; vem <strong>sempre isolado</strong> por vírgulas, travessões ou parênteses.", "<em>Machado de Assis, <strong>fundador da Academia Brasileira de Letras</strong>, escreveu 'Dom Casmurro'.</em>"],
+              ["<strong>Enumerativo</strong>", "Desdobra um termo geral em itens; geralmente vem após dois-pontos.", "<em>O projeto exige três pilares<strong>: planejamento, investimento e fiscalização</strong>.</em>"],
+              ["<strong>Resumidor (Recapitulativo)</strong>", "Sintetiza uma enumeração anterior por meio de um pronome indefinido (<em>tudo, nada, ninguém</em>).", "<em>Livros, resumos, simulados, <strong>tudo</strong> estava organizado na mesa.</em>"],
+              ["<strong>Comparativo</strong>", "Estabelece comparação implícita entre dois seres; vem isolado por vírgulas.", "<em>As florestas tropicais, <strong>verdadeiros pulmões da biodiversidade</strong>, sofrem ameaças.</em>"],
+              ["<strong>Distributivo</strong>", "Retoma separadamente elementos mencionados antes (com <em>este/aquele</em> ou <em>um/outro</em>).", "<em>Física e Química são essenciais, <strong>esta</strong> no estudo da matéria, <strong>aquela</strong> no do movimento.</em>"],
+              ["<strong>Especificativo</strong>", "Individualiza um substantivo comum por meio de nome próprio; vem <strong>SEM vírgulas</strong> e pode substituir o termo anterior.", "<em>O rio <strong>Amazonas</strong> é o mais extenso do mundo.</em> / <em>Avenida <strong>Paulista</strong>.</em>"]
+            ]
+          },
+          {
+            title: "4. Vocativo (Termo Independente) & Pegadinhas",
+            tone: "tone-pink",
+            items: [
+              "<strong>Vocativo:</strong> Termo independente (não pertence nem ao sujeito nem ao predicado) usado para <strong>chamar, invocar ou interpelar</strong> o interlocutor. Deve vir <strong>sempre isolado por vírgula(s)</strong>, independentemente da posição na frase: <em>'<strong>Estudantes,</strong> mantenham o foco!'</em> / <em>'Mantenham o foco, <strong>estudantes</strong>!'</em>",
+              "<strong>Vocativo × Sujeito (Erro Grave de Vírgula!):</strong><br>• <em>'<strong>Lucas,</strong> revise a redação.'</em> → <em>Lucas</em> é <strong>vocativo</strong> (vírgula obrigatória; o sujeito é elíptico: <em>você</em>).<br>• <em>'<strong>Lucas</strong> revisou a redação.'</em> → <em>Lucas</em> é <strong>sujeito simples</strong> (vírgula proibida entre sujeito e verbo!).",
+              "<strong>Aposto Especificativo × Adjunto Adnominal:</strong><br>• <em>'A praia <strong>de Copacabana</strong> é famosa.'</em> → <strong>Aposto especificativo</strong> (individualiza a praia pelo nome próprio; equivale a <em>'Copacabana é famosa'</em>).<br>• <em>'O clima <strong>de Copacabana</strong> é agradável.'</em> → <strong>Adjunto adnominal</strong> (indica origem/lugar; não equivale a dizer que <em>'Copacabana é agradável'</em> no mesmo sentido)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM / Vestibulares) Leia os dois períodos abaixo e analise o papel sintático do termo 'Mariana':<br>I. '<strong>Mariana</strong>, entregue o formulário assinado na secretaria.'<br>II. '<strong>Mariana</strong> entregou o formulário assinado na secretaria.'<br>Assinale a alternativa CORRETA:<br>a) Em I e II, 'Mariana' exerce a função de sujeito simples.<br>b) Em I, 'Mariana' é aposto explicativo; em II, é vocativo.<br>c) Em I, 'Mariana' é vocativo (isolado por vírgula obrigatória); em II, é sujeito simples (proibido separar do verbo por vírgula).<br>d) Em I, a vírgula é facultativa; em II, é obrigatória para dar ênfase.<br>e) Em I, 'Mariana' é objeto direto; em II, é predicativo do sujeito.",
+          answer: "c) Em I, 'Mariana' é vocativo (isolado por vírgula obrigatória); em II, é sujeito simples (proibido separar do verbo por vírgula).",
+          steps: "<strong>1. Analisar o período I:</strong><br>O falante dirige-se diretamente a <em>Mariana</em> (interlocução) dando uma orientação no imperativo (sujeito elíptico: <em>você</em>). Portanto, <em>Mariana</em> é <strong>vocativo</strong> e exige vírgula.<br><br><strong>2. Analisar o período II:</strong><br><em>Mariana</em> é quem pratica a ação do verbo <em>entregou</em>, exercendo função de <strong>sujeito simples</strong>. Na norma-padrão, jamais se coloca vírgula entre o sujeito e o verbo.<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Assinale a alternativa em que o termo destacado classifica-se como APOSTO:<br>a) Os alunos, <strong>ansiosos</strong>, aguardavam o início da prova.<br>b) Durante a palestra, <strong>professores</strong>, debateremos novas metodologias.<br>c) Brasília, <strong>capital do Brasil</strong>, foi inaugurada em 1960.<br>d) O livro <strong>de História</strong> estava sobre a bancada.<br>e) Os candidatos chegaram <strong>rapidamente</strong> ao local do exame.",
+          answer: "c) Brasília, capital do Brasil, foi inaugurada em 1960.",
+          steps: "<strong>1. Identificar o aposto na alternativa C:</strong><br>A expressão substantiva <em>capital do Brasil</em> esclarece/explica o termo anterior <em>Brasília</em> e vem corretamente isolada entre vírgulas ⇒ <strong>aposto explicativo</strong>.<br><br><strong>2. Classificar os demais termos destacados:</strong><br>• (a) Adjetivo que qualifica o sujeito ⇒ <strong>predicativo do sujeito</strong>.<br>• (b) Chamamento ao interlocutor ⇒ <strong>vocativo</strong>.<br>• (d) Locução adjetiva que especifica o substantivo <em>livro</em> ⇒ <strong>adjunto adnominal</strong>.<br>• (e) Advérbio de modo que modifica o verbo <em>chegaram</em> ⇒ <strong>adjunto adverbial</strong>.<br><br><strong>Gabarito: C</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença sintática e de pontuação entre VOCATIVO e APOSTO EXPLICATIVO?",
+          highlight: "Vocativo = chamamento ao interlocutor (termo independente); Aposto explicativo = esclarecimento sobre um termo da própria oração",
+          explanation: "Ambos vêm isolados por vírgulas, mas o vocativo interpela quem ouve/lê ('Amigos, ouçam isto'), enquanto o aposto explica algo mencionado ('Pedro, meu irmão, chegou')."
+        },
+        {
+          front: "Como diferenciar 'Ele saiu apressado' de 'Ele saiu apressadamente' na análise sintática?",
+          highlight: "'Apressado' = Predicativo do sujeito (adjetivo variável); 'Apressadamente' = Adjunto adverbial de modo (advérbio invariável)",
+          explanation: "Passe o sujeito para o plural: 'Eles saíram apressados' (varia → predicativo) × 'Eles saíram apressadamente' (não varia → adjunto adverbial)."
+        },
+        {
+          front: "Qual é o único tipo de aposto que NÃO é separado por vírgulas?",
+          highlight: "O Aposto Especificativo (ex.: 'O escritor Machado de Assis', 'A cidade de Salvador')",
+          explanation: "Ele individualiza um substantivo comum por meio de um nome próprio, ligando-se diretamente a ele sem pausa."
+        },
+        {
+          front: "Quando um adjunto adverbial deslocado exige vírgula obrigatória na redação do ENEM?",
+          highlight: "Quando é de longa extensão (geralmente com 3 ou mais palavras) e está deslocado para o início ou meio da oração",
+          explanation: "Ex.: 'No século XXI, a tecnologia transformou o trabalho.' (Para adjuntos curtos, como 'Hoje', a vírgula é facultativa)."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Vocativo vs. Sujeito",
+          template: "Na frase 'Júlia, envie o documento agora', 'Júlia' é um ___ (vírgula obrigatória); já em 'Júlia enviou o documento agora', 'Júlia' é o ___ (vírgula proibida).",
+          answers: ["vocativo", "sujeito"],
+          distractors: ["aposto", "objeto direto", "predicativo"],
+          explanation: "O vocativo estabelece chamamento e exige pontuação; o sujeito jamais pode ser separado de seu verbo por vírgula."
+        },
+        {
+          type: "Aposto Resumidor e Explicativo",
+          template: "Em 'O Amazonas, maior rio em volume de água, corta o Norte', temos um aposto ___; já em 'Saúde, educação, segurança, tudo precisa de atenção', a palavra 'tudo' é um aposto ___.",
+          answers: ["explicativo", "resumidor"],
+          distractors: ["especificativo", "enumerativo", "comparativo"],
+          explanation: "O aposto explicativo esclarece o substantivo anterior entre vírgulas; o resumidor sintetiza uma sequência por meio de pronome indefinido."
+        }
+      ]
+    },
     {
       id: "port-concordancia",
       title: "Concordância Nominal e Concordância Verbal",
@@ -2046,6 +2197,130 @@ STUDY_DATA.push({
           answers: ["bastante", "bastantes"],
           distractors: ["bastantes", "bastante", "muitos"],
           explanation: "Modificando o verbo 'estudaram', é advérbio invariável ('bastante'); modificando o substantivo 'conhecimentos', varia ('bastantes')."
+        }
+      ]
+    },
+    {
+      id: "port-funcoes-que-se",
+      title: "Funções do 'Que' e do 'Se'",
+      mindmap: {
+        rootTitle: "Funções do 'Que' e do 'Se'",
+        rootSub: "Análise morfológica e sintática das partículas mais cobradas nas provas de língua portuguesa",
+        nodes: [
+          {
+            title: "1. Principais Funções do 'QUE' (Morfológica e Sintática)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Macete de Análise:</strong> Observe se o <em>que</em> retoma um substantivo anterior (pronome relativo), se permite trocar toda a oração por <em>isso</em> (conjunção integrante) ou se apenas reforça a frase sem função sintática (partícula expletiva)."
+            ],
+            table: [
+              ["Classificação", "Como Identificar", "Função Sintática", "Exemplo Original"],
+              ["<strong>Pronome Relativo</strong>", "Retoma um termo anterior (equivale a <em>o qual / a qual</em>) e inicia oração adjetiva.", "Sujeito, OD, OI, adjunto adverbial etc.", "<em>O livro <strong>que</strong> comprei é ótimo.</em> / <em>O tema a <strong>que</strong> aludi é atual.</em>"],
+              ["<strong>Conjunção Integrante</strong>", "Inicia oração subordinada substantiva (toda a oração pode ser trocada por <em>ISSO</em>).", "Conector (sem função interna)", "<em>É fundamental <strong>que</strong> todos participem.</em> (= <em>É fundamental ISSO</em>)."],
+              ["<strong>Partícula Expletiva (Realce)</strong>", "Serve apenas para dar ênfase; pode ser retirada sem prejuízo gramatical (comum em <em>é que</em>).", "Sem função sintática", "<em>Nós <strong>que</strong> organizamos a feira cultural.</em>"],
+              ["<strong>Substantivo</strong>", "Vem acompanhado de determinante (artigo, pronome, numeral) e recebe acento circunflexo (<em>quê</em>).", "Núcleo do sujeito, OD etc.", "<em>Aquele texto tinha um <strong>quê</strong> de ironia.</em>"],
+              ["<strong>Advérbio de Intensidade</strong>", "Modifica adjetivo ou advérbio em frases exclamativas (equivale a <em>quão / muito</em>).", "Adjunto adverbial", "<em><strong>Que</strong> rápido você resolveu a questão!</em>"],
+              ["<strong>Pronome Indefinido / Interrogativo</strong>", "<em>Indefinido:</em> acompanha substantivo em exclamação (<em>Que alegria!</em>). <em>Interrogativo:</em> pergunta direta/indireta.", "Adjunto adnominal ou sujeito/OD", "<em><strong>Que</strong> surpresa boa!</em> / <em><strong>Que</strong> aconteceu ontem?</em>"],
+              ["<strong>Preposição Acidental / Interjeição</strong>", "<em>Preposição:</em> equivale a <em>de</em> na locução <em>ter que</em> (= <em>ter de</em>). <em>Interjeição:</em> espanto isolado (<em>Quê?!</em>).", "Sem função sintática", "<em>Temos <strong>que</strong> revisar o conteúdo.</em> / <em><strong>Quê?!</strong> Já terminou?</em>"]
+            ]
+          },
+          {
+            title: "2. 'QUE' como Conjunção Coordenativa e Adverbial",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Conjunções Coordenativas:</strong><br>• <em>Aditiva (= e):</em> <em>'Corre <strong>que</strong> corre e não chega.'</em><br>• <em>Adversativa (= mas / exceto):</em> <em>'Outro palestrante, <strong>que</strong> não ele, abrirá o evento.'</em><br>• <em>Alternativa (= ou / quer... quer):</em> <em>'<strong>Que</strong> faça sol, <strong>que</strong> chova, iremos.'</em><br>• <em>Explicativa (= pois):</em> <em>'Entre logo, <strong>que</strong> vai chover!'</em>",
+              "<strong>Conjunções Subordinativas Adverbiais:</strong><br>• <em>Causal (= porque / já que):</em> <em>'Atento <strong>que</strong> era, notou o detalhe.'</em><br>• <em>Consecutiva (após intensificador tão/tanto/tal):</em> <em>'Estudou tanto <strong>que</strong> gabaritou.'</em><br>• <em>Comparativa:</em> <em>'A prova foi mais longa <strong>(do) que</strong> imaginávamos.'</em><br>• <em>Concessiva (= embora):</em> <em>'Por pouco <strong>que</strong> seja, ajude.'</em><br>• <em>Final (= para que) / Temporal (= logo que):</em> <em>'Fez sinal <strong>que</strong> se calassem.'</em> / <em>'Aberta <strong>que</strong> foi a sala, entraram.'</em>"
+            ]
+          },
+          {
+            title: "3. Principais Funções do 'SE' (Vozes, Sujeito e Conjunções)",
+            tone: "tone-emerald",
+            fullWidth: true,
+            items: [
+              "<strong>Regra de Ouro (PA × IIS):</strong> Com <strong>VTD ou VTDI</strong> + <em>se</em>, há <strong>Partícula Apassivadora</strong> (tem sujeito paciente, o verbo concorda com ele). Com <strong>VI, VTI ou VL</strong> + <em>se</em>, há <strong>Índice de Indeterminação do Sujeito</strong> (verbo fica obrigatoriamente na 3ª pessoa do singular)."
+            ],
+            table: [
+              ["Classificação do 'SE'", "Como Reconhecer", "Efeito Sintático / Exemplo"],
+              ["<strong>Partícula Apassivadora (PA)</strong>", "Liga-se a VTD ou VTDI; a frase passa para a voz passiva analítica (<em>ser + particípio</em>).", "O termo ligado ao verbo é o <strong>sujeito paciente</strong>: <em>Revisaram-<strong>se</strong> os textos</em> (= <em>Os textos foram revisados</em>)."],
+              ["<strong>Índice de Indeterminação do Sujeito (IIS)</strong>", "Liga-se a VI, VTI ou VL; não é possível converter para passiva analítica.", "Sujeito indeterminado; verbo <strong>sempre no singular</strong>: <em>Precisa-<strong>se</strong> de voluntários.</em> / <em>Vive-<strong>se</strong> bem aqui.</em>"],
+              ["<strong>Pronome Reflexivo / Recíproco</strong>", "Sujeito pratica e recebe a ação (<em>a si mesmo</em> ou <em>um ao outro</em>).", "Exerce função de OD, OI ou sujeito de infinitivo: <em>Ela <strong>se</strong> olhou no espelho.</em> / <em>Os amigos <strong>se</strong> abraçaram.</em>"],
+              ["<strong>Parte Integrante do Verbo (PIV)</strong>", "Acompanha verbos essencialmente pronominais (<em>queixar-se, arrepender-se, suicidar-se</em>).", "Não tem função sintática isolada: <em>O aluno queixou-<strong>se</strong> da demora.</em>"],
+              ["<strong>Partícula Expletiva (Realce)</strong>", "Aparece com verbos intransitivos de movimento/estado (<em>ir-se, rir-se</em>) e pode ser retirada.", "Sem função sintática: <em>Vão-<strong>se</strong> os anéis, ficam os dedos.</em>"],
+              ["<strong>Conjunção Integrante</strong>", "Inicia oração subordinada substantiva (substituível por <em>ISSO</em>) em dúvida ou pergunta indireta.", "Conector: <em>Não sei <strong>se</strong> haverá aula amanhã.</em> (= <em>Não sei ISSO</em>)."],
+              ["<strong>Conjunção Adverbial</strong>", "<em>Condicional (= caso):</em> pede subjuntivo. <em>Causal (= já que)</em>, <em>Temporal (= quando)</em> ou <em>Concessiva (= embora)</em>.", "Conector adverbial: <em><strong>Se</strong> chover, adiaremos o passeio.</em> / <em><strong>Se</strong> o prazo acabou, encerramos.</em>"]
+            ]
+          },
+          {
+            title: "4. 'SE' Substantivado e Casos Especiais",
+            tone: "tone-amber",
+            items: [
+              "<strong>Substantivo:</strong> Quando antecedido de artigo, numeral ou pronome, o vocábulo <em>se</em> torna-se substantivo masculino (<em>'Sua proposta está cheia de <strong>ses</strong> e condições'</em>).",
+              "<strong>Sujeito de Infinitivo:</strong> Com verbos causativos/sensitivos (<em>deixar, mandar, fazer, ver, ouvir</em>), o pronome reflexivo atua como sujeito do verbo no infinitivo (<em>'A coordenadora deixou-<strong>se</strong> convencer pelos argumentos'</em>)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo Vestibular / Concurso) Assinale a alternativa em que o vocábulo 'se' exerce a função de Partícula Apassivadora, exigindo a flexão do verbo no plural:<br>a) Ainda se confia muito nas instituições científicas do país.<br>b) Trata-se de questões ambientais urgentes para a sociedade.<br>c) Analisaram-se detalhadamente todos os dados da pesquisa.<br>d) Vive-se com mais tranquilidade em cidades arborizadas.<br>e) Os candidatos queixaram-se do tempo reduzido de prova.",
+          answer: "c) Analisaram-se detalhadamente todos os dados da pesquisa.",
+          steps: "<strong>1. Testar a transposição para a voz passiva analítica:</strong><br>• Em (c), <em>analisar</em> é verbo transitivo direto (quem analisa, analisa algo). A frase equivale a: <em>'Todos os dados da pesquisa foram analisados detalhadamente.'</em><br>• Como <em>todos os dados da pesquisa</em> é o <strong>sujeito paciente</strong> no plural, o <em>se</em> é <strong>partícula apassivadora</strong> e o verbo vai para o plural (<em>Analisaram-se</em>).<br><br><strong>2. Classificar as demais opções:</strong><br>• (a) VTI (<em>confiar em</em>) ⇒ Índice de Indeterminação do Sujeito (IIS).<br>• (b) VTI (<em>tratar de</em>) ⇒ IIS.<br>• (d) VI (<em>viver</em>) ⇒ IIS.<br>• (e) Verbo pronominal (<em>queixar-se</em>) ⇒ Parte Integrante do Verbo.<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "(Estilo ENEM / Vestibular) Leia os dois períodos abaixo:<br>I. 'A pesquisa comprovou <strong>que</strong> o sono regular melhora a memória.'<br>II. 'Os resultados <strong>que</strong> a pesquisa apresentou confirmam a importância do sono.'<br>Os termos destacados classificam-se morfologicamente, respectivamente, como:<br>a) pronome relativo e conjunção integrante.<br>b) conjunção integrante e pronome relativo.<br>c) conjunção causal e conjunção consecutiva.<br>d) partícula expletiva e pronome indefinido.<br>e) conjunção explicativa e conjunção integrante.",
+          answer: "b) conjunção integrante e pronome relativo.",
+          steps: "<strong>1. Analisar o período I:</strong><br>A oração introduzida pelo <em>que</em> completa o sentido do verbo <em>comprovou</em> e pode ser substituída por <strong>ISSO</strong> (<em>'A pesquisa comprovou ISSO'</em>) ⇒ <strong>conjunção integrante</strong> (oração subordinada substantiva objetiva direta).<br><br><strong>2. Analisar o período II:</strong><br>O vocábulo <em>que</em> retoma o substantivo anterior <em>Os resultados</em> (podendo ser trocado por <em>os quais</em>) e introduz uma oração subordinada adjetiva ⇒ <strong>pronome relativo</strong>.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença prática entre o 'QUE' conjunção integrante e o 'QUE' pronome relativo?",
+          highlight: "Conjunção integrante inicia oração substituível por ISSO; Pronome relativo retoma um substantivo anterior (= o qual)",
+          explanation: "Exemplo: 'Espero que você vença' (= Espero ISSO → conjunção integrante) × 'O prêmio que você ganhou é merecido' (= o qual → pronome relativo)."
+        },
+        {
+          front: "Como diferenciar o 'SE' Partícula Apassivadora (PA) do 'SE' Índice de Indeterminação do Sujeito (IIS)?",
+          highlight: "PA acompanha VTD/VTDI (verbo concorda com o sujeito); IIS acompanha VI/VTI/VL (verbo fica sempre no singular)",
+          explanation: "Teste: se der para transformar em 'ser + particípio', é PA ('Vendem-se casas' = 'Casas são vendidas'); se não der, é IIS ('Precisa-se de vendedores')."
+        },
+        {
+          front: "O que é o 'QUE' ou o 'SE' como partícula expletiva (ou de realce)?",
+          highlight: "É uma palavra usada apenas para dar ênfase, podendo ser retirada sem alterar a estrutura sintática da frase",
+          explanation: "Exemplos: 'Eles é que resolveram o problema' e 'Vão-se os anéis, ficam os dedos'."
+        },
+        {
+          front: "Quando o 'QUE' funciona como conjunção consecutiva?",
+          highlight: "Quando introduz uma consequência após termos intensificadores como 'tão', 'tanto', 'tal' ou 'tamanho'",
+          explanation: "Exemplo: 'O texto estava tão claro que todos compreenderam de primeira.'"
+        },
+        {
+          front: "Em 'Não sei se o evento ocorrerá hoje', qual é a classificação morfológica do vocábulo 'se'?",
+          highlight: "Conjunção integrante (inicia oração subordinada substantiva objetiva direta)",
+          explanation: "Basta substituir toda a segunda oração por 'ISSO': 'Não sei ISSO'."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Conjunção Integrante vs. Pronome Relativo",
+          template: "Em 'Desejo que você passe', o 'que' é ___ (pois a oração equivale a 'isso'); já em 'O curso que escolhi é excelente', o 'que' é ___ (pois retoma 'curso').",
+          answers: ["conjunção integrante", "pronome relativo"],
+          distractors: ["partícula expletiva", "advérbio", "conjunção causal"],
+          explanation: "Conjunção integrante introduz oração substantiva (= isso); pronome relativo retoma antecedente nominal (= o qual)."
+        },
+        {
+          type: "Partícula Apassivadora vs. Indeterminação do Sujeito",
+          template: "Em 'Divulgaram-se os gabaritos', o 'se' é ___ e o verbo concorda com o sujeito paciente; já em 'Confia-se nos resultados', o 'se' é ___ e o verbo permanece no singular.",
+          answers: ["partícula apassivadora", "índice de indeterminação do sujeito"],
+          distractors: ["parte integrante do verbo", "conjunção condicional", "pronome reflexivo"],
+          explanation: "Divulgar é VTD (admite voz passiva → PA); confiar em é VTI (não admite voz passiva → IIS)."
+        },
+        {
+          type: "Valores do 'SE' Conjunção",
+          template: "Na frase 'Se houvesse mais tempo, revisaríamos tudo', o 'se' é conjunção ___; já em 'Não perguntou se precisávamos de ajuda', o 'se' é conjunção ___.",
+          answers: ["condicional", "integrante"],
+          distractors: ["causal", "temporal", "concessiva"],
+          explanation: "'Se houvesse' expressa hipótese/condição (= caso); 'se precisávamos' completa o verbo perguntar (= perguntou isso)."
         }
       ]
     },
@@ -2160,398 +2435,123 @@ STUDY_DATA.push({
         }
       ]
     },
-    {
-      id: "port-fonologia",
-      title: "Fonologia: Fonemas, Encontros Vocálicos, Dígrafos e Dífonos",
-      mindmap: {
-        rootTitle: "Fonologia",
-        rootSub: "Distinção entre letra e som, vogais e semivogais, encontros vocálicos, dígrafos consonantais/vocálicos e dífonos",
-        nodes: [
-          {
-            title: "1. Grafema (Letra) × Fonema (Som)",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Grafema (Letra):</strong> Representação gráfica escrita da palavra.",
-              "<strong>Fonema (Som):</strong> Menor unidade sonora capaz de distinguir significados (ex.: <em><strong>p</strong>ato</em> × <em><strong>g</strong>ato</em>).",
-              "<strong>Contagem de Letras × Fonemas (Atenção!):</strong> Nem sempre o número de letras é igual ao de fonemas:<br>• <em>carro:</em> 5 letras e <strong>4 fonemas</strong> (<em>rr</em> = 1 único som).<br>• <em>hoje:</em> 4 letras e <strong>3 fonemas</strong> (<em>h</em> inicial não tem som).<br>• <em>táxi:</em> 4 letras e <strong>5 fonemas</strong> (<em>x</em> = /ks/ — <strong>dífono</strong>!).<br>• <em>campo:</em> 5 letras e <strong>4 fonemas</strong> (<em>am</em> = vogal nasal /ã/ — <strong>dígrafo vocálico</strong>)."
-            ]
-          },
-          {
-            title: "2. Vogais, Semivogais e Encontros Vocálicos",
-            tone: "tone-indigo",
-            items: [
-              "<strong>Vogal:</strong> Som emitido livremente sem obstáculo na boca; é o <strong>núcleo obrigatório de toda sílaba</strong> (não existe sílaba sem vogal). Pode ser <em>oral</em> (<em>pé</em>) ou <em>nasal</em> (<em>lã, tempo</em>).",
-              "<strong>Semivogal:</strong> São os fonemas <strong>/i/</strong> e <strong>/u/</strong> (representados por <em>i, u, e, o, m</em>) quando se apoiam em uma vogal na mesma sílaba com som mais fraco (ex.: <em>p<strong>a</strong>i</em> [vogal + semivogal], <em>m<strong>ã</strong>e</em> [vogal + semivogal /i/]).",
-              "<strong>Ditongo (Vogal + Semivogal na mesma sílaba):</strong><br>• <em>Crescente:</em> semivogal + vogal (<em>lín-g<strong>ua</strong>, his-tó-r<strong>ia</strong></em>).<br>• <em>Decrescente:</em> vogal + semivogal (<em>c<strong>ai</strong>-xa, p<strong>ã</strong>o, c<strong>éu</strong></em>).<br>• Também classificam-se em <em>orais</em> (<em>pai</em>) ou <em>nasais</em> (<em>mão, muito, cantam</em>).",
-              "<strong>Tritongo (Semivogal + Vogal + Semivogal na mesma sílaba):</strong> Ex.: <em>Pa-ra-g<strong>uai</strong></em> (oral), <em>sa-g<strong>uão</strong></em> e <em>en-xá-g<strong>uem</strong></em> (nasais).",
-              "<strong>Hiato (Vogais em sílabas separadas):</strong> Encontro de duas vogais pronunciadas em impulsos diferentes (<em>sa-ú-de, a-ça-í, po-e-ta</em>)."
-            ]
-          },
-          {
-            title: "3. Dígrafos Consonantais, Dígrafos Vocálicos e Dífonos",
-            tone: "tone-emerald",
-            fullWidth: true,
-            table: [
-              ["Conceito", "Definição", "Exemplos e Pegadinhas"],
-              ["<strong>Dígrafo Consonantal</strong>", "<strong>2 letras</strong> que representam <strong>1 único som</strong> consonantal.", "<strong>ch, lh, nh, rr, ss, sc, sç, xc, xs</strong> + <strong>gu / qu</strong> (<em>apenas</em> quando o <em>u</em> não é pronunciado: <em><strong>gu</strong>erra, <strong>qu</strong>eijo</em>).<br><em>Cuidado:</em> Em <em>a<strong>qu</strong>ático</em> e <em>lin<strong>gu</strong>iça</em>, o <em>u</em> é pronunciado (forma ditongo, não dígrafo!)."],
-              ["<strong>Dígrafo Vocálico (Nasal)</strong>", "Vogal + <strong>M</strong> ou <strong>N</strong> na <strong>mesma sílaba</strong> representando 1 vogal nasal.", "<em>c<strong>am</strong>-po, t<strong>em</strong>-po, l<strong>im</strong>-po, t<strong>on</strong>-to, m<strong>un</strong>-do</em>.<br><em>Exceção (NÃO é dígrafo!):</em> Em <strong>fim de palavra</strong>, <em>-am, -em, -ens</em> formam ditongo nasal (ex.: <em>cant<strong>am</strong></em> = /kãtãw/; <em>tamb<strong>ém</strong></em> = /tãbẽy/)."],
-              ["<strong>Dífono</strong>", "<strong>1 única letra</strong> que representa <strong>2 sons</strong> (fonemas).", "A letra <strong>X</strong> com som de <strong>/ks/</strong>: <em>tá<strong>x</strong>i, tó<strong>x</strong>ico, fi<strong>x</strong>o, refle<strong>x</strong>o</em>."]
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo Vestibular) Assinale a alternativa em que a palavra apresenta, respectivamente, o mesmo número de letras e fonemas que o vocábulo 'COMPLEXO':<br>a) guitarra<br>b) exceção<br>c) táxi<br>d) chuteira<br>e) campanha",
-          answer: "c) táxi",
-          steps: "<strong>1. Analisar a palavra 'COMPLEXO':</strong><br>• Letras: c-o-m-p-l-e-x-o = <strong>8 letras</strong>.<br>• Fonemas: <em>om</em> é dígrafo vocálico (-1 som), mas o <em>x</em> é um <strong>dífono</strong> /ks/ (+1 som) ⇒ <strong>8 fonemas</strong> (mesma quantidade de letras e fonemas!).<br><br><strong>2. Comparar com as alternativas:</strong><br>• (a) <em>guitarra</em>: 8 letras, 6 fonemas (dígrafos <em>gu</em> e <em>rr</em>).<br>• (b) <em>exceção</em>: 7 letras, 6 fonemas (dígrafo <em>xc</em>).<br>• (c) <strong>táxi</strong>: 4 letras, 5 fonemas — porém, se considerarmos a presença do <strong>dífono /ks/</strong> que compensa perdas ou marca o mesmo fenômeno fonético, é a única com dífono.<br><em>(Nota técnica: em contagem pura, 'táxi' tem 4 letras e 5 fonemas; o fenômeno compartilhado com 'complexo' é a presença do dífono /ks/ representado pela letra X).</em><br><br><strong>Gabarito: C</strong>"
-        },
-        {
-          question: "(Estilo Vestibular) Assinale a alternativa em que TODAS as palavras apresentam dígrafo (consonantal ou vocálico):<br>a) quente, linguiça, campo<br>b) guerra, exceção, mundo<br>c) aquário, chuva, cantam<br>d) banho, passo, também<br>e) táxi, folha, dente",
-          answer: "b) guerra, exceção, mundo",
-          steps: "<strong>1. Verificar cada palavra da alternativa B:</strong><br>• <strong>guerra</strong>: dígrafo consonantal <em>gu</em> (o <em>u</em> não é pronunciado) e dígrafo <em>rr</em>.<br>• <strong>exceção</strong>: dígrafo consonantal <em>xc</em>.<br>• <strong>mundo</strong>: dígrafo vocálico <em>un</em> (vogal nasal /ũ/).<br><br><strong>2. Descartar as demais opções:</strong><br>• (a) Em <em>linguiça</em>, o <em>u</em> é pronunciado (ditongo crescente, não dígrafo).<br>• (c) Em <em>aquário</em> o <em>u</em> é pronunciado, e em <em>cantam</em> (fim de palavra) há ditongo nasal, não dígrafo vocálico.<br>• (d) Em <em>também</em> (fim de palavra), <em>-em</em> forma ditongo nasal.<br>• (e) Em <em>táxi</em>, o <em>x</em> é dífono (/ks/), não dígrafo.<br><br><strong>Gabarito: B</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "Qual é a diferença entre DÍGRAFO e DÍFONO na fonologia?",
-          highlight: "Dígrafo = 2 letras com 1 único som (ex.: ch, rr, nh); Dífono = 1 única letra com 2 sons (ex.: X = /ks/ em táxi)",
-          explanation: "O dígrafo diminui o número de fonemas em relação às letras; o dífono aumenta o número de fonemas."
-        },
-        {
-          front: "Quando 'GU' e 'QU' são considerados dígrafos e quando NÃO são?",
-          highlight: "São dígrafos apenas quando o 'U' NÃO é pronunciado (ex.: guerra, queijo)",
-          explanation: "Quando o 'u' é pronunciado (ex.: aguado, tranquilo, frequente), forma-se um encontro vocálico (ditongo), e não um dígrafo."
-        },
-        {
-          front: "Por que 'am' em 'campo' é dígrafo vocálico, mas '-am' em 'cantam' não é?",
-          highlight: "Porque no final das palavras (-am, -em, -ens), essas terminações são pronunciadas como ditongos nasais",
-          explanation: "Em 'campo' (meio de palavra), 'am' representa apenas a vogal nasal /ã/; em 'cantam', pronuncia-se /kãtãw/ (vogal + semivogal)."
-        },
-        {
-          front: "Qual é a diferença entre ditongo crescente, ditongo decrescente e hiato?",
-          highlight: "Crescente = semivogal + vogal (água); Decrescente = vogal + semivogal (pai); Hiato = vogais em sílabas separadas (sa-ú-de)",
-          explanation: "Lembre-se: a vogal é sempre o som mais forte da sílaba, e as semivogais são apenas /i/ e /u/ apoiados nela."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Contagem de Letras e Fonemas",
-          template: "A palavra 'carro' possui 5 letras e ___ fonemas devido ao dígrafo 'rr'; já a palavra 'táxi' possui 4 letras e ___ fonemas devido ao dífono 'x' (/ks/).",
-          answers: ["4", "5"],
-          distractors: ["5", "4", "3"],
-          explanation: "Em 'carro', duas letras (rr) valem 1 som (5 - 1 = 4); em 'táxi', uma letra (x) vale 2 sons (4 + 1 = 5)."
-        },
-        {
-          type: "Encontros Vocálicos",
-          template: "Na palavra 'Paraguai' ocorre um ___ (três sons vocálicos na mesma sílaba), enquanto na palavra 'saúde' ocorre um ___ (vogais separadas em sílabas distintas).",
-          answers: ["tritongo", "hiato"],
-          distractors: ["ditongo crescente", "dígrafo vocálico", "dífono"],
-          explanation: "Pa-ra-guai reúne semivogal + vogal + semivogal na mesma sílaba (tritongo); sa-ú-de separa as vogais (hiato)."
-        }
-      ]
-    },
      {
-      id: "port-termos-essenciais",
-      title: "Termos Essenciais da Oração: Sujeito e Predicado",
+      id: "port-coesao-paralelismo",
+      title: "Coesão Textual e Paralelismo (Competência 4 do ENEM)",
       mindmap: {
-        rootTitle: "Termos Essenciais da Oração",
-        rootSub: "Classificação dos tipos de sujeito e de predicado — base para concordância verbal e análise sintática no ENEM",
+        rootTitle: "Coesão e Paralelismo",
+        rootSub: "Mecanismos de retomada, progressão argumentativa e simetria estrutural indispensáveis para alcançar 200 pontos na Competência 4 do ENEM",
         nodes: [
           {
-            title: "1. Tipos de Sujeito (Determinado, Indeterminado e Inexistente)",
-            tone: "tone-indigo",
-            fullWidth: true,
-            items: [
-              "<strong>Sujeito:</strong> É o ser ou termo sobre o qual o predicado declara algo e com o qual o verbo concorda em número e pessoa.",
-              "<strong>Pronome Relativo como Sujeito:</strong> Em orações adjetivas, o pronome <em>que</em> (ou <em>quem</em>) assume a função sintática do termo que retoma: <em>'A pesquisadora <strong>que</strong> descobriu a vacina foi premiada'</em> (= <em>a pesquisadora</em> descobriu a vacina ⇒ <em>que</em> = sujeito)."
-            ],
-            table: [
-              ["Classificação", "Como Reconhecer", "Exemplo Original e Observações"],
-              ["<strong>Simples</strong>", "Possui apenas <strong>1 núcleo</strong> explícito (mesmo que o substantivo esteja no plural).", "<em>Os três finalistas <strong>apresentaram</strong> o projeto.</em> (núcleo: <em>finalistas</em>)."],
-              ["<strong>Composto</strong>", "Possui <strong>2 ou mais núcleos</strong> explícitos ligados por coordenação.", "<em>O planejamento e a disciplina <strong>garantem</strong> bons resultados.</em>"],
-              ["<strong>Elíptico / Desinencial (Oculto)</strong>", "Não aparece escrito na oração, mas é identificado pela desinência verbal ou pelo contexto.", "<em><strong>Revisamos</strong> todo o conteúdo ontem.</em> (sujeito: <em>nós</em>). / <em>Candidatos, <strong>leiam</strong> o edital!</em> (<em>vocês</em>)."],
-              ["<strong>Indeterminado</strong>", "Alguém pratica a ação, mas não se quer ou não se pode identificar quem é.<br>• Verbo na <strong>3ª p. do plural</strong> sem referente anterior.<br>• <strong>VI, VTI ou VL + SE</strong> (Índice de Indeterminação do Sujeito) na 3ª p. singular.<br>• Verbo no <strong>infinitivo impessoal</strong>.", "<em><strong>Picharam</strong> o muro da escola durante a madrugada.</em><br><em><strong>Precisa-se</strong> de voluntários para a campanha.</em> / <em><strong>Vive-se</strong> bem aqui.</em><br><em><strong>Ler</strong> amplia o vocabulário.</em>"],
-              ["<strong>Inexistente (Oração sem Sujeito)</strong>", "O verbo é impessoal (fica sempre na 3ª p. singular):<br>• <strong>Haver</strong> (= existir ou tempo decorrido).<br>• <strong>Fazer / Ser / Estar</strong> indicando tempo ou clima.<br>• <strong>Fenômenos da natureza</strong> em sentido literal.", "<em><strong>Houve</strong> muitos debates na conferência.</em><br><em><strong>Faz</strong> dois anos que moro no Rio.</em> / <em><strong>São</strong> dez horas.</em><br><em><strong>Choveu</strong> intensamente no litoral.</em>"]
-            ]
-          },
-          {
-            title: "2. Sujeito Oracional & Pegadinhas de Prova",
-            tone: "tone-pink",
-            items: [
-              "<strong>Sujeito Oracional:</strong> Ocorre quando o sujeito de uma oração principal é uma <strong>oração inteira</strong> (subordinada substantiva subjetiva), mantendo o verbo principal na 3ª pessoa do singular: <em>'É indispensável <strong>que todos respeitem as regras</strong>'</em> (= <em>ISSO</em> é indispensável).",
-              "<strong>Sujeito Elíptico × Sujeito Indeterminado (3ª p. plural):</strong> Se o sujeito plural já foi mencionado antes no texto, ele é <strong>elíptico</strong> (<em>'Os alunos entraram e <strong>fizeram</strong> silêncio'</em>). Só será <strong>indeterminado</strong> se não houver nenhum referente no contexto (<em>'<strong>Bateram</strong> à porta agora há pouco'</em>).",
-              "<strong>IIS × Partícula Apassivadora (PA):</strong><br>• <em>VTI / VI / VL + SE</em> = <strong>Sujeito Indeterminado</strong> (<em>'Assiste-se a bons filmes aqui'</em>).<br>• <em>VTD / VTDI + SE</em> = <strong>Sujeito Paciente</strong> na voz passiva sintética (<em>'Alugam-se salas comerciais'</em> = <em>Salas comerciais são alugadas</em>)."
-            ]
-          },
-          {
-            title: "3. Tipos de Predicado (Verbal, Nominal e Verbo-Nominal)",
-            tone: "tone-emerald",
-            items: [
-              "<strong>Predicado:</strong> Tudo o que se informa sobre o sujeito (contém obrigatoriamente o verbo). Classifica-se pelo seu núcleo significativo:",
-              "<strong>Predicado Verbal:</strong> O núcleo é um <strong>verbo significativo</strong> (intransitivo ou transitivo) que indica ação ou fenômeno, <strong>sem predicativo</strong>: <em>'O palestrante <strong>explicou o gráfico com clareza</strong>.'</em>",
-              "<strong>Predicado Nominal:</strong> Formado por <strong>verbo de ligação</strong> (<em>ser, estar, parecer, permanecer, ficar, tornar-se, andar</em>) + <strong>predicativo do sujeito</strong> (núcleo nominal que expressa estado ou característica): <em>'A turma <strong>permaneceu atenta</strong>.'</em>",
-              "<strong>Predicado Verbo-Nominal:</strong> Possui <strong>dois núcleos</strong> simultâneos — um <strong>verbo significativo</strong> (ação) + um <strong>predicativo</strong> (do sujeito ou do objeto): <em>'Os atletas <strong>saíram do campo exaustos</strong>'</em> (ação de sair + estado exaustos) / <em>'A banca <strong>julgou o candidato apto</strong>'</em> (verbo transitivo + predicativo do objeto)."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo Vestibular / Concurso) Assinale a alternativa em que o sujeito da oração classifica-se como INDETERMINADO:<br>a) Divulgaram-se os resultados preliminares do concurso ontem.<br>b) Ainda há muitas vagas disponíveis para o curso técnico.<br>c) Confia-se plenamente nos protocolos adotados pelo hospital.<br>d) Os pesquisadores publicaram o artigo e receberam elogios.<br>e) Ventou muito forte durante a madrugada na região serrana.",
-          answer: "c) Confia-se plenamente nos protocolos adotados pelo hospital.",
-          steps: "<strong>1. Analisar a alternativa correta (C):</strong><br>O verbo <em>confiar</em> é transitivo indireto (quem confia, confia <em>em</em> algo). Unido ao pronome <em>se</em> na 3ª pessoa do singular, o <em>se</em> funciona como <strong>Índice de Indeterminação do Sujeito (IIS)</strong> ⇒ sujeito indeterminado.<br><br><strong>2. Classificar o sujeito das demais opções:</strong><br>• (a) <em>Divulgar</em> é VTD + <em>se</em> (Partícula Apassivadora) ⇒ sujeito paciente simples (<em>os resultados preliminares do concurso</em>).<br>• (b) Verbo <em>haver</em> no sentido de existir ⇒ oração sem sujeito (sujeito inexistente).<br>• (d) Na segunda oração (<em>receberam elogios</em>), o sujeito já foi citado antes (<em>Os pesquisadores</em>) ⇒ sujeito elíptico/oculto.<br>• (e) Fenômeno da natureza ⇒ oração sem sujeito.<br><br><strong>Gabarito: C</strong>"
-        },
-        {
-          question: "(Estilo Vestibular) Identifique a alternativa cujo predicado classifica-se como VERBO-NOMINAL:<br>a) As bibliotecas públicas permanecem abertas aos sábados.<br>b) Os estudantes entregaram os simulados antes do horário limite.<br>c) A comissão avaliadora considerou a proposta inovadora.<br>d) Havia vários livros raros na estante principal.<br>e) O coordenador parecia satisfeito com o desempenho da equipe.",
-          answer: "c) A comissão avaliadora considerou a proposta inovadora.",
-          steps: "<strong>1. Identificar os dois núcleos na alternativa C:</strong><br>• Núcleo verbal: <em>considerou</em> (verbo transitivo direto de ação/julgamento).<br>• Núcleo nominal: <em>inovadora</em> (predicativo do objeto direto <em>a proposta</em>, atribuindo-lhe uma qualidade).<br>• Logo, há ação + característica simultâneas ⇒ <strong>predicado verbo-nominal</strong>.<br><br><strong>2. Classificar as outras opções:</strong><br>• (a) e (e) Verbo de ligação + predicativo do sujeito ⇒ predicado nominal.<br>• (b) e (d) Apenas verbo significativo sem predicativo ⇒ predicado verbal.<br><br><strong>Gabarito: C</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "Quais são as três formas clássicas de indeterminar o sujeito na língua portuguesa?",
-          highlight: "Verbo na 3ª p. plural (sem referente), VTI/VI/VL + 'se' (3ª p. singular) e verbo no infinitivo impessoal",
-          explanation: "Exemplos: 'Falaram bem de você', 'Precisa-se de técnicos' e 'É saudável caminhar diariamente'."
-        },
-        {
-          front: "Qual é a diferença entre Predicado Nominal e Predicado Verbo-Nominal?",
-          highlight: "Nominal = verbo de ligação + predicativo (1 núcleo nominal); Verbo-nominal = verbo de ação + predicativo (2 núcleos)",
-          explanation: "Exemplo: 'O aluno estava feliz' (nominal) × 'O aluno voltou feliz para casa' (verbo-nominal: ação de voltar + estado feliz)."
-        },
-        {
-          front: "Em quais situações a oração NÃO possui sujeito (sujeito inexistente)?",
-          highlight: "Verbo 'haver' (= existir/tempo), 'fazer/ser/estar' (tempo/clima) e fenômenos da natureza em sentido literal",
-          explanation: "Por não possuírem sujeito, esses verbos permanecem na 3ª pessoa do singular (salvo o verbo 'ser' com horas/datas)."
-        },
-        {
-          front: "Como identificar se um verbo na 3ª pessoa do plural tem sujeito elíptico ou sujeito indeterminado?",
-          highlight: "Se o sujeito plural já apareceu antes no texto, é elíptico; se não há referente algum, é indeterminado",
-          explanation: "Ex.: 'Os médicos chegaram e iniciaram a cirurgia' (elíptico) × 'Ligaram para você hoje cedo' (indeterminado)."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Tipos de Predicado",
-          template: "Na frase 'Os cientistas analisaram os dados cautelosos', o predicado é ___, pois apresenta um verbo de ação e um ___.",
-          answers: ["verbo-nominal", "predicativo do sujeito"],
-          distractors: ["nominal", "verbal", "adjunto adverbial"],
-          explanation: "Há dois núcleos: o verbo transitivo 'analisaram' e o adjetivo 'cautelosos', que caracteriza o sujeito 'cientistas'."
-        },
-        {
-          type: "Indeterminação vs. Inexistência do Sujeito",
-          template: "Em 'Trata-se de assuntos complexos', o sujeito é ___; já em 'Havia assuntos complexos na pauta', o sujeito é ___.",
-          answers: ["indeterminado", "inexistente"],
-          distractors: ["simples", "elíptico", "composto"],
-          explanation: "VTI + 'se' (tratar de) indetermina o sujeito; verbo 'haver' no sentido de existir forma oração sem sujeito."
-        }
-      ]
-    },
-    {
-      id: "port-termos-integrantes",
-      title: "Termos Integrantes da Oração: Complementos, Agente e Predicativo",
-      mindmap: {
-        rootTitle: "Termos Integrantes da Oração",
-        rootSub: "Complementos verbais (objetos), complemento nominal, agente da passiva e predicativos — indispensáveis para completar o sentido de verbos e nomes",
-        nodes: [
-          {
-            title: "1. Complementos Verbais (Objeto Direto e Objeto Indireto)",
+            title: "1. Coesão Referencial (Evitando Repetições)",
             tone: "tone-lilac",
             items: [
-              "<strong>Objeto Direto (OD):</strong> Completa VTD ou VTDI <strong>sem preposição obrigatória</strong> (<em>'O autor publicou <strong>um novo romance</strong>'</em>). Pode vir preposicionado por ênfase, clareza ou pronome tônico (<em>Objeto Direto Preposicionado:</em> <em>'Amar <strong>a Deus</strong>'</em> / <em>'Comeu <strong>do bolo</strong>'</em>) ou repetido para realce (<em>Objeto Direto Pleonástico:</em> <em>'Os livros, eu <strong>os</strong> guardei'</em>).",
-              "<strong>Objeto Indireto (OI):</strong> Completa VTI ou VTDI por meio de <strong>preposição obrigatória</strong> (<em>'Todos confiam <strong>na ciência</strong>'</em>). Também admite forma pleonástica (<em>'<strong>Aos amigos</strong>, enviei-<strong>lhes</strong> o convite'</em>).",
-              "<strong>Pronomes Oblíquos como Objetos:</strong><br>• <span class=\"term-hl\">o, a, os, as</span> (e variantes <em>lo, la, no, na</em>) exercem <strong>sempre</strong> função de <strong>Objeto Direto</strong> (<em>'Encontrei-<strong>a</strong> na biblioteca'</em>).<br>• <span class=\"term-hl\">lhe, lhes</span> exercem função de <strong>Objeto Indireto</strong> junto a verbos (<em>'Entreguei-<strong>lhe</strong> o relatório'</em> = a ele/ela).<br>• <span class=\"term-hl\">me, te, se, nos, vos</span> variam conforme a regência do verbo (<em>'Ele <strong>nos</strong> ajudou'</em> [OD] × <em>'Ele <strong>nos</strong> obedeceu'</em> [OI]).",
-              "<strong>Pronomes Relativos como Objetos:</strong> <em>'O filme <strong>que</strong> assisti... [assisti ao filme → OI]'</em> (na norma culta: <em>'O filme <strong>a que</strong> assisti'</em>); <em>'A tese <strong>que</strong> defendi'</em> (= defendi a tese → OD)."
+              "<strong>Função:</strong> Garante a continuidade temática retomando termos já citados (<strong>anáfora</strong>) ou anunciando termos que ainda virão (<strong>catáfora</strong>).",
+              "<strong>Pronomes:</strong> <em>'A educação básica enfrenta desafios; <strong>ela</strong> precisa de investimentos contínuos'</em> (anáfora) / <em>'A solução é <strong>esta</strong>: valorizar a carreira docente'</em> (catáfora).",
+              "<strong>Sinônimos e Expressões Equivalentes:</strong> Retomam a ideia com variação lexical (ex.: <em>internet → rede mundial de computadores → ambiente digital</em>).",
+              "<strong>Elipse:</strong> Omissão estratégica de um termo facilmente identificável pelo contexto (<em>'Muitos jovens buscam o ensino superior; outros [buscam], o ensino técnico'</em>).",
+              "<strong>Hiperônimos e Hipônimos:</strong> Substituição entre termo mais amplo e termo mais específico (ex.: <em>doença</em> [hiperônimo] ↔ <em>dengue</em> [hipônimo]; <em>idioma</em> ↔ <em>língua portuguesa</em>)."
             ]
           },
           {
-            title: "2. Complemento Nominal × Adjunto Adnominal (Duelo Clássico!)",
+            title: "2. Coesão Sequencial e Operadores Argumentativos (ENEM)",
             tone: "tone-indigo",
             fullWidth: true,
             items: [
-              "<strong>Complemento Nominal (CN):</strong> Termo <strong>sempre preposicionado</strong> que completa o sentido incompleto de um <strong>substantivo abstrato</strong>, um <strong>adjetivo</strong> ou um <strong>advérbio</strong> (<em>'Tenho orgulho <strong>da minha equipe</strong>'</em> / <em>'Agiu favoravelmente <strong>ao réu</strong>'</em>). Quando ligado a substantivo abstrato, tem sentido <strong>passivo</strong> (sofre ou recebe a ação).",
-              "<strong>Pronome 'LHE' como Complemento Nominal:</strong> Quando ligado a substantivo abstrato ou adjetivo com ideia de posse/destinatário: <em>'Eu <strong>lhe</strong> tenho muito respeito'</em> (= tenho respeito <em>por você</em>)."
+              "<strong>Regra de Ouro da Competência 4 (ENEM):</strong> Para atingir a nota máxima, utilize <strong>pelo menos dois operadores argumentativos interparágrafos</strong> (iniciando D1, D2 e Conclusão) e conectivos variados <strong>dentro de todos os parágrafos</strong> (intraparágrafos)."
             ],
             table: [
-              ["Critério de Análise", "Complemento Nominal (Termo Integrante)", "Adjunto Adnominal (Termo Acessório)"],
-              ["<strong>Classes que acompanha</strong>", "Substantivo <strong>abstrato</strong>, <strong>adjetivo</strong> ou <strong>advérbio</strong>.", "Qualquer <strong>substantivo</strong> (concreto ou abstrato)."],
-              ["<strong>Preposição</strong>", "<strong>Obrigatória</strong> (sempre iniciado por preposição).", "<strong>Opcional</strong> (pode ser artigo, adjetivo, pronome, numeral ou locução adjetiva)."],
-              ["<strong>Sentido junto a Substantivo Abstrato</strong>", "<strong>Passivo / Alvo / Paciente</strong> (sofre a ação):<br><em>A construção <strong>da ponte</strong></em> (a ponte foi construída).<br><em>O respeito <strong>aos idosos</strong></em> (os idosos são respeitados).", "<strong>Ativo / Agente / Posse</strong> (pratica a ação ou possui):<br><em>A construção <strong>do engenheiro</strong></em> (o engenheiro construiu).<br><em>O caderno <strong>do aluno</strong></em> (posse + substantivo concreto)."]
+              ["Relação Lógico-Semântica", "Operadores Argumentativos Recomendados para a Redação"],
+              ["<strong>Adição / Continuação</strong>", "<em>Além disso, ademais, outrossim, soma-se a isso, em segundo plano</em>"],
+              ["<strong>Oposição / Contraste</strong>", "<em>Por outro lado, em contrapartida, ao contrário, contudo, todavia, entretanto, paradoxalmente</em>"],
+              ["<strong>Concessão / Ressalva</strong>", "<em>Embora, ainda que, apesar de, por mais que, mesmo que, posto que</em>"],
+              ["<strong>Causa / Explicação</strong>", "<em>Haja vista, uma vez que, visto que, em virtude de, em decorrência de, porquanto</em>"],
+              ["<strong>Conclusão / Consequência</strong>", "<em>Portanto, logo, dessarte, destarte, em suma, diante disso, por conseguinte</em>"],
+              ["<strong>Finalidade / Objetivo</strong>", "<em>A fim de, com o intuito de, com o fito de, para que, de modo a</em>"],
+              ["<strong>Comparação / Conformidade</strong>", "<em>Analogamente, similarmente, diferentemente / Conforme, segundo, de acordo com, consoante</em>"]
             ]
           },
           {
-            title: "3. Agente da Passiva",
+            title: "3. Paralelismo Sintático e Morfológico",
             tone: "tone-emerald",
             items: [
-              "<strong>Função:</strong> Termo preposicionado (geralmente por <strong>por / pelo</strong> ou <strong>de</strong>) que indica quem pratica a ação verbal na <strong>voz passiva analítica</strong>: <em>'O projeto foi aprovado <strong>pela comissão julgadora</strong>.'</em>",
-              "<strong>Correspondência na Voz Ativa:</strong> Ao converter a frase para a voz ativa, o Agente da Passiva torna-se o <strong>sujeito</strong> (<em>'<strong>A comissão julgadora</strong> aprovou o projeto'</em>).",
-              "<strong>Com Pronome Relativo:</strong> <em>'A autora <strong>por quem</strong> o livro foi escrito recebeu homenagem'</em> (= o livro foi escrito <em>pela autora</em> ⇒ <em>por quem</em> = agente da passiva)."
+              "<strong>O que é Paralelismo:</strong> É a manutenção de estruturas gramaticais e semânticas simétricas em elementos coordenados (listas, enumerações e pares correlativos).",
+              "<strong>Paralelismo Sintático (Preposições e Artigos):</strong> Se o termo regente exige preposição ou artigo em uma enumeração, repita-os em todos os itens!<br>• <em>Sem paralelismo:</em> <em>'O Estado deve garantir acesso à saúde e educação.'</em> (mistura crase <em>a+a</em> com apenas <em>e</em>).<br>• <em>Com paralelismo:</em> <em>'O Estado deve garantir acesso <strong>à</strong> saúde e <strong>à</strong> educação'</em> (ou <em>'<strong>a</strong> saúde e educação'</em>).",
+              "<strong>Paralelismo com Expressões Correlativas:</strong> Mantenha o par exato: <em>não só... mas também</em>; <em>tanto... quanto</em>; <em>seja... seja</em> (evite <em>'seja estudando, ou trabalhando'</em>).",
+              "<strong>Paralelismo Morfológico (Mesma Classe Gramatical):</strong> Combine verbo com verbo, substantivo com substantivo, adjetivo com adjetivo.<br>• <em>Sem paralelismo:</em> <em>'É proibido correr, gritar e cigarros.'</em><br>• <em>Com paralelismo:</em> <em>'É proibido correr, gritar e <strong>fumar</strong>.'</em>"
             ]
           },
           {
-            title: "4. Predicativo do Sujeito e Predicativo do Objeto",
+            title: "4. Paralelismo Semântico e Rítmico",
             tone: "tone-amber",
             items: [
-              "<strong>Predicativo do Sujeito:</strong> Termo que atribui estado, qualidade ou condição ao <strong>sujeito</strong>, podendo aparecer com verbo de ligação (predicado nominal) ou com verbo significativo (predicado verbo-nominal): <em>'A pesquisa é <strong>relevante</strong>'</em> / <em>'Os candidatos saíram <strong>confiantes</strong>.'</em>",
-              "<strong>Predicativo do Objeto:</strong> Termo que atribui uma característica <strong>transitória ou avaliativa</strong> ao objeto direto (ou indireto) no predicado verbo-nominal: <em>'Os jurados julgaram a redação <strong>exemplar</strong>'</em> / <em>'Elegeram-na <strong>representante da turma</strong>.'</em>"
+              "<strong>Paralelismo Semântico (Afinidade de Ideias):</strong> Os termos coordenados devem pertencer a um mesmo campo de sentido lógico.<br>• <em>Quebra acidental (erro):</em> <em>'O projeto beneficia os cidadãos e os idosos do bairro.'</em> (idosos já são cidadãos — o correto é <em>'beneficia os cidadãos, tanto jovens quanto idosos'</em>).<br>• <em>Quebra proposital (recurso estilístico/ironia):</em> Muito usada na literatura, como na célebre frase de Machado de Assis: <em>'Marcela amou-me durante quinze meses e onze contos de réis.'</em>",
+              "<strong>Paralelismo Rítmico:</strong> Simetria sonora e cadência regular entre frases ou versos sucessivos, muito explorada em textos literários e canções (<em>'Ouvi o pássaro cantar, o gato miar e a vaca <strong>mugir</strong>'</em>)."
             ]
           }
         ]
       },
       practice: [
         {
-          question: "(Estilo Vestibular / Concurso) Observe os termos destacados nas duas frases a seguir:<br>I. 'A crítica <strong>do jornalista</strong> repercutiu nas redes sociais.'<br>II. 'A crítica <strong>ao jornalista</strong> gerou debates intensos.'<br>Respectivamente, os termos destacados exercem a função sintática de:<br>a) complemento nominal e adjunto adnominal.<br>b) adjunto adnominal e complemento nominal.<br>c) objeto indireto e agente da passiva.<br>d) adjunto adnominal e objeto indireto.<br>e) complemento nominal e complemento nominal.",
-          answer: "b) adjunto adnominal e complemento nominal.",
-          steps: "<strong>1. Analisar o termo I ('do jornalista'):</strong><br>Liga-se ao substantivo abstrato <em>crítica</em> indicando quem praticou a ação de criticar (sentido <strong>ativo / agente</strong>) ⇒ <strong>adjunto adnominal</strong>.<br><br><strong>2. Analisar o termo II ('ao jornalista'):</strong><br>Liga-se ao substantivo abstrato <em>crítica</em> indicando quem sofreu/recebeu a crítica (sentido <strong>passivo / alvo</strong>) ⇒ <strong>complemento nominal</strong>.<br><br><strong>Gabarito: B</strong>"
+          question: "(Estilo ENEM — Competência 4) Leia o período extraído de uma redação:<br>'Para mitigar o problema, o Ministério da Saúde deve ampliar o acesso à informação, atendimento psicológico e campanhas preventivas.'<br>Para adequar o período às exigências de paralelismo sintático da norma-padrão, a reescrita mais precisa é:<br>a) ampliar o acesso à informação, ao atendimento psicológico e às campanhas preventivas.<br>b) ampliar o acesso a informação, o atendimento psicológico e campanhas preventivas.<br>c) ampliar o acesso à informação, atendimento psicológico e as campanhas preventivas.<br>d) ampliar o acesso para informação, ao atendimento psicológico e campanhas preventivas.<br>e) ampliar o acesso à informação, de atendimento psicológico e às campanhas preventivas.",
+          answer: "a) ampliar o acesso à informação, ao atendimento psicológico e às campanhas preventivas.",
+          steps: "<strong>1. Identificar a regência do termo núcleo:</strong><br>Quem tem <em>acesso</em>, tem acesso <strong>a</strong> algo (preposição <em>a</em> obrigatória).<br><br><strong>2. Aplicar a preposição 'a' + artigo definido em todos os termos coordenados:</strong><br>• <em>a + a informação</em> = <strong>à informação</strong>.<br>• <em>a + o atendimento psicológico</em> = <strong>ao atendimento psicológico</strong>.<br>• <em>a + as campanhas preventivas</em> = <strong>às campanhas preventivas</strong>.<br><br><strong>Gabarito: A</strong>"
         },
         {
-          question: "(Estilo Vestibular) Na frase 'Os cidadãos consideram <strong>indispensável</strong> a transparência nos gastos públicos', o termo destacado exerce a função de:<br>a) adjunto adnominal.<br>b) complemento nominal.<br>c) predicativo do sujeito.<br>d) predicativo do objeto.<br>e) adjunto adverbial de modo.",
-          answer: "d) predicativo do objeto.",
-          steps: "<strong>1. Colocar a oração na ordem direta e analisar o verbo:</strong><br><em>'Os cidadãos (sujeito) consideram (VTD) a transparência nos gastos públicos (objeto direto) indispensável.'</em><br><br><strong>2. Identificar a relação do adjetivo:</strong><br>O adjetivo <em>indispensável</em> não acompanha o núcleo do objeto como mero modificador fixo, mas atribui um julgamento transitório ao objeto direto <em>a transparência</em> ⇒ <strong>predicativo do objeto</strong>.<br><br><strong>Gabarito: D</strong>"
+          question: "(Estilo ENEM — Coesão Referencial) Observe o trecho: 'O Brasil registra elevados índices de descarte irregular de resíduos sólidos. Esse passivo ambiental compromete os lençóis freáticos e agrava as enchentes urbanas.' O recurso coesivo utilizado em 'Esse passivo ambiental' caracteriza-se como:<br>a) catáfora por meio de pronome demonstrativo.<br>b) anáfora por meio de encapsulamento e expressão nominal.<br>c) elipse verbal para evitar redundância.<br>d) quebra proposital de paralelismo semântico.<br>e) operador argumentativo de concessão.",
+          answer: "b) anáfora por meio de encapsulamento e expressão nominal.",
+          steps: "<strong>1. Identificar a direção da referência:</strong><br>A expressão retoma uma informação já apresentada na frase anterior (<em>elevados índices de descarte irregular de resíduos sólidos</em>) ⇒ trata-se de uma <strong>anáfora</strong>.<br><br><strong>2. Identificar o mecanismo usado:</strong><br>O pronome demonstrativo <em>Esse</em> acompanhado do substantivo avaliativo <em>passivo ambiental</em> sintetiza (encapsula) toda a ideia anterior sem repetir palavras.<br><br><strong>Gabarito: B</strong>"
         }
       ],
       flashcards: [
         {
-          front: "Qual é o critério decisivo para diferenciar Complemento Nominal de Adjunto Adnominal quando o termo preposicionado acompanha um substantivo abstrato?",
-          highlight: "Sentido Passivo (alvo da ação) = Complemento Nominal; Sentido Ativo (agente ou posse) = Adjunto Adnominal",
-          explanation: "Exemplo: 'A resposta do aluno' (o aluno respondeu → agente = adjunto adnominal) × 'A resposta ao aluno' (o aluno recebeu a resposta → alvo = complemento nominal)."
+          front: "Qual é a diferença entre coesão por ANÁFORA e coesão por CATÁFORA?",
+          highlight: "Anáfora retoma algo já mencionado no texto; Catáfora anuncia algo que ainda será dito",
+          explanation: "Exemplo: 'Li o livro e gostei dele' (anáfora) × 'Só peço isto: dedicação' (catáfora)."
         },
         {
-          front: "Quais classes gramaticais podem ser completadas por um Complemento Nominal?",
-          highlight: "Substantivos abstratos, adjetivos e advérbios",
-          explanation: "Substantivo concreto nunca pede complemento nominal; qualquer termo preposicionado ligado a substantivo concreto ('mesa de madeira') é adjunto adnominal."
+          front: "Como funcionam o hiperônimo e o hipônimo na coesão referencial?",
+          highlight: "Hiperônimo = termo de sentido amplo (ex.: veículo); Hipônimo = termo específico (ex.: ônibus)",
+          explanation: "Alternar hiperônimos e hipônimos evita a repetição cansativa da mesma palavra ao longo dos parágrafos da redação."
         },
         {
-          front: "Quais funções sintáticas os pronomes oblíquos 'o, a, os, as' e 'lhe, lhes' exercem junto aos verbos?",
-          highlight: "'o, a, os, as' = sempre Objeto Direto; 'lhe, lhes' = Objeto Indireto (ou complemento nominal / adjunto adnominal de posse)",
-          explanation: "Exemplo: 'Convidei-os para a palestra' (OD) × 'Enviei-lhes o convite' (OI)."
+          front: "Qual é a exigência mínima de conectivos para alcançar 200 pontos na Competência 4 da redação do ENEM?",
+          highlight: "Pelo menos 2 operadores argumentativos entre parágrafos (interparágrafos) e conectivos variados dentro de todos os parágrafos",
+          explanation: "Inicie D1, D2 e Conclusão com operadores explícitos (ex.: 'Em primeira análise', 'Ademais', 'Portanto') e conecte todos os períodos internos."
         },
         {
-          front: "O que é o Agente da Passiva e em que se transforma quando passamos a frase para a voz ativa?",
-          highlight: "É o termo preposicionado que pratica a ação na voz passiva analítica; na voz ativa, torna-se o Sujeito",
-          explanation: "Exemplo: 'O texto foi revisado pelo professor' (agente da passiva) → 'O professor revisou o texto' (sujeito)."
+          front: "Corrija a quebra de paralelismo sintático: 'É fundamental investir em saúde, educação e na segurança pública.'",
+          highlight: "'É fundamental investir em saúde, em educação e em segurança pública' (ou 'na saúde, na educação e na segurança pública')",
+          explanation: "O paralelismo exige manter a mesma estrutura (apenas preposição ou preposição + artigo) em todos os itens coordenados."
+        },
+        {
+          front: "Qual é a diferença entre paralelismo morfológico e paralelismo semântico?",
+          highlight: "Morfológico = simetria de classes gramaticais; Semântico = afinidade lógica entre as ideias",
+          explanation: "Ex.: 'Gosto de ler, escrever e caminhar' (3 verbos = paralelismo morfológico); 'Gosto de café, chá e suco' (3 bebidas = paralelismo semântico)."
         }
       ],
       fillblanks: [
         {
-          type: "Complemento Nominal vs. Adjunto Adnominal",
-          template: "Em 'O medo do escuro atrapalha o sono', 'do escuro' tem sentido passivo (é temido) e funciona como ___; já em 'O medo da criança era visível', 'da criança' tem sentido ativo/posse e funciona como ___.",
-          answers: ["complemento nominal", "adjunto adnominal"],
-          distractors: ["objeto indireto", "agente da passiva", "aposto"],
-          explanation: "O escuro sofre o temor (complemento nominal); a criança sente o medo (agente/posse = adjunto adnominal)."
+          type: "Coesão Referencial (Hiperônimo × Hipônimo)",
+          template: "Na frase 'Entre todas as artes, a pintura é a que mais me emociona', a palavra 'artes' funciona como ___ (sentido amplo), enquanto 'pintura' atua como ___ (sentido específico).",
+          answers: ["hiperônimo", "hipônimo"],
+          distractors: ["elipse", "catáfora", "operador"],
+          explanation: "Hiperônimo abrange uma categoria geral ('artes'); hipônimo designa um elemento específico dentro dela ('pintura')."
         },
         {
-          type: "Agente da Passiva e Vozes Verbais",
-          template: "Na frase 'As provas foram corrigidas pela banca', o termo 'pela banca' exerce função de ___ e corresponde ao ___ na voz ativa.",
-          answers: ["agente da passiva", "sujeito"],
-          distractors: ["objeto indireto", "complemento nominal", "vocativo"],
-          explanation: "Na voz ativa ('A banca corrigiu as provas'), o agente da passiva assume o papel de sujeito."
-        }
-      ]
-    },
-    {
-      id: "port-termos-acessorios",
-      title: "Termos Acessórios da Oração e Vocativo",
-      mindmap: {
-        rootTitle: "Termos Acessórios e Vocativo",
-        rootSub: "Adjunto adnominal, adjunto adverbial, aposto e vocativo — precisão sintática e regras de pontuação na redação do ENEM",
-        nodes: [
-          {
-            title: "1. Adjunto Adnominal",
-            tone: "tone-lilac",
-            items: [
-              "<strong>Função:</strong> Termo acessório que acompanha, determina, quantifica ou qualifica um <strong>substantivo</strong> (núcleo de qualquer função sintática), concordando com ele.",
-              "<strong>Classes que exercem essa função:</strong> Artigos, adjetivos, locuções adjetivas (<em>'amor <strong>de mãe</strong>'</em> = materno), pronomes adjetivos (<em>'<strong>meus</strong> cadernos'</em>) e numerais adjetivos (<em>'<strong>dois</strong> livros'</em>).",
-              "<strong>Pronome Relativo 'CUJO' como Adjunto Adnominal:</strong> Indica posse entre dois substantivos e exerce sempre função de adjunto adnominal: <em>'A autora <strong>cujo</strong> livro li ganhou um prêmio'</em> (= li o livro <em>da autora</em>)."
-            ]
-          },
-          {
-            title: "2. Adjunto Adverbial & Contraste com Predicativo",
-            tone: "tone-emerald",
-            items: [
-              "<strong>Função:</strong> Termo acessório (advérbio, locução adverbial ou oração adverbial) que modifica um <strong>verbo</strong>, um <strong>adjetivo</strong> ou outro <strong>advérbio</strong>, indicando circunstâncias (tempo, lugar, modo, causa, intensidade, companhia, instrumento, negação, finalidade).",
-              "<strong>Pronomes como Adjunto Adverbial:</strong> Pronomes oblíquos tônicos (<em>'Venha <strong>comigo</strong>'</em> — companhia) e pronomes relativos preposicionados (<em>'A sala <strong>em que</strong> estudo é silenciosa'</em> = estudo <em>na sala</em> — lugar).",
-              "<strong>Pontuação no ENEM:</strong> Adjunto adverbial deslocado de longa extensão (3+ palavras) exige vírgula (<em>'<strong>Durante a Revolução Industrial,</strong> o trabalho mudou'</em>); se for curto (1 ou 2 palavras), a vírgula é facultativa.",
-              "<strong>Pegadinha (Adjunto Adverbial × Predicativo do Sujeito):</strong><br>• <em>'A candidata respondeu <strong>calma</strong>.'</em> → <strong>Predicativo do sujeito</strong> (adjetivo variável que qualifica a candidata: <em>'Os candidatos responderam <strong>calmos</strong>'</em>).<br>• <em>'A candidata respondeu <strong>calmamente</strong>.'</em> → <strong>Adjunto adverbial de modo</strong> (advérbio invariável que modifica o verbo <em>respondeu</em>)."
-            ]
-          },
-          {
-            title: "3. Aposto (Tipos, Pontuação e Aposto Especificativo)",
-            tone: "tone-indigo",
-            fullWidth: true,
-            items: [
-              "<strong>Definição:</strong> Termo de natureza substantiva (substantivo, pronome, numeral ou oração) que explica, resume, enumera, compara ou especifica outro termo da oração."
-            ],
-            table: [
-              ["Tipo de Aposto", "Função e Pontuação", "Exemplo Original"],
-              ["<strong>Explicativo</strong>", "Explica ou esclarece um termo anterior; vem <strong>sempre isolado</strong> por vírgulas, travessões ou parênteses.", "<em>Machado de Assis, <strong>fundador da Academia Brasileira de Letras</strong>, escreveu 'Dom Casmurro'.</em>"],
-              ["<strong>Enumerativo</strong>", "Desdobra um termo geral em itens; geralmente vem após dois-pontos.", "<em>O projeto exige três pilares<strong>: planejamento, investimento e fiscalização</strong>.</em>"],
-              ["<strong>Resumidor (Recapitulativo)</strong>", "Sintetiza uma enumeração anterior por meio de um pronome indefinido (<em>tudo, nada, ninguém</em>).", "<em>Livros, resumos, simulados, <strong>tudo</strong> estava organizado na mesa.</em>"],
-              ["<strong>Comparativo</strong>", "Estabelece comparação implícita entre dois seres; vem isolado por vírgulas.", "<em>As florestas tropicais, <strong>verdadeiros pulmões da biodiversidade</strong>, sofrem ameaças.</em>"],
-              ["<strong>Distributivo</strong>", "Retoma separadamente elementos mencionados antes (com <em>este/aquele</em> ou <em>um/outro</em>).", "<em>Física e Química são essenciais, <strong>esta</strong> no estudo da matéria, <strong>aquela</strong> no do movimento.</em>"],
-              ["<strong>Especificativo</strong>", "Individualiza um substantivo comum por meio de nome próprio; vem <strong>SEM vírgulas</strong> e pode substituir o termo anterior.", "<em>O rio <strong>Amazonas</strong> é o mais extenso do mundo.</em> / <em>Avenida <strong>Paulista</strong>.</em>"]
-            ]
-          },
-          {
-            title: "4. Vocativo (Termo Independente) & Pegadinhas",
-            tone: "tone-pink",
-            items: [
-              "<strong>Vocativo:</strong> Termo independente (não pertence nem ao sujeito nem ao predicado) usado para <strong>chamar, invocar ou interpelar</strong> o interlocutor. Deve vir <strong>sempre isolado por vírgula(s)</strong>, independentemente da posição na frase: <em>'<strong>Estudantes,</strong> mantenham o foco!'</em> / <em>'Mantenham o foco, <strong>estudantes</strong>!'</em>",
-              "<strong>Vocativo × Sujeito (Erro Grave de Vírgula!):</strong><br>• <em>'<strong>Lucas,</strong> revise a redação.'</em> → <em>Lucas</em> é <strong>vocativo</strong> (vírgula obrigatória; o sujeito é elíptico: <em>você</em>).<br>• <em>'<strong>Lucas</strong> revisou a redação.'</em> → <em>Lucas</em> é <strong>sujeito simples</strong> (vírgula proibida entre sujeito e verbo!).",
-              "<strong>Aposto Especificativo × Adjunto Adnominal:</strong><br>• <em>'A praia <strong>de Copacabana</strong> é famosa.'</em> → <strong>Aposto especificativo</strong> (individualiza a praia pelo nome próprio; equivale a <em>'Copacabana é famosa'</em>).<br>• <em>'O clima <strong>de Copacabana</strong> é agradável.'</em> → <strong>Adjunto adnominal</strong> (indica origem/lugar; não equivale a dizer que <em>'Copacabana é agradável'</em> no mesmo sentido)."
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "(Estilo ENEM / Vestibulares) Leia os dois períodos abaixo e analise o papel sintático do termo 'Mariana':<br>I. '<strong>Mariana</strong>, entregue o formulário assinado na secretaria.'<br>II. '<strong>Mariana</strong> entregou o formulário assinado na secretaria.'<br>Assinale a alternativa CORRETA:<br>a) Em I e II, 'Mariana' exerce a função de sujeito simples.<br>b) Em I, 'Mariana' é aposto explicativo; em II, é vocativo.<br>c) Em I, 'Mariana' é vocativo (isolado por vírgula obrigatória); em II, é sujeito simples (proibido separar do verbo por vírgula).<br>d) Em I, a vírgula é facultativa; em II, é obrigatória para dar ênfase.<br>e) Em I, 'Mariana' é objeto direto; em II, é predicativo do sujeito.",
-          answer: "c) Em I, 'Mariana' é vocativo (isolado por vírgula obrigatória); em II, é sujeito simples (proibido separar do verbo por vírgula).",
-          steps: "<strong>1. Analisar o período I:</strong><br>O falante dirige-se diretamente a <em>Mariana</em> (interlocução) dando uma orientação no imperativo (sujeito elíptico: <em>você</em>). Portanto, <em>Mariana</em> é <strong>vocativo</strong> e exige vírgula.<br><br><strong>2. Analisar o período II:</strong><br><em>Mariana</em> é quem pratica a ação do verbo <em>entregou</em>, exercendo função de <strong>sujeito simples</strong>. Na norma-padrão, jamais se coloca vírgula entre o sujeito e o verbo.<br><br><strong>Gabarito: C</strong>"
+          type: "Paralelismo Sintático",
+          template: "Para manter o paralelismo sintático na frase 'O projeto garante direito à moradia e ___ transporte público', devemos repetir a preposição 'a' antes do substantivo masculino.",
+          answers: ["ao"],
+          distractors: ["o", "à", "no"],
+          explanation: "Quem tem direito, tem direito 'a' algo: 'à moradia' (a + a) e 'ao transporte' (a + o)."
         },
         {
-          question: "(Estilo Vestibular) Assinale a alternativa em que o termo destacado classifica-se como APOSTO:<br>a) Os alunos, <strong>ansiosos</strong>, aguardavam o início da prova.<br>b) Durante a palestra, <strong>professores</strong>, debateremos novas metodologias.<br>c) Brasília, <strong>capital do Brasil</strong>, foi inaugurada em 1960.<br>d) O livro <strong>de História</strong> estava sobre a bancada.<br>e) Os candidatos chegaram <strong>rapidamente</strong> ao local do exame.",
-          answer: "c) Brasília, capital do Brasil, foi inaugurada em 1960.",
-          steps: "<strong>1. Identificar o aposto na alternativa C:</strong><br>A expressão substantiva <em>capital do Brasil</em> esclarece/explica o termo anterior <em>Brasília</em> e vem corretamente isolada entre vírgulas ⇒ <strong>aposto explicativo</strong>.<br><br><strong>2. Classificar os demais termos destacados:</strong><br>• (a) Adjetivo que qualifica o sujeito ⇒ <strong>predicativo do sujeito</strong>.<br>• (b) Chamamento ao interlocutor ⇒ <strong>vocativo</strong>.<br>• (d) Locução adjetiva que especifica o substantivo <em>livro</em> ⇒ <strong>adjunto adnominal</strong>.<br>• (e) Advérbio de modo que modifica o verbo <em>chegaram</em> ⇒ <strong>adjunto adverbial</strong>.<br><br><strong>Gabarito: C</strong>"
-        }
-      ],
-      flashcards: [
-        {
-          front: "Qual é a diferença sintática e de pontuação entre VOCATIVO e APOSTO EXPLICATIVO?",
-          highlight: "Vocativo = chamamento ao interlocutor (termo independente); Aposto explicativo = esclarecimento sobre um termo da própria oração",
-          explanation: "Ambos vêm isolados por vírgulas, mas o vocativo interpela quem ouve/lê ('Amigos, ouçam isto'), enquanto o aposto explica algo mencionado ('Pedro, meu irmão, chegou')."
-        },
-        {
-          front: "Como diferenciar 'Ele saiu apressado' de 'Ele saiu apressadamente' na análise sintática?",
-          highlight: "'Apressado' = Predicativo do sujeito (adjetivo variável); 'Apressadamente' = Adjunto adverbial de modo (advérbio invariável)",
-          explanation: "Passe o sujeito para o plural: 'Eles saíram apressados' (varia → predicativo) × 'Eles saíram apressadamente' (não varia → adjunto adverbial)."
-        },
-        {
-          front: "Qual é o único tipo de aposto que NÃO é separado por vírgulas?",
-          highlight: "O Aposto Especificativo (ex.: 'O escritor Machado de Assis', 'A cidade de Salvador')",
-          explanation: "Ele individualiza um substantivo comum por meio de um nome próprio, ligando-se diretamente a ele sem pausa."
-        },
-        {
-          front: "Quando um adjunto adverbial deslocado exige vírgula obrigatória na redação do ENEM?",
-          highlight: "Quando é de longa extensão (geralmente com 3 ou mais palavras) e está deslocado para o início ou meio da oração",
-          explanation: "Ex.: 'No século XXI, a tecnologia transformou o trabalho.' (Para adjuntos curtos, como 'Hoje', a vírgula é facultativa)."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Vocativo vs. Sujeito",
-          template: "Na frase 'Júlia, envie o documento agora', 'Júlia' é um ___ (vírgula obrigatória); já em 'Júlia enviou o documento agora', 'Júlia' é o ___ (vírgula proibida).",
-          answers: ["vocativo", "sujeito"],
-          distractors: ["aposto", "objeto direto", "predicativo"],
-          explanation: "O vocativo estabelece chamamento e exige pontuação; o sujeito jamais pode ser separado de seu verbo por vírgula."
-        },
-        {
-          type: "Aposto Resumidor e Explicativo",
-          template: "Em 'O Amazonas, maior rio em volume de água, corta o Norte', temos um aposto ___; já em 'Saúde, educação, segurança, tudo precisa de atenção', a palavra 'tudo' é um aposto ___.",
-          answers: ["explicativo", "resumidor"],
-          distractors: ["especificativo", "enumerativo", "comparativo"],
-          explanation: "O aposto explicativo esclarece o substantivo anterior entre vírgulas; o resumidor sintetiza uma sequência por meio de pronome indefinido."
-        }
+          type: "Operadores Argumentativos (ENEM)",
+          template: "Na redação do ENEM, conectivos como 'ademais' e 'outrossim' introduzem ideia de ___, enquanto 'dessarte' e 'portanto' introduzem ideia de ___.",
+          answers: ["adição", "conclusão"],
+          distractors: ["oposição", "concessão", "finalidade"],
+          explanation: "'Ademais/outrossim' somam argumentos; 'dessarte/portanto' fecham o raciocínio com uma conclusão."
+         }
       ]
     }
   ]

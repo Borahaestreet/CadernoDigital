@@ -91,30 +91,80 @@ let fbMissedItems = [];
 let fbReinforcementRead = false;
 
 /* ============================================================================
-   MOTOR DE VOZ DA PROFESSORA (WEB SPEECH API - PT-BR)
+   MOTOR DE VOZ DA PROFESSORA (WEB SPEECH API - PT-BR NATURAL)
    ============================================================================ */
 let speechRate = 1;
+let selectedVoiceName = "";
 let isSpeaking = false;
 let isSpeechPaused = false;
 let speechChunks = [];
 let speechChunkIndex = 0;
 
+function getPtBrVoices() {
+  if (!("speechSynthesis" in window)) return [];
+  return window.speechSynthesis
+    .getVoices()
+    .filter((v) => v.lang && v.lang.toLowerCase().startsWith("pt"));
+}
+
 function getPreferredPtBrVoice() {
-  if (!("speechSynthesis" in window)) return null;
-  const voices = window.speechSynthesis.getVoices();
-  const ptVoices = voices.filter((v) => v.lang && v.lang.toLowerCase().startsWith("pt"));
+  const ptVoices = getPtBrVoices();
   if (ptVoices.length === 0) return null;
 
-  const femaleHints = ["francisca", "thalita", "maria", "luciana", "google português", "vitória", "camila", "heloisa"];
-  for (const hint of femaleHints) {
+  if (selectedVoiceName) {
+    const chosen = ptVoices.find((v) => v.name === selectedVoiceName);
+    if (chosen) return chosen;
+  }
+
+  // Prioriza vozes neurais/naturais de alta qualidade
+  const priorityHints = [
+    "francisca",
+    "thalita",
+    "natural",
+    "online",
+    "google português",
+    "luciana",
+    "vitória",
+    "camila"
+  ];
+  for (const hint of priorityHints) {
     const match = ptVoices.find((v) => v.name.toLowerCase().includes(hint));
     if (match) return match;
   }
   return ptVoices.find((v) => v.lang.toLowerCase() === "pt-br") || ptVoices[0];
 }
 
+function populateVoiceSelector() {
+  const voiceSelect = document.getElementById("audio-voice-select");
+  if (!voiceSelect) return;
+
+  const ptVoices = getPtBrVoices();
+  if (ptVoices.length === 0) {
+    voiceSelect.classList.add("hidden");
+    return;
+  }
+
+  const preferred = getPreferredPtBrVoice();
+  if (!selectedVoiceName && preferred) {
+    selectedVoiceName = preferred.name;
+  }
+
+  voiceSelect.classList.remove("hidden");
+  voiceSelect.innerHTML = ptVoices
+    .map((v) => {
+      const cleanName = v.name
+        .replace(/Microsoft\s+/i, "")
+        .replace(/\s+-\s+Portuguese\s*\(Brazil\)/i, "")
+        .replace(/Online\s*\(Natural\)/i, "(Natural)");
+      return `<option value="${v.name}" ${v.name === selectedVoiceName ? "selected" : ""}>🗣️ ${cleanName}</option>`;
+    })
+    .join("");
+}
+
 if ("speechSynthesis" in window) {
-  window.speechSynthesis.onvoiceschanged = () => getPreferredPtBrVoice();
+  window.speechSynthesis.onvoiceschanged = () => {
+    populateVoiceSelector();
+  };
 }
 
 function cleanTextForSpeech(html) {
@@ -127,46 +177,87 @@ function cleanTextForSpeech(html) {
     .replace(/&amp;/gi, " e ")
     .replace(/&lt;/gi, " menor que ")
     .replace(/&gt;/gi, " maior que ")
-    .replace(/⇒|→/g, ", logo, ")
+    // Tradução de fórmulas e íons para pronúncia natural
+    .replace(/\bH₂O\b/g, "água")
+    .replace(/\bCO₂\b/g, "gás carbônico")
+    .replace(/\bO₂\b/g, "gás oxigênio")
+    .replace(/\bN₂\b/g, "gás nitrogênio")
+    .replace(/\bC₆H₁₂O₆\b/g, "glicose")
+    .replace(/\bC₁₂H₂₂O₁₁\b/g, "dissacarídeo")
+    .replace(/\bCₙ\(H₂O\)ₙ\b/g, "ce ene agá dois ó ene")
+    .replace(/\bNa⁺\b/g, "íon sódio")
+    .replace(/\bK⁺\b/g, "íon potássio")
+    .replace(/\bCa²⁺\b/g, "íon cálcio")
+    .replace(/\bFe²⁺\b/g, "íon ferro")
+    .replace(/\bMg²⁺\b/g, "íon magnésio")
+    .replace(/\bZn²⁺\b/g, "íon zinco")
+    .replace(/\bCl⁻\b/g, "íon cloreto")
+    .replace(/\bI⁻\b/g, "íon iodeto")
+    .replace(/\bF⁻\b/g, "íon fluoreto")
+    .replace(/\bPO₄³⁻\b/g, "grupo fosfato")
+    .replace(/\bNaCl\b/g, "cloreto de sódio")
+    .replace(/\bHCl\b/g, "ácido clorídrico")
+    .replace(/\(-NH₂\)/g, "grupo amina")
+    .replace(/\(-COOH\)/g, "grupo carboxila")
+    .replace(/\(-S-S-\)/g, "ponte dissulfeto")
+    .replace(/\(5C\)/g, "de cinco carbonos")
+    .replace(/\(6C\)/g, "de seis carbonos")
+    .replace(/δ⁻/g, "polo negativo")
+    .replace(/δ⁺/g, "polo positivo")
+    // Abreviações e símbolos matemáticos
+    .replace(/\bex\.:\s*/gi, "por exemplo: ")
+    .replace(/\bvs\.\s*/gi, "versus ")
+    .replace(/\bpH\b/g, "pê agá")
+    .replace(/\bATP\b/g, "a tê pê")
+    .replace(/\bDNA\b/g, "dê ene a")
+    .replace(/\bRNAm\b/g, "erre ene a mensageiro")
+    .replace(/\bRNAt\b/g, "erre ene a transportador")
+    .replace(/\bRNAr\b/g, "erre ene a ribossômico")
+    .replace(/\bRNA\b/g, "erre ene a")
+    .replace(/°C/g, " graus Celsius")
+    .replace(/km\/h/g, "quilômetros por hora")
+    .replace(/m\/s/g, "metros por segundo")
+    .replace(/kcal\/g/g, "quilocalorias por grama")
+    .replace(/mg\/dia/g, "miligramas por dia")
+    .replace(/⇒|→/g, ", gerando ")
     .replace(/≠/g, " diferente de ")
     .replace(/≈/g, " aproximadamente ")
     .replace(/≤/g, " menor ou igual a ")
     .replace(/≥/g, " maior ou igual a ")
     .replace(/·/g, " vezes ")
     .replace(/÷/g, " dividido por ")
+    .replace(/[•✦★]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
 }
 
 function buildTeacherSpeechText(topic) {
+  if (typeof AUDIO_SCRIPTS !== "undefined" && AUDIO_SCRIPTS[topic.id]) {
+    return cleanTextForSpeech(AUDIO_SCRIPTS[topic.id]);
+  }
   if (topic.audioScript) {
     return cleanTextForSpeech(topic.audioScript);
   }
 
-  const mm = topic.mindmap;
-  const parts = [];
-  parts.push(`Olá! Vamos revisar agora o tema ${cleanTextForSpeech(mm.rootTitle)}.`);
-  if (mm.rootSub) {
-    parts.push(`${cleanTextForSpeech(mm.rootSub)}.`);
-  }
-
   mm.nodes.forEach((node) => {
     const titleClean = cleanTextForSpeech(node.title).replace(/^\d+[\.\)]\s*/, "");
-    parts.push(`Vamos ver o ponto ${titleClean}.`);
+    parts.push(`Sobre ${titleClean}:`);
 
     if (Array.isArray(node.items)) {
       node.items.forEach((item) => {
         const text = cleanTextForSpeech(item);
-        if (text) parts.push(text);
+        if (text) {
+          parts.push(text.endsWith(".") ? text : `${text}.`);
+        }
       });
     }
 
     if (node.formula) {
-      parts.push(`Atenção à fórmula: ${cleanTextForSpeech(node.formula)}.`);
+      parts.push(`Guarde esta relação importante: ${cleanTextForSpeech(node.formula)}.`);
     }
   });
 
-  parts.push("Bons estudos! Agora você já pode praticar nos Flashcards ou no jogo Completar.");
+  parts.push("Agora que revisamos os pontos principais, pratique nos Flashcards, no jogo Completar e nas Questões de Vestibulares.");
   return parts.join(" ");
 }
 
@@ -178,7 +269,8 @@ function splitSpeechIntoChunks(fullText) {
   sentences.forEach((s) => {
     const trimmed = s.trim();
     if (!trimmed) return;
-    if ((buffer + " " + trimmed).length > 220 && buffer.length > 0) {
+    // Blocos maiores (650 caracteres) evitam pausas robóticas entre frases
+    if ((buffer + " " + trimmed).length > 650 && buffer.length > 0) {
       chunks.push(buffer.trim());
       buffer = trimmed;
     } else {
@@ -196,7 +288,7 @@ function updateAudioBarUI() {
   if (!playBtn || !statusEl) return;
 
   if (isSpeaking && !isSpeechPaused) {
-    playBtn.innerHTML = "<span>⏸️ Pausar explicação</span>";
+    playBtn.innerHTML = "<span>⏸️ Pausar</span>";
     statusEl.textContent = "Professora explicando...";
     if (stopBtn) stopBtn.classList.remove("hidden");
   } else if (isSpeaking && isSpeechPaused) {
@@ -205,7 +297,7 @@ function updateAudioBarUI() {
     if (stopBtn) stopBtn.classList.remove("hidden");
   } else {
     playBtn.innerHTML = "<span>▶️ Ouvir explicação</span>";
-    statusEl.textContent = "Explicação em áudio (Professora)";
+    statusEl.textContent = "Explicação em áudio";
     if (stopBtn) stopBtn.classList.add("hidden");
   }
 }
@@ -221,7 +313,7 @@ function speakNextChunk() {
   if (voice) utterance.voice = voice;
   utterance.lang = "pt-BR";
   utterance.rate = speechRate;
-  utterance.pitch = 1.04;
+  utterance.pitch = 1.0;
 
   utterance.onend = () => {
     if (!isSpeaking || isSpeechPaused) return;
@@ -1227,7 +1319,7 @@ function buildAudioTeacherBarHtml() {
         <button type="button" class="btn-audio-stop hidden" id="audio-stop-btn">
           <span>⏹️ Parar</span>
         </button>
-        <select class="audio-speed-select" id="audio-speed-select" aria-label="Velocidade da voz">
+        <select class="audio-speed-select" id="audio-speed-select" id="audio-voice-select" aria-label="Velocidade da voz">
           <option value="1" ${speechRate === 1 ? "selected" : ""}>1.0x</option>
           <option value="1.25" ${speechRate === 1.25 ? "selected" : ""}>1.25x</option>
           <option value="1.5" ${speechRate === 1.5 ? "selected" : ""}>1.5x</option>
@@ -1455,6 +1547,24 @@ function renderMindmap() {
 
   if (audioPlayBtn) audioPlayBtn.addEventListener("click", toggleTeacherSpeech);
   if (audioStopBtn) audioStopBtn.addEventListener("click", stopTeacherSpeech);
+  populateVoiceSelector();
+  const audioVoiceSelect = document.getElementById("audio-voice-select");
+  if (audioVoiceSelect) {
+    audioVoiceSelect.addEventListener("change", (e) => {
+      selectedVoiceName = e.target.value;
+      if (isSpeaking) {
+        const savedIdx = speechChunkIndex;
+        const savedChunks = [...speechChunks];
+        window.speechSynthesis.cancel();
+        speechChunks = savedChunks;
+        speechChunkIndex = savedIdx;
+        isSpeaking = true;
+        isSpeechPaused = false;
+        updateAudioBarUI();
+        speakNextChunk();
+      }
+    });
+  }
   if (audioSpeedSelect) {
     audioSpeedSelect.addEventListener("change", (e) => {
       speechRate = parseFloat(e.target.value) || 1;

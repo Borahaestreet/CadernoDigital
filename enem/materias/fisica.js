@@ -19,17 +19,19 @@ STUDY_DATA.push({
           {
             title: "Grandezas Físicas & Proporcionalidade",
             tone: "tone-lilac",
+            fullWidth: true,
             items: [
-              "<strong>Grandeza Escalar:</strong> Fica perfeitamente definida apenas com valor numérico + unidade (ex.: massa, tempo, temperatura, energia, distância).",
-              "<strong>Grandeza Vetorial:</strong> Exige valor numérico + unidade + orientação (direção e sentido) (ex.: força, velocidade, aceleração, deslocamento).",
-              "<strong>Análise de Proporção nas Fórmulas:</strong><br>• <em>Diretamente proporcional:</em> Grandezas no mesmo nível (ambas no numerador). Ex.: em F = m · a, dobrando <em>a</em> (com <em>m</em> fixo), dobra <em>F</em>.<br>• <em>Inversamente proporcional:</em> Uma no numerador e outra no denominador. Ex.: em v = ΔS / Δt, dobrando Δt (com ΔS fixo), <em>v</em> cai pela metade.<br>• <em>Atenção aos expoentes:</em> Na Lei da Gravitação F = G · m₁ · m₂ / d², F é inversamente proporcional ao quadrado da distância (d²). Se <em>d</em> triplica, F fica <strong>9 vezes menor</strong>!"
+              "<strong>Grandeza Escalar:</strong> Fica perfeitamente definida apenas com <span class='term-hl'>valor numérico</span> + <span class='term-hl'>unidade</span> (ex.: massa, tempo, temperatura, energia, distância).",
+              "<strong>Grandeza Vetorial:</strong> Exige <span class='term-hl'>valor numérico</span> + <span class='term-hl'>unidade</span> + <span class='term-hl'>orientação</span> (direção e sentido) (ex.: força, velocidade, aceleração, deslocamento).",
+              "<strong>Análise de Proporção nas Fórmulas:</strong><br>• <strong><em>Diretamente proporcional:</em></strong> Grandezas no mesmo nível (ambas no numerador). <p>Ex.: em <span class='term-hl'>F = m · a</span>, dobrando <em>a</em> (com <em>m</em> fixo), dobra <em>F</em>.</p><br>• <strong><em>Inversamente proporcional:</em></strong> Uma no numerador e outra no denominador. Ex.: em <span class='term-hl'>v = ΔS / Δt</span>, dobrando Δt (com ΔS fixo), <em>v</em> cai pela metade.<br>• <em>Atenção aos expoentes:</em> Na Lei da Gravitação <br>F = G · m₁ · m₂ / d², F é <span class='term-hl'>inversamente proporcional</span> ao quadrado da distância (d²). Se <em>d</em> triplica, F fica <strong>9 vezes menor</strong>!"
             ]
           },
           {
             title: "Potência de 10 & Ordem de Grandeza (OG)",
             tone: "tone-amber",
+            fullWidth: true,
             items: [
-              "<strong>Operações com Potência de 10:</strong><br>• <em>Multiplicação:</em> 10ᵃ · 10ᵇ = 10ᵃ⁺ᵇ (conserva a base e <strong>soma</strong> os expoentes).<br>• <em>Divisão:</em> 10ᵃ ÷ 10ᵇ = 10ᵃ⁻ᵇ (conserva a base e <strong>subtrai</strong> os expoentes).<br>• <em>Potenciação:</em> (10ᵃ)ⁿ = 10ᵃ·ⁿ (conserva a base e <strong>multiplica</strong> os expoentes).<br>• <em>Soma/Subtração:</em> SÓ pode fazer se os expoentes forem <strong>iguais</strong>! Ex.: 90 · 10³ + 4 · 10⁵ = 0,9 · 10⁵ + 4 · 10⁵ = 4,9 · 10⁵.",
+              "<strong>Operações com Potência de 10:</strong><br>• <em>Multiplicação:</em> 10<sup>a</sup> · 10<sup>b</sup> = 10<sup>a+b</sup> (conserva a base e <strong>soma</strong> os expoentes).<br>• <em>Divisão:</em> 10<sup>a</sup> ÷ 10<sup>b</sup> = 10<sup>a-b</sup> (conserva a base e <strong>subtrai</strong> os expoentes).<br>• <em>Potenciação:</em> (10<sup>a</sup>)<sup>n</sup> = 10<sup>a·n</sup> (conserva a base e <strong>multiplica</strong> os expoentes).<br>• <em>Soma/Subtração:</em> SÓ pode fazer se os expoentes forem <strong>iguais</strong>! <br>Ex.: 3 · 10<sup>4</sup> + 2,5 · 10<sup>5</sup>.<br>Iguala os expoentes em 10<sup>5</sup>: 3 · 10<sup>4</sup> = 0,3 · 10<sup>5</sup> (andando 1 casa para a esquerda, soma 1 no expoente);<br>Realiza a soma: 0,3 + 2,5 = <strong>2,8 · 10<sup>5</sup></strong>.",
               "<strong>Ordem de Grandeza (OG):</strong> Potência de 10 mais próxima do valor em notação científica (N · 10ˣ, com 1 ≤ N &lt; 10)."
             ],
             formula: "<strong>Ponto de corte exponencial: √10 ≈ 3,16</strong><br>Se N &lt; 3,16 ⇒ OG = 10ˣ (mantém o expoente)<br>Se N ≥ 3,16 ⇒ OG = 10ˣ⁺¹ (soma 1 ao expoente; cuidado: -8 + 1 = -7)"
@@ -39,7 +41,7 @@ STUDY_DATA.push({
             tone: "tone-indigo",
             fullWidth: true,
             items: [
-              "<strong>Unidades Fundamentais do SI (Mecânica):</strong> Comprimento: <strong>metro (m)</strong> | Massa: <strong>quilograma (kg)</strong> | Tempo: <strong>segundo (s)</strong>."
+              "<strong>Unidades Fundamentais do SI (Mecânica):</strong> Comprimento: <strong><span class='term-hl'>metro (m)</span></strong> | Massa: <strong><span class='term-hl'>quilograma (kg)</span></strong> | Tempo: <strong><span class='term-hl'>segundo (s)</span></strong>."
             ],
             table: [
               ["Prefixo", "Símbolo", "Fator", "Prefixo", "Símbolo", "Fator"],
@@ -53,6 +55,7 @@ STUDY_DATA.push({
           {
             title: "Conversões de Unidades (Tempo, Velocidade e Volume)",
             tone: "tone-emerald",
+            fullWidth: true,
             items: [
               "<strong>Escalas Métricas:</strong><br>• <em>Comprimento (m):</em> cada casa anda × 10 (direita) ou ÷ 10 (esquerda).<br>• <em>Área (m²):</em> cada casa anda × 100 (direita) ou ÷ 100 (esquerda).<br>• <em>Volume (m³):</em> cada casa anda × 1.000 (direita) ou ÷ 1.000 (esquerda)."
             ],
@@ -60,10 +63,11 @@ STUDY_DATA.push({
           },
           {
             title: "Triângulo Retângulo & Trigonometria na Física",
+            fullWidth: true,
             tone: "tone-pink",
             items: [
-              "<strong>Teorema de Pitágoras:</strong> Fundamental para somar vetores perpendiculares (ex.: deslocamentos Norte-Leste ou forças a 90°).<br>• <em>a² = b² + c²</em> (a = hipotenusa, oposta ao ângulo de 90°; b, c = catetos).<br>• <em>Triângulo Pitagórico Clássico (3, 4, 5):</em> Catetos 3 e 4 ⇒ Hipotenusa = 5 (vale para múltiplos: 6, 8, 10 / 9, 12, 15).",
-              "<strong>Relações Trigonométricas (SOH-CAH-TOA):</strong> Muito usadas na decomposição de forças (Plano Inclinado) e lançamento oblíquo.<br>• sen(α) = Cateto Oposto / Hipotenusa<br>• cos(α) = Cateto Adjacente / Hipotenusa<br>• tg(α) = Cateto Oposto / Cateto Adjacente"
+              "<strong>Teorema de Pitágoras:</strong> Fundamental para somar vetores perpendiculares (ex.: deslocamentos Norte-Leste ou forças a 90°).<br>• <em><strong>a² = b² + c²</strong></em> (a = hipotenusa, oposta ao ângulo de 90°; b, c = catetos).<br>• <em><span class='term-hl'>Triângulo Pitagórico</span> Clássico (3, 4, 5):</em> Catetos 3 e 4 ⇒ Hipotenusa = 5 (vale para múltiplos: 6, 8, 10 / 9, 12, 15).",
+              "<strong>Relações Trigonométricas (SOH-CAH-TOA):</strong> Muito usadas na decomposição de forças (Plano Inclinado) e lançamento oblíquo.<br>• <strong>sen(α)</strong> = Cateto Oposto / Hipotenusa<br>• <strong>cos(α)</strong> = Cateto Adjacente / Hipotenusa<br>• <strong>tg(α)</strong>= Cateto Oposto / Cateto Adjacente"
             ],
             formula: "<strong>Ângulos Notáveis:</strong><br>30°: sen = 1/2 | cos = √3/2 | tg = √3/3<br>45°: sen = √2/2 | cos = √2/2 | tg = 1<br>60°: sen = √3/2 | cos = 1/2 | tg = √3"
           }
@@ -175,7 +179,7 @@ STUDY_DATA.push({
     },
     {
       id: "fis-fundamentos",
-      title: "Cinemática: Fundamentos, OG e SI",
+      title: "Cinemática - parte 1",
       mindmap: {
         rootTitle: "CINEMÁTICA: CONCEITOS INICIAIS, OG E SI",
         rootSub: "Estudo dos movimentos sem analisar suas causas",
@@ -194,8 +198,8 @@ STUDY_DATA.push({
             tone: "tone-amber",
             items: [
               "Potência de 10 mais próxima do valor real (corte exponencial: √10 ≈ <strong>3,16</strong>).",
-              "Se <strong>N &lt; 3,16</strong> → OG = <strong>10ˣ</strong> (mantém expoente).",
-              "Se <strong>N ≥ 3,16</strong> → OG = <strong>10ˣ⁺¹</strong> (soma 1 ao expoente; cuidado com negativos: -8 + 1 = -7)."
+              "Se <strong><span class='term-hl>N &lt; 3,16</span></strong> → OG = <strong>10ˣ</strong> (mantém expoente).",
+              "Se <strong><span class='term-hl>N ≥ 3,16</span></strong> → OG = <strong>10ˣ⁺¹</strong> (soma 1 ao expoente; cuidado com negativos: -8 + 1 = -7)."
             ]
           },
           {
@@ -221,6 +225,7 @@ STUDY_DATA.push({
           {
             title: "ΔS vs. Distância (d)",
             tone: "tone-emerald",
+            fullWidth:true,
             items: [
               "<strong>Deslocamento (ΔS = S_final - S_inicial):</strong> Variação entre fim e início (volta completa na pista → ΔS = 0).",
               "<strong>Distância (d):</strong> Tudo que o móvel efetivamente percorreu."
@@ -298,7 +303,7 @@ STUDY_DATA.push({
     },
     {
       id: "fis-vm",
-      title: "Velocidade Média (Vm)",
+      title: "Cinemática - parte 2 (Vm)",
       mindmap: {
         rootTitle: "VELOCIDADE ESCALAR MÉDIA (Vm)",
         rootSub: "Razão entre o deslocamento escalar e o intervalo de tempo",
@@ -406,7 +411,7 @@ STUDY_DATA.push({
     },
     {
       id: "fis-mu",
-      title: "Movimento Uniforme (MU) e Gráficos",
+      title: "Cinemática - parte 3 (MU)",
       mindmap: {
         rootTitle: "MOVIMENTO UNIFORME (MU)",
         rootSub: "Velocidade escalar constante e ≠ 0 • Aceleração nula (a = 0)",
@@ -417,7 +422,7 @@ STUDY_DATA.push({
             items: [
               "<strong>S:</strong> Posição final | <strong>S₀:</strong> Posição inicial.",
               "<strong>v:</strong> Velocidade constante | <strong>t:</strong> Instante de tempo.",
-              "<strong>Encontro de móveis:</strong> Iguale as funções (S_A = S_B)."
+              "<strong>Encontro de móveis:</strong> Iguale as funções (SA = SB)."
             ],
             formula: "S = S₀ + v · t"
           },
@@ -432,10 +437,11 @@ STUDY_DATA.push({
           {
             title: "Velocidade Relativa (Encontro/Ultrapassagem)",
             tone: "tone-indigo",
+            fullWidth: true,
             items: [
-              "<strong>Sentidos opostos:</strong> V_rel = V_A + V_B (soma).",
-              "<strong>Mesmo sentido:</strong> V_rel = |V_A - V_B| (subtrai).",
-              "Tempo de encontro: t = ΔS_inicial / V_rel."
+              "<strong>Sentidos opostos:</strong> Vrel = Va + Vb (soma).",
+              "<strong>Mesmo sentido:</strong> Vrel = |Va - Vb| (subtrai).",
+              "Tempo de encontro: t = ΔSinicial / Vrel."
             ]
           },
           {
@@ -519,7 +525,7 @@ STUDY_DATA.push({
     },
      {
       id: "fis-cinematica-muv-graficos",
-      title: "Cinemática: MUV, Queda Livre e Gráficos",
+      title: "Cinemática - parte 4 (MUV)",
       mindmap: {
         rootTitle: "Cinemática: MUV, Queda Livre & Gráficos",
         rootSub: "Aceleração constante, funções horárias, Torricelli, movimentos verticais, Relação de Galileu e leitura de gráficos no ENEM",
@@ -528,30 +534,31 @@ STUDY_DATA.push({
             title: "MUV: Aceleração & Classificação do Movimento",
             tone: "tone-lilac",
             items: [
-              "<strong>Movimento Uniformemente Variado (MUV):</strong> A velocidade varia de maneira uniforme porque a <strong>aceleração (a) é constante</strong> e diferente de zero. Unidade no SI: <strong>m/s²</strong>.",
+              "<strong>Movimento Uniformemente Variado (MUV):</strong> A velocidade <span='term-hl'>varia</span> de maneira uniforme porque a <strong><span='term-hl'>aceleração (a)</span> é constante</strong> e diferente de zero. Unidade no SI: <strong>m/s²</strong>.",
               "<strong>Aceleração Escalar Média:</strong> <strong>a = Δv / Δt</strong> (lembre-se: Δ sempre indica <em>final − inicial</em>).",
-              "<strong>Progressivo vs. Retrógrado (olhe o sinal de v):</strong><br>• <em>Progressivo (v &gt; 0):</em> a favor da trajetória.<br>• <em>Retrógrado (v &lt; 0):</em> contra a trajetória.",
-              "<strong>Acelerado vs. Retardado (compare os sinais de v e a):</strong><br>• <strong>Acelerado</strong> (ganha velocidade em módulo): <em>v</em> e <em>a</em> têm o <strong>mesmo sinal</strong> (v &gt; 0, a &gt; 0 ou v &lt; 0, a &lt; 0).<br>• <strong>Retardado</strong> (freia / perde velocidade): <em>v</em> e <em>a</em> têm <strong>sinais opostos</strong> (v &gt; 0, a &lt; 0 ou v &lt; 0, a &gt; 0)."
+              "<strong>Progressivo vs. Retrógrado (olhe o sinal de v):</strong><br>• <em>Progressivo <span='term-hl'>(v &gt; 0)</span>:</em> a favor da trajetória.<br>• <em>Retrógrado <span='term-hl'>(v &lt; 0)</span>:</em> contra a trajetória.",
+              "<strong>Acelerado vs. Retardado (compare os sinais de v e a):</strong><br>• <strong>Acelerado</strong> (ganha velocidade em módulo): <em>v</em> e <em>a</em> têm o <strong>mesmo sinal</strong> (<strong>v</strong> &gt; 0, <strong>a</strong> &gt; 0 ou <strong>v</strong> &lt; 0, <strong>a</strong> &lt; 0).<br>• <strong>Retardado</strong> (freia / perde velocidade): <em>v</em> e <em>a</em> têm <strong>sinais opostos</strong> (<strong>v</strong> &gt; 0, <strong>a</strong> &lt; 0 ou <strong>v</strong> &lt; 0, <strong>a</strong> &gt; 0)."
             ]
           },
           {
             title: "Equações do MUV & Atalho da Velocidade Média",
             tone: "tone-amber",
             items: [
-              "<strong>Equação Horária da Velocidade:</strong> <strong>v = v₀ + a · t</strong> (função do 1º grau no tempo).",
-              "<strong>Função Horária do Espaço ('Sorvetão'):</strong> <strong>S = S₀ + v₀ · t + (a · t²) / 2</strong> (função do 2º grau — origina-se da área do trapézio no gráfico v × t).",
-              "<strong>Equação de Torricelli:</strong> <strong>v² = v₀² + 2 · a · ΔS</strong>.<br>• <em>Macete:</em> 'Quando o tempo não é dado, Torricelli é usado (ou pedido)!'",
-              "<strong>Velocidade Média no MUV:</strong> Além de <em>vₘ = ΔS / Δt</em> (que vale sempre), <strong>exclusivamente no MUV</strong> podemos usar a média aritmética: <strong>vₘ = (v + v₀) / 2</strong>."
+              "<strong>Equação Horária da Velocidade:</strong> <strong><span class='term-hl'>v = v₀ + a · t</span></strong> (função do 1º grau no tempo).",
+              "<strong>Função Horária do Espaço ('Sorvetão'):</strong> <strong><span class='term-hl'>S = S₀ + v₀ · t + (a · t²) / 2</span></strong> (função do 2º grau — origina-se da área do trapézio no gráfico v × t).",
+              "<strong>Equação de Torricelli:</strong> <strong><span class='term-hl'>v² = v₀² + 2 · a · ΔS</span></strong>.<br>• <em>Macete:</em> use quando a questão <strong>não informa ou não pede o tempo.</strong>",
+              "<strong>Velocidade Média no MUV:</strong> Além de <em><span class='term-hl'>vₘ = ΔS / Δt</span></em> (que vale sempre), <strong>exclusivamente no MUV</strong> podemos usar a média aritmética: <strong><span class='term-hl'>vₘ = (v + v₀) / 2</span></strong>."
             ],
             formula: "v = v₀ + a·t  |  S = S₀ + v₀·t + (a·t²)/2  |  v² = v₀² + 2·a·ΔS"
           },
           {
             title: "Queda Livre, Relação de Galileu & Lançamento Vertical",
             tone: "tone-emerald",
+            fullWidth: true,
             items: [
-              "<strong>Queda Livre:</strong> Corpo abandonado do repouso (<strong>v₀ = 0</strong>) sem resistência do ar, sujeito apenas à gravidade (<strong>g ≈ 10 m/s²</strong>). Fórmula direta da altura: <strong>h = (g · t²) / 2</strong>.<br>• <em>Curiosidade ENEM:</em> Um paraquedista com paraquedas aberto <strong>não</strong> está em queda livre, pois a resistência do ar o faz atingir velocidade constante!",
-              "<strong>Relação de Galileu (Atalho Incrível!):</strong> Quando um corpo parte do repouso (v₀ = 0) com aceleração constante, as distâncias percorridas em intervalos de tempo iguais crescem na sequência dos <strong>números ímpares</strong>: <strong>x, 3x, 5x, 7x...</strong> (com g = 10 m/s², a cada segundo cai <em>5 m, 15 m, 25 m, 35 m...</em>).",
-              "<strong>Lançamento Vertical para Cima:</strong> Parte com v₀ &gt; 0 e sofre gravidade contrária (a = −g). No ponto mais alto, a velocidade se anula (<strong>v = 0</strong>).<br>• Tempo de subida: <strong>tₛ = v₀ / g</strong> | Altura máxima: <strong>Hₘₐₓ = v₀² / (2g)</strong>.",
+              "<strong>Queda Livre:</strong> Corpo abandonado do repouso (<strong>v₀ = 0</strong>) sem resistência do ar, sujeito apenas à gravidade (<strong>g ≈ 10 m/s²</strong>). <span class='term-hl'>Fórmula direta da altura: <strong>h = (g · t²) / 2</span></strong>.<br>• <em>Curiosidade ENEM:</em> Um paraquedista com paraquedas aberto <strong>não</strong> está em queda livre, pois a resistência do ar o faz atingir velocidade constante!",
+              "<strong>Relação de Galileu (atalho):</strong> Quando um corpo parte do <strong><span class='term-hl'>repouso</span></strong> (v₀ = 0) com <strong><span class='term-hl'>aceleração constante</span></strong>, as distâncias percorridas em intervalos de tempo iguais crescem na sequência dos <strong><span class='term-hl'>números ímpares</span></strong>: <strong>x, 3x, 5x, 7x...</strong> (com g = 10 m/s², a cada segundo cai <em>5 m, 15 m, 25 m, 35 m...</em>).",
+              "<strong>Lançamento Vertical para Cima:</strong> Parte com <strong>v₀ &gt; 0</strong> e sofre gravidade contrária (a = −g). No ponto mais alto, a velocidade se anula (<strong>v = 0</strong>).<br>• <span class='term-hl'>Tempo de subida: <strong>tₛ = v₀ / g</strong></span> | <span class='term-hl'>Altura máxima: <strong>Hₘₐₓ = v₀² / (2g)</strong></span>.",
               "<strong>Lançamento Vertical para Baixo:</strong> Parte com v₀ &gt; 0 a favor da gravidade (a = +g); aplicam-se normalmente as fórmulas do MUV."
             ]
           },

@@ -19,10 +19,11 @@ STUDY_DATA.push({
           {
             title: "O que é Filosofia? (Etimologia & Atitude)",
             tone: "tone-lilac",
+            fullWidth: true,
             items: [
               "<strong>Origem da Palavra:</strong> Do grego <em>Philo</em> (amizade, amor) + <em>Sophia</em> (sabedoria) ⇒ 'amor à sabedoria'.",
-              "<strong>Episteme × Doxa:</strong> A filosofia busca superar a <strong>doxa</strong> (opinião comum, sem fundamento crítico) para alcançar a <strong>episteme</strong> (conhecimento racional, rigoroso e justificado).",
-              "<strong>Características Essenciais:</strong> Uso da razão (<em>Logos</em>), método baseado na <strong>dúvida radical</strong>, observação sistemática da natureza e recusa de respostas prontas baseadas apenas na tradição."
+              "<strong><span class=\"term-hl\">Episteme</span> × <span class=\"term-hl\">Doxa</span>:</strong> A filosofia busca superar a <span class=\"term-hl\">doxa</span> (opinião comum, sem fundamento crítico) para alcançar a <span class=\"term-hl\">episteme</span> (conhecimento racional, rigoroso e justificado).",
+              "<strong>Características Essenciais:</strong> Uso da razão (<em><span class=\"term-hl\">Logos</span></em>), método baseado na <span class=\"term-hl\">dúvida radical</span>, observação sistemática da natureza e recusa de respostas prontas baseadas apenas na tradição."
             ]
           },
           {
@@ -30,21 +31,22 @@ STUDY_DATA.push({
             tone: "tone-indigo",
             fullWidth: true,
             items: [
-              "<strong>Debate Histórico:</strong> Alguns pensadores falaram em <em>ruptura</em> ('milagre grego'), mas a visão atual destaca a <strong>continuidade</strong> — a filosofia grega herdou saberes matemáticos, astronômicos e culturais de povos orientais (egípcios e mesopotâmicos)."
+              "<strong>Debate Histórico:</strong> Alguns pensadores falaram em <em>ruptura</em> ('milagre grego'), mas a visão atual destaca a <span class=\"term-hl\">continuidade</span>, pois a filosofia grega herdou saberes matemáticos, astronômicos e culturais de povos orientais (egípcios e mesopotâmicos)."
             ],
             table: [
               ["Critério", "Pensamento Mítico", "Pensamento Filosófico"],
-              ["<strong>Explicação do Universo</strong>", "<strong>Cosmogonia</strong> (origem do mundo por ação de deuses).", "<strong>Cosmologia</strong> (ordem racional e natural do universo)."],
-              ["<strong>Origem das Coisas</strong>", "<strong>Teogonia</strong> (genealogia e disputas divinas).", "<strong>Explicações naturais</strong> (causas lógicas e observáveis)."],
-              ["<strong>Critério de Verdade</strong>", "<strong>Autoridade</strong> (poetas como Homero e Hesíodo; não se questiona).", "<strong>Razão (Logos)</strong> (argumentação, debate e demonstração)."]
+              ["<strong>Explicação do Universo</strong>", "<span class=\"term-hl\">Cosmogonia</span> (origem do mundo por ação de deuses).", "<span class=\"term-hl\">Cosmologia</span> (ordem racional e natural do universo)."],
+              ["<strong>Origem das Coisas</strong>", "<span class=\"term-hl\">Teogonia</span> (genealogia e disputas divinas).", "Explicações naturais (causas lógicas e observáveis)."],
+              ["<strong>Critério de Verdade</strong>", "Autoridade (poetas como Homero e Hesíodo; não se questiona).", "Razão (<span class=\"term-hl\">Logos</span>): argumentação, debate e demonstração."]
             ]
           },
           {
             title: "Por que na Grécia? (Condições Materiais & Pólis)",
             tone: "tone-emerald",
+            fullWidth: true,
             items: [
-              "<strong>Fatores Históricos:</strong> Expansão do <strong>comércio marítimo</strong> (contato com diferentes culturas e crenças), invenção da <strong>moeda</strong> (pensamento abstrato/simbólico), surgimento da <strong>democracia e cidadania</strong> e desenvolvimento da <strong>Pólis</strong> (cidade-Estado).",
-              "<strong>Racionalização do Espaço na Pólis:</strong><br>• <em>Khora:</em> área rural (agricultura).<br>• <em>Ástey:</em> área urbana (cercada por muralhas).<br>• <em>Acrópole:</em> parte alta (templos e proteção).<br>• <em>Ágora:</em> praça pública — coração da democracia, do debate político e do exercício da razão.<br>• <em>Necrópole:</em> espaço destinado aos mortos (fora do centro urbano)."
+              "<strong>Fatores Históricos:</strong> Expansão do <span class=\"term-hl\">comércio marítimo</span> (contato com diferentes culturas e crenças), invenção da <span class=\"term-hl\">moeda</span> (pensamento abstrato/simbólico), surgimento da <span class=\"term-hl\">democracia e cidadania</span> e desenvolvimento da <span class=\"term-hl\">Pólis</span> (cidade-Estado).",
+              "<strong>Racionalização do Espaço na Pólis:</strong><br>• <em>Khora:</em> área rural (agricultura).<br>• <em>Ástey:</em> área urbana (cercada por muralhas).<br>• <em>Acrópole:</em> parte alta (templos e proteção).<br>• <em><span class=\"term-hl\">Ágora</span>:</em> praça pública, coração da democracia, do debate político e do exercício da razão.<br>• <em>Necrópole:</em> espaço destinado aos mortos (fora do centro urbano)."
             ]
           }
         ]
@@ -53,12 +55,12 @@ STUDY_DATA.push({
         {
           question: "(ENEM) 'A filosofia grega parece começar com uma ideia absurda, com a proposição: a água é a origem e a matriz de todas as coisas. Será mesmo necessário deter-nos nela e levá-la a sério? Sim, e por três razões: em primeiro lugar, porque essa proposição enuncia algo sobre a origem das coisas; em segundo lugar, porque o faz sem imagem e fabulação; e enfim, em terceiro lugar, porque nela, embora apenas em estado de crisálida, está contido o pensamento: Tudo é um.' (F. Nietzsche)<br>O que, de acordo com Nietzsche, caracteriza o surgimento da filosofia entre os gregos?<br>a) O impulso para transformar, mediante justificativas, os elementos sensíveis em verdades racionais.<br>b) O desejo de explicar, usando metáforas, a origem dos seres e das coisas.<br>c) A necessidade de buscar, de forma racional, a causa primeira das coisas existentes.<br>d) A ambição de expor, de maneira metódica, as diferenças entre as coisas.<br>e) A tentativa de justificar, a partir de elementos empíricos, o que existe no real.",
           answer: "c) A necessidade de buscar, de forma racional, a causa primeira das coisas existentes.",
-          steps: "<strong>1. Analisar as três razões citadas por Nietzsche:</strong><br>Tales de Mileto investiga a <em>origem das coisas</em> (causa primeira), faz isso <em>sem imagem e fabulação</em> (ou seja, sem mitos — de forma racional) e busca uma unidade ('Tudo é um').<br><br><strong>2. Conectar à alternativa correta:</strong><br>Buscar racionalmente o princípio originário (<em>Arkhé</em>) é exatamente o que marca a transição do mito à filosofia.<br><br><strong>Gabarito: C</strong>"
+          steps: "<strong>1. Analisar as três razões citadas por Nietzsche:</strong><br>Tales de Mileto investiga a <em>origem das coisas</em> (causa primeira), faz isso <em>sem imagem e fabulação</em> (ou seja, sem mitos, de forma racional) e busca uma unidade ('Tudo é um').<br><br><strong>2. Conectar à alternativa correta:</strong><br>Buscar racionalmente o princípio originário (<span class=\"term-hl\">Arkhé</span>) é exatamente o que marca a transição do mito à filosofia.<br><br><strong>Gabarito: C</strong>"
         },
         {
           question: "(Estilo ENEM) O florescimento da filosofia na Grécia Antiga, por volta do século VI a.C., não ocorreu de forma isolada, mas esteve ligado a profundas transformações sociais. Um fator material decisivo para esse processo foi:<br>a) o isolamento comercial das cidades gregas, que impediu qualquer influência estrangeira.<br>b) a consolidação da Pólis e da Ágora, onde o debate público substituiu a palavra incontestável da autoridade mítica pela argumentação racional.<br>c) a proibição do uso da moeda e da escrita nas colônias da Jônia.<br>d) a substituição definitiva da cosmologia pela teogonia nas assembleias políticas.<br>e) a imposição de um império teocrático centralizado que censurava o questionamento.",
           answer: "b) a consolidação da Pólis e da Ágora, onde o debate público substituiu a palavra incontestável da autoridade mítica pela argumentação racional.",
-          steps: "<strong>1. Relacionar Pólis e Filosofia:</strong><br>Na Ágora (praça pública), os cidadãos precisavam convencer uns aos outros por meio de argumentos lógicos, e não pela força ou por mitos incontestáveis.<br><br><strong>2. Eliminar os erros:</strong><br>A Grécia tinha intenso comércio (a), usava moeda e escrita (c), passou da teogonia para a cosmologia (d) e era organizada em cidades-Estado autônomas (e).<br><br><strong>Gabarito: B</strong>"
+          steps: "<strong>1. Relacionar Pólis e Filosofia:</strong><br>Na <span class=\"term-hl\">Ágora</span> (praça pública), os cidadãos precisavam convencer uns aos outros por meio de argumentos lógicos, e não pela força ou por mitos incontestáveis.<br><br><strong>2. Eliminar os erros:</strong><br>A Grécia tinha intenso comércio (a), usava moeda e escrita (c), passou da teogonia para a cosmologia (d) e era organizada em cidades-Estado autônomas (e).<br><br><strong>Gabarito: B</strong>"
         }
       ],
       flashcards: [
@@ -126,7 +128,7 @@ STUDY_DATA.push({
     },
     {
       id: "filo-pre-socraticos",
-      title: "Os Pré-Socráticos (Filósofos da Natureza)",
+      title: "Pré-Socráticos",
       mindmap: {
         rootTitle: "Filósofos Pré-Socráticos",
         rootSub: "O período cosmológico: a busca racional pela Physis (natureza) e pela Arkhé (princípio originário de todas as coisas)",
@@ -134,9 +136,10 @@ STUDY_DATA.push({
           {
             title: "Conceitos Fundamentais do Período Cosmológico",
             tone: "tone-lilac",
+            fullWidth: true,
             items: [
-              "<strong>Physis:</strong> A natureza entendida como totalidade ordenada e dinâmica, dotada de leis próprias.",
-              "<strong>Arkhé (Arché):</strong> O elemento primordial, a substância ou princípio original do qual tudo surge e para o qual tudo retorna.",
+              "<strong><span class=\"term-hl\">Physis</span>:</strong> A natureza entendida como totalidade ordenada e dinâmica, dotada de leis próprias.",
+              "<strong><span class=\"term-hl\">Arkhé</span> (Arché):</strong> O elemento primordial, a substância ou princípio original do qual tudo surge e para o qual tudo retorna.",
               "<strong>Monistas × Pluralistas:</strong> Os <em>monistas</em> defendiam um único elemento como Arkhé (ex.: água, ar, fogo); os <em>pluralistas</em> defendiam múltiplos elementos combinados (ex.: 4 elementos, sementes ou átomos)."
             ]
           },
@@ -146,20 +149,21 @@ STUDY_DATA.push({
             fullWidth: true,
             table: [
               ["Escola", "Filósofos", "Arkhé / Ideia Central"],
-              ["<strong>Jônica (Mileto)</strong>", "Tales, Anaximandro e Anaxímenes", "<strong>Tales:</strong> Água. <strong>Anaximandro:</strong> <em>Ápeiron</em> (o ilimitado/indeterminado). <strong>Anaxímenes:</strong> Ar (por rarefação e condensação)."],
-              ["<strong>Jônica (Éfeso)</strong>", "Heráclito", "<strong>Fogo</strong> e <strong>Devir</strong> ('Tudo flui'). A realidade está em mudança constante movida pela luta dos opostos (<em>Polemos</em>)."],
+              ["<strong>Jônica (Mileto)</strong>", "Tales, Anaximandro e Anaxímenes", "<strong>Tales:</strong> Água. <strong>Anaximandro:</strong> <span class=\"term-hl\">Ápeiron</span> (o ilimitado/indeterminado). <strong>Anaxímenes:</strong> Ar (por rarefação e condensação)."],
+              ["<strong>Jônica (Éfeso)</strong>", "Heráclito", "<strong>Fogo</strong> e <span class=\"term-hl\">Devir</span> ('Tudo flui'). A realidade está em mudança constante movida pela luta dos opostos (<em>Polemos</em>)."],
               ["<strong>Pitagórica</strong>", "Pitágoras de Samos", "<strong>Números</strong> (harmonia matemática do universo), além da crença na imortalidade e reencarnação da alma."],
               ["<strong>Eleática</strong>", "Parmênides e Zenão", "<strong>O Ser Uno e Imóvel</strong> ('O Ser é e o Não-Ser não é'). O movimento é ilusão dos sentidos (paradoxos de Zenão)."],
               ["<strong>Pluralistas</strong>", "Empédocles e Anaxágoras", "<strong>Empédocles:</strong> 4 elementos (terra, água, ar, fogo) unidos pelo Amor e separados pelo Ódio. <strong>Anaxágoras:</strong> Sementes (<em>homeomerias</em>) ordenadas pelo <em>Nous</em> (inteligência)."],
-              ["<strong>Atomistas</strong>", "Leucipo e Demócrito", "<strong>Átomos e Vazio</strong>: tudo é formado por partículas indivisíveis que se combinam e se separam no espaço vazio."]
+              ["<strong>Atomistas</strong>", "Leucipo e Demócrito", "<strong>Átomos e Vazio</strong>: tudo é formado por partículas indivisíveis que se combinam e separam no espaço vazio."]
             ]
           },
           {
             title: "O Grande Duelo no ENEM: Heráclito × Parmênides",
             tone: "tone-amber",
+            fullWidth: true,
             items: [
-              "<strong>Heráclito (Mobilismo):</strong> <em>'Não se pode entrar duas vezes no mesmo rio'</em> — tanto as águas quanto a pessoa mudam a cada instante. A mudança (<strong>devir</strong>) é a própria essência do real.",
-              "<strong>Parmênides (Imobilismo / Ontologia):</strong> Inaugura a <strong>Ontologia</strong> (estudo do Ser). Defende que o Ser é uno, eterno, imóvel e indestrutível; a mudança que vemos é apenas engano dos sentidos, devendo prevalecer a razão."
+              "<strong>Heráclito (Mobilismo):</strong> <em>'Não se pode entrar duas vezes no mesmo rio'</em>: tanto as águas quanto a pessoa mudam a cada instante. A mudança (<span class=\"term-hl\">devir</span>) é a própria essência do real.",
+              "<strong>Parmênides (Imobilismo / Ontologia):</strong> Inaugura a <span class=\"term-hl\">Ontologia</span> (estudo do Ser). Defende que o Ser é uno, eterno, imóvel e indestrutível; a mudança que vemos é apenas engano dos sentidos, devendo prevalecer a razão."
             ]
           }
         ]
@@ -168,12 +172,12 @@ STUDY_DATA.push({
         {
           question: "(ENEM) <strong>Texto I (Heráclito):</strong> 'Não se pode banhar duas vezes no mesmo rio, nem substância mortal alcançar duas vezes a mesma condição; mas pela intensidade e rapidez da mudança, dispersa e de novo reúne.'<br><strong>Texto II (Parmênides):</strong> 'São muitos os sinais de que o ser é ingênito e indestrutível, pois é compacto, inabalável e sem fim; não foi nem será, pois é agora um todo homogêneo, uno, contínuo.'<br>Os fragmentos do pensamento pré-socrático expõem uma oposição que se insere no campo das:<br>a) investigações do pensamento sistemático.<br>b) preocupações do período mitológico.<br>c) discussões de base ontológica.<br>d) habilidades da retórica sofística.<br>e) verdades do mundo sensível.",
           answer: "c) discussões de base ontológica.",
-          steps: "<strong>1. Identificar o tema central dos dois textos:</strong><br>Tanto Heráclito (que define o ser pela mudança/devir) quanto Parmênides (que define o ser como imóvel e eterno) debatem <em>o que é o Ser e qual é a natureza da realidade</em>.<br><br><strong>2. Relacionar ao conceito filosófico:</strong><br>O ramo da filosofia que estuda o Ser e a existência chama-se <strong>Ontologia</strong>.<br><br><strong>Gabarito: C</strong>"
+          steps: "<strong>1. Identificar o tema central dos dois textos:</strong><br>Tanto Heráclito (que define o ser pela mudança/devir) quanto Parmênides (que define o ser como imóvel e eterno) debatem <em>o que é o Ser e qual é a natureza da realidade</em>.<br><br><strong>2. Relacionar ao conceito filosófico:</strong><br>O ramo da filosofia que estuda o Ser e a existência chama-se <span class=\"term-hl\">Ontologia</span>.<br><br><strong>Gabarito: C</strong>"
         },
         {
           question: "(ENEM) 'A representação de Demócrito é semelhante à de Anaxágoras, na medida em que um infinitamente múltiplo é a origem; mas nele a determinação dos princípios fundamentais aparece de maneira tal que contém aquilo que para o que foi formado não é, absolutamente, o aspecto simples para si.' (Hegel)<br>O texto faz uma apresentação crítica acerca do pensamento de Demócrito, segundo o qual o 'princípio constitutivo das coisas' estava representado pelo(a):<br>a) número, que fundamenta a criação dos deuses.<br>b) devir, que simboliza o constante movimento dos objetos.<br>c) água, que expressa a causa material da origem do universo.<br>d) imobilidade, que sustenta a existência do ser atemporal.<br>e) átomo, que explica o surgimento dos entes.",
           answer: "e) átomo, que explica o surgimento dos entes.",
-          steps: "<strong>1. Associar o filósofo à sua escola:</strong><br>Demócrito (junto com seu mestre Leucipo) é o principal representante da escola <strong>atomista</strong> (pluralista).<br><br><strong>2. Recordar sua tese:</strong><br>Para os atomistas, toda a realidade resulta da combinação de partículas indivisíveis (<strong>átomos</strong>) que se movimentam no vazio.<br><br><strong>Gabarito: E</strong>"
+          steps: "<strong>1. Associar o filósofo à sua escola:</strong><br>Demócrito (junto com seu mestre Leucipo) é o principal representante da escola <span class=\"term-hl\">atomista</span> (pluralista).<br><br><strong>2. Recordar sua tese:</strong><br>Para os atomistas, toda a realidade resulta da combinação de partículas indivisíveis (<span class=\"term-hl\">átomos</span>) que se movimentam no vazio.<br><br><strong>Gabarito: E</strong>"
         }
       ],
       flashcards: [
@@ -194,7 +198,7 @@ STUDY_DATA.push({
         },
         {
           front: "Qual é a tese central de Parmênides de Eleia (Imobilismo)?",
-          highlight: "'O Ser é e o Não-Ser não é' — o Ser é uno, eterno e imóvel",
+          highlight: "'O Ser é e o Não-Ser não é': o Ser é uno, eterno e imóvel",
           explanation: "Para Parmênides (e seu discípulo Zenão), o movimento percebido pelos sentidos é apenas ilusão."
         },
         {
@@ -241,7 +245,7 @@ STUDY_DATA.push({
     },
     {
       id: "filo-sofistas",
-      title: "Os Sofistas (Período Antropológico)",
+      title: "Os Sofistas",
       mindmap: {
         rootTitle: "Os Sofistas",
         rootSub: "A virada antropológica na democracia ateniense: retórica, convencimento e relativismo da verdade",
@@ -250,24 +254,25 @@ STUDY_DATA.push({
             title: "Contexto: A Virada Antropológica (Sécs. V–IV a.C.)",
             tone: "tone-lilac",
             items: [
-              "<strong>Mudança de Foco:</strong> A filosofia deixa de investigar apenas a natureza (<em>Physis</em>) e passa a focar o <strong>ser humano, a ética, a linguagem e a política</strong>.",
-              "<strong>Democracia Ateniense & Isegoria:</strong> Na assembleia de Atenas, todos os cidadãos tinham direito igual à palavra (<strong>isegoria</strong>). Saber falar bem e persuadir tornou-se essencial para vencer debates e ter sucesso político."
+              "<strong>Mudança de Foco:</strong> A filosofia deixa de investigar apenas a natureza (<em>Physis</em>) e passa a focar o <span class=\"term-hl\">ser humano</span>, a <span class=\"term-hl\">ética</span>, a <span class=\"term-hl\">linguagem</span> e a <span class=\"term-hl\">política</span>.",
+              "<strong>Democracia Ateniense & Isegoria:</strong> Na assembleia de Atenas, todos os cidadãos tinham direito igual à palavra (<span class=\"term-hl\">isegoria</span>). Saber falar bem e persuadir tornou-se essencial para vencer debates e ter sucesso político."
             ]
           },
           {
             title: "Quem Eram os Sofistas?",
             tone: "tone-amber",
             items: [
-              "<strong>Mestres Itinerantes:</strong> Originalmente, <em>sofista</em> significava 'sábio'. Eram professores ambulantes de <strong>retórica e oratória</strong> que <strong>cobravam por suas aulas</strong> (algo muito criticado por Sócrates e Platão).",
-              "<strong>Objetivos do Ensino:</strong> Formar cidadãos capazes de alcançar a <strong>Aretê</strong> (excelência política/social) dominando a <strong>Erística</strong> (arte de vencer disputas argumentativas pelo convencimento).",
+              "<strong>Mestres Itinerantes:</strong> Originalmente, <em>sofista</em> significava 'sábio'. Eram professores ambulantes de <span class=\"term-hl\">retórica e oratória</span> que <span class=\"term-hl\">cobravam por suas aulas</span> (algo muito criticado por Sócrates e Platão).",
+              "<strong>Objetivos do Ensino:</strong> Formar cidadãos capazes de alcançar a <span class=\"term-hl\">Aretê</span> (excelência política/social) dominando a <span class=\"term-hl\">Erística</span> (arte de vencer disputas argumentativas pelo convencimento).",
               "<strong>Adversários de Sócrates:</strong> Enquanto Sócrates buscava verdades universais e ética fixa, os sofistas afirmavam que não existe uma verdade única e absoluta."
             ]
           },
           {
             title: "Relativismo & Principais Sofistas",
             tone: "tone-pink",
+            fullWidth: true,
             items: [
-              "<strong>Protágoras de Abdera:</strong> Autor da célebre frase <em>'O homem é a medida de todas as coisas'</em>. Defendia a <strong>relativização da verdade (aletheia)</strong>: o que é verdadeiro ou justo varia conforme cada indivíduo, cultura ou contexto.",
+              "<strong>Protágoras de Abdera:</strong> Autor da célebre frase <em>'O homem é a medida de todas as coisas'</em>. Defendia a <span class=\"term-hl\">relativização da verdade (aletheia)</span>: o que é verdadeiro ou justo varia conforme cada indivíduo, cultura ou contexto.",
               "<strong>Górgias de Leontinos:</strong> Destacou o poder persuasivo da palavra e adotou uma postura cética radical (nada existe; se existisse, não poderia ser conhecido; se conhecido, não poderia ser comunicado).",
               "<strong>Outros Sofistas Notáveis:</strong> Hípias, Pródico e Trasímaco (conhecido por associar justiça ao interesse do mais forte)."
             ]
@@ -278,12 +283,12 @@ STUDY_DATA.push({
         {
           question: "(ENEM) 'Alguns pensam que Protágoras de Abdera pertence também ao grupo daqueles que aboliram o critério, uma vez que ele afirma que todas as impressões dos sentidos e todas as opiniões são verdadeiras, e que a verdade é uma coisa relativa, uma vez que tudo o que aparece a alguém ou é opinado por alguém é imediatamente real para essa pessoa.' (G. B. Kerferd)<br>O grupo ao qual se associa o pensador mencionado no texto se caracteriza pelo objetivo de:<br>a) alcançar o conhecimento da natureza por meio da experiência.<br>b) justificar a veracidade das afirmações com fundamentos universais.<br>c) priorizar a diversidade de entendimentos acerca das coisas.<br>d) preservar as regras de convivência entre os cidadãos.<br>e) analisar o princípio do mundo conforme a teogonia.",
           answer: "c) priorizar a diversidade de entendimentos acerca das coisas.",
-          steps: "<strong>1. Identificar o grupo de Protágoras:</strong><br>Protágoras é o mais famoso dos <strong>sofistas</strong>, conhecidos pelo relativismo.<br><br><strong>2. Analisar o texto-base:</strong><br>Ao afirmar que 'todas as opiniões são verdadeiras' e que 'a verdade é uma coisa relativa', o sofismo recusa um critério único universal e valoriza a <strong>diversidade de entendimentos</strong>.<br><br><strong>Gabarito: C</strong>"
+          steps: "<strong>1. Identificar o grupo de Protágoras:</strong><br>Protágoras é o mais famoso dos <span class=\"term-hl\">sofistas</span>, conhecidos pelo relativismo.<br><br><strong>2. Analisar o texto-base:</strong><br>Ao afirmar que 'todas as opiniões são verdadeiras' e que 'a verdade é uma coisa relativa', o sofismo recusa um critério único universal e valoriza a <span class=\"term-hl\">diversidade de entendimentos</span>.<br><br><strong>Gabarito: C</strong>"
         },
         {
           question: "(UPE) 'No período socrático ou antropológico, no âmbito da filosofia grega, surgem os sofistas. A palavra era antigamente sinônimo de sábio. Porém, no século V a.C., toma um matiz pejorativo e se aplica a um grupo de mestres ambulantes, que recorrem aos cidadãos gregos, ensinando o que eles chamam de sabedoria.'<br>Sobre o papel dos sofistas nesse cenário, assinale a alternativa correta:<br>a) Os sofistas foram reputados como grandes mestres de cultura, marcando o início da fase antropológica.<br>b) Os sofistas dedicaram-se exclusivamente aos estudos da natureza cosmológica, ignorando o ser humano.<br>c) Com a sofística, inicia-se o estudo teológico voltado apenas para Deus.<br>d) Os sofistas negaram qualquer valor educativo à palavra e à retórica.<br>e) Os sofistas recusavam cobrar por seus ensinamentos para preservar a pureza da filosofia.",
           answer: "a) Os sofistas foram reputados como grandes mestres de cultura, marcando o início da fase antropológica.",
-          steps: "<strong>1. Situar os sofistas na história da filosofia:</strong><br>Eles deslocaram o foco da natureza (cosmologia) para o homem, a educação (<em>paideia</em>), a linguagem e a vida na Pólis — inaugurando a <strong>fase antropológica</strong>.<br><br><strong>2. Descartar os erros:</strong><br>Não focaram a natureza (b) nem Deus (c), valorizavam ao máximo a retórica (d) e cobravam por suas aulas (e).<br><br><strong>Gabarito: A</strong>"
+          steps: "<strong>1. Situar os sofistas na história da filosofia:</strong><br>Eles deslocaram o foco da natureza (cosmologia) para o homem, a educação (<em>paideia</em>), a linguagem e a vida na Pólis, inaugurando a <span class=\"term-hl\">fase antropológica</span>.<br><br><strong>2. Descartar os erros:</strong><br>Não focaram a natureza (b) nem Deus (c), valorizavam ao máximo a retórica (d) e cobravam por suas aulas (e).<br><br><strong>Gabarito: A</strong>"
         }
       ],
       flashcards: [
@@ -345,8 +350,84 @@ STUDY_DATA.push({
       ]
     },
     {
+      id: "fil-platao",
+      title: "Platão",
+      mindmap: {
+        rootTitle: "Platão (428 a.C. – 348 a.C.)",
+        rootSub: "Período Antropológico, idealismo, dialética, reminiscência, amor platônico, Mito da Caverna e o ideal do homem perfeito",
+        nodes: [
+          {
+            title: "1. Contexto e Biografia",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Período:</strong> Inserido no <span class=\"term-hl\">Período Antropológico</span> da filosofia grega, focado no ser humano, na ética e na política.",
+              "<strong>Identidade:</strong> Nome de batismo <span class=\"term-hl\">Arístocles</span>, nascido em Atenas (428 a.C. – 348 a.C.), <span class=\"term-hl\">descendente de Sólon</span> e <span class=\"term-hl\">discípulo de Sócrates</span>.",
+              "<strong>Academia:</strong> Fundou a <span class=\"term-hl\">Academia</span> em 388 a.C., espaço de investigação filosófica e formação cívica."
+            ]
+          },
+          {
+            title: "2. Idealismo, Reminiscência e Amor Platônico",
+            tone: "tone-indigo",
+            items: [
+              "<strong><span class=\"term-hl\">Idealismo</span> (Dois Mundos):</strong> Separa o <span class=\"term-hl\">Mundo das Ideias</span> (Formas imutáveis e inteligíveis) do <span class=\"term-hl\">Mundo dos Sentidos</span> (mutável e transitório).",
+              "<strong><span class=\"term-hl\">Teoria da Reminiscência</span>:</strong> Conhecer é recordar o que a alma contemplou no plano inteligível antes de se unir ao corpo.",
+              "<strong><span class=\"term-hl\">Amor Platônico</span>:</strong> Ascensão do desejo sensível para a contemplação do Belo, da verdade e do <span class=\"term-hl\">Bem</span>."
+            ]
+          },
+          {
+            title: "3. Dialética e Mito da Caverna",
+            tone: "tone-amber",
+            fullWidth: true,
+            items: [
+              "<strong><span class=\"term-hl\">Dialética</span> (Método de Ascese):</strong> Caminho racional de elevação do saber. No esquema da imagem, aparece associada ao movimento entre <span class=\"term-hl\">Tese</span>, <span class=\"term-hl\">Antítese</span> e <span class=\"term-hl\">Síntese</span> (vale lembrar, em prova, que a tríade formalizada com esse rótulo costuma ser associada à tradição filosófica posterior, como Hegel).",
+              "<strong><span class=\"term-hl\">Mito da Caverna</span>:</strong> Prisioneiros acorrentados tomam sombras projetadas por uma fogueira como o real; libertar-se simboliza a passagem da opinião (<span class=\"term-hl\">doxa</span>) ao conhecimento verdadeiro (<span class=\"term-hl\">episteme</span>) e o retorno responsável à cidade."
+            ]
+          },
+          {
+            title: "4. O Conceito do 'Homem Perfeito' em Platão",
+            tone: "tone-emerald",
+            fullWidth: true,
+            items: [
+              "<strong>Harmonia da Alma:</strong> Na <em>República</em>, o ser humano ideal não é um sujeito sem falhas pontuais, mas uma <span class=\"term-hl\">alma justa e equilibrada</span>, na qual a <span class=\"term-hl\">razão</span> governa os impulsos.",
+              "<strong>Tripartição Psíquica:</strong> <span class=\"term-hl\">Racional</span> (sabedoria e comando), <span class=\"term-hl\">irascível</span> (coragem e defesa) e <span class=\"term-hl\">apetitosa</span> (desejos e necessidades básicas) atuando sem usurpar o papel uma da outra.",
+              "<strong>Horizonte Político:</strong> A excelência culmina no <span class=\"term-hl\">filósofo governante</span>, formado pela dialética para conduzir a pólis com medida e justiça."
+            ],
+            formula: "Ordem platônica: <span class=\"term-hl\">Razão</span> comanda + <span class=\"term-hl\">Irascível</span> defende + <span class=\"term-hl\">Apetitivo</span> é moderado"
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Na alegoria da caverna de Platão, a saída do prisioneiro rumo à luz exterior e a posterior volta ao subterrâneo representam, respectivamente:<br>a) a substituição da ciência pela crença religiosa.<br>b) a ascese do conhecimento sensível ao inteligível e o dever ético de orientar a coletividade.<br>c) a negação da política em favor do isolamento individual.<br>d) a equivalência absoluta entre sombras e essências.",
+          answer: "b) a ascese do conhecimento sensível ao inteligível e o dever ético de orientar a coletividade.",
+          steps: "<strong>1. Identificar o percurso:</strong><br>A caverna representa o <span class=\"term-hl\">Mundo dos Sentidos</span>; a luz fora dela, o <span class=\"term-hl\">Mundo das Ideias</span>.<br><br><strong>2. Concluir o sentido cívico:</strong><br>Quem alcança a verdade tem responsabilidade política com os demais, o que também se liga ao ideal platônico de justiça e moderação.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual era o nome de batismo de Platão e qual instituição ele fundou em 388 a.C.?",
+          highlight: "Arístocles; Academia",
+          explanation: "Discípulo de Sócrates e descendente de Sólon, atuou no Período Antropológico."
+        },
+        {
+          front: "O que define o 'homem perfeito' na perspectiva de Platão?",
+          highlight: "Harmonia da alma sob o governo da razão",
+          explanation: "O equilíbrio entre as partes racional, irascível e apetitosa produz justiça interior e orienta a vida na pólis."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Epistemologia Platônica",
+          template: "Para Platão, o conhecimento verdadeiro ocorre como ___, elevando o pensamento do mundo dos sentidos ao ___.",
+          answers: ["reminiscência", "Mundo das Ideias"],
+          distractors: ["empirismo", "acaso", "senso comum"],
+          explanation: "A alma recorda as Formas contempladas antes da encarnação e supera as aparências sensíveis."
+        }
+      ]
+    },
+    {
       id: "filo-classica-helenistica",
-      title: "Sócrates, Platão, Aristóteles e Helenismo",
+      title: "Sócrates, Aristóteles e Helenismo",
       mindmap: {
         rootTitle: "Filosofia Clássica & Helenística",
         rootSub: "A tríade clássica (ética, conhecimento e política) e a busca pela paz interior (ataraxia) nas escolas helenísticas",
@@ -354,28 +435,21 @@ STUDY_DATA.push({
           {
             title: "Sócrates: Método Dialético & Ética Universal",
             tone: "tone-lilac",
+            fullWidth: true,
             items: [
-              "<strong>Lemas Centrais:</strong> <em>'Conhece-te a ti mesmo'</em> e <em>'Só sei que nada sei'</em> — reconhecer a própria ignorância é o primeiro passo para o saber verdadeiro.",
-              "<strong>Método Socrático (4 etapas):</strong> 1) <em>Exortação</em> (convite ao diálogo) → 2) <em>Indagação</em> (perguntas) → 3) <strong>Ironia</strong> (desconstrução das falsas certezas) → 4) <strong>Maiêutica</strong> ('parto das ideias', levando o interlocutor à verdade).",
+              "<strong>Lemas Centrais:</strong> <em>'Conhece-te a ti mesmo'</em> e <em>'Só sei que nada sei'</em>: reconhecer a própria ignorância é o primeiro passo para o saber verdadeiro.",
+              "<strong>Método Socrático (4 etapas):</strong> 1) <em>Exortação</em> (convite ao diálogo) → 2) <em>Indagação</em> (perguntas) → 3) <span class=\"term-hl\">Ironia</span> (desconstrução das falsas certezas) → 4) <span class=\"term-hl\">Maiêutica</span> ('parto das ideias', levando o interlocutor à verdade).",
               "<strong>Julgamento:</strong> Acusado de corromper a juventude e desrespeitar os deuses da cidade, aceitou a condenação (cicuta) em respeito às leis da Pólis."
-            ]
-          },
-          {
-            title: "Platão: Idealismo, Caverna e Sofocracia",
-            tone: "tone-indigo",
-            items: [
-              "<strong>Dualismo (Teoria das Ideias):</strong> Separa o <strong>Mundo Inteligível</strong> (Formas perfeitas, eternas, acessadas pela <em>razão/dialética</em>) do <strong>Mundo Sensível</strong> (cópias imperfeitas, mutáveis, captadas pelos <em>sentidos/opinião</em>).",
-              "<strong>Teoria da Reminiscência & Mito da Caverna:</strong> Conhecer é <em>relembrar</em> o que a alma imortal contemplou no Mundo das Ideias. A saída da caverna simboliza a passagem das sombras (ilusão) à luz (verdade).",
-              "<strong>Política (<em>A República</em>):</strong> Critica a democracia e defende a <strong>Sofocracia</strong> (governo dos <strong>Reis-Filósofos</strong>), espelhando a alma tripartite: <em>racional</em> (filósofos), <em>irascível</em> (guardiões) e <em>concupiscente</em> (trabalhadores)."
             ]
           },
           {
             title: "Aristóteles: Realismo, 4 Causas, Ética e Política",
             tone: "tone-emerald",
+            fullWidth: true,
             items: [
-              "<strong>Epistemologia (Oposição a Platão):</strong> A essência está <strong>nas próprias coisas</strong>; o conhecimento começa pelos <strong>sentidos</strong> (experiência) e é elaborado pela razão (métodos indutivo e dedutivo). Explicação da mudança por <strong>Ato e Potência</strong> e pelas <strong>4 Causas</strong> (material, formal, eficiente e final).",
-              "<strong>Ética Teleológica (<em>Eudaimonia</em>):</strong> O fim da vida humana é a <strong>felicidade</strong>, alcançada pela prática habitual das virtudes — definidas pelo <strong>Justo Meio</strong> (equilíbrio entre a falta e o excesso).",
-              "<strong>Política (<em>Zoon Politikon</em>):</strong> O ser humano é um <strong>animal político</strong> por natureza (Família → Aldeia → Pólis). Classifica governos voltados ao bem comum (Monarquia, Aristocracia, República) e suas formas corrompidas (Tirania, Oligarquia, Democracia)."
+              "<strong>Epistemologia (Oposição a Platão):</strong> A essência está <strong>nas próprias coisas</strong>; o conhecimento começa pelos <span class=\"term-hl\">sentidos</span> (experiência) e é elaborado pela razão (métodos indutivo e dedutivo). Explicação da mudança por <span class=\"term-hl\">Ato e Potência</span> e pelas <span class=\"term-hl\">4 Causas</span> (material, formal, eficiente e final).",
+              "<strong>Ética Teleológica (<em><span class=\"term-hl\">Eudaimonia</span></em>):</strong> O fim da vida humana é a <span class=\"term-hl\">felicidade</span>, alcançada pela prática habitual das virtudes, definidas pelo <span class=\"term-hl\">Justo Meio</span> (equilíbrio entre a falta e o excesso).",
+              "<strong>Política (<em>Zoon Politikon</em>):</strong> O ser humano é um <span class=\"term-hl\">animal político</span> por natureza (Família → Aldeia → Pólis). Classifica governos voltados ao bem comum (Monarquia, Aristocracia, República) e suas formas corrompidas (Tirania, Oligarquia, Democracia)."
             ]
           },
           {
@@ -391,14 +465,14 @@ STUDY_DATA.push({
             tone: "tone-amber",
             fullWidth: true,
             items: [
-              "<strong>Contexto:</strong> Com a expansão macedônica (Alexandre, o Grande), a Pólis perde autonomia política e a filosofia migra do <em>espaço público para o privado</em>, buscando a <strong>Ataraxia</strong> (paz de espírito)."
+              "<strong>Contexto:</strong> Com a expansão macedônica (Alexandre, o Grande), a Pólis perde autonomia política e a filosofia migra do <em>espaço público para o privado</em>, buscando a <span class=\"term-hl\">Ataraxia</span> (paz de espírito)."
             ],
             table: [
               ["Escola", "Principais Pensadores", "Ideia Central no ENEM"],
               ["<strong>Cinismo</strong>", "Antístenes e Diógenes de Sinope", "Desprezo por convenções sociais e bens materiais; vida simples e autossuficiente."],
-              ["<strong>Ceticismo</strong>", "Pirro de Élis e Sexto Empírico", "<strong>Suspensão do juízo</strong>: não há critério seguro para a verdade absoluta; manter a dúvida traz paz."],
-              ["<strong>Epicurismo</strong>", "Epicuro", "Materialismo atomista; superação do medo da morte e busca moderada de <strong>prazeres naturais e necessários</strong>."],
-              ["<strong>Estoicismo</strong>", "Zenão de Cítio, Sêneca e Marco Aurélio", "Aceitar a ordem racional da natureza, preocupar-se só com o que controlamos e cultivar a <strong>apatheia</strong> (autocontrole diante das paixões)."]
+              ["<strong>Ceticismo</strong>", "Pirro de Élis e Sexto Empírico", "<span class=\"term-hl\">Suspensão do juízo</span>: não há critério seguro para a verdade absoluta; manter a dúvida traz paz."],
+              ["<strong>Epicurismo</strong>", "Epicuro", "Materialismo atomista; superação do medo da morte e busca moderada de <span class=\"term-hl\">prazeres naturais e necessários</span>."],
+              ["<strong>Estoicismo</strong>", "Zenão de Cítio, Sêneca e Marco Aurélio", "Aceitar a ordem racional da natureza, preocupar-se só com o que controlamos e cultivar a <span class=\"term-hl\">apatheia</span> (autocontrole diante das paixões)."]
             ]
           }
         ]
@@ -407,12 +481,12 @@ STUDY_DATA.push({
         {
           question: "(Estilo ENEM) Na ética aristotélica, a virtude moral não é uma característica inata nem um cálculo matemático rígido, mas uma disposição adquirida pelo hábito que se situa entre dois extremos viciosos. Segundo esse princípio, a coragem corresponde ao justo meio entre:<br>a) a sabedoria e a ignorância.<br>b) a covardia (falta) e a imprudência/temeridade (excesso).<br>c) o prazer físico e o prazer intelectual.<br>d) a tirania e a monarquia.<br>e) a ironia e a maiêutica.",
           answer: "b) a covardia (falta) e a imprudência/temeridade (excesso).",
-          steps: "<strong>1. Recordar a teoria do Justo Meio (Aristóteles):</strong><br>A virtude moral é o ponto de equilíbrio racional entre a deficiência e o excesso.<br><br><strong>2. Aplicar ao exemplo clássico:</strong><br>Falta de coragem = covardia; excesso desmedido = imprudência. O equilíbrio = <strong>coragem</strong>.<br><br><strong>Gabarito: B</strong>"
+          steps: "<strong>1. Recordar a teoria do Justo Meio (Aristóteles):</strong><br>A virtude moral é o ponto de equilíbrio racional entre a deficiência e o excesso.<br><br><strong>2. Aplicar ao exemplo clássico:</strong><br>Falta de coragem = covardia; excesso desmedido = imprudência. O equilíbrio = <span class=\"term-hl\">coragem</span>.<br><br><strong>Gabarito: B</strong>"
         },
         {
           question: "(Estilo ENEM) No período helenístico, diante da perda da autonomia política das antigas cidades-Estado gregas, correntes como o estoicismo e o epicurismo redirecionaram a investigação filosófica principalmente para:<br>a) a criação de utopias políticas baseadas no governo absoluto dos filósofos.<br>b) a descoberta do elemento primordial físico (arkhé) do universo.<br>c) a orientação ética individual voltada à serenidade e à paz de espírito (ataraxia).<br>d) a conciliação entre os dogmas cristãos e a lógica dedutiva.<br>e) a defesa do relativismo retórico nas assembleias atenienses.",
           answer: "c) a orientação ética individual voltada à serenidade e à paz de espírito (ataraxia).",
-          steps: "<strong>1. Identificar a virada helenística:</strong><br>Sem participação política direta na Pólis, a filosofia assume um papel terapêutico voltado ao indivíduo.<br><br><strong>2. Conectar ao conceito-chave:</strong><br>O objetivo comum das escolas helenísticas é alcançar a <strong>ataraxia</strong> (imperturbabilidade da alma).<br><br><strong>Gabarito: C</strong>"
+          steps: "<strong>1. Identificar a virada helenística:</strong><br>Sem participação política direta na Pólis, a filosofia assume um papel terapêutico voltado ao indivíduo.<br><br><strong>2. Conectar ao conceito-chave:</strong><br>O objetivo comum das escolas helenísticas é alcançar a <span class=\"term-hl\">ataraxia</span> (imperturbabilidade da alma).<br><br><strong>Gabarito: C</strong>"
         }
       ],
       flashcards: [
@@ -463,7 +537,7 @@ STUDY_DATA.push({
     },
     {
       id: "filo-medieval",
-      title: "Filosofia Medieval: Patrística e Escolástica",
+      title: "Patrística e Escolástica",
       mindmap: {
         rootTitle: "Filosofia Medieval",
         rootSub: "O diálogo entre Fé e Razão: Santo Agostinho (Patrística) e São Tomás de Aquino (Escolástica)",
@@ -473,7 +547,7 @@ STUDY_DATA.push({
             tone: "tone-indigo",
             fullWidth: true,
             items: [
-              "<strong>Eixo Central da Idade Média:</strong> Como conciliar a <strong>Fé cristã</strong> (revelação divina) com a <strong>Razão filosófica</strong> herdada dos gregos?"
+              "<strong>Eixo Central da Idade Média:</strong> Como conciliar a <span class=\"term-hl\">Fé cristã</span> (revelação divina) com a <span class=\"term-hl\">Razão filosófica</span> herdada dos gregos?"
             ],
             table: [
               ["Período", "Séculos & Contexto", "Influência Grega", "Principal Pensador e Projeto"],
@@ -485,8 +559,8 @@ STUDY_DATA.push({
             title: "Santo Agostinho (354–430)",
             tone: "tone-lilac",
             items: [
-              "<strong>Teoria da Iluminação Divina:</strong> Adapta o Mundo das Ideias de Platão para a mente de Deus. O ser humano, por ser finito, só alcança a verdade eterna quando iluminado pela <strong>graça divina</strong> em seu interior.",
-              "<strong>O Problema do Mal:</strong> Em oposição ao maniqueísmo (que via o mal como uma força própria), Agostinho afirma que <strong>o mal não tem existência ontológica</strong> — é apenas a <strong>ausência de bem</strong> (como a sombra é ausência de luz), causada pelo mau uso do <strong>livre-arbítrio humano</strong>.",
+              "<strong>Teoria da Iluminação Divina:</strong> Adapta o Mundo das Ideias de Platão para a mente de Deus. O ser humano, por ser finito, só alcança a verdade eterna quando iluminado pela <span class=\"term-hl\">graça divina</span> em seu interior.",
+              "<strong>O Problema do Mal:</strong> Em oposição ao maniqueísmo (que via o mal como uma força própria), Agostinho afirma que <span class=\"term-hl\">o mal não tem existência ontológica</span>, sendo apenas a <span class=\"term-hl\">ausência de bem</span> (como a sombra é ausência de luz), causada pelo mau uso do <span class=\"term-hl\">livre-arbítrio humano</span>.",
               "<strong>Tempo × Eternidade:</strong> Apenas Deus é eterno e imutável; o tempo e a mudança pertencem às criaturas."
             ]
           },
@@ -494,9 +568,9 @@ STUDY_DATA.push({
             title: "São Tomás de Aquino (1225–1274)",
             tone: "tone-amber",
             items: [
-              "<strong>Cristianização de Aristóteles:</strong> Valoriza o <strong>mundo sensível</strong> como ponto de partida para o conhecimento humano.",
+              "<strong>Cristianização de Aristóteles:</strong> Valoriza o <span class=\"term-hl\">mundo sensível</span> como ponto de partida para o conhecimento humano.",
               "<strong>As 5 Vias (Provas da Existência de Deus):</strong> Provas <em>indutivas</em> (partem dos efeitos observáveis para chegar à Causa Primeira): 1) <em>Primeiro Motor Imóvel</em>; 2) <em>Causa Eficiente</em>; 3) <em>Ser Necessário e Contingente</em>; 4) <em>Graus de Perfeição</em>; 5) <em>Governo Supremo / Finalidade</em>.",
-              "<strong>Ética e Política:</strong> A lei humana (<em>Lei Positiva</em>) só é justa se respeitar a <em>Lei Natural</em> (acessível pela razão) e a <em>Lei Eterna</em> (razão divina). Justiça = <em>'dar a cada um o que lhe é devido'</em>."
+              "<strong>Ética e Política:</strong> A lei humana (<em>Lei Positiva</em>) só é justa se respeitar a <em>Lei Natural</em> (acessível pela razão) e a <em>Lei Eterna</em> (razão divina). Justiça = 'dar a cada um o que lhe é devido'."
             ]
           }
         ]
@@ -505,7 +579,7 @@ STUDY_DATA.push({
         {
           question: "(Estilo ENEM) Para responder à pergunta 'se Deus é infinitamente bom, de onde vem o mal?', Santo Agostinho rompeu com o maniqueísmo e formulou uma resposta que marcou a teologia medieval. Segundo ele, o mal:<br>a) é uma entidade eterna e independente que luta em igualdade contra Deus.<br>b) foi criado diretamente por Deus para testar os filósofos.<br>c) não possui existência própria (ontológica), sendo apenas a privação ou ausência de bem resultante do livre-arbítrio humano.<br>d) resulta exclusivamente da ignorância científica das universidades medievais.<br>e) só existe no mundo das ideias platônico, nunca nas ações humanas.",
           answer: "c) não possui existência própria (ontológica), sendo apenas a privação ou ausência de bem resultante do livre-arbítrio humano.",
-          steps: "<strong>1. Lembrar a metáfora da luz e da sombra (Plotino/Agostinho):</strong><br>Assim como a sombra não é uma 'coisa', mas falta de luz, o mal é <strong>ausência de bem</strong>.<br><br><strong>2. Identificar a origem moral:</strong><br>O mal moral surge quando o ser humano usa mal a sua liberdade (<strong>livre-arbítrio</strong>), afastando-se de Deus.<br><br><strong>Gabarito: C</strong>"
+          steps: "<strong>1. Lembrar a metáfora da luz e da sombra (Plotino/Agostinho):</strong><br>Assim como a sombra não é uma 'coisa', mas falta de luz, o mal é <span class=\"term-hl\">ausência de bem</span>.<br><br><strong>2. Identificar a origem moral:</strong><br>O mal moral surge quando o ser humano usa mal a sua liberdade (<span class=\"term-hl\">livre-arbítrio</span>), afastando-se de Deus.<br><br><strong>Gabarito: C</strong>"
         },
         {
           question: "(Estilo ENEM) Ao elaborar as 'Cinco Vias' para demonstrar racionalmente a existência de Deus no século XIII, São Tomás de Aquino adotou um método diretamente inspirado em Aristóteles porque:<br>a) desprezou completamente os sentidos e recorreu apenas à reminiscência da alma.<br>b) partiu da observação dos efeitos no mundo sensível (movimento, causalidade, ordem) para concluir a necessidade de uma Causa Primeira.<br>c) afirmou que a fé e a razão são irreconciliáveis e jamais podem dialogar.<br>d) propôs o heliocentrismo como prova matemática da perfeição divina.<br>e) negou a existência de qualquer lei natural acessível à razão humana.",
@@ -554,7 +628,7 @@ STUDY_DATA.push({
     },
     {
       id: "filo-moderna-epistemologia",
-      title: "Filosofia Moderna: Ciência, Racionalismo, Empirismo e Kant",
+      title: "Racionalismo, Empirismo e Kant",
       mindmap: {
         rootTitle: "Epistemologia Moderna",
         rootSub: "Do Renascimento e Revolução Científica ao grande debate sobre a origem do conhecimento: Razão × Experiência",
@@ -562,8 +636,9 @@ STUDY_DATA.push({
           {
             title: "Renascimento & Revolução Científica (Sécs. XIV–XVII)",
             tone: "tone-lilac",
+            fullWidth: true,
             items: [
-              "<strong>Virada de Mentalidade:</strong> Substituição do <em>teocentrismo</em> e do <em>geocentrismo</em> medievais pelo <strong>antropocentrismo</strong> (humanismo), valorização da imprensa (Gutenberg) e <strong>heliocentrismo</strong> (Copérnico).",
+              "<strong>Virada de Mentalidade:</strong> Substituição do <em>teocentrismo</em> e do <em>geocentrismo</em> medievais pelo <span class=\"term-hl\">antropocentrismo</span> (humanismo), valorização da imprensa (Gutenberg) e <span class=\"term-hl\">heliocentrismo</span> (Copérnico).",
               "<strong>Ciência Moderna Autônoma:</strong> Galileu (telescópio, matematização da física) e Newton (síntese mecânica) consolidam um método investigativo baseado em observação, experimentos e leis naturais."
             ]
           },
@@ -573,17 +648,18 @@ STUDY_DATA.push({
             fullWidth: true,
             table: [
               ["Corrente", "Origem do Conhecimento", "Principais Filósofos e Conceitos-Chave"],
-              ["<strong>Racionalismo</strong>", "<strong>Razão</strong> e <strong>ideias inatas</strong> (os sentidos enganam).", "<strong>Descartes:</strong> Dúvida Metódica, <em>'Penso, logo existo'</em> (Cogito) e 4 regras (Evidência, Análise, Síntese, Verificação).<br><strong>Espinosa:</strong> Panteísmo/Monismo (Deus = Natureza) e determinismo."],
-              ["<strong>Empirismo</strong>", "<strong>Experiência sensível</strong> (não há ideias inatas).", "<strong>Francis Bacon:</strong> <em>'Saber é poder'</em>, método indutivo, domínio técnico da natureza.<br><strong>John Locke:</strong> Mente como <strong>Tábula Rasa</strong> ('folha em branco').<br><strong>David Hume:</strong> Impressões (fortes) geram ideias; causa e efeito derivam do <strong>hábito</strong> (ceticismo)."]
+              ["<strong><span class=\"term-hl\">Racionalismo</span></strong>", "<span class=\"term-hl\">Razão</span> e <span class=\"term-hl\">ideias inatas</span> (os sentidos enganam).", "<strong>Descartes:</strong> Dúvida Metódica, <em>'Penso, logo existo'</em> (Cogito) e 4 regras (Evidência, Análise, Síntese, Verificação).<br><strong>Espinosa:</strong> Panteísmo/Monismo (Deus = Natureza) e determinismo."],
+              ["<strong><span class=\"term-hl\">Empirismo</span></strong>", "<span class=\"term-hl\">Experiência sensível</span> (não há ideias inatas).", "<strong>Francis Bacon:</strong> 'Saber é poder', método indutivo, domínio técnico da natureza.<br><strong>John Locke:</strong> Mente como <span class=\"term-hl\">Tábula Rasa</span> ('folha em branco').<br><strong>David Hume:</strong> Impressões (fortes) geram ideias; causa e efeito derivam do <span class=\"term-hl\">hábito</span> (ceticismo)."]
             ]
           },
           {
             title: "Immanuel Kant: Criticismo & Revolução Copernicana",
             tone: "tone-emerald",
+            fullWidth: true,
             items: [
-              "<strong>Síntese Superadora:</strong> Kant une as duas correntes: <em>'Conceitos sem percepções são vazios; percepções sem conceitos são cegas'</em>. A experiência fornece os dados, mas a mente possui estruturas <strong>a priori</strong> (como espaço e tempo) que organizam o conhecimento.",
-              "<strong>Revolução Copernicana na Filosofia:</strong> O sujeito deixa de ser passivo e passa a ser <strong>ativo</strong> na construção do conhecimento — conhecemos o <strong>Fenômeno</strong> (o mundo como aparece para nós), nunca o <strong>Númeno</strong> (a coisa em si).",
-              "<strong>Tipos de Juízos:</strong> <em>Analíticos a priori</em> (lógicos, não ampliam o saber), <em>Sintéticos a posteriori</em> (dependem da experiência) e <strong>Sintéticos a priori</strong> (universais e ampliam o saber — base da ciência)."
+              "<strong>Síntese Superadora:</strong> Kant une as duas correntes: <em>'Conceitos sem percepções são vazios; percepções sem conceitos são cegas'</em>. A experiência fornece os dados, mas a mente possui estruturas <span class=\"term-hl\">a priori</span> (como espaço e tempo) que organizam o conhecimento.",
+              "<strong>Revolução Copernicana na Filosofia:</strong> O sujeito deixa de ser passivo e passa a ser <span class=\"term-hl\">ativo</span> na construção do conhecimento, pois conhecemos o <span class=\"term-hl\">Fenômeno</span> (o mundo como aparece para nós), nunca o <span class=\"term-hl\">Númeno</span> (a coisa em si).",
+              "<strong>Tipos de Juízos:</strong> <em>Analíticos a priori</em> (lógicos, não ampliam o saber), <em>Sintéticos a posteriori</em> (dependem da experiência) e <span class=\"term-hl\">Sintéticos a priori</span> (universais e ampliam o saber, base da ciência)."
             ]
           },
           {
@@ -600,12 +676,12 @@ STUDY_DATA.push({
         {
           question: "(Estilo ENEM) Ao formular a frase 'Penso, logo existo' (Cogito, ergo sum), René Descartes chegou à primeira verdade indubitável de sua filosofia. O caminho utilizado por ele para alcançar essa certeza consistiu em:<br>a) aceitar sem questionamento as verdades da tradição medieval.<br>b) confiar plenamente nas percepções sensoriais como fonte infalível de saber.<br>c) aplicar a dúvida metódica e radical a tudo que pudesse gerar incerteza, constatando que não se pode duvidar de que se está pensando.<br>d) adotar o método indutivo de Francis Bacon a partir de experimentos repetidos.<br>e) concluir, como David Hume, que o conhecimento deriva apenas do hábito.",
           answer: "c) aplicar a dúvida metódica e radical a tudo que pudesse gerar incerteza, constatando que não se pode duvidar de que se está pensando.",
-          steps: "<strong>1. Lembrar o Método Cartesiano:</strong><br>Descartes usa a <strong>dúvida metódica</strong> não para ficar no ceticismo, mas para filtrar qualquer opinião duvidosa (inclusive os sentidos).<br><br><strong>2. Chegar ao Cogito:</strong><br>Se eu duvido, eu penso; se eu penso, logo existo como coisa pensante.<br><br><strong>Gabarito: C</strong>"
+          steps: "<strong>1. Lembrar o Método Cartesiano:</strong><br>Descartes usa a <span class=\"term-hl\">dúvida metódica</span> não para ficar no ceticismo, mas para filtrar qualquer opinião duvidosa (inclusive os sentidos).<br><br><strong>2. Chegar ao Cogito:</strong><br>Se eu duvido, eu penso; se eu penso, logo existo como coisa pensante.<br><br><strong>Gabarito: C</strong>"
         },
         {
           question: "(Estilo ENEM) David Hume causou um forte impacto na filosofia moderna ao afirmar que a certeza de que 'o Sol nascerá amanhã' não decorre de uma demonstração lógica necessária, mas da repetição constante de experiências passadas. Segundo Hume, a ideia de causa e efeito fundamenta-se no(a):<br>a) existência de ideias inatas gravadas na mente humana desde o nascimento.<br>b) hábito (costume) psicológico gerado pela observação frequente de eventos.<br>c) iluminação divina que revela as leis eternas da física.<br>d) dedução matemática pura, independente de qualquer impressão sensorial.<br>e) distinção kantiana entre fenômeno e númeno.",
           answer: "b) hábito (costume) psicológico gerado pela observação frequente de eventos.",
-          steps: "<strong>1. Identificar o empirismo cético de Hume:</strong><br>Para Hume, questões de fato (como o nascer do Sol) admitem o contrário sem contradição lógica.<br><br><strong>2. Conectar ao conceito-chave:</strong><br>Acreditamos na relação de causa e efeito por força do <strong>hábito</strong> — tese que, segundo Kant, o 'despertou do sono dogmático'.<br><br><strong>Gabarito: B</strong>"
+          steps: "<strong>1. Identificar o empirismo cético de Hume:</strong><br>Para Hume, questões de fato (como o nascer do Sol) admitem o contrário sem contradição lógica.<br><br><strong>2. Conectar ao conceito-chave:</strong><br>Acreditamos na relação de causa e efeito por força do <span class=\"term-hl\">hábito</span>, tese que, segundo Kant, o 'despertou do sono dogmático'.<br><br><strong>Gabarito: B</strong>"
         }
       ],
       flashcards: [
@@ -649,17 +725,18 @@ STUDY_DATA.push({
     },
     {
       id: "filo-moderna-politica-etica",
-      title: "Filosofia Moderna: Política, Iluminismo e Ética",
+      title: "Iluminismo",
       mindmap: {
         rootTitle: "Política & Ética na Modernidade",
-        rootSub: "Maquiavel, Contratualistas, Montesquieu, Iluminismo, Dever Kantiano e Utilitarismo — os temas de humanas que mais caem no ENEM",
+        rootSub: "Maquiavel, Contratualistas, Montesquieu, Iluminismo, Dever Kantiano e Utilitarismo: os temas de humanas que mais caem no ENEM",
         nodes: [
           {
             title: "Maquiavel: O Nascimento da Política Moderna",
             tone: "tone-pink",
+            fullWidth: true,
             items: [
-              "<strong>Realismo Político (<em>O Príncipe</em>):</strong> Analisa a política como ela <em>é</em> na prática, e não como deveria ser idealmente — <strong>desvinculando a ética política da moral cristã</strong>.",
-              "<strong>Virtù × Fortuna:</strong> A <strong>Fortuna</strong> são as circunstâncias imprevisíveis (o acaso); a <strong>Virtù</strong> é a habilidade estratégica do governante de agir com firmeza e flexibilidade para conquistar e manter o poder."
+              "<strong>Realismo Político (<em>O Príncipe</em>):</strong> Analisa a política como ela <em>é</em> na prática, e não como deveria ser idealmente, <span class=\"term-hl\">desvinculando a ética política da moral cristã</span>.",
+              "<strong><span class=\"term-hl\">Virtù</span> × <span class=\"term-hl\">Fortuna</span>:</strong> A <span class=\"term-hl\">Fortuna</span> são as circunstâncias imprevisíveis (o acaso); a <span class=\"term-hl\">Virtù</span> é a habilidade estratégica do governante de agir com firmeza e flexibilidade para conquistar e manter o poder."
             ]
           },
           {
@@ -667,22 +744,23 @@ STUDY_DATA.push({
             tone: "tone-indigo",
             fullWidth: true,
             items: [
-              "<strong>Ideia Comum:</strong> O Estado não nasce por direito divino (como defendiam Bodin e Bossuet), mas de um <strong>Contrato Social</strong> firmado racionalmente entre indivíduos para sair do <em>Estado de Natureza</em>."
+              "<strong>Ideia Comum:</strong> O Estado não nasce por direito divino (como defendiam Bodin e Bossuet), mas de um <span class=\"term-hl\">Contrato Social</span> firmado racionalmente entre indivíduos para sair do <em>Estado de Natureza</em>."
             ],
             table: [
               ["Filósofo", "Estado de Natureza", "Contrato Social & Modelo de Estado"],
-              ["<strong>Thomas Hobbes</strong> (<em>Leviatã</em>)", "<em>'O homem é o lobo do homem'</em> — guerra de todos contra todos, medo e insegurança.", "Entrega da liberdade em troca de segurança ⇒ <strong>Estado Absolutista</strong> forte."],
-              ["<strong>John Locke</strong>", "Indivíduos já têm <strong>direitos naturais</strong> (vida, liberdade e propriedade), mas falta juiz imparcial.", "Contrato para proteger esses direitos ⇒ <strong>Estado Liberal</strong> (limitado por leis / Monarquia Constitucional)."],
-              ["<strong>Jean-Jacques Rousseau</strong>", "<em>'Bom selvagem'</em> — ser humano nasce livre e bom; a propriedade privada gera desigualdade.", "Contrato baseado na <strong>Vontade Geral</strong> ⇒ <strong>Estado Democrático</strong> (soberania popular)."]
+              ["<strong>Thomas Hobbes</strong> (<em>Leviatã</em>)", "'O homem é o lobo do homem': guerra de todos contra todos, medo e insegurança.", "Entrega da liberdade em troca de segurança ⇒ <span class=\"term-hl\">Estado Absolutista</span> forte."],
+              ["<strong>John Locke</strong>", "Indivíduos já têm <span class=\"term-hl\">direitos naturais</span> (vida, liberdade e propriedade), mas falta juiz imparcial.", "Contrato para proteger esses direitos ⇒ <span class=\"term-hl\">Estado Liberal</span> (limitado por leis / Monarquia Constitucional)."],
+              ["<strong>Jean-Jacques Rousseau</strong>", "'Bom selvagem': ser humano nasce livre e bom; a propriedade privada gera desigualdade.", "Contrato baseado na <span class=\"term-hl\">Vontade Geral</span> ⇒ <span class=\"term-hl\">Estado Democrático</span> (soberania popular)."]
             ]
           },
           {
             title: "Iluminismo: Montesquieu & Voltaire (Séc. XVIII)",
             tone: "tone-amber",
+            fullWidth: true,
             items: [
-              "<strong>Espírito Iluminista:</strong> Oposição ao Antigo Regime (absolutismo, privilégios estamentais e intolerância). Para Kant, é a <em>'saída do homem de sua minoridade'</em> pelo uso autônomo da razão.",
-              "<strong>Montesquieu (<em>Do Espírito das Leis</em>):</strong> <em>'É preciso que o poder limite o poder'</em>. Propõe a <strong>Separação dos 3 Poderes</strong> (Executivo, Legislativo e Judiciário) para impedir a tirania e garantir a liberdade.",
-              "<strong>Voltaire:</strong> Defensor ferrenho do <strong>Estado laico</strong>, da <strong>tolerância religiosa</strong>, da liberdade de expressão e do deísmo (crença racional em Deus sem dogmas eclesiásticos)."
+              "<strong>Espírito Iluminista:</strong> Oposição ao Antigo Regime (absolutismo, privilégios estamentais e intolerância). Para Kant, é a 'saída do homem de sua minoridade' pelo uso autônomo da razão.",
+              "<strong>Montesquieu (<em>Do Espírito das Leis</em>):</strong> 'É preciso que o poder limite o poder'. Propõe a <span class=\"term-hl\">Separação dos 3 Poderes</span> (Executivo, Legislativo e Judiciário) para impedir a tirania e garantir a liberdade.",
+              "<strong>Voltaire:</strong> Defensor ferrenho do <span class=\"term-hl\">Estado laico</span>, da <span class=\"term-hl\">tolerância religiosa</span>, da liberdade de expressão e do deísmo (crença racional em Deus sem dogmas eclesiásticos)."
             ]
           },
           {
@@ -691,8 +769,8 @@ STUDY_DATA.push({
             fullWidth: true,
             table: [
               ["Corrente Ética", "Filósofos", "Critério Moral & Exemplo"],
-              ["<strong>Deontologia (Ética do Dever)</strong>", "<strong>Immanuel Kant</strong>", "Importa a <strong>intenção racional</strong> e o dever universal (<strong>Imperativo Categórico</strong>: <em>'Não roube porque é errado'</em>, nunca trate pessoas como meios). Opõe-se ao <em>Imperativo Hipotético</em> (agir por interesse/medo)."],
-              ["<strong>Utilitarismo (Consequencialismo)</strong>", "<strong>Jeremy Bentham</strong> e <strong>John Stuart Mill</strong>", "Importa o <strong>resultado</strong>: produzir a maior quantidade de bem-estar para o maior número de pessoas.<br>• <em>Bentham:</em> cálculo quantitativo (pode gerar dilemas com direitos de minorias).<br>• <em>Stuart Mill:</em> utilitarismo <strong>qualitativo</strong> (prazeres intelectuais > físicos; defesa da liberdade)."]
+              ["<strong>Deontologia (Ética do Dever)</strong>", "<strong>Immanuel Kant</strong>", "Importa a <span class=\"term-hl\">intenção racional</span> e o dever universal (<span class=\"term-hl\">Imperativo Categórico</span>: 'Não roube porque é errado', nunca trate pessoas como meios). Opõe-se ao <em>Imperativo Hipotético</em> (agir por interesse/medo)."],
+              ["<strong>Utilitarismo (Consequencialismo)</strong>", "<strong>Jeremy Bentham</strong> e <strong>John Stuart Mill</strong>", "Importa o <span class=\"term-hl\">resultado</span>: produzir a maior quantidade de bem-estar para o maior número de pessoas.<br>• <em>Bentham:</em> cálculo quantitativo (pode gerar dilemas com direitos de minorias).<br>• <em>Stuart Mill:</em> utilitarismo <span class=\"term-hl\">qualitativo</span> (prazeres intelectuais > físicos; defesa da liberdade)."]
             ]
           }
         ]
@@ -706,7 +784,7 @@ STUDY_DATA.push({
         {
           question: "(Estilo ENEM) 'Não minta para não perder a confiança dos seus amigos' e 'Não minta porque a mentira não pode ser universalizada como lei moral'. De acordo com a ética de Immanuel Kant, essas duas frases exemplificam, respectivamente:<br>a) utilitarismo quantitativo e utilitarismo qualitativo.<br>b) imperativo hipotético (condicionado a um interesse) e imperativo categórico (dever universal em si mesmo).<br>c) virtù política e fortuna histórica.<br>d) contrato social e direito divino.<br>e) estado de natureza e vontade geral.",
           answer: "b) imperativo hipotético (condicionado a um interesse) e imperativo categórico (dever universal em si mesmo).",
-          steps: "<strong>1. Diferenciar os imperativos em Kant:</strong><br>• <em>Hipotético:</em> tem condição ('se quiser X, faça Y' — interesse ou medo).<br>• <em>Categórico:</em> vale por si mesmo, de modo universal e autônomo (é a verdadeira moralidade em Kant).<br><br><strong>Gabarito: B</strong>"
+          steps: "<strong>1. Diferenciar os imperativos em Kant:</strong><br>• <em>Hipotético:</em> tem condição ('se quiser X, faça Y', por interesse ou medo).<br>• <em>Categórico:</em> vale por si mesmo, de modo universal e autônomo (é a verdadeira moralidade em Kant).<br><br><strong>Gabarito: B</strong>"
         }
       ],
       flashcards: [
@@ -758,18 +836,20 @@ STUDY_DATA.push({
           {
             title: "Friedrich Nietzsche: Crítica à Moral & Transvaloração",
             tone: "tone-pink",
+            fullWidth: true,
             items: [
               "<strong>Apolíneo × Dionisíaco:</strong> A filosofia ocidental (desde Sócrates) reprimiu o lado <em>dionisíaco</em> (instinto, paixão, vida) em nome da razão fria (<em>apolíneo</em>).",
               "<strong>Genealogia & Moral do Senhor vs. Escravo:</strong> A verdade e a moral são construções históricas. A <em>moral do senhor</em> afirma a vida e a potência; a <em>moral do escravo</em> (associada ao ressentimento e à negação dos instintos) cria um 'além' para negar este mundo.",
-              "<strong>'Deus está morto' & Super-homem (<em>Übermensch</em>):</strong> Simboliza o fim dos valores absolutos tradicionais, abrindo espaço para a <strong>transvaloração dos valores</strong> — dizer sim à vida como critério ético."
+              "<strong>'Deus está morto' & Super-homem (<em>Übermensch</em>):</strong> Simboliza o fim dos valores absolutos tradicionais, abrindo espaço para a <span class=\"term-hl\">transvaloração dos valores</span>, dizendo sim à vida como critério ético."
             ]
           },
           {
             title: "Escola de Frankfurt & Michel Foucault (Poder e Cultura)",
             tone: "tone-amber",
+            fullWidth: true,
             items: [
-              "<strong>Escola de Frankfurt (Adorno, Horkheimer, Benjamin, Marcuse):</strong> Em <em>Dialética do Esclarecimento</em>, criticam a <strong>Razão Instrumental</strong> (a razão moderna, em vez de libertar, serviu para dominar pessoas e natureza) e a <strong>Indústria Cultural</strong> (transformação da arte em mercadoria padronizada para controle e alienação das massas).",
-              "<strong>Michel Foucault (Microfísica do Poder & Biopoder):</strong> A verdade é historicamente produzida por <strong>relações de poder</strong>. O poder não está só no Estado, mas circula em instituições disciplinares (<em>escolas, presídios, hospitais, quartéis</em>) que moldam <strong>corpos dóceis</strong> e úteis ao capitalismo, culminando no <strong>Biopoder</strong> (controle da vida e das populações) — onde há poder, há sempre possibilidade de resistência."
+              "<strong>Escola de Frankfurt (Adorno, Horkheimer, Benjamin, Marcuse):</strong> Em <em>Dialética do Esclarecimento</em>, criticam a <span class=\"term-hl\">Razão Instrumental</span> (a razão moderna, em vez de libertar, serviu para dominar pessoas e natureza) e a <span class=\"term-hl\">Indústria Cultural</span> (transformação da arte em mercadoria padronizada para controle e alienação das massas).",
+              "<strong>Michel Foucault (Microfísica do Poder & Biopoder):</strong> A verdade é historicamente produzida por <span class=\"term-hl\">relações de poder</span>. O poder não está só no Estado, mas circula em instituições disciplinares (<em>escolas, presídios, hospitais, quartéis</em>) que moldam <span class=\"term-hl\">corpos dóceis</span> e úteis ao capitalismo, culminando no <span class=\"term-hl\">Biopoder</span> (controle da vida e das populações), onde há sempre possibilidade de resistência."
             ]
           },
           {
@@ -778,9 +858,9 @@ STUDY_DATA.push({
             fullWidth: true,
             table: [
               ["Corrente / Filósofo", "Critério Científico", "Ideia Principal no ENEM"],
-              ["<strong>Círculo de Viena</strong> (Neopositivismo)", "<strong>Verificabilidade</strong>", "Influenciados por Wittgenstein, só é ciência o que pode ser verificado empiricamente (fim da metafísica)."],
-              ["<strong>Karl Popper</strong> (Racionalismo Crítico)", "<strong>Falseabilidade</strong>", "Critica a indução (<em>'ver só cisnes brancos não prova que todos sejam brancos'</em>). Uma teoria só é científica se puder ser <strong>testada e refutada</strong>; toda ciência é provisória."],
-              ["<strong>Thomas Kuhn</strong> (Historicismo Científico)", "<strong>Paradigmas</strong>", "A ciência não evolui em linha reta, mas por <strong>Revoluções Científicas</strong>: quando anomalias geram crise, um paradigma (ex.: geocentrismo) é substituído por outro (heliocentrismo)."]
+              ["<strong>Círculo de Viena</strong> (Neopositivismo)", "<span class=\"term-hl\">Verificabilidade</span>", "Influenciados por Wittgenstein, só é ciência o que pode ser verificado empiricamente (fim da metafísica)."],
+              ["<strong>Karl Popper</strong> (Racionalismo Crítico)", "<span class=\"term-hl\">Falseabilidade</span>", "Critica a indução ('ver só cisnes brancos não prova que todos sejam brancos'). Uma teoria só é científica se puder ser <span class=\"term-hl\">testada e refutada</span>; toda ciência é provisória."],
+              ["<strong>Thomas Kuhn</strong> (Historicismo Científico)", "<span class=\"term-hl\">Paradigmas</span>", "A ciência não evolui em linha reta, mas por <span class=\"term-hl\">Revoluções Científicas</span>: quando anomalias geram crise, um paradigma (ex.: geocentrismo) é substituído por outro (heliocentrismo)."]
             ]
           },
           {
@@ -802,7 +882,7 @@ STUDY_DATA.push({
         {
           question: "(Estilo ENEM) Para Karl Popper, o critério que distingue uma teoria científica de uma afirmação não científica não é a possibilidade de confirmá-la infinitas vezes por indução, mas a sua:<br>a) concordância com os dogmas religiosos da época.<br>b) falseabilidade (falsificabilidade), isto é, a possibilidade de ser submetida a testes que possam eventualmente refutá-la.<br>c) capacidade de agradar à maioria da população pela indústria cultural.<br>d) permanência imutável como verdade definitiva e eterna.<br>e) origem exclusiva na intuição pura sem contato com experimentos.",
           answer: "b) falseabilidade (falsificabilidade), isto é, a possibilidade de ser submetida a testes que possam eventualmente refutá-la.",
-          steps: "<strong>1. Diferenciar Neopositivismo e Popper:</strong><br>O Círculo de Viena usava a <em>verificabilidade</em>; Popper mostrou que mil cisnes brancos não provam a regra, mas um único cisne negro a derruba — por isso o critério é a <strong>falseabilidade</strong>.<br><br><strong>Gabarito: B</strong>"
+          steps: "<strong>1. Diferenciar Neopositivismo e Popper:</strong><br>O Círculo de Viena usava a <em>verificabilidade</em>; Popper mostrou que mil cisnes brancos não provam a regra, mas um único cisne negro a derruba, por isso o critério é a <span class=\"term-hl\">falseabilidade</span>.<br><br><strong>Gabarito: B</strong>"
         }
       ],
       flashcards: [
@@ -846,7 +926,7 @@ STUDY_DATA.push({
     },
     {
       id: "filo-contemp-existencia-etica",
-      title: "Filosofia Contemporânea: Existencialismo, Habermas, Rawls e Jonas",
+      title: "Existencialismo",
       mindmap: {
         rootTitle: "Existência, Diálogo, Justiça & Bioética",
         rootSub: "Liberdade e responsabilidade no Existencialismo, democracia comunicativa em Habermas, justiça em Rawls e ética ambiental em Hans Jonas",
@@ -854,18 +934,20 @@ STUDY_DATA.push({
           {
             title: "Fenomenologia (Husserl & Merleau-Ponty)",
             tone: "tone-lilac",
+            fullWidth: true,
             items: [
-              "<strong>Edmund Husserl:</strong> Propõe a <em>Epoché</em> (suspensão de juízos prévios) e a <strong>intencionalidade</strong>: toda consciência é sempre 'consciência de algo', superando a separação rígida entre sujeito e objeto.",
-              "<strong>Maurice Merleau-Ponty:</strong> Critica o dualismo cartesiano (alma × corpo). O <strong>corpo</strong> é nossa 'consciência encarnada' e abertura perceptiva para o mundo; a liberdade humana é real, mas sempre <em>condicionada</em> pela nossa situação concreta."
+              "<strong>Edmund Husserl:</strong> Propõe a <em>Epoché</em> (suspensão de juízos prévios) e a <span class=\"term-hl\">intencionalidade</span>: toda consciência é sempre 'consciência de algo', superando a separação rígida entre sujeito e objeto.",
+              "<strong>Maurice Merleau-Ponty:</strong> Critica o dualismo cartesiano (alma × corpo). O <span class=\"term-hl\">corpo</span> é nossa 'consciência encarnada' e abertura perceptiva para o mundo; a liberdade humana é real, mas sempre <em>condicionada</em> pela nossa situação concreta."
             ]
           },
           {
             title: "Existencialismo (Kierkegaard, Heidegger e Sartre)",
             tone: "tone-pink",
+            fullWidth: true,
             items: [
-              "<strong>Precursores:</strong> <strong>Kierkegaard</strong> (angústia diante da liberdade e 'salto de fé') e <strong>Heidegger</strong> (o ser humano como <em>Dasein</em> — 'Ser-aí' — e <em>Ser-para-a-morte</em> que busca vida autêntica).",
-              "<strong>Jean-Paul Sartre (O Mais Cobrado!):</strong> <em>'A existência precede a essência'</em> — não nascemos com um destino pronto; nós nos construímos por nossas escolhas.",
-              "<strong>Liberdade, Angústia e Má-Fé:</strong> <em>'O homem está condenado a ser livre'</em>. Somos totalmente responsáveis pelo que fazemos de nós mesmos; fugir dessa responsabilidade culpando terceiros ou o destino é cair na <strong>má-fé</strong>."
+              "<strong>Precursores:</strong> <strong>Kierkegaard</strong> (angústia diante da liberdade e 'salto de fé') e <strong>Heidegger</strong> (o ser humano como <em>Dasein</em>, 'Ser-aí', e <em>Ser-para-a-morte</em> que busca vida autêntica).",
+              "<strong>Jean-Paul Sartre (O Mais Cobrado!):</strong> 'A existência precede a essência': não nascemos com um destino pronto; nós nos construímos por nossas escolhas.",
+              "<strong>Liberdade, Angústia e Má-Fé:</strong> 'O homem está condenado a ser livre'. Somos totalmente responsáveis pelo que fazemos de nós mesmos; fugir dessa responsabilidade culpando terceiros ou o destino é cair na <span class=\"term-hl\">má-fé</span>."
             ]
           },
           {
@@ -874,9 +956,9 @@ STUDY_DATA.push({
             fullWidth: true,
             table: [
               ["Filósofo", "Conceito Central", "Aplicação Direta no ENEM e na Redação"],
-              ["<strong>Jürgen Habermas</strong>", "<strong>Agir Comunicativo</strong> & <strong>Esfera Pública</strong>", "Opõe-se à colonização da vida pela razão instrumental. A democracia fortalece-se pelo diálogo racional livre e pela construção de <strong>consensos</strong> na esfera pública."],
-              ["<strong>John Rawls</strong>", "<strong>Justiça como Equidade</strong> & <strong>Véu da Ignorância</strong>", "Crítica ao utilitarismo. Na posição originária (sem saber sua classe, gênero ou talentos), escolheríamos leis justas: máxima liberdade igual para todos e desigualdades só aceitas se <strong>beneficiarem os menos favorecidos</strong> (<em>maxmin</em>)."],
-              ["<strong>Hans Jonas</strong>", "<strong>Princípio da Responsabilidade</strong> (Bioética)", "Crítica à tecnocracia irresponsável: <em>'Age de modo que os efeitos de tua ação sejam compatíveis com a permanência de uma vida humana autêntica'</em> — ética voltada à <strong>natureza e às gerações futuras</strong>."]
+              ["<strong>Jürgen Habermas</strong>", "<span class=\"term-hl\">Agir Comunicativo</span> & <span class=\"term-hl\">Esfera Pública</span>", "Opõe-se à colonização da vida pela razão instrumental. A democracia fortalece-se pelo diálogo racional livre e pela construção de <span class=\"term-hl\">consensos</span> na esfera pública."],
+              ["<strong>John Rawls</strong>", "<span class=\"term-hl\">Justiça como Equidade</span> & <span class=\"term-hl\">Véu da Ignorância</span>", "Crítica ao utilitarismo. Na posição originária (sem saber sua classe, gênero ou talentos), escolheríamos leis justas: máxima liberdade igual para todos e desigualdades só aceitas se <span class=\"term-hl\">beneficiarem os menos favorecidos</span> (<em>maxmin</em>)."],
+              ["<strong>Hans Jonas</strong>", "<span class=\"term-hl\">Princípio da Responsabilidade</span> (Bioética)", "Crítica à tecnocracia irresponsável: 'Age de modo que os efeitos de tua ação sejam compatíveis com a permanência de uma vida humana autêntica', uma ética voltada à <span class=\"term-hl\">natureza e às gerações futuras</span>."]
             ]
           }
         ]
@@ -885,12 +967,12 @@ STUDY_DATA.push({
         {
           question: "(Estilo ENEM) Ao afirmar que 'a existência precede a essência' e que 'o homem está condenado a ser livre', Jean-Paul Sartre expressa uma concepção filosófica segundo a qual:<br>a) o caráter de cada indivíduo é inteiramente determinado pela genética e pelo destino.<br>b) não existe uma natureza humana fixa anterior às escolhas; o sujeito define quem é por meio de suas ações e é plenamente responsável por elas.<br>c) a liberdade humana só existe quando o indivíduo renuncia às próprias decisões em favor do Estado.<br>d) a essência humana existe primeiro no Mundo das Ideias antes do nascimento do corpo.<br>e) a angústia desaparece assim que aceitamos o determinismo absoluto da natureza.",
           answer: "b) não existe uma natureza humana fixa anterior às escolhas; o sujeito define quem é por meio de suas ações e é plenamente responsável por elas.",
-          steps: "<strong>1. Interpretar o lema existencialista:</strong><br>Primeiro existimos no mundo; depois, por meio de nossas escolhas livres, construímos nossa essência (identidade).<br><br><strong>2. Conectar à responsabilidade:</strong><br>Não há desculpas externas — tentar se isentar da própria liberdade é o que Sartre chama de <strong>má-fé</strong>.<br><br><strong>Gabarito: B</strong>"
+          steps: "<strong>1. Interpretar o lema existencialista:</strong><br>Primeiro existimos no mundo; depois, por meio de nossas escolhas livres, construímos nossa essência (identidade).<br><br><strong>2. Conectar à responsabilidade:</strong><br>Não há desculpas externas: tentar se isentar da própria liberdade é o que Sartre chama de <span class=\"term-hl\">má-fé</span>.<br><br><strong>Gabarito: B</strong>"
         },
         {
           question: "(Estilo ENEM) Em 'Uma Teoria da Justiça', John Rawls propõe o experimento mental do 'Véu da Ignorância', no qual indivíduos escolhem as regras da sociedade sem saber qual posição social, econômica ou pessoal ocuparão nela. O objetivo desse recurso filosófico é:<br>a) garantir que os grupos mais ricos mantenham seus privilégios históricos.<br>b) assegurar imparcialidade na escolha de princípios de justiça, protegendo os menos favorecidos (equidade).<br>c) defender o utilitarismo quantitativo, sacrificando minorias pelo bem-estar da maioria.<br>d) eliminar a necessidade de leis e instituições democráticas.<br>e) subordinar a política moderna à autoridade religiosa medieval.",
           answer: "b) assegurar imparcialidade na escolha de princípios de justiça, protegendo os menos favorecidos (equidade).",
-          steps: "<strong>1. Entender o Véu da Ignorância:</strong><br>Sem saber se nascerá rico ou pobre, qualquer pessoa racional cria regras justas que protejam a liberdade de todos e amparem os mais vulneráveis (<strong>princípio maxmin / equidade</strong>).<br><br><strong>Gabarito: B</strong>"
+          steps: "<strong>1. Entender o Véu da Ignorância:</strong><br>Sem saber se nascerá rico ou pobre, qualquer pessoa racional cria regras justas que protejam a liberdade de todos e amparem os mais vulneráveis (<span class=\"term-hl\">princípio maxmin / equidade</span>).<br><br><strong>Gabarito: B</strong>"
         }
       ],
       flashcards: [

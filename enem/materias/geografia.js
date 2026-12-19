@@ -142,18 +142,18 @@ STUDY_DATA.push({
             title: "1. Rosa dos Ventos & Direção",
             tone: "tone-lilac",
             items: [
-              "<strong>Oriental</strong> = Leste (Nascente) | <strong>Ocidental</strong> = Oeste (Poente).",
-              "<strong>Setentrional / Boreal</strong> = Norte | <strong>Meridional / Austral</strong> = Sul.",
-              "Desenhe a cruz no rascunho e alinhe a seta do veículo antes de definir esquerda/direita."
+              "<strong>Eixo horizontal (Leste / Oeste):</strong> Oriental = Leste <span class='term-hl'>(Nascente)</span> | Ocidental = Oeste <span class='term-hl'>(Poente)</span>.",
+              "<strong>Eixo vertical (Norte / Sul):</strong> Setentrional / Boreal = Norte | Meridional / Austral = Sul.",
+              "Dica p/ prova: Desenha a cruz (Norte em cima, Sul em baixo, Leste à direita, Oeste à esquerda) e gira a seta do veículo para o sentido do movimento antes de decidir esquerda ou direita."
             ]
           },
           {
             title: "2. Eixo Leste–Oeste (Horário)",
             tone: "tone-amber",
             items: [
-              "<strong>Manhã (antes das 12h):</strong> Sol está no lado <strong>Leste</strong>.",
-              "<strong>Meio-dia (12h):</strong> Sol no ponto mais alto (zênite).",
-              "<strong>Tarde (após as 12h):</strong> Sol caminha para o lado <strong>Oeste</strong>."
+              "<strong>Manhã (antes das 12h):</strong> Sol está no lado <strong><span class='term-hl'>Leste</span></strong>.",
+              "<strong>Meio-dia (12h):</strong> Sol no ponto mais alto <strong>(zênite)</strong>.",
+              "<strong>Tarde (após as 12h):</strong> Sol caminha para o lado <strong><span class='term-hl'>Oeste</span></strong>."
             ]
           },
           {
@@ -161,7 +161,7 @@ STUDY_DATA.push({
             tone: "tone-pink",
             items: [
               "O Sol incide perpendicularmente apenas entre os <strong>Trópicos (23°27' N e 23°27' S)</strong>.",
-              "<strong>Abaixo de 23°27' S (ex: Paraná 25° S, RS, SC):</strong> O Sol está <strong>sempre ao Norte</strong> o ano inteiro!",
+              "<strong>Abaixo de 23°27' S</strong> (ex: Paraná 25° S, RS, SC): O Sol está <strong>sempre ao Norte</strong> o ano inteiro!",
               "<strong>Acima de 23°27' N (ex: EUA, Europa):</strong> O Sol está <strong>sempre ao Sul</strong> o ano inteiro!"
             ]
           },
@@ -255,10 +255,11 @@ STUDY_DATA.push({
           {
             title: "Coordenadas Geográficas (Latitude & Longitude)",
             tone: "tone-lilac",
+            fullWidth: true,
             items: [
-              "<strong>Latitude (Paralelos):</strong> Distância em graus a partir da <strong>Linha do Equador (0°)</strong>, variando de <strong>0° a 90°</strong> para Norte (Setentrional/Boreal) ou Sul (Meridional/Austral). Paralelos notáveis: <em>Trópicos (23°27')</em> e <em>Círculos Polares (66°33')</em>.",
-              "<strong>Longitude (Meridianos):</strong> Distância em graus a partir do <strong>Meridiano de Greenwich (0°)</strong>, variando de <strong>0° a 180°</strong> para Leste (Oriental) ou Oeste (Ocidental). É a base para o cálculo dos <strong>fusos horários</strong>.",
-              "<strong>Leitura de Quadrantes:</strong> Se os valores de latitude crescem para baixo, estamos no <strong>Hemisfério Sul</strong>; se os valores de longitude crescem para a esquerda, estamos no <strong>Hemisfério Oeste</strong>."
+              "<strong>Latitude (Paralelos):</strong> Distância em graus a partir da <strong><span class='term-hl'>Linha do Equador (0°)</span></strong>, variando de <strong>0° a 90°</strong> para Norte (Setentrional/Boreal) ou Sul (Meridional/Austral). Paralelos notáveis: <em>Trópicos (23°27')</em> e <em>Círculos Polares (66°33')</em>.",
+              "<strong>Longitude (Meridianos):</strong> Distância em graus a partir do <strong><span class='term-hl'>Meridiano de Greenwich (0°)</span></strong>, variando de <strong>0° a 180°</strong> para Leste (Oriental) ou Oeste (Ocidental). É a base para o cálculo dos <strong>fusos horários</strong>.",
+              "<strong>Leitura de Quadrantes:</strong> Se os valores de latitude crescem para baixo, estamos no <strong><span class='term-hl'>Hemisfério Sul</span></strong>; se os valores de longitude crescem para a esquerda, estamos no <strong>Hemisfério Oeste</strong>."
             ]
           },
           {

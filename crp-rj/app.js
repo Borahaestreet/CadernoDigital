@@ -249,7 +249,7 @@ const STUDY_TOPICS = [
     moduleTitle: 'Módulo I • Geral 03',
     shortTitle: 'Conselhos & Cadastro',
     subtitle: 'Leis 4.119/62 e 5.766/71, Decreto 79.822/77, Inscrições e Documentos CFP',
-    discipline: 'Legislação Institucional (Parte 1)',
+    discipline: 'Legislação Institucional',
     level: 'Foco Agente Administrativo',
     estimatedTime: '60 min de leitura ativa',
     fgvWeight: 'Altíssima incidência (Rotinas de registro, competências e resoluções)',

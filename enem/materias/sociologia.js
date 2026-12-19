@@ -11,7 +11,7 @@ STUDY_DATA.push({
   topics: [
     {
       id: "soc-classicos",
-      title: "Teoria da Sociologia: Comte, Durkheim, Marx e Weber",
+      title: "Introdução: clássicos da sociologia",
       mindmap: {
         rootTitle: "Fundamentos da Sociologia",
         rootSub: "O nascimento das Ciências Sociais no século XIX e as três grandes matrizes clássicas (Durkheim, Marx e Weber)",
@@ -115,7 +115,7 @@ STUDY_DATA.push({
     },
     {
       id: "soc-trabalho-producao",
-      title: "Trabalho, Modelos de Produção e Globalização",
+      title: "Modelos de Produção",
       mindmap: {
         rootTitle: "Trabalho, Produção & Globalização",
         rootSub: "Do Taylorismo e Fordismo à Acumulação Flexível, Indústria 4.0, precarização e desigualdades no mundo globalizado",
@@ -123,6 +123,7 @@ STUDY_DATA.push({
           {
             title: "Capitalismo, Globalização & Divisão do Trabalho",
             tone: "tone-lilac",
+            fullWidth: true,
             items: [
               "<strong>Fases do Capitalismo:</strong> Comercial (sécs. XV–XVIII) → Industrial (sécs. XVIII–XIX) → Financeiro (séc. XX) → Global/Informacional (séc. XXI).",
               "<strong>Globalização (Bauman & Harvey):</strong> Integração econômica, tecnológica e cultural com <strong>compressão do tempo-espaço</strong> (David Harvey) e relações instáveis na <strong>Modernidade Líquida</strong> (Zygmunt Bauman). Contraditória: amplia conectividade, mas aprofunda desigualdades.",
@@ -153,6 +154,7 @@ STUDY_DATA.push({
           {
             title: "Emprego, Desemprego & Precarização no Brasil",
             tone: "tone-amber",
+            fullWidth: true,
             items: [
               "<strong>Tipos de Desemprego:</strong> <em>Friccional</em> (transição entre empregos), <em>Cíclico/Conjuntural</em> (crises econômicas), <strong>Estrutural</strong> (substituição por máquinas/IA) e <em>Disfarçado</em> (subemprego/informalidade).",
               "<strong>Precarização Contemporânea:</strong> Perda de vínculos formais e proteção (CLT) via terceirização, <em>pejotização</em> e <strong>uberização</strong> (<em>gig economy</em> — entregadores e motoristas de apps sem direitos trabalhistas).",
@@ -214,7 +216,7 @@ STUDY_DATA.push({
     },
     {
       id: "soc-poder-estado-cidadania",
-      title: "Poder, Estado, Direitos Humanos e Constituição de 1988",
+      title: "Estado e Poder",
       mindmap: {
         rootTitle: "Estado, Cidadania & Direitos Humanos",
         rootSub: "Conceitos de Ciência Política, gerações de Direitos Humanos, Totalitarismo e a estrutura da Constituição Cidadã de 1988",
@@ -307,7 +309,7 @@ STUDY_DATA.push({
     },
     {
       id: "soc-brasil-interpretes",
-      title: "Sociologia do Brasil: Intérpretes da Formação Nacional",
+      title: "Sociologia do Brasil",
       mindmap: {
         rootTitle: "Pensamento Social Brasileiro",
         rootSub: "As grandes interpretações sobre identidade, herança colonial, racismo e Estado no Brasil — presença garantida no ENEM",
@@ -380,7 +382,7 @@ STUDY_DATA.push({
     },
     {
       id: "soc-cultura-bourdieu-educacao",
-      title: "Cultura, Antropologia, Pierre Bourdieu e Educação",
+      title: "Cultura e Educação",
       mindmap: {
         rootTitle: "Cultura, Poder Simbólico & Educação",
         rootSub: "Antropologia, Patrimônio Cultural, Etnocentrismo × Relativismo, teoria da reprodução de Bourdieu e pedagogia de Paulo Freire",
@@ -406,6 +408,7 @@ STUDY_DATA.push({
           {
             title: "Sociologia da Educação & Paulo Freire",
             tone: "tone-emerald",
+            fullWidth: true,
             items: [
               "<strong>Olhares sobre a Escola:</strong> <em>Durkheim</em> (socialização moral e coesão), <em>Althusser</em> (Aparelho Ideológico do Estado), <em>Bourdieu</em> (reprodução de desigualdades via capital cultural).",
               "<strong>Paulo Freire (Pedagogia Crítica):</strong><br>• <em>Crítica à Educação Bancária:</em> trata o aluno como 'recipiente vazio' onde o professor apenas deposita informações, gerando passividade.<br>• <em>Educação Libertadora:</em> processo <strong>dialógico</strong> que parte da realidade do estudante para formar consciência crítica e cidadania ativa."
@@ -466,7 +469,7 @@ STUDY_DATA.push({
     },
     {
       id: "soc-desigualdades-movimentos",
-      title: "Desigualdades, Violência, Raça, Gênero e Movimentos Sociais",
+      title: "Violência e Desigualdade",
       mindmap: {
         rootTitle: "Desigualdades & Lutas por Direitos",
         rootSub: "Estratificação, tipos de violência, racismo estrutural, feminismo interseccional, movimentos sociais, questão agrária e indígena",
@@ -492,6 +495,7 @@ STUDY_DATA.push({
           {
             title: "Movimentos Sociais, Questão Agrária & Questão Indígena",
             tone: "tone-emerald",
+            fullWidth: true,
             items: [
               "<strong>Movimentos Sociais:</strong> Ações coletivas organizadas por direitos e cidadania. Podem ser <em>Clássicos</em> (sindicatos/operários) ou <em>Novos</em> (feminismo, ambientalismo, LGBTQIAPN+); <em>Estruturais</em> (longo prazo, ex.: MST, Movimento Negro) ou <em>Conjunturais</em> (pontuais, ex.: Diretas Já, Caras Pintadas).",
               "<strong>Questão Agrária no Brasil:</strong> Herança das Sesmarias (1530) e da <strong>Lei de Terras (1850)</strong> (terra só por compra, barrando ex-escravizados e pobres). Alta concentração fundiária motivou as Ligas Camponesas e o <strong>MST</strong> (luta pela reforma agrária, função social da terra — Art. 184 CF/88 — e agroecologia).",
@@ -553,7 +557,7 @@ STUDY_DATA.push({
     },
     {
       id: "soc-temas-contemporaneos",
-      title: "Temas Contemporâneos: LGBTQIAPN+, Ambiente, Religião e Cidades",
+      title: "Temas Contemporâneos",
       mindmap: {
         rootTitle: "Sociologia Contemporânea",
         rootSub: "Diversidade sexual e de gênero, sociedade de risco e justiça ambiental, sociologia da religião e vida nas metrópoles",

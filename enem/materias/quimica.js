@@ -8,63 +8,163 @@ STUDY_DATA.push({
   icon: "🧪",
   accent: "#3B7A9E",
   accentBg: "#DCEBF2",
-  topics: [{
+  topics: [
+    {
+      id: "qui-lembrando-formulas",
+      title: "Lembrando: Fórmulas e Nomes Químicos",
+      mindmap: {
+        rootTitle: "Lembrando: Fórmulas e Nomes Químicos",
+        rootSub: "Como identificar elementos pelas letras maiúsculas, interpretar coeficientes e índices numéricos e reconhecer famílias químicas nos nomes por extenso",
+        nodes: [
+          {
+            title: "1. Letras Maiúsculas e Minúsculas na Fórmula",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Início de cada símbolo:</strong> Cada <span class=\"term-hl\">letra maiúscula</span> marca o começo de um novo <span class=\"term-hl\">elemento químico</span> na fórmula.",
+              "<strong>Letra minúscula colada:</strong> Quando uma <span class=\"term-hl\">letra minúscula</span> aparece logo após uma maiúscula, ambas pertencem ao <span class=\"term-hl\">mesmo símbolo</span>.",
+              "<strong>Comparação direta:</strong> Em <span class=\"term-hl\">Co</span> há apenas um elemento (<span class=\"term-hl\">cobalto</span>), pois o <em>o</em> é minúsculo; já em <span class=\"term-hl\">CO</span> existem dois elementos distintos (<span class=\"term-hl\">carbono</span> e <span class=\"term-hl\">oxigênio</span>), pois há duas maiúsculas."
+            ]
+          },
+          {
+            title: "2. Coeficiente (Frente) vs. Índice (Subscrito)",
+            tone: "tone-emerald",
+            items: [
+              "<strong><span class=\"term-hl\">Coeficiente estequiométrico</span>:</strong> Número grande colocado antes da fórmula inteira, indicando quantas <span class=\"term-hl\">unidades/moléculas</span> participam. Em <span class=\"term-hl\">2NH₃</span>, o <span class=\"term-hl\">2</span> indica duas moléculas de <span class=\"term-hl\">amônia</span>.",
+              "<strong><span class=\"term-hl\">Índice</span>:</strong> Número pequeno logo após o símbolo de um elemento, indicando quantos <span class=\"term-hl\">átomos</span> daquele elemento há em cada unidade. Em <span class=\"term-hl\">NH₃</span>, o <span class=\"term-hl\">3</span> indica três átomos de <span class=\"term-hl\">hidrogênio</span>.",
+              "<strong>Ausência de número:</strong> Quando não há número subscrito ao lado do símbolo, a quantidade vale <span class=\"term-hl\">1</span> átomo (como o <span class=\"term-hl\">N</span> em <span class=\"term-hl\">NH₃</span>)."
+            ],
+            formula: "Total de átomos de um elemento na expressão = <span class=\"term-hl\">Coeficiente × Índice</span>"
+          },
+          {
+            title: "3. Como Decifrar Nomes Químicos por Extenso",
+            tone: "tone-amber",
+            items: [
+              "<strong>Divisão da nomenclatura:</strong> Separe mentalmente a <span class=\"term-hl\">função/família química</span> (parte inicial) do elemento ou grupo que vem após a preposição <span class=\"term-hl\">de</span>.",
+              "<strong>Família <span class=\"term-hl\">óxido</span>:</strong> Indica a presença de <span class=\"term-hl\">oxigênio (O)</span> combinado a outro elemento. Exemplo: <span class=\"term-hl\">óxido de cálcio (CaO)</span> reúne <span class=\"term-hl\">cálcio</span> e <span class=\"term-hl\">oxigênio</span>.",
+              "<strong>Família <span class=\"term-hl\">carbonato</span>:</strong> Indica o agrupamento <span class=\"term-hl\">carbono + oxigênio (CO₃)</span> ligado ao elemento seguinte. Exemplos: <span class=\"term-hl\">carbonato de cálcio (CaCO₃)</span> tem <span class=\"term-hl\">Ca</span>, <span class=\"term-hl\">C</span> e <span class=\"term-hl\">O</span>; <span class=\"term-hl\">carbonato de sódio (Na₂CO₃)</span> tem <span class=\"term-hl\">Na</span>, <span class=\"term-hl\">C</span> e <span class=\"term-hl\">O</span>."
+            ]
+          },
+          {
+            title: "4. Esquema Visual: Anatomia da Fórmula e Leitura do Nome",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 185' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='177' rx='12' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.5'/><rect x='16' y='12' width='648' height='22' rx='7' fill='#ECE3F5'/><text x='340' y='27' text-anchor='middle' font-size='11' font-weight='800' fill='#5E4387'>Leitura Rápida de Fórmulas e Nomenclatura Química</text><rect x='20' y='46' width='310' height='122' rx='9' fill='#FFFFFF' stroke='#7B5EA7' stroke-width='1.4'/><text x='175' y='65' text-anchor='middle' font-size='10.5' font-weight='800' fill='#5E4387'>Na Fórmula: 2 NH₃</text><text x='64' y='105' text-anchor='middle' font-size='22' font-weight='800' fill='#AD2163'>2</text><text x='64' y='126' text-anchor='middle' font-size='8.5' font-weight='800' fill='#AD2163'>Coeficiente</text><text x='64' y='139' text-anchor='middle' font-size='8' font-weight='700' fill='#35234A'>(2 moléculas)</text><text x='136' y='105' text-anchor='middle' font-size='22' font-weight='800' fill='#3D47A8'>N</text><text x='136' y='126' text-anchor='middle' font-size='8.5' font-weight='800' fill='#3D47A8'>1 Nitrogênio</text><text x='136' y='139' text-anchor='middle' font-size='8' font-weight='700' fill='#35234A'>(sem índice = 1)</text><text x='216' y='105' text-anchor='middle' font-size='22' font-weight='800' fill='#047857'>H</text><text x='240' y='112' text-anchor='middle' font-size='14' font-weight='800' fill='#8A5A0A'>3</text><text x='244' y='128' text-anchor='middle' font-size='8.5' font-weight='800' fill='#8A5A0A'>Índice (3 H)</text><text x='244' y='141' text-anchor='middle' font-size='8' font-weight='700' fill='#35234A'>Total: 6 H e 2 N</text><rect x='350' y='46' width='310' height='122' rx='9' fill='#FFFFFF' stroke='#059669' stroke-width='1.4'/><text x='505' y='65' text-anchor='middle' font-size='10.5' font-weight='800' fill='#047857'>No Nome por Extenso</text><rect x='366' y='78' width='278' height='36' rx='7' fill='#FAEECD' stroke='#D97706' stroke-width='1.1'/><text x='505' y='94' text-anchor='middle' font-size='9.5' font-weight='800' fill='#8A5A0A'>Óxido de X → X + Oxigênio (O)</text><text x='505' y='107' text-anchor='middle' font-size='8.5' font-weight='700' fill='#35234A'>Ex.: óxido de cálcio (CaO) = Ca + O</text><rect x='366' y='122' width='278' height='36' rx='7' fill='#E3F7EF' stroke='#059669' stroke-width='1.1'/><text x='505' y='138' text-anchor='middle' font-size='9.5' font-weight='800' fill='#047857'>Carbonato de X → X + Carbono (C) + Oxigênio (O)</text><text x='505' y='151' text-anchor='middle' font-size='8.5' font-weight='700' fill='#35234A'>Ex.: carbonato de sódio (Na₂CO₃) = Na, C e O</text></svg></div>"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Ao analisar a fórmula química do carbonato de cálcio (CaCO₃) e do cobalto metálico (Co) em um rótulo de laboratório, um estudante precisa identificar corretamente os elementos químicos presentes em cada representação. Com base na leitura de símbolos e fórmulas químicas, conclui-se que:<br>a) Co representa dois elementos diferentes (carbono e oxigênio), enquanto CaCO₃ possui apenas dois elementos.<br>b) Co representa um único elemento químico (cobalto), enquanto CaCO₃ reúne três elementos químicos (cálcio, carbono e oxigênio).<br>c) em CaCO₃ existem quatro elementos químicos distintos, pois há três átomos de oxigênio.<br>d) em Co existem dois átomos de carbono ligados ao oxigênio.<br>e) a letra minúscula em Co indica a presença de três átomos diferentes.",
+          answer: "b) Co representa um único elemento químico (cobalto), enquanto CaCO₃ reúne três elementos químicos (cálcio, carbono e oxigênio).",
+          steps: "<strong>1. Contar os elementos pelo início das letras maiúsculas:</strong><br>• Em <span class=\"term-hl\">Co</span>, há uma maiúscula seguida de minúscula, formando o símbolo de um único elemento: <span class=\"term-hl\">cobalto</span>.<br>• Em <span class=\"term-hl\">CaCO₃</span>, há três letras maiúsculas (<span class=\"term-hl\">C</span> de Ca, <span class=\"term-hl\">C</span> e <span class=\"term-hl\">O</span>), correspondendo a três elementos: cálcio, carbono e oxigênio.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Em uma reação química aparece a expressão 2 NH₃. Considerando o significado do número na frente da fórmula e do número pequeno após o símbolo do hidrogênio, quantas moléculas de amônia e quantos átomos de hidrogênio estão representados, respectivamente?<br>a) 2 moléculas e 3 átomos de hidrogênio.<br>b) 3 moléculas e 2 átomos de hidrogênio.<br>c) 2 moléculas e 6 átomos de hidrogênio.<br>d) 1 molécula e 6 átomos de hidrogênio.<br>e) 6 moléculas e 3 átomos de hidrogênio.",
+          answer: "c) 2 moléculas e 6 átomos de hidrogênio.",
+          steps: "<strong>1. Identificar o coeficiente e o índice:</strong><br>• O <span class=\"term-hl\">2</span> na frente indica <span class=\"term-hl\">2 moléculas</span> de NH₃.<br>• Cada molécula de NH₃ contém <span class=\"term-hl\">3 átomos</span> de hidrogênio.<br><br><strong>2. Multiplicar para achar o total:</strong><br>• 2 × 3 = <span class=\"term-hl\">6 átomos de hidrogênio</span> (e 2 × 1 = 2 átomos de nitrogênio).<br><br><strong>Gabarito: C</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença entre escrever Co e CO na Química?",
+          highlight: "Co é um único elemento (cobalto); CO são dois elementos (carbono + oxigênio)",
+          explanation: "A letra minúscula acompanha a maiúscula anterior no mesmo símbolo; duas maiúsculas iniciam elementos separados."
+        },
+        {
+          front: "O que indica o número grande na frente de uma fórmula (coeficiente) e o número pequeno após um símbolo (índice)?",
+          highlight: "Coeficiente = quantidade de moléculas/unidades; Índice = quantidade de átomos do elemento",
+          explanation: "Quando não há índice explícito ao lado do símbolo, considera-se 1 átomo."
+        },
+        {
+          front: "Quais elementos fazem parte de um óxido e de um carbonato?",
+          highlight: "Óxido = elemento + oxigênio; Carbonato = elemento + carbono + oxigênio",
+          explanation: "Exemplos: óxido de cálcio (CaO) tem Ca e O; carbonato de sódio (Na₂CO₃) tem Na, C e O."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Símbolos e Fórmulas",
+          template: "Cada letra ___ inicia um novo elemento químico, e na fórmula 2 NH₃ existem ___ moléculas de amônia e ___ átomos de hidrogênio no total.",
+          answers: ["maiúscula", "2", "6"],
+          distractors: ["minúscula", "3", "5"],
+          explanation: "Cada maiúscula marca um elemento; com 2 moléculas de NH₃, há 2 × 3 = 6 átomos de hidrogênio."
+        },
+        {
+          type: "Nomenclatura Química",
+          template: "Na fórmula do carbonato de cálcio (CaCO₃), estão reunidos os elementos ___, ___ e ___.",
+          answers: ["cálcio", "carbono", "oxigênio"],
+          distractors: ["cobalto", "sódio", "hidrogênio"],
+          explanation: "O termo carbonato indica carbono e oxigênio, combinados ao cálcio (Ca) citado após a palavra 'de'."
+        }
+      ]
+    },
+    {
       id: "qui-basica",
       title: "Química Básica",
       mindmap: {
         rootTitle: "Química Básica",
-        rootSub: "Matéria, Mudanças de Estado, Substâncias, Alotropia e Separação de Misturas — Os conceitos fundamentais mais cobrados nas questões ambientais e cotidianas do ENEM",
+        rootSub: "Matéria, mudanças de estado, substâncias, alotropia e separação de misturas: os conceitos fundamentais mais cobrados nas questões ambientais e cotidianas do ENEM",
         nodes: [
           {
-            title: "Matéria, Propriedades e Fases de Agregação",
+            title: "1. Matéria, Propriedades e Fases de Agregação",
             tone: "tone-lilac",
             fullWidth: true,
             items: [
-              "<strong>Hierarquia:</strong> Matéria (tem massa e ocupa lugar no espaço) → Corpo (porção limitada da matéria, ex.: tora de madeira) → Objeto (corpo moldado para uso, ex.: cadeira).",
-              "<strong>Propriedades Específicas (Identificam a substância):</strong> Densidade (d = m / V), Ponto de Fusão (PF), Ponto de Ebulição (PE), solubilidade, viscosidade e tensão superficial."
+              "<strong>Hierarquia:</strong> <span class=\"term-hl\">Matéria</span> (tem massa e ocupa lugar no espaço) → <span class=\"term-hl\">Corpo</span> (porção limitada da matéria, ex.: tora de madeira) → <span class=\"term-hl\">Objeto</span> (corpo moldado para uso, ex.: cadeira).",
+              "<strong>Propriedades Específicas (Identificam a substância):</strong> <span class=\"term-hl\">Densidade (d = m / V)</span>, <span class=\"term-hl\">Ponto de Fusão (PF)</span>, <span class=\"term-hl\">Ponto de Ebulição (PE)</span>, <span class=\"term-hl\">solubilidade</span>, <span class=\"term-hl\">viscosidade</span> e <span class=\"term-hl\">tensão superficial</span>."
             ],
             table: [
               ["Estado Físico", "Forma e Volume", "Organização das Partículas", "Energia Cinética"],
-              ["<strong>Sólido</strong>", "Forma e volume constantes", "Muito próximas e organizadas (retículo cristalino)", "Baixa (apenas vibração)"],
+              ["<strong>Sólido</strong>", "Forma e volume constantes", "Muito próximas e organizadas (<span class=\"term-hl\">retículo cristalino</span>)", "Baixa (apenas vibração)"],
               ["<strong>Líquido</strong>", "Forma variável e volume constante", "Próximas, mas deslizando entre si", "Intermediária"],
-              ["<strong>Gasoso</strong>", "Forma e volume variáveis", "Muito afastadas e caóticas (alta compressibilidade)", "Alta"]
+              ["<strong>Gasoso</strong>", "Forma e volume variáveis", "Muito afastadas e caóticas (alta <span class=\"term-hl\">compressibilidade</span>)", "Alta"]
             ],
-            formula: "<strong>Fórmula de Ouro — Densidade Absoluta:</strong><br>d = m / V (Unidades comuns: g/cm³ ou g/mL | 1 g/cm³ = 1.000 kg/m³)<br>Se d_corpo &lt; d_líquido ⇒ flutua (ex.: óleo na água) | Se d_corpo &gt; d_líquido ⇒ afunda"
+            formula: "<strong>Fórmula de Ouro (Densidade Absoluta):</strong><br><span class=\"term-hl\">d = m / V</span> (Unidades comuns: <span class=\"term-hl\">g/cm³</span> ou <span class=\"term-hl\">g/mL</span> | <span class=\"term-hl\">1 g/cm³ = 1.000 kg/m³</span>)<br>Se d_corpo &lt; d_líquido ⇒ <span class=\"term-hl\">flutua</span> (ex.: óleo na água) | Se d_corpo &gt; d_líquido ⇒ <span class=\"term-hl\">afunda</span>"
           },
           {
-            title: "Mudanças de Estado Físico & Gráficos de Aquecimento",
+            title: "2. Mudanças de Estado Físico & Gráficos de Aquecimento",
             tone: "tone-amber",
             items: [
-              "<strong>Transformações:</strong><br>• <em>Endotérmicas (Absorvem calor):</em> Fusão (S → L), Vaporização (L → G) e Sublimação (S → G).<br>• <em>Exotérmicas (Liberam calor):</em> Solidificação (L → S), Condensação/Liquefação (G → L) e Ressublimação (G → S).",
-              "<strong>Tipos de Vaporização:</strong><br>• <em>Evaporação:</em> Lenta e natural, ocorre na superfície a qualquer temperatura (ex.: roupa secando, suor resfriando a pele ao retirar calor do corpo).<br>• <em>Ebulição:</em> Rápida e turbulenta, com formação de bolhas em temperatura fixa (PE).<br>• <em>Calefação:</em> Instantânea, por choque térmico (ex.: gota d'água na chapa quente).",
-              "<strong>Leitura dos Gráficos (Temperatura × Tempo):</strong><br>• <em>Substância Pura:</em> Dois patamares constantes (PF fixo e PE fixo).<br>• <em>Mistura Comum:</em> Sem patamar fixo (temperatura varia na fusão e na ebulição).<br>• <em>Mistura Eutética:</em> PF constante (ex.: solda) e PE variável.<br>• <em>Mistura Azeotrópica:</em> PE constante (ex.: álcool 96° GL) e PF variável."
+              "<strong>Transformações:</strong><br>• <em><span class=\"term-hl\">Endotérmicas</span> (Absorvem calor):</em> <span class=\"term-hl\">Fusão</span> (S → L), <span class=\"term-hl\">Vaporização</span> (L → G) e <span class=\"term-hl\">Sublimação</span> (S → G).<br>• <em><span class=\"term-hl\">Exotérmicas</span> (Liberam calor):</em> <span class=\"term-hl\">Solidificação</span> (L → S), <span class=\"term-hl\">Condensação/Liquefação</span> (G → L) e <span class=\"term-hl\">Ressublimação</span> (G → S).",
+              "<strong>Tipos de Vaporização:</strong><br>• <em><span class=\"term-hl\">Evaporação</span>:</em> Lenta e natural, ocorre na superfície a qualquer temperatura (ex.: roupa secando, suor resfriando a pele ao retirar calor do corpo).<br>• <em><span class=\"term-hl\">Ebulição</span>:</em> Rápida e turbulenta, com formação de bolhas em temperatura fixa (<span class=\"term-hl\">PE</span>).<br>• <em><span class=\"term-hl\">Calefação</span>:</em> Instantânea, por choque térmico (ex.: gota d'água na chapa quente).",
+              "<strong>Leitura dos Gráficos (Temperatura × Tempo):</strong><br>• <em><span class=\"term-hl\">Substância Pura</span>:</em> Dois patamares constantes (<span class=\"term-hl\">PF</span> fixo e <span class=\"term-hl\">PE</span> fixo).<br>• <em><span class=\"term-hl\">Mistura Comum</span>:</em> Sem patamar fixo (temperatura varia na fusão e na ebulição).<br>• <em><span class=\"term-hl\">Mistura Eutética</span>:</em> <span class=\"term-hl\">PF constante</span> (ex.: solda) e PE variável.<br>• <em><span class=\"term-hl\">Mistura Azeotrópica</span>:</em> <span class=\"term-hl\">PE constante</span> (ex.: álcool 96° GL) e PF variável."
             ],
-            formula: "<strong>Regra Prática (Estado Físico à Temperatura T):</strong><br>T &lt; PF ⇒ SÓLIDO | PF &lt; T &lt; PE ⇒ LÍQUIDO | T &gt; PE ⇒ GASOSO"
+            formula: "<strong>Regra Prática (Estado Físico à Temperatura T):</strong><br><span class=\"term-hl\">T &lt; PF</span> ⇒ <span class=\"term-hl\">SÓLIDO</span> | <span class=\"term-hl\">PF &lt; T &lt; PE</span> ⇒ <span class=\"term-hl\">LÍQUIDO</span> | <span class=\"term-hl\">T &gt; PE</span> ⇒ <span class=\"term-hl\">GASOSO</span>"
           },
           {
-            title: "Substâncias, Sistemas & Alotropia",
+            title: "3. Substâncias, Sistemas & Alotropia",
             tone: "tone-indigo",
             items: [
-              "<strong>Substância Pura:</strong> Único tipo de unidade estrutural (PF e PE fixos).<br>• <em>Simples:</em> Apenas um elemento químico (ex.: O₂, N₂, Fe, Au).<br>• <em>Composta:</em> Dois ou mais elementos químicos diferentes (ex.: H₂O, CO₂, NaCl).",
-              "<strong>Misturas &amp; Sistemas:</strong><br>• <em>Homogênea (Solução):</em> 1 única fase visual (ex.: água + sal dissolvido, ar filtrado, ligas metálicas).<br>• <em>Heterogênea:</em> 2 ou mais fases visuais (ex.: água + óleo, granito, água gaseificada com bolhas).",
-              "<strong>Alotropia:</strong> Mesmo elemento formando substâncias simples diferentes (atomicidade ou arranjo cristalino):<br>• <em>Carbono (C):</em> Diamante (rede 3D isolante), Grafite (camadas condutoras), Fulereno (C₆₀) e Grafeno.<br>• <em>Oxigênio (O):</em> Gás oxigênio (O₂) e Gás ozônio (O₃).<br>• <em>Fósforo (P):</em> Fósforo branco (P₄, tóxico e inflamável) e Fósforo vermelho (Pₙ, caixa de fósforo).<br>• <em>Enxofre (S):</em> Enxofre rômbico (S₈) e monoclínico (S₈)."
+              "<strong><span class=\"term-hl\">Substância Pura</span>:</strong> Único tipo de unidade estrutural (PF e PE fixos).<br>• <em><span class=\"term-hl\">Simples</span>:</em> Apenas um elemento químico (ex.: <span class=\"term-hl\">O₂</span>, <span class=\"term-hl\">N₂</span>, <span class=\"term-hl\">Fe</span>, <span class=\"term-hl\">Au</span>).<br>• <em><span class=\"term-hl\">Composta</span>:</em> Dois ou mais elementos químicos diferentes (ex.: <span class=\"term-hl\">H₂O</span>, <span class=\"term-hl\">CO₂</span>, <span class=\"term-hl\">NaCl</span>).",
+              "<strong>Misturas &amp; Sistemas:</strong><br>• <em><span class=\"term-hl\">Homogênea (Solução)</span>:</em> 1 única fase visual (ex.: água + sal dissolvido, ar filtrado, ligas metálicas).<br>• <em><span class=\"term-hl\">Heterogênea</span>:</em> 2 ou mais fases visuais (ex.: água + óleo, granito, água gaseificada com bolhas).",
+              "<strong><span class=\"term-hl\">Alotropia</span>:</strong> Mesmo elemento formando substâncias simples diferentes (atomicidade ou arranjo cristalino):<br>• <em>Carbono (C):</em> <span class=\"term-hl\">Diamante</span> (rede 3D isolante), <span class=\"term-hl\">Grafite</span> (camadas condutoras), <span class=\"term-hl\">Fulereno (C₆₀)</span> e <span class=\"term-hl\">Grafeno</span>.<br>• <em>Oxigênio (O):</em> <span class=\"term-hl\">Gás oxigênio (O₂)</span> e <span class=\"term-hl\">Gás ozônio (O₃)</span>.<br>• <em>Fósforo (P):</em> <span class=\"term-hl\">Fósforo branco (P₄)</span> (tóxico e inflamável) e <span class=\"term-hl\">Fósforo vermelho (Pₙ)</span> (caixa de fósforo).<br>• <em>Enxofre (S):</em> <span class=\"term-hl\">Enxofre rômbico (S₈)</span> e <span class=\"term-hl\">monoclínico (S₈)</span>."
             ]
           },
           {
-            title: "Separação de Misturas (Análise Imediata — Campeão no ENEM!)",
+            title: "4. Esquema Visual: Mudanças de Estado Físico (Fluxo de Calor)",
+            tone: "tone-pink",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 185' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='177' rx='12' fill='#FFFDF9' stroke='#EED6E4' stroke-width='1.5'/><rect x='16' y='12' width='648' height='22' rx='7' fill='#FCEBF3'/><text x='340' y='27' text-anchor='middle' font-size='11' font-weight='800' fill='#AD2163'>Transformações de Estado Físico (Absorção vs. Liberação de Calor)</text><rect x='36' y='64' width='136' height='58' rx='10' fill='#E9ECFD' stroke='#3D47A8' stroke-width='1.8'/><text x='104' y='89' text-anchor='middle' font-size='13' font-weight='800' fill='#3D47A8'>SÓLIDO</text><text x='104' y='107' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>Partículas fixas</text><rect x='272' y='64' width='136' height='58' rx='10' fill='#E3F7EF' stroke='#059669' stroke-width='1.8'/><text x='340' y='89' text-anchor='middle' font-size='13' font-weight='800' fill='#047857'>LÍQUIDO</text><text x='340' y='107' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>Volume constante</text><rect x='508' y='64' width='136' height='58' rx='10' fill='#FAEECD' stroke='#D97706' stroke-width='1.8'/><text x='576' y='89' text-anchor='middle' font-size='13' font-weight='800' fill='#8A5A0A'>GASOSO</text><text x='576' y='107' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>Alta agitação</text><path d='M 176 81 L 264 81' stroke='#AD2163' stroke-width='2.2'/><polygon points='268,81 260,77 260,85' fill='#AD2163'/><text x='222' y='74' text-anchor='middle' font-size='9.5' font-weight='800' fill='#AD2163'>Fusão (+calor)</text><path d='M 412 81 L 500 81' stroke='#AD2163' stroke-width='2.2'/><polygon points='504,81 496,77 496,85' fill='#AD2163'/><text x='458' y='74' text-anchor='middle' font-size='9.5' font-weight='800' fill='#AD2163'>Vaporização (+calor)</text><path d='M 268 106 L 180 106' stroke='#3B7A9E' stroke-width='2.2'/><polygon points='176,106 184,102 184,110' fill='#3B7A9E'/><text x='222' y='121' text-anchor='middle' font-size='9' font-weight='800' fill='#3B7A9E'>Solidificação (-calor)</text><path d='M 504 106 L 416 106' stroke='#3B7A9E' stroke-width='2.2'/><polygon points='412,106 420,102 420,110' fill='#3B7A9E'/><text x='458' y='121' text-anchor='middle' font-size='9' font-weight='800' fill='#3B7A9E'>Condensação (-calor)</text><path d='M 104 60 Q 340 24 576 60' fill='none' stroke='#AD2163' stroke-width='1.8' stroke-dasharray='5,3'/><text x='340' y='52' text-anchor='middle' font-size='9.5' font-weight='800' fill='#AD2163'>Sublimação (Endotérmica: absorve calor)</text><path d='M 576 126 Q 340 162 104 126' fill='none' stroke='#3B7A9E' stroke-width='1.8' stroke-dasharray='5,3'/><text x='340' y='156' text-anchor='middle' font-size='9.5' font-weight='800' fill='#3B7A9E'>Ressublimação (Exotérmica: libera calor)</text><rect x='24' y='162' width='632' height='15' rx='5' fill='#F8F6FC'/><text x='340' y='173' text-anchor='middle' font-size='8.8' font-weight='700' fill='#5E4387'>Substância Pura: PF e PE constantes | Eutética: PF constante | Azeotrópica: PE constante</text></svg></div>"
+            ]
+          },
+          {
+            title: "5. Separação de Misturas (Análise Imediata)",
             tone: "tone-emerald",
             fullWidth: true,
             table: [
               ["Tipo de Mistura", "Método de Separação", "Propriedade Física Explorada", "Exemplo Cotidiano / ENEM"],
-              ["Sólido + Sólido", "Catação / Peneiração", "Tamanho das partículas", "Escolher feijão / peneirar areia"],
-              ["Sólido + Sólido", "Ventilação / Levigação", "Densidade (corrente de ar ou água)", "Separar casca de arroz / garimpo de ouro"],
-              ["Sólido + Sólido", "Separação Magnética", "Magnetismo (atração por ímã)", "Limalha de ferro + areia"],
-              ["Sólido + Sólido", "Dissolução Fracionada", "Solubilidade em um solvente", "Sal + areia (adiciona água e filtra)"],
-              ["Sólido + Líquido (Het.)", "Filtração (Comum / Vácuo)", "Tamanho de partícula (barreira porosa)", "Coar café / aspirador de pó"],
-              ["Sólido + Líquido (Het.)", "Decantação / Centrifugação", "Densidade (gravidade / rotação)", "Estação de Tratamento de Água (ETA) / exames de sangue"],
-              ["Líquido + Líquido (Het.)", "Funil de Decantação (Bromo)", "Imiscibilidade e densidade", "Água + óleo"],
-              ["Sólido + Líquido (Hom.)", "Evaporação / Destilação Simples", "Ponto de ebulição (volatilidade)", "Salinas (sal marinho) / dessalinização da água"],
-              ["Líquido + Líquido (Hom.)", "Destilação Fracionada", "Diferença nos Pontos de Ebulição", "Refino do petróleo / produção de álcool"]
+              ["Sólido + Sólido", "<span class=\"term-hl\">Catação</span> / <span class=\"term-hl\">Peneiração</span>", "Tamanho das partículas", "Escolher feijão / peneirar areia"],
+              ["Sólido + Sólido", "<span class=\"term-hl\">Ventilação</span> / <span class=\"term-hl\">Levigação</span>", "Densidade (corrente de ar ou água)", "Separar casca de arroz / garimpo de ouro"],
+              ["Sólido + Sólido", "<span class=\"term-hl\">Separação Magnética</span>", "Magnetismo (atração por ímã)", "Limalha de ferro + areia"],
+              ["Sólido + Sólido", "<span class=\"term-hl\">Dissolução Fracionada</span>", "Solubilidade em um solvente", "Sal + areia (adiciona água e filtra)"],
+              ["Sólido + Líquido (Het.)", "<span class=\"term-hl\">Filtração</span> (Comum / Vácuo)", "Tamanho de partícula (barreira porosa)", "Coar café / aspirador de pó"],
+              ["Sólido + Líquido (Het.)", "<span class=\"term-hl\">Decantação</span> / <span class=\"term-hl\">Centrifugação</span>", "Densidade (gravidade / rotação)", "Estação de Tratamento de Água (ETA) / exames de sangue"],
+              ["Líquido + Líquido (Het.)", "<span class=\"term-hl\">Funil de Decantação</span> (Bromo)", "Imiscibilidade e densidade", "Água + óleo"],
+              ["Sólido + Líquido (Hom.)", "<span class=\"term-hl\">Evaporação</span> / <span class=\"term-hl\">Destilação Simples</span>", "Ponto de ebulição (volatilidade)", "Salinas (sal marinho) / dessalinização da água"],
+              ["Líquido + Líquido (Hom.)", "<span class=\"term-hl\">Destilação Fracionada</span>", "Diferença nos <span class=\"term-hl\">Pontos de Ebulição</span>", "Refino do petróleo / produção de álcool"]
             ]
           }
         ]
@@ -73,17 +173,17 @@ STUDY_DATA.push({
         {
           question: "Alguns fenômenos observados no cotidiano estão relacionados com as mudanças ocorridas no estado físico da matéria. Por exemplo, no sistema constituído por água em um recipiente de barro (moringa), a água mantém-se fresca mesmo em dias quentes. A explicação para o fenômeno descrito é que, nas proximidades da superfície do recipiente, a:<br>a) condensação do líquido libera energia para o meio.<br>b) solidificação do líquido libera energia para o meio.<br>c) evaporação do líquido retira energia do sistema.<br>d) sublimação do sólido retira energia do sistema.<br>e) fusão do sólido retira energia do sistema.",
           answer: "c) evaporação do líquido retira energia do sistema.",
-          steps: "<strong>1. Analisar a estrutura do recipiente:</strong><br>O barro é um material poroso que permite que pequenas quantidades de água atravessem a parede e cheguem à superfície externa.<br><br><strong>2. Identificar a mudança de fase:</strong><br>Em contato com o ar, essa película externa de água sofre <strong>EVAPORAÇÃO</strong> (passagem do estado líquido para o gasoso).<br><br><strong>3. Relacionar o fluxo de energia (calor):</strong><br>A evaporação é um processo <strong>ENDOTÉRMICO</strong> — ou seja, absorve calor. Para evaporar, a água retira energia térmica da própria moringa e da água interna, provocando o resfriamento do líquido.<br><br><strong>Gabarito: C</strong>"
+          steps: "<strong>1. Analisar a estrutura do recipiente:</strong><br>O barro é um material poroso que permite que pequenas quantidades de água atravessem a parede e cheguem à superfície externa.<br><br><strong>2. Identificar a mudança de fase:</strong><br>Em contato com o ar, essa película externa de água sofre <span class=\"term-hl\">EVAPORAÇÃO</span> (passagem do estado líquido para o gasoso).<br><br><strong>3. Relacionar o fluxo de energia (calor):</strong><br>A evaporação é um processo <span class=\"term-hl\">ENDOTÉRMICO</span>, ou seja, absorve calor. Para evaporar, a água retira energia térmica da própria moringa e da água interna, provocando o resfriamento do líquido.<br><br><strong>Gabarito: C</strong>"
         },
         {
           question: "A farinha de linhaça dourada é rica em óleo (substâncias lipossolúveis), fibras proteicas insolúveis em água, celulose e sais minerais hidrossolúveis. No processo de extração:<br>1. Adiciona-se éter etílico (solvente orgânico) à farinha, agita-se e faz-se uma filtração, separando o Resíduo 1 (sólido) do Extrato etéreo (líquido orgânico).<br>2. O Extrato etéreo passa por uma destilação, gerando o Destilado 1 e o Resíduo 4.<br>Em qual fração o óleo de linhaça será obtido?<br>a) Destilado 1 | b) Destilado 2 | c) Resíduo 2 | d) Resíduo 3 | e) Resíduo 4",
           answer: "e) Resíduo 4",
-          steps: "<strong>1. Etapa 1 — Dissolução Fracionada + Filtração:</strong><br>• O éter etílico é apolar/orgânico, portanto dissolve o óleo de linhaça (substância lipossolúvel).<br>• Na filtração, as fibras e sais ficam retidos no papel (Resíduo 1), enquanto a mistura homogênea [éter + óleo] passa para o Extrato etéreo.<br><br><strong>2. Etapa 2 — Destilação Simples do Extrato etéreo:</strong><br>• O éter etílico é muito volátil (baixo ponto de ebulição ≈ 35 °C), enquanto o óleo tem massa molecular elevada e alto ponto de ebulição.<br>• Ao aquecer, o éter evapora primeiro, condensa e sai como <strong>DESTILADO 1</strong>.<br>• O óleo de linhaça permanece no balão de destilação como <strong>RESÍDUO 4</strong>.<br><br><strong>Gabarito: E</strong>"
+          steps: "<strong>1. Etapa 1 (<span class=\"term-hl\">Dissolução Fracionada</span> + <span class=\"term-hl\">Filtração</span>):</strong><br>• O éter etílico é apolar/orgânico, portanto dissolve o óleo de linhaça (substância lipossolúvel).<br>• Na filtração, as fibras e sais ficam retidos no papel (Resíduo 1), enquanto a mistura homogênea [éter + óleo] passa para o Extrato etéreo.<br><br><strong>2. Etapa 2 (<span class=\"term-hl\">Destilação Simples</span> do Extrato etéreo):</strong><br>• O éter etílico é muito volátil (baixo ponto de ebulição ≈ 35 °C), enquanto o óleo tem massa molecular elevada e alto ponto de ebulição.<br>• Ao aquecer, o éter evapora primeiro, condensa e sai como <span class=\"term-hl\">DESTILADO 1</span>.<br>• O óleo de linhaça permanece no balão de destilação como <span class=\"term-hl\">RESÍDUO 4</span>.<br><br><strong>Gabarito: E</strong>"
         },
         {
           question: "Considere os seguintes combustíveis e suas temperaturas de fusão (PF) e ebulição (PE) a 1 atm:<br>• Butano: PF = -135 °C | PE = -0,5 °C<br>• Etanol: PF = -112 °C | PE = 78 °C<br>• Metano: PF = -183 °C | PE = -162 °C<br>• Metanol: PF = -98 °C | PE = 65 °C<br>• Octano: PF = -57 °C | PE = 126 °C<br>Quais desses combustíveis encontram-se no estado líquido à temperatura ambiente de 25 °C?<br>a) Butano, etanol e metano | b) Etanol, metanol e octano | c) Metano, metanol e octano | d) Metanol e metano | e) Octano e butano",
           answer: "b) Etanol, metanol e octano",
-          steps: "<strong>1. Aplicar a regra de estado físico para T = 25 °C:</strong><br>Condição para ser LÍQUIDO: PF &lt; 25 °C &lt; PE.<br><br><strong>2. Testar cada combustível:</strong><br>• Butano: 25 °C &gt; -0,5 °C (já passou do PE) ⇒ GASOSO<br>• Etanol: -112 °C &lt; 25 °C &lt; 78 °C ⇒ <strong>LÍQUIDO</strong><br>• Metano: 25 °C &gt; -162 °C (já passou do PE) ⇒ GASOSO<br>• Metanol: -98 °C &lt; 25 °C &lt; 65 °C ⇒ <strong>LÍQUIDO</strong><br>• Octano: -57 °C &lt; 25 °C &lt; 126 °C ⇒ <strong>LÍQUIDO</strong><br><br><strong>Gabarito: B</strong>"
+          steps: "<strong>1. Aplicar a regra de estado físico para T = 25 °C:</strong><br>Condição para ser LÍQUIDO: <span class=\"term-hl\">PF &lt; 25 °C &lt; PE</span>.<br><br><strong>2. Testar cada combustível:</strong><br>• Butano: 25 °C &gt; -0,5 °C (já passou do PE) ⇒ GASOSO<br>• Etanol: -112 °C &lt; 25 °C &lt; 78 °C ⇒ <span class=\"term-hl\">LÍQUIDO</span><br>• Metano: 25 °C &gt; -162 °C (já passou do PE) ⇒ GASOSO<br>• Metanol: -98 °C &lt; 25 °C &lt; 65 °C ⇒ <span class=\"term-hl\">LÍQUIDO</span><br>• Octano: -57 °C &lt; 25 °C &lt; 126 °C ⇒ <span class=\"term-hl\">LÍQUIDO</span><br><br><strong>Gabarito: B</strong>"
         }
       ],
       flashcards: [
@@ -100,7 +200,7 @@ STUDY_DATA.push({
         {
           front: "O que é alotropia e quais são os dois alótropos mais cobrados do elemento Oxigênio?",
           highlight: "Capacidade de um elemento formar substâncias simples diferentes",
-          explanation: "No oxigênio, são o gás oxigênio (O₂) e o gás ozônio (O₃) — diferem na atomicidade."
+          explanation: "No oxigênio, são o gás oxigênio (O₂) e o gás ozônio (O₃), que diferem na atomicidade."
         },
         {
           front: "A água mineral gaseificada (com bolhas visíveis) é uma substância pura ou uma mistura? Quantas fases possui?",
@@ -173,73 +273,81 @@ STUDY_DATA.push({
         }
       ]
     },
-          {
+    {
       id: "qui-separacao-misturas",
       title: "Separação de Misturas (Análise Imediata I, II e III)",
       mindmap: {
         rootTitle: "Análise Imediata",
-        rootSub: "Métodos físicos para separar componentes de misturas heterogêneas e homogêneas — tema campeão nas questões ambientais e industriais do ENEM",
+        rootSub: "Métodos físicos para separar componentes de misturas heterogêneas e homogêneas: tema campeão nas questões ambientais e industriais do ENEM",
         nodes: [
           {
-            title: "Misturas Heterogêneas: Sólido + Sólido (Parte I)",
+            title: "1. Misturas Heterogêneas: Sólido + Sólido (Parte I)",
             tone: "tone-lilac",
             fullWidth: true,
             table: [
               ["Método", "Propriedade Explorada", "Como Funciona e Exemplo"],
-              ["<strong>Catação</strong>", "Tamanho / aspecto visual", "Separação manual com pinça ou mãos (escolher feijão, triagem de lixo reciclável)."],
-              ["<strong>Peneiração (Tamisação)</strong>", "Tamanho das partículas", "Uso de malha/peneira para reter grãos maiores (areia e pedregulho, farinha)."],
-              ["<strong>Ventilação</strong>", "Densidade (corrente de ar)", "Ar arrasta o sólido menos denso (separar casca de arroz ou amendoim)."],
-              ["<strong>Levigação</strong>", "Densidade (corrente de água)", "Água arrasta o sólido menos denso (garimpo de ouro na bateia)."],
-              ["<strong>Flotação</strong>", "Densidade em líquido intermediário", "Adiciona-se um líquido que não dissolve os sólidos: o menos denso boia e o mais denso afunda (areia + serragem em água)."],
-              ["<strong>Separação Magnética</strong>", "Magnetismo", "Um ímã atrai materiais ferromagnéticos (limalha de ferro + areia; sucata)."],
-              ["<strong>Dissolução Fracionada</strong>", "Solubilidade", "Adiciona-se um solvente que dissolve apenas um dos sólidos; depois filtra-se (sal + areia com água)."],
-              ["<strong>Fusão Fracionada / Sublimação</strong>", "Ponto de fusão / passagem direta S→G", "Aquece-se até um sólido derreter ou sublimar primeiro (iodo + areia; ligas metálicas)."]
+              ["<strong><span class=\"term-hl\">Catação</span></strong>", "Tamanho / aspecto visual", "Separação manual com pinça ou mãos (escolher feijão, triagem de lixo reciclável)."],
+              ["<strong><span class=\"term-hl\">Peneiração (Tamisação)</span></strong>", "Tamanho das partículas", "Uso de malha/peneira para reter grãos maiores (areia e pedregulho, farinha)."],
+              ["<strong><span class=\"term-hl\">Ventilação</span></strong>", "Densidade (corrente de ar)", "Ar arrasta o sólido menos denso (separar casca de arroz ou amendoim)."],
+              ["<strong><span class=\"term-hl\">Levigação</span></strong>", "Densidade (corrente de água)", "Água arrasta o sólido menos denso (garimpo de ouro na bateia)."],
+              ["<strong><span class=\"term-hl\">Flotação</span></strong>", "Densidade em líquido intermediário", "Adiciona-se um líquido que não dissolve os sólidos: o menos denso boia e o mais denso afunda (areia + serragem em água)."],
+              ["<strong><span class=\"term-hl\">Separação Magnética</span></strong>", "Magnetismo", "Um ímã atrai materiais ferromagnéticos (limalha de ferro + areia; sucata)."],
+              ["<strong><span class=\"term-hl\">Dissolução Fracionada</span></strong>", "Solubilidade", "Adiciona-se um solvente que dissolve apenas um dos sólidos; depois filtra-se (sal + areia com água)."],
+              ["<strong><span class=\"term-hl\">Fusão Fracionada / Sublimação</span></strong>", "Ponto de fusão / passagem direta S→G", "Aquece-se até um sólido derreter ou sublimar primeiro (iodo + areia; ligas metálicas)."]
             ]
           },
           {
-            title: "Misturas Heterogêneas: Sólido + Líquido e Líquido + Líquido (Parte II)",
+            title: "2. Misturas Heterogêneas: Sólido + Líquido e Líquido + Líquido (Parte II)",
             tone: "tone-emerald",
             fullWidth: true,
             table: [
               ["Método", "Tipo de Mistura", "Propriedade e Aplicação no ENEM"],
-              ["<strong>Filtração Comum / a Vácuo</strong>", "Sólido + Líquido (ou Sólido + Gás)", "Tamanho de partícula (barreira porosa). Ex.: coar café, aspirador de pó; a vácuo usa funil de Büchner para acelerar."],
-              ["<strong>Decantação (Sedimentação)</strong>", "Sólido + Líquido", "Densidade (gravidade deposita o sólido no fundo). Ex.: tanques de decantação na ETA."],
-              ["<strong>Sifonação</strong>", "Sólido + Líquido", "Complementa a decantação: usa um tubo (sifão) para sugar o líquido sobrenadante sem agitar o fundo."],
-              ["<strong>Centrifugação</strong>", "Sólido + Líquido (coloides)", "Densidade acelerada por rotação. Ex.: separar plasma e hemácias do sangue; máquina de lavar."],
-              ["<strong>Funil de Decantação (Bromo)</strong>", "Líquido + Líquido (imiscíveis)", "Imiscibilidade e densidade: abre-se a torneira e o líquido mais denso escoa primeiro (água + óleo)."]
+              ["<strong><span class=\"term-hl\">Filtração Comum / a Vácuo</span></strong>", "Sólido + Líquido (ou Sólido + Gás)", "Tamanho de partícula (barreira porosa). Ex.: coar café, aspirador de pó; a vácuo usa funil de Büchner para acelerar."],
+              ["<strong><span class=\"term-hl\">Decantação (Sedimentação)</span></strong>", "Sólido + Líquido", "Densidade (gravidade deposita o sólido no fundo). Ex.: tanques de decantação na ETA."],
+              ["<strong><span class=\"term-hl\">Sifonação</span></strong>", "Sólido + Líquido", "Complementa a decantação: usa um tubo (sifão) para sugar o líquido sobrenadante sem agitar o fundo."],
+              ["<strong><span class=\"term-hl\">Centrifugação</span></strong>", "Sólido + Líquido (coloides)", "Densidade acelerada por rotação. Ex.: separar plasma e hemácias do sangue; máquina de lavar."],
+              ["<strong><span class=\"term-hl\">Funil de Decantação (Bromo)</span></strong>", "Líquido + Líquido (imiscíveis)", "Imiscibilidade e densidade: abre-se a torneira e o líquido mais denso escoa primeiro (água + óleo)."]
             ]
           },
           {
-            title: "Misturas Homogêneas: Soluções e Gases (Parte III)",
+            title: "3. Misturas Homogêneas: Soluções e Gases (Parte III)",
             tone: "tone-indigo",
             fullWidth: true,
             table: [
               ["Método", "Tipo de Mistura", "Propriedade e Aplicação no ENEM"],
-              ["<strong>Evaporação</strong>", "Sólido + Líquido", "Volatilidade: o líquido evapora lentamente e perde-se para o ar, restando o sólido (salinas)."],
-              ["<strong>Destilação Simples</strong>", "Sólido + Líquido", "Grande diferença de Ponto de Ebulição (PE): vaporiza e condensa o líquido, recuperando ambos (dessalinização)."],
-              ["<strong>Destilação Fracionada</strong>", "Líquido + Líquido", "PEs próximos: usa coluna de fracionamento para separar frações por temperatura (refino do petróleo; álcool + água)."],
-              ["<strong>Cristalização Fracionada</strong>", "Sólidos dissolvidos em líquido", "Diferença de solubilidade: ao evaporar o solvente, o sal menos solúvel cristaliza primeiro."],
-              ["<strong>Liquefação Fracionada</strong>", "Gás + Gás", "Resfria e comprime os gases até virarem líquidos, separando-os depois por destilação fracionada (N₂ e O₂ do ar)."],
-              ["<strong>Cromatografia / Extração</strong>", "Solutos em mistura complexa", "Afinidade (polaridade) por fase estacionária/móvel ou por solvente (separação de pigmentos vegetais; café; óleos)."]
+              ["<strong><span class=\"term-hl\">Evaporação</span></strong>", "Sólido + Líquido", "Volatilidade: o líquido evapora lentamente e perde-se para o ar, restando o sólido (salinas)."],
+              ["<strong><span class=\"term-hl\">Destilação Simples</span></strong>", "Sólido + Líquido", "Grande diferença de Ponto de Ebulição (PE): vaporiza e condensa o líquido, recuperando ambos (dessalinização)."],
+              ["<strong><span class=\"term-hl\">Destilação Fracionada</span></strong>", "Líquido + Líquido", "PEs próximos: usa coluna de fracionamento para separar frações por temperatura (refino do petróleo; álcool + água)."],
+              ["<strong><span class=\"term-hl\">Cristalização Fracionada</span></strong>", "Sólidos dissolvidos em líquido", "Diferença de solubilidade: ao evaporar o solvente, o sal menos solúvel cristaliza primeiro."],
+              ["<strong><span class=\"term-hl\">Liquefação Fracionada</span></strong>", "Gás + Gás", "Resfria e comprime os gases até virarem líquidos, separando-os depois por destilação fracionada (N₂ e O₂ do ar)."],
+              ["<strong><span class=\"term-hl\">Cromatografia / Extração</span></strong>", "Solutos em mistura complexa", "Afinidade (polaridade) por fase estacionária/móvel ou por solvente (separação de pigmentos vegetais; café; óleos)."]
             ]
           },
           {
-            title: "Estação de Tratamento de Água (ETA) — Clássico do ENEM",
+            title: "4. Estação de Tratamento de Água (ETA)",
             tone: "tone-amber",
             items: [
-              "<strong>1. Floculação (Coagulação):</strong> Adição de sulfato de alumínio — Al₂(SO₄)₃ — e cal (CaO) para formar flocos gelatinosos que agregam a sujeira fina.",
-              "<strong>2. Decantação:</strong> A água fica em repouso e os flocos mais densos afundam pela gravidade.",
-              "<strong>3. Filtração:</strong> A água atravessa camadas de cascalho, areia e carvão ativado (que adsorve odores e cor).",
-              "<strong>4. Cloração e Fluoretação:</strong> Adição de cloro (elimina microrganismos) e flúor (prevenção de cáries)."
+              "<strong>1. <span class=\"term-hl\">Floculação (Coagulação)</span>:</strong> Adição de <span class=\"term-hl\">sulfato de alumínio</span>, <span class=\"term-hl\">Al₂(SO₄)₃</span>, e <span class=\"term-hl\">cal (CaO)</span> para formar flocos gelatinosos que agregam a sujeira fina.",
+              "<strong>2. <span class=\"term-hl\">Decantação</span>:</strong> A água fica em repouso e os flocos mais densos afundam pela gravidade.",
+              "<strong>3. <span class=\"term-hl\">Filtração</span>:</strong> A água atravessa camadas de cascalho, areia e <span class=\"term-hl\">carvão ativado</span> (que adsorve odores e cor).",
+              "<strong>4. <span class=\"term-hl\">Cloração e Fluoretação</span>:</strong> Adição de cloro (elimina microrganismos) e flúor (prevenção de cáries)."
             ],
-            formula: "Ordem na ETA: Floculação → Decantação → Filtração → Cloração/Fluoretação"
+            formula: "Ordem na ETA: <span class=\"term-hl\">Floculação → Decantação → Filtração → Cloração/Fluoretação</span>"
           },
           {
-            title: "Refino do Petróleo & Dicas de Prova",
+            title: "5. Refino do Petróleo & Dicas de Prova",
             tone: "tone-pink",
             items: [
-              "<strong>Torre de Destilação Fracionada:</strong> O petróleo aquecido entra na base da torre. Frações com <strong>cadeias menores e menor PE</strong> (gás GLP, gasolina) sobem até o topo; frações com <strong>cadeias maiores e maior PE</strong> (óleo diesel, lubrificantes, asfalto) condensam na base.",
-              "<strong>Atenção à Pegadinha (Sistemas Mistos):</strong> Questões do ENEM costumam combinar vários métodos em sequência (ex.: <em>dissolução fracionada → filtração → destilação simples</em> para separar areia + sal + água)."
+              "<strong><span class=\"term-hl\">Torre de Destilação Fracionada</span>:</strong> O petróleo aquecido entra na base da torre. Frações com <strong>cadeias menores e menor <span class=\"term-hl\">PE</span></strong> (gás GLP, gasolina) sobem até o topo; frações com <strong>cadeias maiores e maior <span class=\"term-hl\">PE</span></strong> (óleo diesel, lubrificantes, asfalto) condensam na base.",
+              "<strong>Atenção à Pegadinha (Sistemas Mistos):</strong> Questões do ENEM costumam combinar vários métodos em sequência (ex.: <em><span class=\"term-hl\">dissolução fracionada → filtração → destilação simples</span></em> para separar areia + sal + água)."
+            ]
+          },
+          {
+            title: "6. Esquema Visual: Etapas da ETA e Torre de Destilação do Petróleo",
+            tone: "tone-lilac",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 185' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='177' rx='12' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.5'/><rect x='16' y='12' width='648' height='22' rx='7' fill='#ECE3F5'/><text x='340' y='27' text-anchor='middle' font-size='11' font-weight='800' fill='#5E4387'>Aplicações Industriais: ETA (Sólido + Líquido) &amp; Torre de Petróleo (Líquido + Líquido)</text><rect x='18' y='46' width='356' height='122' rx='9' fill='#FFFFFF' stroke='#059669' stroke-width='1.4'/><text x='196' y='64' text-anchor='middle' font-size='10.5' font-weight='800' fill='#047857'>Estação de Tratamento de Água (ETA)</text><rect x='30' y='78' width='72' height='46' rx='7' fill='#E3F7EF' stroke='#059669' stroke-width='1.2'/><text x='66' y='98' text-anchor='middle' font-size='8.8' font-weight='800' fill='#047857'>1. Floculação</text><text x='66' y='112' text-anchor='middle' font-size='7.8' font-weight='700' fill='#35234A'>Al₂(SO₄)₃ + cal</text><line x1='104' y1='101' x2='114' y2='101' stroke='#059669' stroke-width='1.8'/><rect x='116' y='78' width='72' height='46' rx='7' fill='#E3F7EF' stroke='#059669' stroke-width='1.2'/><text x='152' y='98' text-anchor='middle' font-size='8.8' font-weight='800' fill='#047857'>2. Decantação</text><text x='152' y='112' text-anchor='middle' font-size='7.8' font-weight='700' fill='#35234A'>Flocos afundam</text><line x1='190' y1='101' x2='200' y2='101' stroke='#059669' stroke-width='1.8'/><rect x='202' y='78' width='72' height='46' rx='7' fill='#E3F7EF' stroke='#059669' stroke-width='1.2'/><text x='238' y='98' text-anchor='middle' font-size='8.8' font-weight='800' fill='#047857'>3. Filtração</text><text x='238' y='112' text-anchor='middle' font-size='7.8' font-weight='700' fill='#35234A'>Areia e carvão</text><line x1='276' y1='101' x2='286' y2='101' stroke='#059669' stroke-width='1.8'/><rect x='288' y='78' width='74' height='46' rx='7' fill='#E3F7EF' stroke='#059669' stroke-width='1.2'/><text x='325' y='98' text-anchor='middle' font-size='8.5' font-weight='800' fill='#047857'>4. Cloração</text><text x='325' y='112' text-anchor='middle' font-size='7.8' font-weight='700' fill='#35234A'>+ Fluoretação</text><text x='196' y='149' text-anchor='middle' font-size='8.5' font-weight='700' fill='#35234A'>Carvão ativado adsorve odor, sabor e cor</text><rect x='390' y='46' width='272' height='122' rx='9' fill='#FFFFFF' stroke='#AD2163' stroke-width='1.4'/><text x='526' y='64' text-anchor='middle' font-size='10.5' font-weight='800' fill='#AD2163'>Torre de Petróleo (Fracionamento)</text><rect x='424' y='74' width='204' height='24' rx='5' fill='#FCEBF3' stroke='#AD2163' stroke-width='1'/><text x='526' y='90' text-anchor='middle' font-size='8.8' font-weight='800' fill='#AD2163'>Topo (Menor PE): GLP e Gasolina</text><rect x='424' y='103' width='204' height='24' rx='5' fill='#FAEECD' stroke='#D97706' stroke-width='1'/><text x='526' y='119' text-anchor='middle' font-size='8.8' font-weight='800' fill='#8A5A0A'>Meio (PE interm.): Querosene e Diesel</text><rect x='424' y='132' width='204' height='24' rx='5' fill='#E9ECFD' stroke='#3D47A8' stroke-width='1'/><text x='526' y='148' text-anchor='middle' font-size='8.8' font-weight='800' fill='#3D47A8'>Base (Maior PE): Graxas e Asfalto</text></svg></div>"
             ]
           }
         ]
@@ -248,17 +356,17 @@ STUDY_DATA.push({
         {
           question: "(Estilo ENEM) Em uma Estação de Tratamento de Água (ETA), a água captada de rios contém partículas de argila muito finas em suspensão que não afundam facilmente. Para removê-las com eficiência antes da filtração, realiza-se a adição de sulfato de alumínio e hidróxido de cálcio, seguida de repouso em grandes tanques. Essas duas etapas correspondem, respectivamente, a:<br>a) destilação simples e evaporação.<br>b) floculação e decantação.<br>c) levigação e ventilação.<br>d) centrifugação e catação.<br>e) sublimação e flotação.",
           answer: "b) floculação e decantação.",
-          steps: "<strong>1. Identificar a função dos reagentes:</strong><br>O sulfato de alumínio com cal forma hidróxido de alumínio gelatinoso, que aglutina as partículas finas em flocos maiores (<strong>floculação</strong>).<br><br><strong>2. Identificar o repouso nos tanques:</strong><br>Com os flocos mais densos, a gravidade faz com que se depositem no fundo do tanque (<strong>decantação</strong>).<br><br><strong>Gabarito: B</strong>"
+          steps: "<strong>1. Identificar a função dos reagentes:</strong><br>O <span class=\"term-hl\">sulfato de alumínio</span> com cal forma hidróxido de alumínio gelatinoso, que aglutina as partículas finas em flocos maiores (<span class=\"term-hl\">floculação</span>).<br><br><strong>2. Identificar o repouso nos tanques:</strong><br>Com os flocos mais densos, a gravidade faz com que se depositem no fundo do tanque (<span class=\"term-hl\">decantação</span>).<br><br><strong>Gabarito: B</strong>"
         },
         {
           question: "(Estilo ENEM) Para separar uma mistura sólida formada por limalha de ferro, sal de cozinha (NaCl) e areia fina, recuperando os três componentes isoladamente, a sequência correta de procedimentos laboratoriais é:<br>a) filtração, destilação fracionada e ventilação.<br>b) separação magnética, adição de água (dissolução fracionada), filtração e destilação simples.<br>c) peneiração, funil de decantação e centrifugação.<br>d) catação, liquefação fracionada e evaporação.<br>e) levigação, sublimação e cromatografia.",
           answer: "b) separação magnética, adição de água (dissolução fracionada), filtração e destilação simples.",
-          steps: "<strong>1. Retirar o ferro:</strong><br>Passa-se um ímã (<strong>separação magnética</strong>) para isolar a limalha de ferro.<br><br><strong>2. Separar sal e areia:</strong><br>Adiciona-se água (<strong>dissolução fracionada</strong>): o sal dissolve e a areia não. Em seguida, faz-se uma <strong>filtração</strong> (a areia fica retida no filtro).<br><br><strong>3. Recuperar o sal:</strong><br>Submete-se a água salgada à <strong>destilação simples</strong> (ou evaporação), isolando o sal sólido.<br><br><strong>Gabarito: B</strong>"
+          steps: "<strong>1. Retirar o ferro:</strong><br>Passa-se um ímã (<span class=\"term-hl\">separação magnética</span>) para isolar a limalha de ferro.<br><br><strong>2. Separar sal e areia:</strong><br>Adiciona-se água (<span class=\"term-hl\">dissolução fracionada</span>): o sal dissolve e a areia não. Em seguida, faz-se uma <span class=\"term-hl\">filtração</span> (a areia fica retida no filtro).<br><br><strong>3. Recuperar o sal:</strong><br>Submete-se a água salgada à <span class=\"term-hl\">destilação simples</span> (ou evaporação), isolando o sal sólido.<br><br><strong>Gabarito: B</strong>"
         },
         {
           question: "(Estilo ENEM) O petróleo bruto é uma mistura homogênea complexa de hidrocarbonetos que, nas refinarias, é separado em frações como gás de cozinha (GLP), gasolina, querosene, óleo diesel e asfalto. O processo utilizado e a propriedade física que permite essa separação são, respectivamente:<br>a) filtração a vácuo e diferença de tamanho de partícula.<br>b) decantação e diferença de densidade.<br>c) destilação fracionada e diferença nos pontos de ebulição.<br>d) cristalização fracionada e diferença de solubilidade.<br>e) extração por solvente e diferença de magnetismo.",
           answer: "c) destilação fracionada e diferença nos pontos de ebulição.",
-          steps: "<strong>1. Classificar a mistura:</strong><br>O petróleo é uma mistura homogênea de vários líquidos miscíveis (hidrocarbonetos).<br><br><strong>2. Relacionar ao método:</strong><br>Misturas homogêneas líquido-líquido são separadas por <strong>destilação fracionada</strong>, explorando os diferentes <strong>pontos de ebulição</strong> de cada fração ao longo da torre.<br><br><strong>Gabarito: C</strong>"
+          steps: "<strong>1. Classificar a mistura:</strong><br>O petróleo é uma mistura homogênea de vários líquidos miscíveis (hidrocarbonetos).<br><br><strong>2. Relacionar ao método:</strong><br>Misturas homogêneas líquido-líquido são separadas por <span class=\"term-hl\">destilação fracionada</span>, explorando os diferentes <span class=\"term-hl\">pontos de ebulição</span> de cada fração ao longo da torre.<br><br><strong>Gabarito: C</strong>"
         }
       ],
       flashcards: [
@@ -306,7 +414,7 @@ STUDY_DATA.push({
       fillblanks: [
         {
           type: "Misturas Sólido-Sólido (Densidade)",
-          template: "No garimpo artesanal, a corrente de água arrasta a areia mais leve e deixa o ouro mais denso no fundo da bateia — processo chamado de ___; já para separar cascas leves de grãos usando corrente de ar, utiliza-se a ___.",
+          template: "No garimpo artesanal, a corrente de água arrasta a areia mais leve e deixa o ouro mais denso no fundo da bateia, processo chamado de ___; já para separar cascas leves de grãos usando corrente de ar, utiliza-se a ___.",
           answers: ["levigação", "ventilação"],
           distractors: ["catação", "sublimação", "filtração"],
           explanation: "Ambas exploram diferença de densidade: levigação usa água e ventilação usa ar."
@@ -341,11 +449,136 @@ STUDY_DATA.push({
         },
         {
           type: "Análise Imediata (Sólidos)",
-          template: "Para separar areia e sal de cozinha misturados, adiciona-se água para dissolver apenas o sal — etapa chamada de ___ — e, em seguida, retém-se a areia no papel por meio de ___.",
+          template: "Para separar areia e sal de cozinha misturados, adiciona-se água para dissolver apenas o sal, etapa chamada de ___, e, em seguida, retém-se a areia no papel por meio de ___.",
           answers: ["dissolução fracionada", "filtração"],
           distractors: ["fusão fracionada", "centrifugação", "separação magnética"],
           explanation: "A dissolução fracionada dissolve apenas o componente solúvel (sal), permitindo reter o insolúvel (areia) na filtração."
         }
       ]
-    }]
+    },
+    {
+      id: "qui-atomo-parte-1",
+      title: "Átomo: Parte 1",
+      mindmap: {
+        rootTitle: "Átomo: Parte 1",
+        rootSub: "Leis ponderais de Lavoisier e Proust, evolução dos modelos atômicos, fenômenos luminosos de Bohr, semelhanças atômicas e distribuição eletrônica",
+        nodes: [
+          {
+            title: "1. Leis Ponderais: Lavoisier e Proust",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Antecedentes históricos:</strong> Gregos e Empédocles propuseram os quatro elementos (terra, fogo, ar e água), enquanto Demócrito idealizou a matéria formada por partículas indivisíveis. Na Idade Média e no início da Química moderna, surgiu a <span class=\"term-hl\">teoria do flogisto</span>, que imaginava um princípio inflamável chamado flogisto.",
+              "<strong><span class=\"term-hl\">Lei de Lavoisier</span> (Conservação das massas):</strong> Antoine Lavoisier revolucionou o estudo da matéria com balanças de precisão. Em um sistema fechado, a soma das massas dos reagentes é igual à soma das massas dos produtos (<span class=\"term-hl\">m_reagentes = m_produtos</span>). Ex.: na oxidação da palha de aço, a massa aumenta em relação ao ferro inicial porque o <span class=\"term-hl\">oxigênio (O₂)</span> se combina ao metal.",
+              "<strong><span class=\"term-hl\">Lei de Proust</span> (Proporções definidas):</strong> Uma substância pura composta é formada por elementos combinados em <span class=\"term-hl\">proporções de massa fixas e constantes</span>. Se você dobra ou quadruplica a massa de um reagente, os demais participam na mesma proporção; qualquer quantidade acima dessa proporção vira <span class=\"term-hl\">excesso</span>."
+            ],
+            formula: "Conservação de massas: <span class=\"term-hl\">∑ m(reagentes) = ∑ m(produtos)</span> | Proporção constante de <span class=\"term-hl\">Proust</span>"
+          },
+          {
+            title: "2. Modelos Atômicos: Dalton, Thomson e Rutherford",
+            tone: "tone-emerald",
+            items: [
+              "<strong><span class=\"term-hl\">Modelo de Dalton</span> (1808, esfera maciça / bola de bilhar):</strong> O átomo seria uma esfera indivisível e indestrutível. Átomos de um mesmo elemento teriam massas e propriedades iguais, e as reações químicas seriam rearranjos desses átomos.",
+              "<strong><span class=\"term-hl\">Modelo de Thomson</span> (1897, pudim de passas):</strong> Com os experimentos dos <span class=\"term-hl\">raios catódicos</span> em tubos de gás rarefeito, Thomson identificou partículas leves e negativas, os <span class=\"term-hl\">elétrons</span>, desviadas em direção ao polo positivo. Mostrou que o átomo é divisível e neutro, com elétrons incrustados em uma massa positiva.",
+              "<strong><span class=\"term-hl\">Modelo de Rutherford</span> (1911, núcleo e eletrosfera):</strong> Ao bombardear uma fina lâmina de ouro com <span class=\"term-hl\">partículas alfa</span> (emitidas por polônio) diante de anteparo de <span class=\"term-hl\">ZnS</span>, a maioria atravessou direto, mas poucas desviaram ou rebateram. Concluiu que a carga positiva e quase toda a massa ficam concentradas em um <span class=\"term-hl\">núcleo</span> pequeno e denso, rodeado por uma <span class=\"term-hl\">eletrosfera</span> onde giram os elétrons."
+            ]
+          },
+          {
+            title: "3. Modelo de Bohr e Fenômenos Luminosos (Detalhado)",
+            tone: "tone-amber",
+            fullWidth: true,
+            items: [
+              "<strong><span class=\"term-hl\">Órbitas estacionárias</span> (1913):</strong> Niels Bohr propôs que os elétrons giram ao redor do núcleo em camadas ou níveis eletrônicos de energia permitida (<span class=\"term-hl\">K, L, M, N, O, P, Q</span>), sem irradiar energia enquanto permanecem em sua órbita.",
+              "<strong><span class=\"term-hl\">Salto eletrônico</span> e <span class=\"term-hl\">fóton</span>:</strong> Ao absorver uma quantidade exata de energia, o elétron salta para uma camada mais externa (<span class=\"term-hl\">estado excitado</span>). Ao retornar ao nível mais interno (<span class=\"term-hl\">estado fundamental</span>), libera a diferença de energia na forma de onda eletromagnética (<span class=\"term-hl\">fóton</span> / luz), dada por <span class=\"term-hl\">E = h · f</span>.",
+              "<strong><span class=\"term-hl\">Incandescência</span>:</strong> Emissão de luz visível provocada pelo <span class=\"term-hl\">aquecimento intenso</span> de um corpo (como o filamento de tungstênio aquecido pela corrente elétrica em lâmpadas incandescentes ou o ferro em brasa). Parte da energia elétrica vira calor e parte vira luz.",
+              "<strong><span class=\"term-hl\">Fluorescência</span> e <span class=\"term-hl\">Fosforescência</span>:</strong> Ambos envolvem absorção de radiação (geralmente luz ultravioleta ou visível) que excita elétrons e emissão de luz ao retornarem. Na <span class=\"term-hl\">fluorescência</span>, a emissão de luz ocorre de forma quase imediata e cessa logo que a fonte de excitação é desligada (ex.: tintas marca-texto e lâmpadas fluorescentes). Na <span class=\"term-hl\">fosforescência</span>, o retorno eletrônico fica temporariamente retido em estados metaestáveis, fazendo o material continuar brilhando por algum tempo após o apagamento da luz (ex.: adesivos que brilham no escuro).",
+              "<strong><span class=\"term-hl\">Quimiluminescência</span>, <span class=\"term-hl\">Bioluminescência</span> e <span class=\"term-hl\">Triboluminescência</span>:</strong> Na <span class=\"term-hl\">quimiluminescência</span>, a energia para excitar os elétrons vem de uma <span class=\"term-hl\">reação química</span>, gerando luz sem necessidade de alta temperatura (ex.: bastões luminosos). A <span class=\"term-hl\">bioluminescência</span> é um caso particular ocorrido em <span class=\"term-hl\">seres vivos</span> por reações enzimáticas (ex.: vaga-lumes, águas-vivas e algas marinhas). Já a <span class=\"term-hl\">triboluminescência</span> é a emissão de luz gerada por <span class=\"term-hl\">atrito, impacto, esmagamento ou fratura mecânica</span> de cristais (ex.: quebrar cristais de açúcar no escuro)."
+            ],
+            formula: "Energia do fóton: <span class=\"term-hl\">E = h · f</span> (onde <span class=\"term-hl\">h</span> é a constante de Planck e <span class=\"term-hl\">f</span> é a frequência)"
+          },
+          {
+            title: "4. Semelhanças Atômicas e Partículas Subatômicas",
+            tone: "tone-indigo",
+            items: [
+              "<strong>Partículas e cargas:</strong> <span class=\"term-hl\">Próton (p⁺)</span> tem carga relativa <span class=\"term-hl\">+1</span> (≈ +1,6 × 10⁻¹⁹ C) e massa relativa <span class=\"term-hl\">1</span> (≈ 1,67 × 10⁻²⁴ g). <span class=\"term-hl\">Nêutron (n)</span> tem carga <span class=\"term-hl\">0</span> e massa relativa <span class=\"term-hl\">1</span> (≈ 1,67 × 10⁻²⁴ g). <span class=\"term-hl\">Elétron (e⁻)</span> tem carga relativa <span class=\"term-hl\">-1</span> (≈ -1,6 × 10⁻¹⁹ C) e massa cerca de <span class=\"term-hl\">1/1840</span> da do próton (≈ 9,1 × 10⁻²⁸ g).",
+              "<strong>Número atômico (<span class=\"term-hl\">Z</span>) e massa (<span class=\"term-hl\">A</span>):</strong> <span class=\"term-hl\">Z</span> é o número de prótons e <span class=\"term-hl\">identifica o elemento químico</span>. <span class=\"term-hl\">A = p + n</span>. Átomo neutro tem <span class=\"term-hl\">e⁻ = p</span>; ao perder elétrons forma <span class=\"term-hl\">cátion (+)</span> e ao ganhar forma <span class=\"term-hl\">ânion (-)</span>.",
+              "<strong>Classificações:</strong> <span class=\"term-hl\">Isótopos</span> têm mesmo <span class=\"term-hl\">Z</span> e diferente <span class=\"term-hl\">A</span>. <span class=\"term-hl\">Isóbaros</span> têm mesmo <span class=\"term-hl\">A</span> e diferente <span class=\"term-hl\">Z</span>. <span class=\"term-hl\">Isótonos</span> têm mesmo número de <span class=\"term-hl\">nêutrons</span>. <span class=\"term-hl\">Isoeletrônicos</span> têm o mesmo número de <span class=\"term-hl\">elétrons</span> (ex.: <span class=\"term-hl\">Mg²⁺</span>, <span class=\"term-hl\">Na⁺</span> e <span class=\"term-hl\">O²⁻</span> têm <span class=\"term-hl\">10 e⁻</span>)."
+            ],
+            formula: "Número de massa: <span class=\"term-hl\">A = Z + n</span> | Átomo neutro: <span class=\"term-hl\">nº prótons = nº elétrons</span>"
+          },
+          {
+            title: "5. Camadas, Subníveis e Diagrama de Linus Pauling",
+            tone: "tone-pink",
+            items: [
+              "<strong>Camadas eletrônicas:</strong> São <span class=\"term-hl\">7 camadas</span> (<span class=\"term-hl\">K=1, L=2, M=3, N=4, O=5, P=6, Q=7</span>), com capacidade máxima teórica de <span class=\"term-hl\">2, 8, 18, 32, 50, 72 e 98</span> elétrons (fórmula <span class=\"term-hl\">2n²</span>; na última camada de um átomo no estado fundamental, o limite prático é <span class=\"term-hl\">8 elétrons</span>).",
+              "<strong>Subníveis de energia:</strong> <span class=\"term-hl\">s</span> suporta até <span class=\"term-hl\">2 e⁻</span>, <span class=\"term-hl\">p</span> até <span class=\"term-hl\">6 e⁻</span>, <span class=\"term-hl\">d</span> até <span class=\"term-hl\">10 e⁻</span> e <span class=\"term-hl\">f</span> até <span class=\"term-hl\">14 e⁻</span>.",
+              "<strong>Distribuição eletrônica:</strong> Segue a ordem crescente de energia das diagonais do <span class=\"term-hl\">diagrama de Linus Pauling</span> (<span class=\"term-hl\">1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s² 4d¹⁰ 5p⁶ 6s²...</span>), preenchendo cada subnível até o limite permitido ou até esgotar os elétrons (ex.: <span class=\"term-hl\">oxigênio, Z = 8</span>: <span class=\"term-hl\">1s² 2s² 2p⁴</span>)."
+            ]
+          },
+          {
+            title: "6. Esquema Visual: Salto Eletrônico de Bohr e Semelhanças Atômicas",
+            tone: "tone-lilac",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 185' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='177' rx='12' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.5'/><rect x='16' y='12' width='648' height='22' rx='7' fill='#ECE3F5'/><text x='340' y='27' text-anchor='middle' font-size='11' font-weight='800' fill='#5E4387'>Salto Eletrônico (Bohr) e Semelhanças entre Átomos ou Íons</text><circle cx='115' cy='102' r='16' fill='#FCEBF3' stroke='#AD2163' stroke-width='1.6'/><text x='115' y='106' text-anchor='middle' font-size='9.5' font-weight='800' fill='#AD2163'>Núcleo</text><circle cx='115' cy='102' r='34' fill='none' stroke='#3D47A8' stroke-width='1.4' stroke-dasharray='4,2'/><circle cx='115' cy='102' r='54' fill='none' stroke='#059669' stroke-width='1.4' stroke-dasharray='4,2'/><circle cx='149' cy='102' r='5' fill='#3D47A8'/><circle cx='169' cy='102' r='5.5' fill='#D97706'/><path d='M 152 97 Q 162 76 167 96' fill='none' stroke='#AD2163' stroke-width='1.6'/><text x='115' y='168' text-anchor='middle' font-size='8.5' font-weight='800' fill='#35234A'>Absorve energia → salta; volta → emite fóton</text><rect x='240' y='46' width='420' height='122' rx='9' fill='#FFFFFF' stroke='#7B5EA7' stroke-width='1.4'/><text x='450' y='64' text-anchor='middle' font-size='10' font-weight='800' fill='#5E4387'>Resumo de Semelhanças e Camadas</text><rect x='254' y='74' width='192' height='36' rx='6' fill='#E3F7EF' stroke='#059669' stroke-width='1.1'/><text x='350' y='89' text-anchor='middle' font-size='8.8' font-weight='800' fill='#047857'>Isótopos: mesmo Z | Isóbaros: mesmo A</text><text x='350' y='102' text-anchor='middle' font-size='8.2' font-weight='700' fill='#35234A'>Isótonos: mesmos nêutrons</text><rect x='454' y='74' width='192' height='36' rx='6' fill='#FAEECD' stroke='#D97706' stroke-width='1.1'/><text x='550' y='89' text-anchor='middle' font-size='8.8' font-weight='800' fill='#8A5A0A'>Isoeletrônicos: mesmos elétrons</text><text x='550' y='102' text-anchor='middle' font-size='8.2' font-weight='700' fill='#35234A'>Mg²⁺, Na⁺ e O²⁻ têm 10 e⁻</text><rect x='254' y='118' width='392' height='40' rx='6' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.1'/><text x='450' y='134' text-anchor='middle' font-size='8.8' font-weight='800' fill='#5E4387'>Subníveis: s (2) | p (6) | d (10) | f (14)</text><text x='450' y='149' text-anchor='middle' font-size='8.2' font-weight='700' fill='#35234A'>Ordem de Pauling: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s² 4d¹⁰ 5p⁶ 6s²...</text></svg></div>"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Em uma reação de síntese de amônia, N₂ + 3 H₂ → 2 NH₃, parte-se de 28 g de gás nitrogênio e 6 g de gás hidrogênio, formando 34 g de amônia sem sobras. Caso se utilize o dobro das massas iniciais (56 g de N₂ e 12 g de H₂), e em um terceiro ensaio se coloquem 57 g de N₂ e 12 g de H₂, o que ocorre no terceiro ensaio segundo as leis ponderais?<br>a) Formam-se 69 g de NH₃ sem excesso de reagentes.<br>b) Formam-se 68 g de NH₃ e sobram 1 g de N₂ em excesso.<br>c) Formam-se 57 g de NH₃ e sobram 11 g de H₂ em excesso.<br>d) Formam-se 68 g de NH₃ e sobram 12 g de H₂ em excesso.<br>e) Não ocorre reação por falta de hidrogênio.",
+          answer: "b) Formam-se 68 g de NH₃ e sobram 1 g de N₂ em excesso.",
+          steps: "<strong>1. Aplicar a proporção fixa de Proust:</strong><br>Na proporção padrão, <span class=\"term-hl\">28 g</span> de N₂ reagem com <span class=\"term-hl\">6 g</span> de H₂ formando <span class=\"term-hl\">34 g</span> de NH₃. Multiplicando por 2, <span class=\"term-hl\">56 g</span> de N₂ reagem com <span class=\"term-hl\">12 g</span> de H₂ gerando <span class=\"term-hl\">68 g</span> de NH₃.<br><br><strong>2. Verificar o excesso e a conservação de Lavoisier:</strong><br>No terceiro ensaio, há <span class=\"term-hl\">57 g</span> de N₂ e <span class=\"term-hl\">12 g</span> de H₂. Como todo o H₂ (12 g) reage com <span class=\"term-hl\">56 g</span> de N₂, formam-se <span class=\"term-hl\">68 g</span> de NH₃ e sobra <span class=\"term-hl\">1 g</span> de N₂ em excesso (57 + 12 = 68 + 1).<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo ENEM) Uma lâmpada de brinquedo que brilha no escuro após ser iluminada por uma lanterna e um bastão luminoso ativado ao ser dobrado ilustram mecanismos distintos ligados ao modelo atômico de Bohr. A emissão de luz provocada por uma reação química e a emissão prolongada após cessar a fonte luminosa correspondem, respectivamente, a:<br>a) incandescência e triboluminescência.<br>b) quimiluminescência e fosforescência.<br>c) fluorescência e bioluminescência.<br>d) bioluminescência e incandescência.<br>e) triboluminescência e fluorescência.",
+          answer: "b) quimiluminescência e fosforescência.",
+          steps: "<strong>1. Identificar a origem da luz por reação química:</strong><br>Quando a excitação eletrônica decorre de uma reação química, ocorre <span class=\"term-hl\">quimiluminescência</span> (quando ocorre em seres vivos, como vaga-lumes, chama-se <span class=\"term-hl\">bioluminescência</span>).<br><br><strong>2. Identificar o brilho persistente após desligar a luz:</strong><br>A liberação gradual de luz após a retirada da fonte excitadora caracteriza a <span class=\"term-hl\">fosforescência</span>, ao passo que a <span class=\"term-hl\">fluorescência</span> cessa praticamente de imediato.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo Vestibular) Considere o átomo de oxigênio com número atômico Z = 8 (em estado neutro) e os íons Mg²⁺ (Z = 12), Na⁺ (Z = 11) e O²⁻ (Z = 8). A distribuição eletrônica do átomo neutro de oxigênio no diagrama de Linus Pauling e a relação entre os três íons citados são, respectivamente:<br>a) 1s² 2s² 2p⁶; são isótopos.<br>b) 1s² 2s² 2p⁴; são isoeletrônicos (todos com 10 elétrons).<br>c) 1s² 2s² 2p⁴; são isóbaros.<br>d) 1s² 2s² 2p²; são isótonos.<br>e) 1s² 2s⁶; são isoeletrônicos (todos com 8 elétrons).",
+          answer: "b) 1s² 2s² 2p⁴; são isoeletrônicos (todos com 10 elétrons).",
+          steps: "<strong>1. Montar a distribuição do oxigênio (8 elétrons):</strong><br>Preenche-se <span class=\"term-hl\">1s²</span> (restam 6), depois <span class=\"term-hl\">2s²</span> (restam 4) e, no subnível <span class=\"term-hl\">2p</span>, colocam-se os <span class=\"term-hl\">4</span> elétrons restantes: <span class=\"term-hl\">1s² 2s² 2p⁴</span>.<br><br><strong>2. Contar os elétrons dos íons:</strong><br>• <span class=\"term-hl\">Mg²⁺</span>: 12 prótons menos 2 elétrons perdidos = <span class=\"term-hl\">10 elétrons</span>.<br>• <span class=\"term-hl\">Na⁺</span>: 11 prótons menos 1 elétron perdido = <span class=\"term-hl\">10 elétrons</span>.<br>• <span class=\"term-hl\">O²⁻</span>: 8 prótons mais 2 elétrons ganhos = <span class=\"term-hl\">10 elétrons</span>.<br>Por possuírem o mesmo número de elétrons, são <span class=\"term-hl\">isoeletrônicos</span>.<br><br><strong>Gabarito: B</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença entre incandescência, fluorescência e fosforescência no modelo de Bohr?",
+          highlight: "Incandescência = aquecimento térmico; Fluorescência = luz imediata que cessa logo; Fosforescência = brilho que persiste após apagar a luz",
+          explanation: "Em todos os casos, elétrons absorvem energia e emitem fótons ao retornar a níveis de menor energia, variando a forma de excitação e o tempo de emissão."
+        },
+        {
+          front: "Qual é a diferença entre quimiluminescência, bioluminescência e triboluminescência?",
+          highlight: "Quimiluminescência = reação química; Bioluminescência = reação química em seres vivos; Triboluminescência = atrito ou impacto mecânico",
+          explanation: "São formas de emissão de luz associadas a processos químicos ou mecânicos, distintas do aquecimento térmico da incandescência."
+        },
+        {
+          front: "Como diferenciar isótopos, isóbaros, isótonos e isoeletrônicos?",
+          highlight: "Isótopos = mesmo Z; Isóbaros = mesmo A; Isótonos = mesmos nêutrons; Isoeletrônicos = mesmos elétrons",
+          explanation: "O número atômico (Z) identifica o elemento químico; o número de massa é a soma de prótons e nêutrons (A = p + n)."
+        },
+        {
+          front: "Como se faz a distribuição eletrônica do oxigênio (Z = 8) no diagrama de Linus Pauling?",
+          highlight: "1s² 2s² 2p⁴",
+          explanation: "O subnível 1s recebe 2 elétrons, o 2s recebe 2 elétrons e o 2p recebe os 4 elétrons restantes (dentro do limite máximo de 6 para o subnível p)."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Modelos Atômicos e Fenômenos Luminosos",
+          template: "No modelo de Bohr, o elétron absorve energia para saltar para uma camada mais externa e, ao voltar, libera um ___; quando a luz surge por ação de seres vivos, chama-se ___, e quando continua brilhando após apagar a fonte luminosa, chama-se ___.",
+          answers: ["fóton", "bioluminescência", "fosforescência"],
+          distractors: ["nêutron", "incandescência", "fluorescência"],
+          explanation: "A emissão de luz pelo retorno eletrônico gera fótons; nos seres vivos é bioluminescência e, com persistência após cessar o estímulo, fosforescência."
+        },
+        {
+          type: "Leis Ponderais e Semelhanças Atômicas",
+          template: "Pela lei de ___, a massa total se conserva nas reações, enquanto pela lei de ___, as massas que reagem mantêm proporção fixa; já átomos com mesmo número de massa são chamados de ___.",
+          answers: ["Lavoisier", "Proust", "isóbaros"],
+          distractors: ["Thomson", "Dalton", "isótopos"],
+          explanation: "Lavoisier trata da conservação das massas, Proust das proporções definidas e isóbaros têm mesmo número de massa (A)."
+        }
+      ]
+    }
+  ]
 });
