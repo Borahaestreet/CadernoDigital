@@ -1,808 +1,94 @@
 /* ============================================================================
-   CADERNO DIGITAL - CRP-RJ (5ª REGIÃO • AGENTE ADMINISTRATIVO • BANCA FGV)
-   Arquivo: app.js (Lógica, Renderização, Busca, Progresso, Checklist e Áudio)
+   ESTADO DA APLICAÇÃO E PERSISTÊNCIA LOCAL (LOCALSTORAGE)
    ============================================================================ */
+const STORAGE_MASTERED_KEY = "caderno_enem_mastered_v1";
+const STORAGE_STATS_KEY = "caderno_enem_stats_v1";
+const STORAGE_CARDS_KEY = "caderno_enem_cards_perf_v1";
+const STORAGE_MM_STYLE_KEY = "caderno_enem_mm_style_v1";
 
-const STUDY_TOPICS = [
-  // =========================================================================
-  // MÓDULO I: CONHECIMENTOS GERAIS (4 MÓDULOS)
-  // =========================================================================
-  {
-    id: 'ger1-portugues',
-    group: 'gerais',
-    stepNumber: 'G1',
-    moduleTitle: 'Módulo I • Geral 01',
-    shortTitle: 'Língua Portuguesa',
-    subtitle: 'Modos Discursivos, Reescrita, Adjetivos Relacionais, Pontuação e Crase',
-    discipline: 'Língua Portuguesa (15 Questões)',
-    level: 'Peso Máximo nos Gerais',
-    estimatedTime: '60 min de leitura ativa',
-    fgvWeight: 'Altíssima incidência (25% da prova objetiva total)',
-    intro: `
-      <p class="leading-relaxed text-[#432f2e]/90">
-        Na banca <span class="term-hl">FGV</span>, a prova de Língua Portuguesa avalia a <span class="term-hl">precisão semântico-discursiva</span> do candidato. Em vez de cobrar definições gramaticais isoladas, o examinador testa como a escolha de uma preposição, a posição de um adjetivo ou a inserção de uma vírgula altera o sentido lógico da frase.
-      </p>
-      <p class="leading-relaxed text-[#432f2e]/90 mt-3">
-        Os pilares mais cobrados para cargos administrativos de nível médio incluem os <span class="term-hl">modos de organização discursiva</span>, a <span class="term-hl">reescrita de períodos</span> com preservação do sentido original, a distinção entre <span class="term-hl">inferência</span> e <span class="term-hl">extrapolação</span>, o valor semântico de conjunções e o domínio rigoroso de <span class="term-hl">crase, regência e concordância</span>.
-      </p>
-    `,
-    sections: [
-      {
-        id: 'g1-sec1',
-        heading: '1. Modos Discursivos, Inferência e Reescrita de Frases',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Os 5 Modos de Organização Discursiva:</span> <span class="term-hl">Narração</span> (sucessão temporal de fatos, verbos no pretérito perfeito e imperfeito); <span class="term-hl">Descrição</span> (retrato estático e simultâneo, predomínio de substantivos, adjetivos e verbos de estado); <span class="term-hl">Exposição</span> (apresentação neutra de dados e conceitos, sem defesa de opinião); <span class="term-hl">Argumentação</span> (defesa explícita de tese com provas lógicas e modalizadores); e <span class="term-hl">Injunção</span> (instrução, ordem ou procedimento com verbos no <span class="term-hl">imperativo</span>, como manuais de atendimento e normas).</li>
-            <li><span class="term-hl">Inferência vs. Extrapolação:</span> A <span class="term-hl">inferência</span> é uma dedução lógica obrigatoriamente sustentada pelas pistas do texto. A <span class="term-hl">extrapolação</span> ocorre quando a alternativa traz uma informação verdadeira no mundo real, mas que não pode ser comprovada pelo texto-base (armadilha clássica da FGV).</li>
-            <li><span class="term-hl">Reescrita e Transformações:</span> Para uma reescrita estar correta, deve preservar simultaneamente o <span class="term-hl">sentido original</span>, a <span class="term-hl">correção gramatical</span> e o <span class="term-hl">tempo/modo verbal</span>. Atenção especial à <span class="term-hl">nominalização</span> (substituir verbo por substantivo abstrato: "analisaram os processos" para "a análise dos processos") e à conversão entre voz ativa e passiva.</li>
-          </ul>
-        `
-      },
-      {
-        id: 'g1-sec2',
-        heading: '2. Morfossintaxe Aplicada: Adjetivos, Pontuação, Crase e Concordância',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Adjetivos Explicativos vs. Relacionais:</span> Os <span class="term-hl">explicativos/subjetivos</span> expressam julgamento de valor ou estado (ex.: "relatório excelente"). Os <span class="term-hl">relacionais/objetivos</span> classificam o substantivo, derivam de substantivos e não admitem variação de grau (ex.: <span class="term-hl">gestão orçamentária</span>, <span class="term-hl">parecer psicológico</span>). Além disso, a posição altera o sentido: <span class="term-hl">pobre homem</span> (infeliz) difere de <span class="term-hl">homem pobre</span> (sem recursos).</li>
-            <li><span class="term-hl">Orações Adjetivas e Pontuação:</span> Sem vírgulas (<span class="term-hl">Restritiva</span>), a oração delimita um subconjunto ("Os servidores que fizeram o curso receberão certificado" indica que apenas parte deles fez). Com vírgulas (<span class="term-hl">Explicativa</span>), generaliza para todo o conjunto ("Os servidores, que fizeram o curso, receberão certificado" indica que todos fizeram).</li>
-            <li><span class="term-hl">Regras Essenciais de Crase e Concordância:</span> Proíbe-se crase antes de <span class="term-hl">verbo</span>, palavra masculina, pronomes pessoais/indefinidos (<span class="term-hl">a todos</span>) e no singular antes de palavra plural (<span class="term-hl">a pessoas</span>). Em paralelismo, usa-se "de segunda a sexta-feira" (sem artigo) ou "da segunda à sexta-feira" (com artigo). Na concordância, o verbo <span class="term-hl">haver</span> no sentido de existir é impessoal e permanece no <span class="term-hl">singular</span> ("Havia muitos candidatos").</li>
-          </ul>
-        `
-      }
-    ],
-    svgDiagramTitle: 'Mapa Semântico FGV: Conectivos, Pontuação e Adjetivos',
-    svgDiagram: `
-      <svg viewBox="0 0 840 215" class="w-full h-auto rounded-xl bg-[#432f2e] border-2 border-[#432f2e] p-2">
-        <text x="420" y="24" text-anchor="middle" fill="#feefb8" font-size="13" font-weight="800">EIXO SEMÂNTICO-SINTÁTICO DA BANCA FGV</text>
-        <rect x="20" y="42" width="255" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="147" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">CONECTIVOS RECORRENTES</text>
-        <line x1="34" y1="74" x2="260" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="36" y="96" fill="#c4dae8" font-size="10.5" font-weight="800">Concessão (+ Subjuntivo):</text>
-        <text x="36" y="111" fill="#fffdf7" font-size="10" font-weight="600">Embora, conquanto, posto que, ainda que.</text>
-        <text x="36" y="135" fill="#c4dae8" font-size="10.5" font-weight="800">Causa / Explicação:</text>
-        <text x="36" y="150" fill="#fffdf7" font-size="10" font-weight="600">Visto que, já que, porquanto, uma vez que.</text>
-        <text x="36" y="176" fill="#feefb8" font-size="10" font-weight="700">Proporção: À medida que / À proporção que.</text>
-        <rect x="292" y="42" width="255" height="156" rx="10" fill="#2f201f" stroke="#c4dae8" stroke-width="1.6" />
-        <text x="419" y="64" text-anchor="middle" fill="#c4dae8" font-size="11.5" font-weight="800">VÍRGULA NAS ADJETIVAS</text>
-        <line x1="306" y1="74" x2="532" y2="74" stroke="#c4dae8" stroke-opacity="0.25" />
-        <text x="308" y="96" fill="#feefb8" font-size="10.5" font-weight="800">SEM VÍRGULA (Restritiva):</text>
-        <text x="308" y="111" fill="#fffdf7" font-size="10" font-weight="600">Limita a uma parte do grupo (somente os).</text>
-        <text x="308" y="138" fill="#c4dae8" font-size="10.5" font-weight="800">COM VÍRGULA (Explicativa):</text>
-        <text x="308" y="153" fill="#fffdf7" font-size="10" font-weight="600">Generaliza para todos sem exceção.</text>
-        <text x="308" y="180" fill="#e5dcc5" font-size="9.5">Nunca separe sujeito de verbo com vírgula!</text>
-        <rect x="564" y="42" width="255" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="691" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">COMPLEMENTO VS. ADJUNTO</text>
-        <line x1="578" y1="74" x2="804" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="580" y="96" fill="#c4dae8" font-size="10.5" font-weight="800">Complemento Nominal:</text>
-        <text x="580" y="111" fill="#fffdf7" font-size="10" font-weight="600">Completa subst. abstrato/adj./adv. (Alvo/Passivo).</text>
-        <text x="580" y="138" fill="#feefb8" font-size="10.5" font-weight="800">Adjunto Adnominal:</text>
-        <text x="580" y="153" fill="#fffdf7" font-size="10" font-weight="600">Acompanha substantivo (Agente/Ativo ou posse).</text>
-        <text x="580" y="180" fill="#e5dcc5" font-size="9.5">Ex.: "A decisão do juiz" = Adjunto Adnominal.</text>
-      </svg>
-    `,
-    fgvTraps: [
-      'A locução "posto que" possui valor CONCESSIVO (equivale a "embora"), nunca causal! Substituí-la por "porque" ou "visto que" invalida a reescrita na FGV.',
-      'Em manuais de atendimento ou regulamentos, a presença de verbos no imperativo ("Confira os dados", "Emita o protocolo") caracteriza o modo INJUNTIVO, mesmo quando há sequência temporal de etapas ("Em seguida").',
-      'Na voz passiva sintética ("Analisam-se os requerimentos"), o termo "os requerimentos" é sujeito paciente, obrigando o verbo a ir para o plural. Já em "Precisa-se de agentes", o verbo fica no singular.'
-    ],
-    quiz: [
-      {
-        question: '(Estilo FGV) Considere a frase: "Conquanto a digitalização dos prontuários tenha agilizado o atendimento, o setor administrativo ainda recebe muitos requerimentos físicos." A reescrita que preserva o sentido original e a correção gramatical é:',
-        options: [
-          'Visto que a digitalização dos prontuários agiliza o atendimento, o setor administrativo ainda recebe muitos requerimentos físicos.',
-          'Embora a digitalização dos prontuários tenha agilizado o atendimento, o setor administrativo ainda recebe muitos requerimentos físicos.',
-          'Porquanto a digitalização dos prontuários agiliza o atendimento, o setor administrativo ainda recebe muitos requerimentos físicos.',
-          'À medida que a digitalização dos prontuários agilizou o atendimento, o setor administrativo ainda recebe muitos requerimentos físicos.'
-        ],
-        correctIndex: 1,
-        explanation: 'Correta: B. A conjunção "conquanto" tem valor concessivo e exige o verbo no subjuntivo ("tenha agilizado"). A conjunção "embora" possui exatamente o mesmo valor concessivo e preserva o tempo e o modo verbal. "Visto que" e "porquanto" são causais, e "à medida que" é proporcional.'
-      },
-      {
-        question: '(Estilo FGV) Assinale a opção em que o emprego do acento grave indicativo de crase está plenamente de acordo com a norma culta.',
-        options: [
-          'O atendimento presencial ocorre de segunda à sexta-feira na sede do Conselho.',
-          'A comissão encaminhou o processo disciplinar àquela psicóloga inscrita no regional.',
-          'O regulamento aplica-se à todos os empregados públicos da autarquia.',
-          'O agente administrativo dedicou-se à organizar os arquivos correntes.'
-        ],
-        correctIndex: 1,
-        explanation: 'Correta: B. O verbo "encaminhar" exige a preposição "a" (encaminhar algo a alguém), que se funde com o "a" inicial do pronome demonstrativo "aquela", formando "àquela". Em A falta paralelismo de artigo; em C há pronome indefinido masculino ("todos"); e em D há verbo no infinitivo ("organizar").'
-      }
-    ]
-  },
-  {
-    id: 'ger2-rlm',
-    group: 'gerais',
-    stepNumber: 'G2',
-    moduleTitle: 'Módulo I • Geral 02',
-    shortTitle: 'Raciocínio Lógico',
-    subtitle: 'Proposições, Equivalências, Quantificadores, Conjuntos e Matemática Básica',
-    discipline: 'Raciocínio Lógico (5 Questões)',
-    level: 'Núcleo Comum Obrigatório',
-    estimatedTime: '55 min de leitura ativa',
-    fgvWeight: 'Alta precisão (5 questões que definem desempate na nota geral)',
-    intro: `
-      <p class="leading-relaxed text-[#432f2e]/90">
-        Para o cargo de Agente Administrativo do CRP-RJ, o bloco de <span class="term-hl">Raciocínio Lógico-Matemático</span> corresponde a <span class="term-hl">5 questões</span> focadas em duas frentes: a <span class="term-hl">Lógica Formal</span> (proposições, conectivos, tabelas-verdade, negações, equivalências, quantificadores e diagramas lógicos) e a <span class="term-hl">Matemática Básica Aplicada</span> (operações com conjuntos, porcentagem, proporcionalidade direta e inversa, equações, leitura de gráficos e sistema de medidas).
-      </p>
-    `,
-    sections: [
-      {
-        id: 'g2-sec1',
-        heading: '1. Lógica Proposicional: Negações e Equivalências (Leis de De Morgan)',
-        body: `
-          <p class="text-[#432f2e]/90 leading-relaxed">
-            Uma <span class="term-hl">proposição lógica</span> é toda sentença declarativa fechada que admite valor <span class="term-hl">Verdadeiro (V)</span> ou <span class="term-hl">Falso (F)</span> (perguntas, ordens e exclamações não são proposições). Domine as regras de negação e equivalência mais cobradas pela FGV:
-          </p>
-          <div class="mt-3 overflow-x-auto rounded-xl border border-[#432f2e]/20">
-            <table class="w-full text-left border-collapse text-xs sm:text-sm">
-              <thead>
-                <tr class="bg-[#432f2e] text-[#feefb8]">
-                  <th class="p-3 font-extrabold">Estrutura Lógica</th>
-                  <th class="p-3 font-extrabold">Valor Verdade</th>
-                  <th class="p-3 font-extrabold">Negação Lógica (~)</th>
-                  <th class="p-3 font-extrabold">Equivalência Principal</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-[#432f2e]/15 text-[#432f2e]">
-                <tr class="bg-[#fffdf7]">
-                  <td class="p-3 font-extrabold">Conjunção (p ∧ q: "p e q")</td>
-                  <td class="p-3 font-medium">Só é <span class="term-hl">V</span> quando ambas são V.</td>
-                  <td class="p-3 font-medium"><span class="term-hl">~p ∨ ~q</span> (Nega ambas e troca E por OU)</td>
-                  <td class="p-3 font-medium">Comutativa: p ∧ q ⇔ q ∧ p</td>
-                </tr>
-                <tr class="bg-[#f7f2e4]">
-                  <td class="p-3 font-extrabold">Disjunção (p ∨ q: "p ou q")</td>
-                  <td class="p-3 font-medium">Só é <span class="term-hl">F</span> quando ambas são F.</td>
-                  <td class="p-3 font-medium"><span class="term-hl">~p ∧ ~q</span> (Nega ambas e troca OU por E)</td>
-                  <td class="p-3 font-medium">Comutativa: p ∨ q ⇔ q ∨ p</td>
-                </tr>
-                <tr class="bg-[#fffdf7]">
-                  <td class="p-3 font-extrabold">Condicional (p → q: "Se p, então q")</td>
-                  <td class="p-3 font-medium">Só é <span class="term-hl">F</span> quando V → F.</td>
-                  <td class="p-3 font-medium"><span class="term-hl">p ∧ ~q</span> (Mantém a 1ª E nega a 2ª)</td>
-                  <td class="p-3 font-medium"><span class="term-hl">~q → ~p</span> (Contrapositiva) ou <span class="term-hl">~p ∨ q</span></td>
-                </tr>
-                <tr class="bg-[#f7f2e4]">
-                  <td class="p-3 font-extrabold">Quantificador Universal ("Todo A é B")</td>
-                  <td class="p-3 font-medium">Todo elemento de A pertence a B.</td>
-                  <td class="p-3 font-medium"><span class="term-hl">Algum A não é B</span> (Pelo menos um)</td>
-                  <td class="p-3 font-medium">Se é A, então é B.</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        `
-      },
-      {
-        id: 'g2-sec2',
-        heading: '2. Conjuntos, Proporcionalidade, Porcentagem e Sistema de Medidas',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">União de Conjuntos (Princípio da Inclusão-Exclusão):</span> Para dois conjuntos A e B, <span class="term-hl">n(A ∪ B) = n(A) + n(B) - n(A ∩ B)</span>. Em problemas de pesquisa com duas opções, sempre comece preenchendo o diagrama de Venn pela <span class="term-hl">interseção (A ∩ B)</span>.</li>
-            <li><span class="term-hl">Porcentagem e Fatores de Multiplicação:</span> Para aumentar um valor V em <em>i%</em>, multiplique por <span class="term-hl">(1 + i/100)</span> (ex.: +15% equivale a multiplicar por 1,15). Para descontar <em>i%</em>, multiplique por <span class="term-hl">(1 - i/100)</span> (ex.: -20% equivale a multiplicar por 0,80). Aumentos e descontos sucessivos multiplicam-se entre si.</li>
-            <li><span class="term-hl">Proporcionalidade e Regra de Três:</span> Grandezas <span class="term-hl">diretamente proporcionais</span> variam no mesmo sentido (multiplica-se cruzado). Grandezas <span class="term-hl">inversamente proporcionais</span> variam em sentidos opostos (ex.: mais agentes trabalhando reduzem o tempo de análise de processos; multiplica-se em linha reta).</li>
-            <li><span class="term-hl">Conversão de Medidas:</span> <span class="term-hl">1 hora = 60 minutos = 3.600 segundos</span>; <span class="term-hl">1 m³ = 1.000 litros</span>; <span class="term-hl">1 dm³ = 1 litro</span>; <span class="term-hl">1 hectare (ha) = 10.000 m²</span>.</li>
-          </ul>
-        `
-      }
-    ],
-    svgDiagramTitle: 'Guia Visual Rápido: Negações Lógicas, Diagramas e Medidas',
-    svgDiagram: `
-      <svg viewBox="0 0 840 215" class="w-full h-auto rounded-xl bg-[#432f2e] border-2 border-[#432f2e] p-2">
-        <text x="420" y="24" text-anchor="middle" fill="#feefb8" font-size="13" font-weight="800">FERRAMENTAS DE RESOLUÇÃO RÁPIDA EM RLM (FGV)</text>
-        <rect x="20" y="42" width="265" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="152" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">NEGAÇÃO DO "SE... ENTÃO"</text>
-        <line x1="34" y1="74" x2="270" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="36" y="96" fill="#c4dae8" font-size="10.5" font-weight="800">Proposição:</text>
-        <text x="105" y="96" fill="#fffdf7" font-size="10.5" font-weight="600">Se P, então Q.</text>
-        <text x="36" y="122" fill="#feefb8" font-size="11" font-weight="800">Negação: P e NÃO Q</text>
-        <text x="36" y="140" fill="#fffdf7" font-size="10" font-weight="600">(Mantém a 1ª e nega a 2ª).</text>
-        <text x="36" y="172" fill="#c4dae8" font-size="10" font-weight="700">Equivalência: Se NÃO Q, então NÃO P.</text>
-        <rect x="300" y="42" width="255" height="156" rx="10" fill="#2f201f" stroke="#c4dae8" stroke-width="1.6" />
-        <text x="427" y="64" text-anchor="middle" fill="#c4dae8" font-size="11.5" font-weight="800">QUANTIFICADORES LÓGICOS</text>
-        <line x1="314" y1="74" x2="540" y2="74" stroke="#c4dae8" stroke-opacity="0.25" />
-        <text x="316" y="96" fill="#feefb8" font-size="10.5" font-weight="800">Negação de "TODO A é B":</text>
-        <text x="316" y="112" fill="#fffdf7" font-size="10" font-weight="600">→ Algum A não é B (Pelo menos um).</text>
-        <text x="316" y="140" fill="#c4dae8" font-size="10.5" font-weight="800">Negação de "NENHUM A é B":</text>
-        <text x="316" y="156" fill="#fffdf7" font-size="10" font-weight="600">→ Algum A é B (Existe A que é B).</text>
-        <text x="316" y="182" fill="#e5dcc5" font-size="9.5">Nunca negue "Todo" usando "Nenhum"!</text>
-        <rect x="570" y="42" width="250" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="695" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">CONJUNTOS &amp; PORCENTAGEM</text>
-        <line x1="584" y1="74" x2="806" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="586" y="96" fill="#c4dae8" font-size="10.5" font-weight="800">União de Conjuntos:</text>
-        <text x="586" y="112" fill="#fffdf7" font-size="10" font-weight="600">n(A ∪ B) = n(A) + n(B) - n(A ∩ B)</text>
-        <text x="586" y="140" fill="#feefb8" font-size="10.5" font-weight="800">Variação Sucessiva:</text>
-        <text x="586" y="156" fill="#fffdf7" font-size="10" font-weight="600">+10% depois -10% = 1,10 × 0,90 = 0,99</text>
-        <text x="586" y="176" fill="#c4dae8" font-size="10" font-weight="700">(Resulta em redução líquida de 1%).</text>
-      </svg>
-    `,
-    fgvTraps: [
-      'A negação de "Todo psicólogo inscrito votou" NÃO é "Nenhum psicólogo inscrito votou". Basta existir um único psicólogo que não votou para falsificar a frase ("Algum psicólogo inscrito não votou").',
-      'Em problemas de regra de três composta, isole a grandeza que contém a incógnita X e compare cada outra grandeza individualmente com ela (verificando se é direta ou inversa), sem comparar as demais entre si.',
-      'Um aumento de 20% seguido de um desconto de 20% não volta ao valor inicial: 1,20 × 0,80 = 0,96, gerando queda real de 4%.'
-    ],
-    quiz: [
-      {
-        question: '(Estilo FGV) Considere a sentença: "Se o requerimento estiver completo, então o registro será deferido." A negação lógica dessa sentença é:',
-        options: [
-          'Se o requerimento não estiver completo, então o registro não será deferido.',
-          'O requerimento está completo e o registro não será deferido.',
-          'O requerimento não está completo ou o registro não será deferido.',
-          'Se o registro não for deferido, então o requerimento não estava completo.'
-        ],
-        correctIndex: 1,
-        explanation: 'Correta: B. A negação da condicional "Se P, então Q" (p → q) é a conjunção "P e não Q" (p ∧ ~q): mantém-se a primeira parte e nega-se a segunda. A letra D corresponde à equivalência contrapositiva, e não à negação.'
-      },
-      {
-        question: '(Estilo FGV) Em um setor do CRP-RJ, 6 agentes administrativos conseguem digitalizar 300 processos em 5 dias úteis, trabalhando no mesmo ritmo. Caso 4 novos agentes com a mesma produtividade sejam incorporados à equipe, o número de dias úteis necessários para digitalizar 600 processos será de:',
-        options: ['4 dias.', '5 dias.', '6 dias.', '8 dias.'],
-        correctIndex: 2,
-        explanation: 'Correta: C. Cada agente digitaliza 300 / (6 × 5) = 10 processos por dia. Com 6 + 4 = 10 agentes, a equipe digitaliza 10 × 10 = 100 processos por dia. Para digitalizar 600 processos, serão necessários 600 / 100 = 6 dias úteis.'
-      }
-    ]
-  },
-  {
-    id: 'ger3-leg-conselhos',
-    group: 'gerais',
-    stepNumber: 'G3',
-    moduleTitle: 'Módulo I • Geral 03',
-    shortTitle: 'Conselhos & Cadastro',
-    subtitle: 'Leis 4.119/62 e 5.766/71, Decreto 79.822/77, Inscrições e Documentos CFP',
-    discipline: 'Legislação Institucional (Parte 1)',
-    level: 'Foco Agente Administrativo',
-    estimatedTime: '60 min de leitura ativa',
-    fgvWeight: 'Altíssima incidência (Rotinas de registro, competências e resoluções)',
-    intro: `
-      <p class="leading-relaxed text-[#432f2e]/90">
-        O bloco de <span class="term-hl">Legislação Institucional e Ética</span> responde por <span class="term-hl">10 das 60 questões</span> da prova objetiva. Para o cargo de Agente Administrativo, a FGV cobra a <span class="term-hl">letra da lei</span> aplicada diretamente às rotinas de secretaria, cadastro, protocolo e apoio à fiscalização dentro do Sistema Conselhos de Psicologia.
-      </p>
-    `,
-    sections: [
-      {
-        id: 'g3-sec1',
-        heading: '1. Regulamentação da Profissão e Natureza Jurídica do CFP e dos CRPs',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Lei nº 4.119/1962 (Atribuições Privativas do Psicólogo):</span> Constitui função privativa do psicólogo a utilização de métodos e técnicas psicológicas com os objetivos de: (1) <span class="term-hl">diagnóstico psicológico</span>; (2) <span class="term-hl">orientação e seleção profissional</span>; (3) <span class="term-hl">orientação psicopedagógica</span>; e (4) <span class="term-hl">solução de problemas de ajustamento</span>.</li>
-            <li><span class="term-hl">Lei nº 5.766/1971 e Decreto nº 79.822/1977:</span> O Conselho Federal (CFP) e os Conselhos Regionais de Psicologia (CRPs) constituem uma <span class="term-hl">autarquia federal</span> de direito público com autonomia administrativa e financeira. Seus empregados (como o Agente Administrativo do CRP-RJ) são contratados pelo regime da <span class="term-hl">CLT</span> mediante concurso público.</li>
-            <li><span class="term-hl">Competências CFP vs. CRP-RJ (5ª Região):</span> Ao <span class="term-hl">CRP-RJ</span> compete efetuar o registro de pessoas físicas e jurídicas, expedir a Carteira de Identidade Profissional (CIP), cobrar anuidades e taxas (natureza tributária) e julgar infrações disciplinares em <span class="term-hl">1ª instância</span>. Ao <span class="term-hl">CFP</span> compete expedir resoluções normativas e funcionar como tribunal superior de ética (<span class="term-hl">2ª instância recursal</span>). O mandato dos conselheiros é de <span class="term-hl">3 anos</span>, sendo o voto obrigatório aos psicólogos inscritos.</li>
-            <li><span class="term-hl">Estrutura Regimental:</span> <span class="term-hl">Plenário</span> (órgão deliberativo máximo), <span class="term-hl">Diretoria</span> (órgão executivo: Presidente, Vice-Presidente, Secretário e Tesoureiro), <span class="term-hl">COE</span> (Comissão de Orientação e Ética) e <span class="term-hl">COF</span> (Comissão de Orientação e Fiscalização).</li>
-          </ul>
-        `
-      },
-      {
-        id: 'g3-sec2',
-        heading: '2. Resoluções do CFP sobre Cadastro, Atendimento On-line e Documentos',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Modalidades de Registro (Resoluções CFP nº 001/2009, nº 016/2019 e nº 008/2025):</span> <span class="term-hl">Inscrição Principal</span> (domicílio profissional principal); <span class="term-hl">Inscrição Secundária</span> (atuação em outra jurisdição por mais de <span class="term-hl">90 dias</span> no ano); <span class="term-hl">Inscrição Provisória</span> (com certidão de colação de grau enquanto aguarda o diploma); <span class="term-hl">Interrupção Temporária</span> (suspende anuidades futuras por afastamento); e <span class="term-hl">Cancelamento</span> (encerra o registro definitivo; débitos anteriores não impedem o cancelamento, mas continuam sendo cobrados). Pessoas Jurídicas (PJ) que prestam serviços de Psicologia devem registrar-se e indicar um <span class="term-hl">Psicólogo Responsável Técnico (RT)</span>.</li>
-            <li><span class="term-hl">Atendimento On-line (Resolução CFP nº 009/2024):</span> Regula os serviços psicológicos mediados por Tecnologias Digitais (TDICs). Substituiu o antigo cadastro prévio na plataforma e-Psi pela responsabilização ética e técnica do profissional, exigindo apenas <span class="term-hl">inscrição ativa</span> no CRP.</li>
-            <li><span class="term-hl">Os 5 Documentos Psicológicos (Resolução CFP nº 006/2019):</span> (1) <span class="term-hl">Declaração</span> (informa comparecimento ou horário pontual, sem sintomas ou diagnóstico); (2) <span class="term-hl">Atestado Psicológico</span> (certifica estado psicológico para justificativa de faltas, afastamento ou aptidão); (3) <span class="term-hl">Relatório Psicológico</span> (comunica atuação profissional e encaminhamentos, podendo ser multiprofissional); (4) <span class="term-hl">Laudo Psicológico</span> (resultado conclusivo de avaliação psicológica); e (5) <span class="term-hl">Parecer Psicológico</span> (resposta fundamentada a uma questão-problema específica). Prazo mínimo de guarda documental: <span class="term-hl">5 anos</span>.</li>
-          </ul>
-        `
-      }
-    ],
-    svgDiagramTitle: 'Estrutura do Sistema Conselhos & Os 5 Documentos Psicológicos (Res. 006/2019)',
-    svgDiagram: `
-      <svg viewBox="0 0 840 215" class="w-full h-auto rounded-xl bg-[#432f2e] border-2 border-[#432f2e] p-2">
-        <text x="420" y="24" text-anchor="middle" fill="#feefb8" font-size="13" font-weight="800">SISTEMA CONSELHOS DE PSICOLOGIA &amp; ROTINAS DE CADASTRO</text>
-        <rect x="20" y="42" width="380" height="156" rx="10" fill="#2f201f" stroke="#c4dae8" stroke-width="1.6" />
-        <text x="210" y="64" text-anchor="middle" fill="#c4dae8" font-size="11.5" font-weight="800">CFP x CRP-RJ (LEI Nº 5.766/1971)</text>
-        <line x1="34" y1="74" x2="386" y2="74" stroke="#c4dae8" stroke-opacity="0.25" />
-        <text x="36" y="95" fill="#feefb8" font-size="10.5" font-weight="800">• Natureza:</text>
-        <text x="102" y="95" fill="#fffdf7" font-size="10" font-weight="600">Autarquia Federal (Empregados CLT).</text>
-        <text x="36" y="117" fill="#c4dae8" font-size="10.5" font-weight="800">• CRP-RJ:</text>
-        <text x="92" y="117" fill="#fffdf7" font-size="10" font-weight="600">Inscreve, fiscaliza, cobra anuidade (1ª inst.).</text>
-        <text x="36" y="139" fill="#c4dae8" font-size="10.5" font-weight="800">• CFP:</text>
-        <text x="76" y="139" fill="#fffdf7" font-size="10" font-weight="600">Normatiza e julga recursos (2ª instância).</text>
-        <text x="36" y="161" fill="#feefb8" font-size="10.5" font-weight="800">• Inscrição Secundária:</text>
-        <text x="172" y="161" fill="#fffdf7" font-size="10" font-weight="600">Atuação &gt; 90 dias fora da base.</text>
-        <text x="36" y="182" fill="#e5dcc5" font-size="9.5">Mandato de conselheiros: 3 anos | Voto obrigatório.</text>
-        <rect x="420" y="42" width="400" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="620" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">5 DOCUMENTOS PSICOLÓGICOS (RES. 006/2019)</text>
-        <line x1="434" y1="74" x2="806" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="436" y="95" fill="#fffdf7" font-size="10" font-weight="600"><tspan font-weight="800" fill="#c4dae8">1. Declaração:</tspan> Comparecimento/horário (sem diagnóstico).</text>
-        <text x="436" y="114" fill="#fffdf7" font-size="10" font-weight="600"><tspan font-weight="800" fill="#c4dae8">2. Atestado:</tspan> Justifica falta, afastamento ou aptidão.</text>
-        <text x="436" y="133" fill="#fffdf7" font-size="10" font-weight="600"><tspan font-weight="800" fill="#c4dae8">3. Relatório:</tspan> Comunica atuação e encaminhamentos.</text>
-        <text x="436" y="152" fill="#fffdf7" font-size="10" font-weight="600"><tspan font-weight="800" fill="#c4dae8">4. Laudo:</tspan> Resultado de Avaliação Psicológica.</text>
-        <text x="436" y="171" fill="#fffdf7" font-size="10" font-weight="600"><tspan font-weight="800" fill="#c4dae8">5. Parecer:</tspan> Resposta técnica a questão-problema.</text>
-        <text x="436" y="188" fill="#feefb8" font-size="9.5" font-weight="700">Guarda documental obrigatória: mínimo de 5 anos.</text>
-      </svg>
-    `,
-    fgvTraps: [
-      'Conselhos Profissionais (CFP/CRPs) são autarquias federais destinadas a fiscalizar a profissão e zelar pela ética; NÃO são sindicatos e não defendem reivindicações trabalhistas ou salariais da categoria.',
-      'A existência de anuidades em atraso NÃO impede o pedido de cancelamento da inscrição profissional pelo psicólogo; o Conselho cancela o registro para cessar fatos geradores futuros e cobra os débitos anteriores pelas vias próprias.',
-      'A Declaração (Resolução CFP nº 006/2019) serve exclusivamente para informar comparecimento, dia e horário de atendimento, sendo expressamente vedado o registro de sintomas, situações ou estados psicológicos.'
-    ],
-    quiz: [
-      {
-        question: '(Estilo FGV) Determinado psicólogo regularmente inscrito no CRP-RJ (5ª Região) pretende prestar serviços profissionais temporários no estado de São Paulo pelo período contínuo de 120 dias no mesmo ano civil, mantendo seu domicílio profissional principal no Rio de Janeiro. De acordo com as normas do Sistema Conselhos de Psicologia, esse profissional deverá:',
-        options: [
-          'Solicitar o cancelamento imediato de sua inscrição no CRP-RJ antes de viajar.',
-          'Requerer inscrição secundária no CRP de São Paulo, pois a atuação excede 90 dias no ano.',
-          'Atuar livremente sem qualquer comunicação aos Conselhos, pois o registro é nacional.',
-          'Requerer inscrição provisória válida por 30 dias.'
-        ],
-        correctIndex: 1,
-        explanation: 'Correta: B. Conforme as resoluções cadastrais do CFP, o exercício profissional eventual em outra jurisdição por período superior a 90 dias no ano exige o requerimento de inscrição secundária perante o Conselho Regional onde ocorrerá a atuação.'
-      },
-      {
-        question: '(Estilo FGV) De acordo com a Resolução CFP nº 006/2019, o documento psicológico que tem por finalidade apresentar o resultado conclusivo de um processo de avaliação psicológica denomina-se:',
-        options: ['Declaração psicológica.', 'Atestado psicológico.', 'Laudo psicológico.', 'Parecer psicológico.'],
-        correctIndex: 2,
-        explanation: 'Correta: C. Na Resolução CFP nº 006/2019, o Laudo Psicológico é o documento resultante de processo de avaliação psicológica, enquanto o Parecer responde a uma questão-problema específica (consulta técnica), o Atestado certifica estado psicológico e a Declaração apenas informa comparecimento/horário.'
-      }
-    ]
-  },
-  {
-    id: 'ger4-etica-sociais',
-    group: 'gerais',
-    stepNumber: 'G4',
-    moduleTitle: 'Módulo I • Geral 04',
-    shortTitle: 'Ética & Leis Sociais',
-    subtitle: 'Código de Ética, Processo Disciplinar, Estatutos (Idoso, ECA, LBI), Estágio e Mediação',
-    discipline: 'Ética e Legislação Social',
-    level: 'Foco Atendimento e Protocolo',
-    estimatedTime: '60 min de leitura ativa',
-    fgvWeight: 'Altíssima incidência (Penalidades, Sigilo e Prioridades no Atendimento)',
-    intro: `
-      <p class="leading-relaxed text-[#432f2e]/90">
-        Na secretaria da Comissão de Orientação e Ética (COE) e no balcão de atendimento ao público do CRP-RJ, o Agente Administrativo aplica diariamente as regras de tramitação do <span class="term-hl">Código de Processamento Disciplinar (CPD)</span>, os preceitos do <span class="term-hl">Código de Ética Profissional do Psicólogo</span> e as leis de proteção social (<span class="term-hl">Estatuto da Pessoa Idosa, ECA, LBI, Lei do Estágio e Lei de Mediação</span>).
-      </p>
-    `,
-    sections: [
-      {
-        id: 'g4-sec1',
-        heading: '1. Código de Ética (Res. 010/2005) e Processo Disciplinar (CPD)',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Vedações Expressas ao Psicólogo (Art. 2º):</span> Praticar ou ser conivente com negligência, discriminação ou violência; induzir convicções políticas, filosóficas, morais, ideológicas, religiosas ou de orientação sexual; usar o <span class="term-hl">preço do serviço como forma de propaganda</span>; realizar atendimentos gratuitos fora das exceções previstas; desviar pacientes de instituição pública ou privada para clínica particular; e atuar como perito ou parecerista quando houver vínculo pessoal ou profissional (<span class="term-hl">impedimento/suspeição</span>).</li>
-            <li><span class="term-hl">Sigilo Profissional (Arts. 9º e 10):</span> O sigilo é dever fundamental para proteger a intimidade das pessoas atendidas. A <span class="term-hl">quebra de sigilo</span> só é admitida em situação de conflito entre o dever de sigilo e os princípios fundamentais do Código, devendo o psicólogo basear sua decisão na <span class="term-hl">busca do menor prejuízo</span> e limitar-se a prestar o estritamente necessário.</li>
-            <li><span class="term-hl">Rito do CPD e 5 Penalidades:</span> Os processos disciplinares tramitam sob <span class="term-hl">sigilo absoluto</span>. Fluxo: Representação/Denúncia → <span class="term-hl">Sindicância</span> (COE apura indícios) → <span class="term-hl">Processo Ético</span> (ampla defesa e contraditório) → Julgamento pelo Plenário do CRP → Recurso ao CFP. As <span class="term-hl">5 penalidades</span> (Lei nº 5.766/1971, art. 27), em ordem crescente de gravidade, são: (1) <span class="term-hl">Advertência</span>; (2) <span class="term-hl">Multa</span>; (3) <span class="term-hl">Censura pública</span>; (4) <span class="term-hl">Suspensão do exercício profissional por até 30 dias</span> (<em>ad referendum</em> do CFP); e (5) <span class="term-hl">Cassação do exercício profissional</span> (<em>ad referendum</em> do CFP).</li>
-          </ul>
-        `
-      },
-      {
-        id: 'g4-sec2',
-        heading: '2. Atendimento Prioritário e Leis Correlatas no CRP-RJ',
-        body: `
-          <div class="mt-2 overflow-x-auto rounded-xl border border-[#432f2e]/20">
-            <table class="w-full text-left border-collapse text-xs sm:text-sm">
-              <thead>
-                <tr class="bg-[#432f2e] text-[#feefb8]">
-                  <th class="p-3 font-extrabold">Norma Legal</th>
-                  <th class="p-3 font-extrabold">Regras-Chave Cobradas pela FGV</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-[#432f2e]/15 text-[#432f2e]">
-                <tr class="bg-[#fffdf7]">
-                  <td class="p-3 font-extrabold">Estatuto da Pessoa Idosa<br><span class="text-xs font-normal">(Lei nº 10.741/2003)</span></td>
-                  <td class="p-3 font-medium">Idoso é a pessoa com <span class="term-hl">60 anos ou mais</span>. Assegura-se <span class="term-hl">prioridade especial aos maiores de 80 anos</span> sobre os demais idosos e regras de proteção e comunicação de violências.</td>
-                </tr>
-                <tr class="bg-[#f7f2e4]">
-                  <td class="p-3 font-extrabold">ECA<br><span class="text-xs font-normal">(Lei nº 8.069/1990)</span></td>
-                  <td class="p-3 font-medium">Criança: <span class="term-hl">até 12 anos incompletos</span>; Adolescente: <span class="term-hl">12 a 18 anos</span>. Foco do edital: artigos sobre <span class="term-hl">direito ao sigilo, quebra de sigilo e notificação compulsória</span>.</td>
-                </tr>
-                <tr class="bg-[#fffdf7]">
-                  <td class="p-3 font-extrabold">Estatuto da Pessoa com Deficiência<br><span class="text-xs font-normal">(Lei nº 13.146/2015)</span></td>
-                  <td class="p-3 font-medium">Atendimento prioritário estendido ao <span class="term-hl">acompanhante ou atendente pessoal</span>. Proteção e comunicação de violências; deficiência <span class="term-hl">não afeta a plena capacidade civil</span>.</td>
-                </tr>
-                <tr class="bg-[#f7f2e4]">
-                  <td class="p-3 font-extrabold">Lei do Estágio<br><span class="text-xs font-normal">(Lei nº 11.788/2008)</span></td>
-                  <td class="p-3 font-medium">Não gera vínculo empregatício. Jornada máxima: <span class="term-hl">6h/dia e 30h/semana</span> (médio/superior) ou <span class="term-hl">4h/dia e 20h/semana</span> (especial/EJA). Duração máxima de <span class="term-hl">2 anos</span> (exceto PCD). Recesso de <span class="term-hl">30 dias</span> a cada ano.</td>
-                </tr>
-                <tr class="bg-[#fffdf7]">
-                  <td class="p-3 font-extrabold">Lei de Mediação<br><span class="text-xs font-normal">(Lei nº 13.140/2015)</span></td>
-                  <td class="p-3 font-medium">Autocomposição por terceiro imparcial <span class="term-hl">sem poder decisório</span>. Princípios: imparcialidade, isonomia, oralidade, informalidade, autonomia da vontade, <span class="term-hl">confidencialidade</span> e boa-fé.</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        `
-      }
-    ],
-    svgDiagramTitle: 'Escala de Penalidades Disciplinares & Critérios de Atendimento Prioritário',
-    svgDiagram: `
-      <svg viewBox="0 0 840 215" class="w-full h-auto rounded-xl bg-[#432f2e] border-2 border-[#432f2e] p-2">
-        <text x="420" y="24" text-anchor="middle" fill="#feefb8" font-size="13" font-weight="800">PENALIDADES DISCIPLINARES (ART. 27 LEI 5.766/71) &amp; PRIORIDADES LEGAIS</text>
-        <rect x="20" y="42" width="400" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="220" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">5 PENALIDADES (ORDEM DE GRAVIDADE)</text>
-        <line x1="34" y1="74" x2="406" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="36" y="96" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">1º</tspan> Advertência (caráter reservado)</text>
-        <text x="36" y="116" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">2º</tspan> Multa</text>
-        <text x="36" y="136" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">3º</tspan> Censura Pública</text>
-        <text x="36" y="156" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">4º</tspan> Suspensão até 30 dias (ad referendum CFP)</text>
-        <text x="36" y="176" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">5º</tspan> Cassação do exercício (ad referendum CFP)</text>
-        <rect x="438" y="42" width="382" height="156" rx="10" fill="#2f201f" stroke="#c4dae8" stroke-width="1.6" />
-        <text x="629" y="64" text-anchor="middle" fill="#c4dae8" font-size="11.5" font-weight="800">MARCOS LEGAIS NO ATENDIMENTO</text>
-        <line x1="452" y1="74" x2="806" y2="74" stroke="#c4dae8" stroke-opacity="0.25" />
-        <text x="454" y="96" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">Idoso:</tspan> ≥ 60 anos (Prioridade especial &gt; 80 anos).</text>
-        <text x="454" y="118" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">ECA:</tspan> Criança &lt; 12 anos | Adolescente 12 a 18.</text>
-        <text x="454" y="140" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">LBI:</tspan> Prioridade estendida ao acompanhante.</text>
-        <text x="454" y="162" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">Estágio:</tspan> Máx. 6h/dia (30h/sem) e 2 anos (exceto PCD).</text>
-        <text x="454" y="184" fill="#e5dcc5" font-size="9.5">Mediação: terceiro imparcial sem poder decisório.</text>
-      </svg>
-    `,
-    fgvTraps: [
-      'A pena de suspensão do exercício profissional aplicada pelos Conselhos de Psicologia tem prazo máximo de ATÉ 30 DIAS (e não 90 dias ou 1 ano) e depende de referendo (ad referendum) do CFP, assim como a cassação.',
-      'No atendimento prioritário da Pessoa com Deficiência (Lei nº 13.146/2015), a prioridade estende-se ao acompanhante no balcão presencial, mas NÃO se estende ao acompanhante quanto à prioridade na restituição do Imposto de Renda ou tramitação processual judicial.',
-      'O estágio não cria vínculo empregatício, mas se o estagiário cumprir jornada superior à permitida em lei ou exercer atividades dissociadas do plano de atividades, caracteriza-se vínculo de emprego.'
-    ],
-    quiz: [
-      {
-        question: '(Estilo FGV) Após regular tramitação de processo ético-disciplinar instaurado perante o CRP-RJ, o Plenário decidiu aplicar ao psicólogo infrator a penalidade de suspensão do exercício profissional. De acordo com a Lei nº 5.766/1971, essa suspensão pode ser aplicada pelo prazo máximo de:',
-        options: [
-          '15 dias, independentemente de comunicação ao CFP.',
-          'Até 30 dias, ad referendum do Conselho Federal de Psicologia.',
-          'Até 90 dias, sem necessidade de referendo superior.',
-          'Até 1 ano, mediante decisão exclusiva da Diretoria.'
-        ],
-        correctIndex: 1,
-        explanation: 'Correta: B. Conforme o art. 27, IV, da Lei nº 5.766/1971, a suspensão do exercício profissional tem duração máxima de até 30 dias e está sujeita ao referendo (ad referendum) do Conselho Federal de Psicologia (CFP).'
-      },
-      {
-        question: '(Estilo FGV) Comparecem simultaneamente ao setor de atendimento presencial do CRP-RJ dois cidadãos solicitando prioridade legal: o Sr. Antônio, de 65 anos, e a Sra. Helena, de 83 anos. À luz do Estatuto da Pessoa Idosa (Lei nº 10.741/2003), o Agente Administrativo deverá:',
-        options: [
-          'Atender primeiro o Sr. Antônio por ordem alfabética, pois ambos possuem a mesma prioridade.',
-          'Garantir prioridade especial à Sra. Helena, atendendo-a preferencialmente em relação ao Sr. Antônio.',
-          'Encaminhar ambos para a fila comum, pois Conselhos Profissionais não se sujeitam ao Estatuto.',
-          'Exigir laudo médico para comprovar a idade superior a 80 anos.'
-        ],
-        correctIndex: 1,
-        explanation: 'Correta: B. Conforme o art. 3º, § 2º, do Estatuto da Pessoa Idosa, dentre os idosos (60 anos ou mais), é assegurada prioridade especial aos maiores de 80 anos, atendendo-se suas necessidades sempre preferencialmente em relação aos demais idosos.'
-      }
-    ]
-  },
+let masteredTopics = new Set();
+let userStats = { answered: 0, right: 0, wrong: 0 };
+let cardPerf = {};
+let currentMindmapStyle = "classic"; // "classic" | "organic" | "editorial"
+let isMindmapExpanded = false;
 
-  // =========================================================================
-  // MÓDULO II: CONHECIMENTOS ESPECÍFICOS (4 MÓDULOS)
-  // =========================================================================
-  {
-    id: 'esp1-adm-publica',
-    group: 'especificos',
-    stepNumber: 'E1',
-    moduleTitle: 'Módulo II • Específico 01',
-    shortTitle: 'Administração & Atos',
-    subtitle: 'Funções Administrativas (PODC), Administração Indireta, Atos e Serviços Públicos',
-    discipline: 'Administração Geral e Pública',
-    level: 'Base dos Conhecimentos Específicos',
-    estimatedTime: '60 min de leitura ativa',
-    fgvWeight: 'Altíssima incidência (50% da prova objetiva está nos Específicos)',
-    intro: `
-      <p class="leading-relaxed text-[#432f2e]/90">
-        O bloco de <span class="term-hl">Conhecimentos Específicos</span> concentra <span class="term-hl">30 das 60 questões</span> da prova do CRP-RJ. Neste primeiro módulo específico, dominaremos as funções da administração (<span class="term-hl">PODC</span>), a organização da Administração Pública (com destaque para as <span class="term-hl">autarquias</span>), os requisitos e atributos dos <span class="term-hl">atos administrativos</span> e os princípios dos <span class="term-hl">serviços públicos</span>.
-      </p>
-    `,
-    sections: [
-      {
-        id: 'e1-sec1',
-        heading: '1. Processo Administrativo (PODC) e Organização da Administração Pública',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Funções Administrativas (PODC):</span> <span class="term-hl">Planejar</span> (definir objetivos, metas e recursos antecipadamente nos níveis estratégico, tático e operacional); <span class="term-hl">Organizar</span> (estruturar setores, dividir tarefas e definir autoridade/hierarquia); <span class="term-hl">Dirigir</span> (liderar, motivar, comunicar e coordenar pessoas); e <span class="term-hl">Controlar</span> (monitorar resultados, comparar o realizado com o planejado e corrigir desvios).</li>
-            <li><span class="term-hl">Desconcentração vs. Descentralização:</span> A <span class="term-hl">Desconcentração</span> ocorre dentro da mesma pessoa jurídica, criando órgãos públicos sem personalidade jurídica própria (ex.: criar uma delegacia regional dentro do próprio CRP-RJ). A <span class="term-hl">Descentralização</span> transfere competências para outra pessoa jurídica (como ocorre na criação das entidades da Administração Indireta).</li>
-            <li><span class="term-hl">Autarquias (Natureza dos Conselhos):</span> Pessoas jurídicas de <span class="term-hl">direito público</span> criadas diretamente por lei para executar atividades típicas de Estado, com patrimônio próprio e autonomia administrativa e financeira. Não há subordinação hierárquica entre a União e a autarquia, mas apenas <span class="term-hl">vinculação (controle finalístico ou supervisão ministerial)</span>.</li>
-          </ul>
-        `
-      },
-      {
-        id: 'e1-sec2',
-        heading: '2. Atos Administrativos (Requisitos e Atributos) e Serviços Públicos',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Os 5 Requisitos/Elementos (CO-FI-FO-MO-OB):</span> <span class="term-hl">Competência</span> (poder legal atribuído ao agente, sempre vinculada, irrenunciável e improrrogável); <span class="term-hl">Finalidade</span> (interesse público, sempre vinculada); <span class="term-hl">Forma</span> (revestimento exterior do ato, escrita em regra); <span class="term-hl">Motivo</span> (pressuposto de fato e de direito que justifica o ato, admite discricionariedade; atenção à <span class="term-hl">Teoria dos Motivos Determinantes</span>); e <span class="term-hl">Objeto</span> (conteúdo jurídico imediato do ato).</li>
-            <li><span class="term-hl">Os 4 Atributos (PATI):</span> <span class="term-hl">Presunção de Legitimidade e Veracidade</span> (relativa / <em>juris tantum</em>); <span class="term-hl">Autoexecutoriedade</span> (execução direta pela Administração sem autorização judicial prévia); <span class="term-hl">Tipicidade</span> (o ato deve corresponder a figuras definidas previamente em lei); e <span class="term-hl">Imperatividade</span> (imposição unilateral aos administrados).</li>
-            <li><span class="term-hl">Princípios dos Serviços Públicos:</span> Continuidade, generalidade/universalidade, eficiência, modicidade tarifária, cortesia e atualidade.</li>
-          </ul>
-        `
-      }
-    ],
-    svgDiagramTitle: 'Matriz de Administração Pública: PODC, Autarquias e Atos Administrativos',
-    svgDiagram: `
-      <svg viewBox="0 0 840 215" class="w-full h-auto rounded-xl bg-[#432f2e] border-2 border-[#432f2e] p-2">
-        <text x="420" y="24" text-anchor="middle" fill="#feefb8" font-size="13" font-weight="800">ADMINISTRAÇÃO GERAL E PÚBLICA (FOCO CRP-RJ)</text>
-        <rect x="20" y="42" width="255" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="147" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">PROCESSO ADMIN. (PODC)</text>
-        <line x1="34" y1="74" x2="260" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="36" y="96" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">P - Planejar:</tspan> Metas e estratégias.</text>
-        <text x="36" y="118" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">O - Organizar:</tspan> Estrutura e divisão.</text>
-        <text x="36" y="140" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">D - Dirigir:</tspan> Liderança e motivação.</text>
-        <text x="36" y="162" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">C - Controlar:</tspan> Medir e corrigir desvios.</text>
-        <rect x="292" y="42" width="255" height="156" rx="10" fill="#2f201f" stroke="#c4dae8" stroke-width="1.6" />
-        <text x="419" y="64" text-anchor="middle" fill="#c4dae8" font-size="11.5" font-weight="800">REQUISITOS DO ATO (COFIFOMOOB)</text>
-        <line x1="306" y1="74" x2="532" y2="74" stroke="#c4dae8" stroke-opacity="0.25" />
-        <text x="308" y="96" fill="#feefb8" font-size="10.5" font-weight="800">Sempre Vinculados:</text>
-        <text x="308" y="112" fill="#fffdf7" font-size="10" font-weight="600">Competência, Finalidade e Forma (regra).</text>
-        <text x="308" y="138" fill="#c4dae8" font-size="10.5" font-weight="800">Admite Discricionariedade:</text>
-        <text x="308" y="154" fill="#fffdf7" font-size="10" font-weight="600">Motivo e Objeto (mérito administrativo).</text>
-        <text x="308" y="180" fill="#e5dcc5" font-size="9.5">Anulação = ilegalidade | Revogação = mérito.</text>
-        <rect x="564" y="42" width="255" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="691" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">ATRIBUTOS DO ATO (PATI)</text>
-        <line x1="578" y1="74" x2="804" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="580" y="96" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">P:</tspan> Presunção de legitimidade (relativa).</text>
-        <text x="580" y="118" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">A:</tspan> Autoexecutoriedade (sem juiz prévio).</text>
-        <text x="580" y="140" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">T:</tspan> Tipicidade (previsão em lei).</text>
-        <text x="580" y="162" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">I:</tspan> Imperatividade (imposição unilateral).</text>
-      </svg>
-    `,
-    fgvTraps: [
-      'Não confunda MOTIVO do ato administrativo (pressuposto de fato e de direito que antecede o ato) com MOTIVAÇÃO (exposição escrita dos motivos que justificam a edição do ato, integrante da forma).',
-      'A presunção de legitimidade e veracidade dos atos administrativos é RELATIVA (juris tantum), e não absoluta, admitindo prova em contrário pelo administrado.',
-      'Entre a União e as autarquias federais (como o CRP-RJ) NÃO existe hierarquia nem subordinação, mas sim vinculação administrativa para controle finalístico.'
-    ],
-    quiz: [
-      {
-        question: '(Estilo FGV) Mesmo quando a lei faculta ao administrador público a prática de determinado ato discricionário sem exigir motivação obrigatória, caso o agente público decida explicitar os motivos de fato que justificaram sua decisão e posteriormente comprove-se que tais fatos eram inexistentes, o ato será invalidado com base na:',
-        options: [
-          'Teoria da Imprevisão Administrativa.',
-          'Teoria dos Motivos Determinantes.',
-          'Presunção absoluta de veracidade.',
-          'Revogação judicial por conveniência.'
-        ],
-        correctIndex: 1,
-        explanation: 'Correta: B. Pela Teoria dos Motivos Determinantes, os motivos invocados pela Administração para a prática do ato vinculam sua validade; se os fatos alegados forem falsos ou inexistentes, o ato torna-se nulo por vício no motivo.'
-      },
-      {
-        question: '(Estilo FGV) No âmbito das funções administrativas clássicas (PODC), a etapa responsável por estabelecer padrões de desempenho, monitorar os resultados alcançados pelos setores do Conselho e corrigir eventuais desvios em relação às metas traçadas denomina-se:',
-        options: ['Planejamento estratégico.', 'Organização funcional.', 'Direção operacional.', 'Controle.'],
-        correctIndex: 3,
-        explanation: 'Correta: D. O Controle é a função administrativa que fecha o ciclo PODC, medindo o desempenho real, comparando-o com os padrões planejados e promovendo ações corretivas.'
-      }
-    ]
-  },
-  {
-    id: 'esp2-arquivo-redacao',
-    group: 'especificos',
-    stepNumber: 'E2',
-    moduleTitle: 'Módulo II • Específico 02',
-    shortTitle: 'Arquivo & Redação Oficial',
-    subtitle: 'Teoria das Três Idades, Protocolo, Métodos de Arquivamento, Padrão Ofício e Atendimento',
-    discipline: 'Arquivologia e Redação Oficial',
-    level: 'Foco Secretaria e Protocolo',
-    estimatedTime: '60 min de leitura ativa',
-    fgvWeight: 'Altíssima incidência (Questões diretas de rotina documental)',
-    intro: `
-      <p class="leading-relaxed text-[#432f2e]/90">
-        A gestão eficiente de documentos físicos e digitais, as rotinas de <span class="term-hl">protocolo</span>, a elaboração de comunicações institucionais segundo o <span class="term-hl">Manual de Redação da Presidência da República (3ª Edição)</span> e as técnicas de <span class="term-hl">atendimento ao público</span> compõem o cotidiano direto do Agente Administrativo no CRP-RJ.
-      </p>
-    `,
-    sections: [
-      {
-        id: 'e2-sec1',
-        heading: '1. Arquivologia: Teoria das Três Idades, Protocolo e Métodos de Arquivamento',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Ciclo Vital dos Documentos (Teoria das 3 Idades):</span> (1) <span class="term-hl">Arquivo Corrente (1ª Idade)</span>: documentos em tramitação ou consultados frequentemente, mantidos próximos ao setor produtor; (2) <span class="term-hl">Arquivo Intermediário (2ª Idade)</span>: pouca frequência de uso administrativo, aguardam prazos legais de prescrição ou precaução; e (3) <span class="term-hl">Arquivo Permanente ou Histórico (3ª Idade)</span>: documentos de valor histórico, probatório ou cultural que <span class="term-hl">jamais podem ser eliminados</span> (guarda definitiva).</li>
-            <li><span class="term-hl">Atividades de Protocolo:</span> Recebimento, classificação, registro (controle em sistema), <span class="term-hl">autuação</span> (formação de processo com capa, numeração e rubrica), tramitação/movimentação e expedição.</li>
-            <li><span class="term-hl">Métodos de Arquivamento:</span> <span class="term-hl">Alfabético</span> (pelo nome; último sobrenome primeiro); <span class="term-hl">Numérico</span> (simples, cronológico ou dígito-terminal); <span class="term-hl">Geográfico</span> (por Estado, Cidade e Correspondente); e <span class="term-hl">Ideográfico</span> (por assunto, alfabético ou numérico).</li>
-          </ul>
-        `
-      },
-      {
-        id: 'e2-sec2',
-        heading: '2. Redação Oficial (Manual da Presidência) e Atendimento ao Público',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Princípios e Padrão Ofício:</span> A redação oficial exige <span class="term-hl">impessoalidade</span>, clareza, concisão, formalidade, padronização e uso da norma culta. A 3ª edição do Manual unificou <span class="term-hl">Aviso, Ofício e Memorando</span> sob a diagramação única do <span class="term-hl">Padrão Ofício</span>.</li>
-            <li><span class="term-hl">Pronomes de Tratamento, Vocativos e Fechos:</span> Concordância sempre na <span class="term-hl">3ª pessoa</span> ("Vossa Excelência encaminhou..."). Vocativo <span class="term-hl">"Excelentíssimo Senhor..."</span> apenas para Chefes de Poder (Presidente da República, do Congresso e do STF); usa-se <span class="term-hl">"Senhor..."</span> para as demais autoridades. Fechos oficiais: <span class="term-hl">Respeitosamente</span> (autoridades superiores) e <span class="term-hl">Atenciosamente</span> (mesma hierarquia ou inferior).</li>
-            <li><span class="term-hl">Atas e Atendimento ao Cidadão:</span> A <span class="term-hl">Ata</span> registra ocorrências de reuniões e plenárias, sem espaços em branco ou rasuras. No atendimento presencial, telefônico e digital, priorizam-se a <span class="term-hl">escuta ativa</span>, a postura assertiva e a mediação objetiva de conflitos.</li>
-          </ul>
-        `
-      }
-    ],
-    svgDiagramTitle: 'Ciclo Vital dos Arquivos & Padrão Oficial (Vocativos e Fechos)',
-    svgDiagram: `
-      <svg viewBox="0 0 840 215" class="w-full h-auto rounded-xl bg-[#432f2e] border-2 border-[#432f2e] p-2">
-        <text x="420" y="24" text-anchor="middle" fill="#feefb8" font-size="13" font-weight="800">GESTÃO DOCUMENTAL (3 IDADES) &amp; REDAÇÃO OFICIAL (3ª EDIÇÃO)</text>
-        <rect x="20" y="42" width="400" height="156" rx="10" fill="#2f201f" stroke="#c4dae8" stroke-width="1.6" />
-        <text x="220" y="64" text-anchor="middle" fill="#c4dae8" font-size="11.5" font-weight="800">TEORIA DAS TRÊS IDADES (ARQUIVO)</text>
-        <line x1="34" y1="74" x2="406" y2="74" stroke="#c4dae8" stroke-opacity="0.25" />
-        <text x="36" y="96" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">1ª Corrente:</tspan> Uso frequente, junto ao setor.</text>
-        <text x="36" y="118" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">2ª Intermediário:</tspan> Pouco uso, aguarda prazo legal.</text>
-        <text x="36" y="140" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">3ª Permanente:</tspan> Valor histórico/probatório.</text>
-        <text x="36" y="168" fill="#feefb8" font-size="10" font-weight="700">Tabela de Temporalidade define eliminação ou guarda.</text>
-        <text x="36" y="185" fill="#e5dcc5" font-size="9.5">Documentos permanentes NUNCA podem ser eliminados!</text>
-        <rect x="438" y="42" width="382" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="629" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">MANUAL DE REDAÇÃO DA PRESIDÊNCIA</text>
-        <line x1="452" y1="74" x2="806" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="454" y="96" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">Padrão Ofício:</tspan> Unificou Aviso, Ofício e Memorando.</text>
-        <text x="454" y="118" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">Concordância:</tspan> Sempre na 3ª pessoa (V. Exa. solicita).</text>
-        <text x="454" y="140" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">Fecho Superior:</tspan> Respeitosamente,</text>
-        <text x="454" y="162" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">Fecho Igual/Inferior:</tspan> Atenciosamente,</text>
-        <text x="454" y="184" fill="#e5dcc5" font-size="9.5">"Cordialmente" não existe no Manual oficial.</text>
-      </svg>
-    `,
-    fgvTraps: [
-      'Na Redação Oficial, o vocativo "Excelentíssimo Senhor" é exclusivo para Chefes de Poder (Presidente da República, do Congresso Nacional e do STF). Para os demais, usa-se "Senhor + Cargo".',
-      'Na alfabetação arquivística, artigos e preposições ("de", "da", "dos") e títulos ("Doutor", "Professor") não entram na ordenação alfabética principal.',
-      'Arquivo permanente não é "arquivo morto": é arquivo histórico/probatório de guarda definitiva.'
-    ],
-    quiz: [
-      {
-        question: '(Estilo FGV) De acordo com a 3ª edição do Manual de Redação da Presidência da República, ao redigir um ofício destinado a uma autoridade de hierarquia superior à do signatário (exceto Chefes de Poder quanto ao vocativo), o vocativo e o fecho adequados são, respectivamente:',
-        options: [
-          'Excelentíssimo Senhor Diretor / Cordialmente,',
-          'Senhor Diretor / Respeitosamente,',
-          'Ilustríssimo Senhor Diretor / Atenciosamente,',
-          'Digníssimo Senhor Diretor / Respeitosamente,'
-        ],
-        correctIndex: 1,
-        explanation: 'Correta: B. A 3ª edição do Manual aboliu o uso de "Ilustríssimo" e "Digníssimo", reservando "Excelentíssimo Senhor" apenas aos Chefes de Poder. Para autoridades de hierarquia superior, emprega-se "Senhor + Cargo" no vocativo e "Respeitosamente," no fecho.'
-      },
-      {
-        question: '(Estilo FGV) Determinados processos administrativos do CRP-RJ já tiveram sua tramitação concluída e possuem baixa frequência de consulta, mas precisam ser conservados por 5 anos para atender a eventuais auditorias e prazos prescricionais antes de sua destinação final. Segundo a Arquivologia, esses documentos encontram-se no arquivo:',
-        options: ['Corrente.', 'Intermediário.', 'Permanente.', 'Setorial ativo.'],
-        correctIndex: 1,
-        explanation: 'Correta: B. O Arquivo Intermediário (2ª idade) reúne documentos que deixaram de ser frequentemente consultados no setor produtor, mas aguardam o cumprimento de prazos legais de prescrição ou precaução antes da eliminação ou recolhimento ao arquivo permanente.'
-      }
-    ]
-  },
-  {
-    id: 'esp3-materiais-licitacoes',
-    group: 'especificos',
-    stepNumber: 'E3',
-    moduleTitle: 'Módulo II • Específico 03',
-    shortTitle: 'Patrimônio & Licitações',
-    subtitle: 'Estoques (PEPS), Tombamento, Execução da Despesa e Lei nº 14.133/2021',
-    discipline: 'Materiais, Finanças e Licitações',
-    level: 'Foco Compras e Contratos',
-    estimatedTime: '60 min de leitura ativa',
-    fgvWeight: 'Altíssima incidência (Lei nº 14.133/2021 é tema obrigatório da FGV)',
-    intro: `
-      <p class="leading-relaxed text-[#432f2e]/90">
-        O Agente Administrativo atua diretamente no controle de <span class="term-hl">almoxarifado e bens patrimoniais</span>, na conferência de notas fiscais e recibos para <span class="term-hl">execução da despesa pública</span> e na instrução processual de compras e contratos regidos pela <span class="term-hl">Nova Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021)</span>.
-      </p>
-    `,
-    sections: [
-      {
-        id: 'e3-sec1',
-        heading: '1. Gestão de Materiais, Patrimônio e Rotinas Financeiras',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Avaliação de Estoques (Almoxarifado):</span> <span class="term-hl">PEPS (FIFO)</span> significa "Primeiro que Entra, Primeiro que Sai", ideal para materiais sujeitos a prazo de validade; <span class="term-hl">Custo Médio Ponderado</span> recalcula o valor unitário a cada nova entrada; e <span class="term-hl">UEPS (LIFO)</span> é vedado pela legislação fiscal brasileira. O <span class="term-hl">Inventário Físico</span> confronta a contagem real com os registros contábeis.</li>
-            <li><span class="term-hl">Gestão Patrimonial (Bens Permanentes):</span> Bens duráveis passam pelo <span class="term-hl">Tombamento</span> (registro no cadastro patrimonial e afixação de plaqueta numérica), controle de carga patrimonial, inventário anual e <span class="term-hl">baixa patrimonial</span>.</li>
-            <li><span class="term-hl">Estágios da Despesa Pública (Lei nº 4.320/1964):</span> Seguem a ordem obrigatória: (1) <span class="term-hl">Empenho</span> (reserva de dotação orçamentária; vedada despesa sem prévio empenho); (2) <span class="term-hl">Liquidação</span> (conferência da entrega do bem/serviço e atesto na nota fiscal); e (3) <span class="term-hl">Pagamento</span> (quitação financeira mediante ordem bancária).</li>
-          </ul>
-        `
-      },
-      {
-        id: 'e3-sec2',
-        heading: '2. Nova Lei de Licitações e Contratos (Lei nº 14.133/2021)',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Princípio da Segregação de Funções:</span> Proíbe que o mesmo agente público atue simultaneamente em funções suscetíveis a riscos (quem conduz a licitação não fiscaliza o contrato).</li>
-            <li><span class="term-hl">As 5 Modalidades de Licitação (Art. 28):</span> <span class="term-hl">Pregão</span> (bens e serviços comuns, menor preço ou maior desconto); <span class="term-hl">Concorrência</span>; <span class="term-hl">Concurso</span>; <span class="term-hl">Leilão</span>; e <span class="term-hl">Diálogo Competitivo</span>. <em>(Tomada de Preços e Convite foram extintos).</em></li>
-            <li><span class="term-hl">Contratação Direta:</span> <span class="term-hl">Inexigibilidade</span> (art. 74, rol exemplificativo: inviabilidade de competição) versus <span class="term-hl">Dispensa</span> (art. 75, rol taxativo: competição viável, dispensada por lei).</li>
-            <li><span class="term-hl">Formalização e Eficácia dos Contratos:</span> A divulgação no <span class="term-hl">Portal Nacional de Contratações Públicas (PNCP)</span> é condição indispensável para a eficácia do contrato.</li>
-          </ul>
-        `
-      }
-    ],
-    svgDiagramTitle: 'Fluxo de Compras Públicas (Lei nº 14.133/2021) & Execução da Despesa',
-    svgDiagram: `
-      <svg viewBox="0 0 840 215" class="w-full h-auto rounded-xl bg-[#432f2e] border-2 border-[#432f2e] p-2">
-        <text x="420" y="24" text-anchor="middle" fill="#feefb8" font-size="13" font-weight="800">LICITAÇÕES (LEI Nº 14.133/2021) &amp; ESTÁGIOS DA DESPESA PÚBLICA</text>
-        <rect x="20" y="42" width="400" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="220" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">MODALIDADES &amp; CONTRATAÇÃO DIRETA</text>
-        <line x1="34" y1="74" x2="406" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="36" y="96" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">Pregão:</tspan> Bens e serviços comuns (Menor preço).</text>
-        <text x="36" y="116" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">Concorrência / Concurso / Leilão / Diálogo Comp.</tspan></text>
-        <text x="36" y="140" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">Inexigibilidade:</tspan> Inviável competir (Exclusivo).</text>
-        <text x="36" y="160" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">Dispensa:</tspan> Viável competir, mas lei dispensa.</text>
-        <text x="36" y="182" fill="#e5dcc5" font-size="9.5">Divulgação no PNCP = condição de eficácia do contrato.</text>
-        <rect x="438" y="42" width="382" height="156" rx="10" fill="#2f201f" stroke="#c4dae8" stroke-width="1.6" />
-        <text x="629" y="64" text-anchor="middle" fill="#c4dae8" font-size="11.5" font-weight="800">DESPESA PÚBLICA &amp; PATRIMÔNIO</text>
-        <line x1="452" y1="74" x2="806" y2="74" stroke="#c4dae8" stroke-opacity="0.25" />
-        <text x="454" y="96" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">1. Empenho:</tspan> Reserva dotação (prévio obrigatório).</text>
-        <text x="454" y="116" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">2. Liquidação:</tspan> Conferência do bem/serviço (atesto).</text>
-        <text x="454" y="136" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">3. Pagamento:</tspan> Entrega do valor ao credor.</text>
-        <text x="454" y="160" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">Tombamento:</tspan> Registro e plaqueta em bem permanente.</text>
-        <text x="454" y="182" fill="#e5dcc5" font-size="9.5">Estoque: PEPS (Primeiro que entra, primeiro que sai).</text>
-      </svg>
-    `,
-    fgvTraps: [
-      'Na Lei nº 14.133/2021, NÃO existem mais as modalidades Tomada de Preços e Convite.',
-      'É expressamente vedado o pagamento antecipado de despesa pública antes da regular fase de LIQUIDAÇÃO (salvo exceções legais específicas com garantias).',
-      'Na inexigibilidade (art. 74), o rol legal é EXEMPLIFICATIVO; na dispensa (art. 75), o rol legal é TAXATIVO.'
-    ],
-    quiz: [
-      {
-        question: '(Estilo FGV) O CRP-RJ necessita contratar empresa especializada para fornecer material de expediente padronizado (bens comuns) para sua sede administrativa. De acordo com a Lei nº 14.133/2021, a modalidade de licitação obrigatória para essa contratação é:',
-        options: ['Convite.', 'Tomada de preços.', 'Pregão.', 'Concurso.'],
-        correctIndex: 2,
-        explanation: 'Correta: C. Conforme a Lei nº 14.133/2021, o Pregão é a modalidade de licitação obrigatória para aquisição de bens e serviços comuns, cujo critério de julgamento poderá ser o de menor preço ou o de maior desconto.'
-      },
-      {
-        question: '(Estilo FGV) Ao receber uma remessa de novos computadores adquiridos para os setores administrativos do CRP-RJ, o agente responsável procedeu ao registro patrimonial e à afixação de plaqueta numérica de identificação em cada equipamento. Esse procedimento administrativo denomina-se:',
-        options: ['Empenho ordinário.', 'Tombamento.', 'Baixa patrimonial.', 'Inventário rotativo.'],
-        correctIndex: 1,
-        explanation: 'Correta: B. O Tombamento consiste na formalização da inclusão de um bem permanente no acervo patrimonial da instituição, atribuindo-lhe número de registro (plaqueta) e termo de responsabilidade.'
-      }
-    ]
-  },
-  {
-    id: 'esp4-informatica-rotinas',
-    group: 'especificos',
-    stepNumber: 'E4',
-    moduleTitle: 'Módulo II • Específico 04',
-    shortTitle: 'Informática & CRP-RJ',
-    subtitle: 'Planilhas, Segurança da Informação (CID/LGPD) e Apoio Operacional aos Conselhos',
-    discipline: 'Informática e Rotinas do CRP-RJ',
-    level: 'Fechamento Operacional',
-    estimatedTime: '55 min de leitura ativa',
-    fgvWeight: 'Alta incidência (Fechamento do bloco específico)',
-    intro: `
-      <p class="leading-relaxed text-[#432f2e]/90">
-        Para concluir sua preparação nos Conhecimentos Específicos, este módulo reúne as ferramentas de <span class="term-hl">Informática Aplicada</span> (planilhas eletrônicas, editores de texto, navegadores, correio eletrônico e segurança digital) integradas às <span class="term-hl">rotinas operacionais do CRP-RJ</span> (inscrição, transferência e cancelamento de registros PF/PJ, organização de plenárias e apoio à COF e à COE).
-      </p>
-    `,
-    sections: [
-      {
-        id: 'e4-sec1',
-        heading: '1. Informática Aplicada: Planilhas, Correio Eletrônico e Segurança da Informação',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Planilhas Eletrônicas (Excel / LibreOffice Calc):</span> O símbolo <span class="term-hl">$</span> fixa linha ou coluna na cópia de fórmulas (<span class="term-hl">$A$1</span> é referência absoluta). Funções essenciais: <span class="term-hl">=SE(teste; verdadeiro; falso)</span>, <span class="term-hl">=CONT.SE(intervalo; critério)</span>, <span class="term-hl">=SOMASE</span> e <span class="term-hl">=PROCV</span>.</li>
-            <li><span class="term-hl">Correio Eletrônico e Navegadores:</span> <span class="term-hl">CC</span> exibe todos os destinatários entre si; <span class="term-hl">CCO</span> oculta os endereços (essencial ao enviar comunicados coletivos para cumprir a LGPD). O protocolo <span class="term-hl">HTTPS</span> garante comunicação criptografada.</li>
-            <li><span class="term-hl">Segurança da Informação (Tríade CID e Ameaças):</span> <span class="term-hl">Confidencialidade</span>, <span class="term-hl">Integridade</span> e <span class="term-hl">Disponibilidade</span>. Principais ameaças: <span class="term-hl">Phishing</span> (engenharia social para roubar senhas) e <span class="term-hl">Ransomware</span> (sequestro de dados por criptografia).</li>
-          </ul>
-        `
-      },
-      {
-        id: 'e4-sec2',
-        heading: '2. Rotinas Administrativas do CRP-RJ (Cadastro, Plenárias, COF e COE)',
-        body: `
-          <ul class="space-y-2 text-[#432f2e]/90 list-disc list-inside">
-            <li><span class="term-hl">Gestão Cadastral de PF e PJ:</span> Emissão de primeira e segunda via de carteira profissional, conferência de inscrição principal, secundária, provisória, <span class="term-hl">transferência</span>, interrupção temporária e cancelamento. No registro de Pessoa Jurídica, verificar a indicação obrigatória de <span class="term-hl">Psicólogo Responsável Técnico (RT)</span>.</li>
-            <li><span class="term-hl">Rotinas Financeiras e Eventos:</span> Conciliação de extratos bancários, cobrança e parcelamento de anuidades atrasadas, preenchimento de diárias/ajudas de custo, organização de pautas e atas de plenárias e apoio logístico às comissões (COF e COE).</li>
-          </ul>
-        `
-      }
-    ],
-    svgDiagramTitle: 'Tríade de Segurança da Informação (CID) & Fluxo Operacional no CRP-RJ',
-    svgDiagram: `
-      <svg viewBox="0 0 840 215" class="w-full h-auto rounded-xl bg-[#432f2e] border-2 border-[#432f2e] p-2">
-        <text x="420" y="24" text-anchor="middle" fill="#feefb8" font-size="13" font-weight="800">INFORMÁTICA APLICADA &amp; SUPORTE OPERACIONAL NO CRP-RJ</text>
-        <rect x="20" y="42" width="400" height="156" rx="10" fill="#2f201f" stroke="#c4dae8" stroke-width="1.6" />
-        <text x="220" y="64" text-anchor="middle" fill="#c4dae8" font-size="11.5" font-weight="800">SEGURANÇA DIGITAL &amp; PLANILHAS</text>
-        <line x1="34" y1="74" x2="406" y2="74" stroke="#c4dae8" stroke-opacity="0.25" />
-        <text x="36" y="96" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">CID:</tspan> Confidencialidade, Integridade, Disponibilidade.</text>
-        <text x="36" y="116" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">Phishing:</tspan> Enganação para capturar senhas/dados.</text>
-        <text x="36" y="136" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">Ransomware:</tspan> Sequestro criptográfico de arquivos.</text>
-        <text x="36" y="158" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">Excel/Calc:</tspan> $A$1 (absoluta) | CCO (oculta e-mails).</text>
-        <text x="36" y="182" fill="#e5dcc5" font-size="9.5">Use CCO em envios coletivos para cumprir a LGPD.</text>
-        <rect x="438" y="42" width="382" height="156" rx="10" fill="#2f201f" stroke="#feefb8" stroke-width="1.6" />
-        <text x="629" y="64" text-anchor="middle" fill="#feefb8" font-size="11.5" font-weight="800">ROTINAS DE SECRETARIA DO CRP-RJ</text>
-        <line x1="452" y1="74" x2="806" y2="74" stroke="#feefb8" stroke-opacity="0.25" />
-        <text x="454" y="96" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">Cadastro PJ:</tspan> Exige Responsável Técnico (RT) ativo.</text>
-        <text x="454" y="118" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#c4dae8">Transferência:</tspan> Remessa de prontuário entre CRPs.</text>
-        <text x="454" y="140" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">Plenárias:</tspan> Pauta, quórum, ata e deliberações.</text>
-        <text x="454" y="162" fill="#fffdf7" font-size="10.5" font-weight="600"><tspan font-weight="800" fill="#feefb8">COF e COE:</tspan> Controle de prazos e sigilo processual.</text>
-        <text x="454" y="184" fill="#e5dcc5" font-size="9.5">Atuação administrativa sem invadir atos privativos.</text>
-      </svg>
-    `,
-    fgvTraps: [
-      'Em planilhas eletrônicas (Excel e Calc), o separador de argumentos em português é sempre o PONTO E VÍRGULA (;), enquanto os DOIS-PONTOS (:) indicam intervalo contínuo.',
-      'A navegação privativa/anônima impede o salvamento local de histórico e cookies, mas NÃO torna o usuário anônimo na internet perante o provedor ou o site acessado.',
-      'O Backup Incremental copia apenas os arquivos criados ou alterados desde o último backup (completo ou incremental).'
-    ],
-    quiz: [
-      {
-        question: '(Estilo FGV) Um Agente Administrativo do CRP-RJ precisa enviar um comunicado institucional por correio eletrônico para 400 psicólogos inscritos, assegurando que nenhum destinatário visualize o endereço de e-mail dos demais colegas. Para isso, os endereços devem ser inseridos no campo:',
-        options: ['Para.', 'CC (Com Cópia).', 'CCO (Com Cópia Oculta).', 'Assunto.'],
-        correctIndex: 2,
-        explanation: 'Correta: C. O campo CCO (Com Cópia Oculta) oculta os endereços de e-mail dos destinatários inseridos nesse campo em relação aos demais recebedores da mensagem.'
-      },
-      {
-        question: '(Estilo FGV) Em uma planilha eletrônica do setor financeiro do CRP-RJ, a célula B2 contém a fórmula =A2*$D$1. Caso essa fórmula seja copiada e colada na célula B5, a expressão resultante na célula B5 será:',
-        options: ['=A5*$D$4', '=A5*$D$1', '=A2*$D$4', '=D5*$A$1'],
-        correctIndex: 1,
-        explanation: 'Correta: B. A referência A2 é relativa, portanto, ao descer 3 linhas, ajusta-se para A5. Já a referência $D$1 é absoluta, permanecendo fixa em $D$1.'
-      }
-    ]
+try {
+  const savedM = JSON.parse(localStorage.getItem(STORAGE_MASTERED_KEY) || "[]");
+  if (Array.isArray(savedM)) masteredTopics = new Set(savedM);
+} catch (e) {
+  masteredTopics = new Set();
+}
+
+try {
+  const savedS = JSON.parse(localStorage.getItem(STORAGE_STATS_KEY) || "null");
+  if (savedS && typeof savedS.answered === "number") {
+    userStats = {
+      answered: savedS.answered || 0,
+      right: savedS.right || 0,
+      wrong: savedS.wrong || 0
+    };
   }
-];
+} catch (e) {
+  userStats = { answered: 0, right: 0, wrong: 0 };
+}
+
+try {
+  const savedC = JSON.parse(localStorage.getItem(STORAGE_CARDS_KEY) || "{}");
+  if (savedC && typeof savedC === "object") cardPerf = savedC;
+} catch (e) {
+  cardPerf = {};
+}
+
+try {
+  const savedStyle = localStorage.getItem(STORAGE_MM_STYLE_KEY);
+  if (savedStyle === "classic" || savedStyle === "organic" || savedStyle === "editorial") {
+    currentMindmapStyle = savedStyle;
+  }
+} catch (e) {
+  currentMindmapStyle = "classic";
+}
+
+function saveMindmapStyle(style) {
+  currentMindmapStyle = style;
+  try {
+    localStorage.setItem(STORAGE_MM_STYLE_KEY, style);
+  } catch (e) {}
+}
+
+function saveProgress() {
+  try {
+    localStorage.setItem(STORAGE_MASTERED_KEY, JSON.stringify([...masteredTopics]));
+    localStorage.setItem(STORAGE_STATS_KEY, JSON.stringify(userStats));
+    localStorage.setItem(STORAGE_CARDS_KEY, JSON.stringify(cardPerf));
+  } catch (e) {}
+  updateGlobalStats();
+  renderHomeStats();
+}
+
+let currentView = "home"; // "home" | "topic"
+let currentSubjectId = STUDY_DATA[0].id;
+let currentTopicId = STUDY_DATA[0].topics[0].id;
+let currentMode = "mindmap"; // "mindmap" | "flashcards" | "fillblank" | "vestibular"
+
+// Estado dos flashcards
+let activeDeck = [];
+let cardIndex = 0;
+let isFlipped = false;
+let correctCount = 0;
+let missedCards = [];
+let isTransitioning = false;
+let fcReinforcementRead = false;
+
+// Estado do joguinho Completar
+let fbDeck = [];
+let fbIndex = 0;
+let fbSlots = [];
+let fbChips = [];
+let fbFirstTryCorrect = 0;
+let fbAttemptedCurrent = false;
+let fbLocked = false;
+let fbMissedItems = [];
+let fbReinforcementRead = false;
 
 /* ============================================================================
    MOTOR DE VOZ DA PROFESSORA (WEB SPEECH API - PT-BR NATURAL)
@@ -830,7 +116,17 @@ function getPreferredPtBrVoice() {
     if (chosen) return chosen;
   }
 
-  const priorityHints = ["francisca", "thalita", "natural", "online", "google português", "luciana", "vitória", "camila"];
+  // Prioriza vozes neurais/naturais de alta qualidade
+  const priorityHints = [
+    "francisca",
+    "thalita",
+    "natural",
+    "online",
+    "google português",
+    "luciana",
+    "vitória",
+    "camila"
+  ];
   for (const hint of priorityHints) {
     const match = ptVoices.find((v) => v.name.toLowerCase().includes(hint));
     if (match) return match;
@@ -881,22 +177,55 @@ function cleanTextForSpeech(html) {
     .replace(/&amp;/gi, " e ")
     .replace(/&lt;/gi, " menor que ")
     .replace(/&gt;/gi, " maior que ")
-    .replace(/\barts?\.\s*/gi, "artigo ")
-    .replace(/§\s*1º/g, "parágrafo primeiro")
-    .replace(/§\s*2º/g, "parágrafo segundo")
-    .replace(/§\s*/g, "parágrafo ")
-    .replace(/\bLei\s+nº\s*/gi, "Lei número ")
-    .replace(/\bDecreto\s+nº\s*/gi, "Decreto número ")
-    .replace(/\bCRP-RJ\b/gi, "Cê Erre Pê Rio de Janeiro")
-    .replace(/\bCFP\b/g, "Cê Éfe Pê")
-    .replace(/\bFGV\b/g, "Éfe Gê Vê")
-    .replace(/\bCLT\b/g, "Cê Ele Tê")
-    .replace(/\bLGPD\b/g, "Ele Gê Pê Dê")
-    .replace(/\bPODC\b/g, "Pê Ó Dê Cê")
-    .replace(/\bPNCP\b/g, "Pê Ene Cê Pê")
-    .replace(/\bCOE\b/g, "Cê Ó É")
-    .replace(/\bCOF\b/g, "Cê Ó Éfe")
+    // Tradução de fórmulas e íons para pronúncia natural
+    .replace(/\bH₂O\b/g, "água")
+    .replace(/\bCO₂\b/g, "gás carbônico")
+    .replace(/\bO₂\b/g, "gás oxigênio")
+    .replace(/\bN₂\b/g, "gás nitrogênio")
+    .replace(/\bC₆H₁₂O₆\b/g, "glicose")
+    .replace(/\bC₁₂H₂₂O₁₁\b/g, "dissacarídeo")
+    .replace(/\bCₙ\(H₂O\)ₙ\b/g, "ce ene agá dois ó ene")
+    .replace(/\bNa⁺\b/g, "íon sódio")
+    .replace(/\bK⁺\b/g, "íon potássio")
+    .replace(/\bCa²⁺\b/g, "íon cálcio")
+    .replace(/\bFe²⁺\b/g, "íon ferro")
+    .replace(/\bMg²⁺\b/g, "íon magnésio")
+    .replace(/\bZn²⁺\b/g, "íon zinco")
+    .replace(/\bCl⁻\b/g, "íon cloreto")
+    .replace(/\bI⁻\b/g, "íon iodeto")
+    .replace(/\bF⁻\b/g, "íon fluoreto")
+    .replace(/\bPO₄³⁻\b/g, "grupo fosfato")
+    .replace(/\bNaCl\b/g, "cloreto de sódio")
+    .replace(/\bHCl\b/g, "ácido clorídrico")
+    .replace(/\(-NH₂\)/g, "grupo amina")
+    .replace(/\(-COOH\)/g, "grupo carboxila")
+    .replace(/\(-S-S-\)/g, "ponte dissulfeto")
+    .replace(/\(5C\)/g, "de cinco carbonos")
+    .replace(/\(6C\)/g, "de seis carbonos")
+    .replace(/δ⁻/g, "polo negativo")
+    .replace(/δ⁺/g, "polo positivo")
+    // Abreviações e símbolos matemáticos
+    .replace(/\bex\.:\s*/gi, "por exemplo: ")
+    .replace(/\bvs\.\s*/gi, "versus ")
+    .replace(/\bpH\b/g, "pê agá")
+    .replace(/\bATP\b/g, "a tê pê")
+    .replace(/\bDNA\b/g, "dê ene a")
+    .replace(/\bRNAm\b/g, "erre ene a mensageiro")
+    .replace(/\bRNAt\b/g, "erre ene a transportador")
+    .replace(/\bRNAr\b/g, "erre ene a ribossômico")
+    .replace(/\bRNA\b/g, "erre ene a")
+    .replace(/°C/g, " graus Celsius")
+    .replace(/km\/h/g, "quilômetros por hora")
+    .replace(/m\/s/g, "metros por segundo")
+    .replace(/kcal\/g/g, "quilocalorias por grama")
+    .replace(/mg\/dia/g, "miligramas por dia")
     .replace(/⇒|→/g, ", gerando ")
+    .replace(/≠/g, " diferente de ")
+    .replace(/≈/g, " aproximadamente ")
+    .replace(/≤/g, " menor ou igual a ")
+    .replace(/≥/g, " maior ou igual a ")
+    .replace(/·/g, " vezes ")
+    .replace(/÷/g, " dividido por ")
     .replace(/[•✦★]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -906,18 +235,29 @@ function buildTeacherSpeechText(topic) {
   if (typeof AUDIO_SCRIPTS !== "undefined" && AUDIO_SCRIPTS[topic.id]) {
     return cleanTextForSpeech(AUDIO_SCRIPTS[topic.id]);
   }
-  const parts = [];
-  parts.push(`Vamos estudar agora ${cleanTextForSpeech(topic.shortTitle)}: ${cleanTextForSpeech(topic.subtitle)}.`);
-  parts.push(cleanTextForSpeech(topic.intro));
-  if (Array.isArray(topic.sections)) {
-    topic.sections.forEach((sec) => {
-      parts.push(`Sobre ${cleanTextForSpeech(sec.heading)}: ${cleanTextForSpeech(sec.body)}`);
-    });
+  if (topic.audioScript) {
+    return cleanTextForSpeech(topic.audioScript);
   }
-  if (Array.isArray(topic.fgvTraps) && topic.fgvTraps.length > 0) {
-    parts.push("Atenção às pegadinhas da banca Éfe Gê Vê:");
-    topic.fgvTraps.forEach((trap) => parts.push(cleanTextForSpeech(trap)));
-  }
+
+  mm.nodes.forEach((node) => {
+    const titleClean = cleanTextForSpeech(node.title).replace(/^\d+[\.\)]\s*/, "");
+    parts.push(`Sobre ${titleClean}:`);
+
+    if (Array.isArray(node.items)) {
+      node.items.forEach((item) => {
+        const text = cleanTextForSpeech(item);
+        if (text) {
+          parts.push(text.endsWith(".") ? text : `${text}.`);
+        }
+      });
+    }
+
+    if (node.formula) {
+      parts.push(`Guarde esta relação importante: ${cleanTextForSpeech(node.formula)}.`);
+    }
+  });
+
+  parts.push("Agora que revisamos os pontos principais, pratique nos Flashcards, no jogo Completar e nas Questões de Vestibulares.");
   return parts.join(" ");
 }
 
@@ -925,9 +265,11 @@ function splitSpeechIntoChunks(fullText) {
   const sentences = fullText.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [fullText];
   const chunks = [];
   let buffer = "";
+
   sentences.forEach((s) => {
     const trimmed = s.trim();
     if (!trimmed) return;
+    // Blocos maiores (650 caracteres) evitam pausas robóticas entre frases
     if ((buffer + " " + trimmed).length > 650 && buffer.length > 0) {
       chunks.push(buffer.trim());
       buffer = trimmed;
@@ -965,6 +307,7 @@ function speakNextChunk() {
     stopTeacherSpeech();
     return;
   }
+
   const utterance = new SpeechSynthesisUtterance(speechChunks[speechChunkIndex]);
   const voice = getPreferredPtBrVoice();
   if (voice) utterance.voice = voice;
@@ -977,7 +320,11 @@ function speakNextChunk() {
     speechChunkIndex++;
     speakNextChunk();
   };
-  utterance.onerror = () => stopTeacherSpeech();
+
+  utterance.onerror = () => {
+    stopTeacherSpeech();
+  };
+
   window.speechSynthesis.speak(utterance);
 }
 
@@ -986,22 +333,27 @@ function toggleTeacherSpeech() {
     alert("Seu navegador não possui suporte para leitura de áudio automática.");
     return;
   }
+
   if (isSpeaking && !isSpeechPaused) {
     window.speechSynthesis.pause();
     isSpeechPaused = true;
     updateAudioBarUI();
     return;
   }
+
   if (isSpeaking && isSpeechPaused) {
     window.speechSynthesis.resume();
     isSpeechPaused = false;
     updateAudioBarUI();
     return;
   }
-  const topic = getActiveTopic();
+
+  const topic = getCurrentTopic();
   if (!topic) return;
+
   window.speechSynthesis.cancel();
-  speechChunks = splitSpeechIntoChunks(buildTeacherSpeechText(topic));
+  const fullText = buildTeacherSpeechText(topic);
+  speechChunks = splitSpeechIntoChunks(fullText);
   speechChunkIndex = 0;
   isSpeaking = true;
   isSpeechPaused = false;
@@ -1010,7 +362,9 @@ function toggleTeacherSpeech() {
 }
 
 function stopTeacherSpeech() {
-  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  if ("speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+  }
   isSpeaking = false;
   isSpeechPaused = false;
   speechChunks = [];
@@ -1018,12 +372,945 @@ function stopTeacherSpeech() {
   updateAudioBarUI();
 }
 
+window.addEventListener("beforeunload", stopTeacherSpeech);
+
+/* ============================================================================
+   REFERÊNCIAS DO DOM
+   ============================================================================ */
+const topbarInnerEl = document.querySelector(".topbar-inner");
+const appLayoutEl = document.querySelector(".app-layout");
+const homeSideLeftEl = document.getElementById("home-side-left");
+const homeSideRightEl = document.getElementById("home-side-right");
+const brandHomeBtn = document.getElementById("brand-home-btn");
+const sidebarHomeBtn = document.getElementById("sidebar-home-btn");
+const sidebarCurrentSubjectEl = document.getElementById("sidebar-current-subject");
+const toggleSubjectsBtn = document.getElementById("toggle-subjects-btn");
+const subjectTabsEl = document.getElementById("subject-tabs");
+const topicListEl = document.getElementById("topic-list");
+const topicsHeadingEl = document.getElementById("topics-heading");
+const globalProgressPillEl = document.getElementById("global-progress-pill");
+
+const viewHomeEl = document.getElementById("view-home");
+const viewEmptySubjectEl = document.getElementById("view-empty-subject");
+const emptySubjectIconEl = document.getElementById("empty-subject-icon");
+const emptySubjectCrumbEl = document.getElementById("empty-subject-crumb");
+const emptySubjectTitleEl = document.getElementById("empty-subject-title");
+const emptyBackHomeBtn = document.getElementById("empty-back-home-btn");
+const viewTopicContainerEl = document.getElementById("view-topic-container");
+const workspaceCrumbEl = document.getElementById("workspace-crumb");
+const workspaceTitleEl = document.getElementById("workspace-title");
+
+// Home elements
+const statAnsweredEl = document.getElementById("stat-answered");
+const statRightEl = document.getElementById("stat-right");
+const statWrongEl = document.getElementById("stat-wrong");
+const statMasteredEl = document.getElementById("stat-mastered");
+const ratioRightLabelEl = document.getElementById("ratio-right-label");
+const ratioWrongLabelEl = document.getElementById("ratio-wrong-label");
+const ratioFillRightEl = document.getElementById("ratio-fill-right");
+const ratioFillWrongEl = document.getElementById("ratio-fill-wrong");
+const resetProgressBtn = document.getElementById("reset-progress-btn");
+const resetConfirmBox = document.getElementById("reset-confirm-box");
+const resetConfirmYes = document.getElementById("reset-confirm-yes");
+const resetConfirmNo = document.getElementById("reset-confirm-no");
+
+const quickSubjectSelect = document.getElementById("quick-subject-select");
+const quickTopicSelect = document.getElementById("quick-topic-select");
+const quickGoMindmapBtn = document.getElementById("quick-go-mindmap");
+const quickGoFlashcardsBtn = document.getElementById("quick-go-flashcards");
+const quickGoFillblankBtn = document.getElementById("quick-go-fillblank");
+
+// Topic / Flashcards / Completar / Vestibular elements
+const modeSwitcherEl = document.querySelector(".mode-switcher");
+const tabMindmapBtn = document.getElementById("tab-mindmap");
+const tabFlashcardsBtn = document.getElementById("tab-flashcards");
+const tabFillblankBtn = document.getElementById("tab-fillblank");
+const tabVestibularBtn = document.getElementById("tab-vestibular");
+const viewMindmapEl = document.getElementById("view-mindmap");
+const viewFlashcardsEl = document.getElementById("view-flashcards");
+const viewFillblankEl = document.getElementById("view-fillblank");
+const viewVestibularEl = document.getElementById("view-vestibular");
+const vestQuestionsContainerEl = document.getElementById("vest-questions-container");
+
+// Elementos do jogo Completar
+const fbStudyScreen = document.getElementById("fb-study-screen");
+const fbSummaryScreen = document.getElementById("fb-summary-screen");
+const fbSegmentsEl = document.getElementById("fb-segments");
+const fbCounterEl = document.getElementById("fb-counter");
+const fbCardWrapperEl = document.getElementById("fb-card-wrapper");
+const fbTypeBadgeEl = document.getElementById("fb-type-badge");
+const fbSentenceEl = document.getElementById("fb-sentence");
+const fbBankEl = document.getElementById("fb-bank");
+const fbFeedbackEl = document.getElementById("fb-feedback");
+const fbActionsInitialEl = document.getElementById("fb-actions-initial");
+const fbActionsWrongEl = document.getElementById("fb-actions-wrong");
+const fbActionsNextEl = document.getElementById("fb-actions-next");
+const fbClearBtn = document.getElementById("fb-clear-btn");
+const fbCheckBtn = document.getElementById("fb-check-btn");
+const fbRetryBtn = document.getElementById("fb-retry-btn");
+const fbRevealBtn = document.getElementById("fb-reveal-btn");
+const fbNextBtn = document.getElementById("fb-next-btn");
+const fbScorePercentEl = document.getElementById("fb-score-percent");
+const fbScoreHeadlineEl = document.getElementById("fb-score-headline");
+const fbScoreFeedbackEl = document.getElementById("fb-score-feedback");
+const fbMissedBoxEl = document.getElementById("fb-missed-box");
+const fbMissedCountEl = document.getElementById("fb-missed-count");
+const fbMissedListEl = document.getElementById("fb-missed-list");
+const fbLockHintEl = document.getElementById("fb-lock-hint");
+const fbAckReadBtn = document.getElementById("fb-ack-read-btn");
+const fbRetryMissedBtn = document.getElementById("fb-retry-missed-btn");
+const fbRestartBtn = document.getElementById("fb-restart-btn");
+const fbGotoFcBtn = document.getElementById("fb-goto-fc-btn");
+
+// Elementos dos Flashcards
+const fcWelcomeScreen = document.getElementById("fc-welcome-screen");
+const fcStudyScreen = document.getElementById("fc-study-screen");
+const fcSummaryScreen = document.getElementById("fc-summary-screen");
+const fcWelcomeTitle = document.getElementById("fc-welcome-title");
+const fcWelcomeTopic = document.getElementById("fc-welcome-topic");
+const fcDeckCount = document.getElementById("fc-deck-count");
+const fcPriorityNotice = document.getElementById("fc-priority-notice");
+const fcStartBtn = document.getElementById("fc-start-btn");
+const fcSegmentsEl = document.getElementById("fc-segments");
+const fcCounterEl = document.getElementById("fc-counter");
+const cardWrapperEl = document.getElementById("card-wrapper");
+const cardContainerEl = document.getElementById("card-container");
+const cardInnerEl = document.getElementById("card-inner");
+const cardFocusBadgeEl = document.getElementById("card-focus-badge");
+const cardFrontTextEl = document.getElementById("card-front-text");
+const cardBackHighlightEl = document.getElementById("card-back-highlight");
+const cardBackExplanationEl = document.getElementById("card-back-explanation");
+const fcWrongBtn = document.getElementById("fc-wrong-btn");
+const fcRightBtn = document.getElementById("fc-right-btn");
+const fcScorePercentEl = document.getElementById("fc-score-percent");
+const fcScoreHeadlineEl = document.getElementById("fc-score-headline");
+const fcScoreFeedbackEl = document.getElementById("fc-score-feedback");
+const fcMissedBoxEl = document.getElementById("fc-missed-box");
+const fcMissedCountEl = document.getElementById("fc-missed-count");
+const fcMissedListEl = document.getElementById("fc-missed-list");
+const fcLockHintEl = document.getElementById("fc-lock-hint");
+const fcAckReadBtn = document.getElementById("fc-ack-read-btn");
+const fcRetryMissedBtn = document.getElementById("fc-retry-missed-btn");
+const fcRestartAllBtn = document.getElementById("fc-restart-all-btn");
+
+const redMistOverlay = document.getElementById("red-mist-overlay");
+const glitterCanvas = document.getElementById("glitter-canvas");
+const ctx = glitterCanvas.getContext("2d");
+
+/* ============================================================================
+   FUNÇÕES AUXILIARES DE DADOS, REFORÇO E TEMA POR MATÉRIA
+   ============================================================================ */
+function getCurrentSubject() {
+  return STUDY_DATA.find((s) => s.id === currentSubjectId) || STUDY_DATA[0];
+}
+
+function getCurrentTopic() {
+  const subj = getCurrentSubject();
+  if (!subj.topics || subj.topics.length === 0) return null;
+  return subj.topics.find((t) => t.id === currentTopicId) || subj.topics[0];
+}
+
+function applySubjectAccent() {
+  const subj = getCurrentSubject();
+  document.documentElement.style.setProperty("--subj-accent", subj.accent);
+  document.documentElement.style.setProperty("--subj-bg", subj.accentBg);
+  document.documentElement.style.setProperty("--subj-border", subj.accentBorder || subj.accent);
+}
+
+function getTotalTopicsCount() {
+  return STUDY_DATA.reduce((acc, s) => acc + s.topics.length, 0);
+}
+
+function updateGlobalStats() {
+  const totalTopics = getTotalTopicsCount();
+  globalProgressPillEl.textContent = `✦ ${masteredTopics.size}/${totalTopics} tópicos dominados`;
+}
+
+function stripHtmlTags(html) {
+  if (!html) return "";
+  return String(html).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+}
+
+function extractKeywords(text) {
+  const stopWords = new Set([
+    "como", "qual", "quais", "para", "pelo", "pela", "pelos", "pelas", "entre",
+    "sobre", "quando", "onde", "porque", "essa", "esse", "esta", "este", "isso",
+    "isto", "mais", "menos", "muito", "cada", "todo", "toda", "todos", "todas",
+    "sendo", "apenas", "somente", "diferenca", "exemplo", "exemplos", "funcao"
+  ]);
+  return stripHtmlTags(text)
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9\s]/g, " ")
+    .split(/\s+/)
+    .filter((w) => w.length >= 4 && !stopWords.has(w));
+}
+
+function buildReinforcementLesson(topic, queryText, baseExplanation) {
+  if (!topic || !topic.mindmap || !Array.isArray(topic.mindmap.nodes)) {
+    return baseExplanation || "";
+  }
+
+  const keywords = extractKeywords(queryText);
+  let bestNode = null;
+  let bestSnippets = [];
+  let bestScore = 0;
+
+  topic.mindmap.nodes.forEach((node) => {
+    const titleNorm = stripHtmlTags(node.title)
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
+
+    let nodeScore = 0;
+    keywords.forEach((kw) => {
+      if (titleNorm.includes(kw)) nodeScore += 3;
+    });
+
+    const scoredItems = [];
+    if (Array.isArray(node.items)) {
+      node.items.forEach((itemHtml) => {
+        if (itemHtml.includes("<svg")) return;
+        const plain = stripHtmlTags(itemHtml)
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "");
+        let itemScore = 0;
+        keywords.forEach((kw) => {
+          if (plain.includes(kw)) itemScore += 2;
+        });
+        if (itemScore > 0) scoredItems.push({ html: itemHtml, score: itemScore });
+      });
+    }
+
+    scoredItems.sort((a, b) => b.score - a.score);
+    const totalScore = nodeScore + scoredItems.reduce((acc, s) => acc + s.score, 0);
+
+    if (totalScore > bestScore && scoredItems.length > 0) {
+      bestScore = totalScore;
+      bestNode = node;
+      bestSnippets = scoredItems.slice(0, 2).map((s) => s.html);
+    }
+  });
+
+  if (bestNode && bestSnippets.length > 0) {
+    return `
+      <strong>Revisão do conteúdo (${stripHtmlTags(bestNode.title)}):</strong><br>
+      ${bestSnippets.join("<br>• ")}<br><br>
+      <strong>Por que essa é a resposta:</strong> ${baseExplanation}
+    `;
+  }
+
+  return `<strong>Explicação detalhada:</strong> ${baseExplanation}`;
+}
+
+function updateLayoutForMode() {
+  const inMindmap = currentView === "topic" && currentMode === "mindmap";
+  const inHome = currentView === "home";
+  const needsWide = inMindmap && (currentMindmapStyle === "organic" || currentMindmapStyle === "editorial");
+
+  if (!inMindmap) isMindmapExpanded = false;
+
+  if (homeSideLeftEl) homeSideLeftEl.classList.toggle("hidden", !inHome);
+  if (homeSideRightEl) homeSideRightEl.classList.toggle("hidden", !inHome);
+
+  if (appLayoutEl) {
+    appLayoutEl.classList.toggle("is-home", inHome);
+    appLayoutEl.classList.toggle("mm-wide", !inHome && needsWide && !isMindmapExpanded);
+    appLayoutEl.classList.toggle("mm-fullscreen", inMindmap && isMindmapExpanded);
+  }
+  if (topbarInnerEl) {
+    topbarInnerEl.classList.toggle("mm-wide", inHome || needsWide || (inMindmap && isMindmapExpanded));
+  }
+}
+
+/* Desenha linhas em L arredondadas e linhas retas conectando cada cartão ao centro no modo Conectado */
+function drawEditorialConnectors() {
+  const grid = viewMindmapEl.querySelector(".mm-editorial-grid");
+  const svg = viewMindmapEl.querySelector(".mm-editorial-grid > .mm-connectors-svg");
+  const centerEl = viewMindmapEl.querySelector(".mm-editorial-center");
+  if (!grid || !svg || !centerEl) return;
+
+  if (window.innerWidth <= 960) {
+    svg.innerHTML = "";
+    return;
+  }
+
+  const gRect = grid.getBoundingClientRect();
+  const cRect = centerEl.getBoundingClientRect();
+  if (gRect.width === 0 || gRect.height === 0) return;
+
+  const W = Math.round(gRect.width);
+  const H = Math.round(gRect.height);
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+
+  const cLeft = cRect.left - gRect.left;
+  const cRight = cRect.right - gRect.left;
+  const cTop = cRect.top - gRect.top;
+  const cBottom = cRect.bottom - gRect.top;
+  const cWidth = cRect.width;
+
+  const strokeColor = "#8B6BB8";
+  let pathsHtml = "";
+
+  function connectColumn(selector, side) {
+    const nodes = Array.from(grid.querySelectorAll(selector));
+    const topNodes = [];
+    const midNodes = [];
+    const botNodes = [];
+
+    nodes.forEach((node) => {
+      const nRect = node.getBoundingClientRect();
+      const midY = nRect.top + nRect.height / 2 - gRect.top;
+      if (midY < cTop - 2) topNodes.push({ nRect, midY });
+      else if (midY > cBottom + 2) botNodes.push({ nRect, midY });
+      else midNodes.push({ nRect, midY });
+    });
+
+    const drawAnchorSquare = (x, y) =>
+      `<rect x="${(x - 3.5).toFixed(1)}" y="${(y - 3.5).toFixed(1)}" width="7" height="7" rx="1.5" fill="#FAF5EC" stroke="${strokeColor}" stroke-width="1.8" />`;
+
+    topNodes.forEach(({ nRect, midY }, idx) => {
+      const sx = side === "left" ? nRect.right - gRect.left + 4 : nRect.left - gRect.left - 4;
+      const sy = midY;
+      const spread = topNodes.length > 1 ? 0.18 + (idx / (topNodes.length - 1)) * 0.22 : 0.28;
+      const elbowX = side === "left" ? cLeft + cWidth * spread : cRight - cWidth * spread;
+      const ey = cTop - 6;
+      const r = Math.max(4, Math.min(13, Math.abs(ey - sy) * 0.45, Math.abs(elbowX - sx) * 0.45));
+      const dir = side === "left" ? 1 : -1;
+
+      pathsHtml += `<path d="M ${sx.toFixed(1)} ${sy.toFixed(1)} L ${(elbowX - dir * r).toFixed(1)} ${sy.toFixed(1)} Q ${elbowX.toFixed(1)} ${sy.toFixed(1)} ${elbowX.toFixed(1)} ${(sy + r).toFixed(1)} L ${elbowX.toFixed(1)} ${ey.toFixed(1)}" fill="none" stroke="${strokeColor}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />`;
+      pathsHtml += drawAnchorSquare(sx, sy);
+      pathsHtml += `<line x1="${(elbowX - 4.5).toFixed(1)}" y1="${ey.toFixed(1)}" x2="${(elbowX + 4.5).toFixed(1)}" y2="${ey.toFixed(1)}" stroke="${strokeColor}" stroke-width="2.2" stroke-linecap="round" />`;
+    });
+
+    midNodes.forEach(({ nRect, midY }) => {
+      const sx = side === "left" ? nRect.right - gRect.left + 4 : nRect.left - gRect.left - 4;
+      const sy = midY;
+      const ex = side === "left" ? cLeft - 6 : cRight + 6;
+
+      pathsHtml += `<line x1="${sx.toFixed(1)}" y1="${sy.toFixed(1)}" x2="${ex.toFixed(1)}" y2="${sy.toFixed(1)}" stroke="${strokeColor}" stroke-width="2" stroke-linecap="round" />`;
+      pathsHtml += drawAnchorSquare(sx, sy);
+      pathsHtml += `<line x1="${ex.toFixed(1)}" y1="${(sy - 4.5).toFixed(1)}" x2="${ex.toFixed(1)}" y2="${(sy + 4.5).toFixed(1)}" stroke="${strokeColor}" stroke-width="2.2" stroke-linecap="round" />`;
+    });
+
+    botNodes.forEach(({ nRect, midY }, idx) => {
+      const sx = side === "left" ? nRect.right - gRect.left + 4 : nRect.left - gRect.left - 4;
+      const sy = midY;
+      const spread = botNodes.length > 1 ? 0.18 + (idx / (botNodes.length - 1)) * 0.22 : 0.28;
+      const elbowX = side === "left" ? cLeft + cWidth * spread : cRight - cWidth * spread;
+      const ey = cBottom + 6;
+      const r = Math.max(4, Math.min(13, Math.abs(sy - ey) * 0.45, Math.abs(elbowX - sx) * 0.45));
+      const dir = side === "left" ? 1 : -1;
+
+      pathsHtml += `<path d="M ${sx.toFixed(1)} ${sy.toFixed(1)} L ${(elbowX - dir * r).toFixed(1)} ${sy.toFixed(1)} Q ${elbowX.toFixed(1)} ${sy.toFixed(1)} ${elbowX.toFixed(1)} ${(sy - r).toFixed(1)} L ${elbowX.toFixed(1)} ${ey.toFixed(1)}" fill="none" stroke="${strokeColor}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />`;
+      pathsHtml += drawAnchorSquare(sx, sy);
+      pathsHtml += `<line x1="${(elbowX - 4.5).toFixed(1)}" y1="${ey.toFixed(1)}" x2="${(elbowX + 4.5).toFixed(1)}" y2="${ey.toFixed(1)}" stroke="${strokeColor}" stroke-width="2.2" stroke-linecap="round" />`;
+    });
+  }
+
+  connectColumn(".mm-editorial-col.left .mm-editorial-node", "left");
+  connectColumn(".mm-editorial-col.right .mm-editorial-node", "right");
+
+  svg.innerHTML = pathsHtml;
+}
+
+/* Desenha setas curvas pastel conectando o título central exatamente a cada cartão no modo Orgânico */
+function drawOrganicConnectors() {
+  const wrap = viewMindmapEl.querySelector(".mm-organic-wrap");
+  const svg = viewMindmapEl.querySelector(".mm-organic-wrap > .mm-connectors-svg");
+  const centerEl = viewMindmapEl.querySelector(".mm-organic-center");
+  if (!wrap || !svg || !centerEl) return;
+
+  if (window.innerWidth < 780) {
+    svg.innerHTML = "";
+    return;
+  }
+
+  const wRect = wrap.getBoundingClientRect();
+  const cRect = centerEl.getBoundingClientRect();
+  if (wRect.width === 0 || wRect.height === 0) return;
+
+  const W = Math.round(wRect.width);
+  const H = Math.round(wRect.height);
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+
+  const cLeft = cRect.left - wRect.left;
+  const cTop = cRect.top - wRect.top;
+  const cBottom = cRect.bottom - wRect.top;
+  const cWidth = cRect.width;
+
+  const toneColors = {
+    "tone-lilac": "#A990CC",
+    "tone-pink": "#E38AB9",
+    "tone-indigo": "#8C9EF5",
+    "tone-amber": "#DFB24C",
+    "tone-emerald": "#6CC59F"
+  };
+
+  let pathsHtml = "";
+
+  function getNodeColor(el) {
+    for (const cls of Object.keys(toneColors)) {
+      if (el.classList.contains(cls)) return toneColors[cls];
+    }
+    return "#A990CC";
+  }
+
+  function drawCurvedArrow(sx, sy, cx, cy, tx, ty, color) {
+    const dx = tx - cx;
+    const dy = ty - cy;
+    const len = Math.hypot(dx, dy) || 1;
+    const ux = dx / len;
+    const uy = dy / len;
+    const headLen = 9.5;
+    const headW = 6;
+
+    const b1x = tx - ux * headLen - uy * headW;
+    const b1y = ty - uy * headLen + ux * headW;
+    const b2x = tx - ux * headLen + uy * headW;
+    const b2y = ty - uy * headLen - ux * headW;
+
+    return `
+      <path d="M ${sx.toFixed(1)} ${sy.toFixed(1)} Q ${cx.toFixed(1)} ${cy.toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)}"
+            fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" />
+      <path d="M ${b1x.toFixed(1)} ${b1y.toFixed(1)} L ${tx.toFixed(1)} ${ty.toFixed(1)} L ${b2x.toFixed(1)} ${b2y.toFixed(1)}"
+            fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    `;
+  }
+
+  const topCards = Array.from(wrap.querySelectorAll(".mm-organic-top .mm-node"));
+  topCards.forEach((card, i) => {
+    const r = card.getBoundingClientRect();
+    const tx = r.left + r.width / 2 - wRect.left;
+    const ty = r.bottom - wRect.top + 6;
+    const sx = cLeft + cWidth * ((i + 1) / (topCards.length + 1));
+    const sy = cTop - 4;
+    const cx = sx + (tx - sx) * 0.35;
+    const cy = sy - Math.abs(sy - ty) * 0.55;
+    pathsHtml += drawCurvedArrow(sx, sy, cx, cy, tx, ty, getNodeColor(card));
+  });
+
+  const bottomCards = Array.from(wrap.querySelectorAll(".mm-organic-bottom .mm-node"));
+  bottomCards.forEach((card, i) => {
+    const r = card.getBoundingClientRect();
+    const tx = r.left + r.width / 2 - wRect.left;
+    const ty = r.top - wRect.top - 6;
+    const sx = cLeft + cWidth * ((i + 1) / (bottomCards.length + 1));
+    const sy = cBottom + 4;
+    const cx = sx + (tx - sx) * 0.35;
+    const cy = sy + Math.abs(ty - sy) * 0.55;
+    pathsHtml += drawCurvedArrow(sx, sy, cx, cy, tx, ty, getNodeColor(card));
+  });
+
+  svg.innerHTML = pathsHtml;
+}
+
+function syncActiveMindmapConnectors() {
+  if (currentView !== "topic" || currentMode !== "mindmap") return;
+  if (currentMindmapStyle === "editorial") drawEditorialConnectors();
+  else if (currentMindmapStyle === "organic") drawOrganicConnectors();
+}
+
+/* ============================================================================
+   RENDERIZAÇÃO DA PÁGINA INICIAL (HOME)
+   ============================================================================ */
+function renderHomeStats() {
+  const totalTopics = getTotalTopicsCount();
+  const totalAns = userStats.answered;
+  const rightPct = totalAns > 0 ? Math.round((userStats.right / totalAns) * 100) : 0;
+  const wrongPct = totalAns > 0 ? 100 - rightPct : 0;
+
+  statAnsweredEl.textContent = totalAns;
+  statRightEl.textContent = `${userStats.right} (${rightPct}%)`;
+  statWrongEl.textContent = userStats.wrong;
+  statMasteredEl.textContent = `${masteredTopics.size}/${totalTopics}`;
+
+  ratioRightLabelEl.textContent = `Acertos: ${rightPct}%`;
+  ratioWrongLabelEl.textContent = `Erros: ${wrongPct}%`;
+  ratioFillRightEl.style.width = `${rightPct}%`;
+  ratioFillWrongEl.style.width = `${wrongPct}%`;
+}
+
+function renderHomeQuickSelector() {
+  quickSubjectSelect.innerHTML = STUDY_DATA.map((s) => {
+    const suffix = s.topics.length === 0 ? " (em breve)" : "";
+    return `<option value="${s.id}" ${s.id === currentSubjectId ? "selected" : ""}>${s.icon} ${s.name}${suffix}</option>`;
+  }).join("");
+
+  populateQuickTopics(quickSubjectSelect.value);
+}
+
+function populateQuickTopics(subjId) {
+  const subj = STUDY_DATA.find((s) => s.id === subjId) || STUDY_DATA[0];
+  if (!subj.topics || subj.topics.length === 0) {
+    quickTopicSelect.innerHTML = `<option value="">Em breve (espaço reservado)</option>`;
+    return;
+  }
+  quickTopicSelect.innerHTML = subj.topics
+    .map((t) => `<option value="${t.id}">${t.title} (${t.flashcards.length} cards)</option>`)
+    .join("");
+}
+
+function setSubjectsDrawerOpen(isOpen) {
+  if (!subjectTabsEl || !toggleSubjectsBtn) return;
+  subjectTabsEl.classList.toggle("hidden", !isOpen);
+  toggleSubjectsBtn.classList.toggle("open", isOpen);
+  toggleSubjectsBtn.setAttribute("aria-expanded", String(isOpen));
+  toggleSubjectsBtn.textContent = isOpen ? "✕ Fechar" : "⇄ Trocar";
+}
+
+function showHome() {
+  stopTeacherSpeech();
+  currentView = "home";
+  setSubjectsDrawerOpen(false);
+  viewHomeEl.classList.remove("hidden");
+  viewEmptySubjectEl.classList.add("hidden");
+  viewTopicContainerEl.classList.add("hidden");
+  sidebarHomeBtn.classList.add("active");
+  if (quickSubjectSelect) {
+    quickSubjectSelect.value = currentSubjectId;
+    populateQuickTopics(currentSubjectId);
+  }
+  updateLayoutForMode();
+  renderHomeStats();
+  renderSidebar();
+}
+
+function showEmptySubject(subjectId) {
+  stopTeacherSpeech();
+  currentView = "empty";
+  currentSubjectId = subjectId;
+  currentTopicId = null;
+  applySubjectAccent();
+
+  const subj = getCurrentSubject();
+  emptySubjectIconEl.textContent = subj.icon;
+  emptySubjectCrumbEl.textContent = `${subj.icon} ${subj.name.toUpperCase()} • ESPAÇO RESERVADO`;
+  emptySubjectTitleEl.textContent = `${subj.name} (em breve)`;
+
+  viewHomeEl.classList.add("hidden");
+  viewTopicContainerEl.classList.add("hidden");
+  viewEmptySubjectEl.classList.remove("hidden");
+  sidebarHomeBtn.classList.remove("active");
+
+  updateLayoutForMode();
+  renderSidebar();
+}
+
+function showTopic(subjectId, topicId, mode = "mindmap") {
+  stopTeacherSpeech();
+  const subj = STUDY_DATA.find((s) => s.id === subjectId) || STUDY_DATA[0];
+  if (!subj.topics || subj.topics.length === 0) {
+    showEmptySubject(subj.id);
+    return;
+  }
+
+  currentView = "topic";
+  currentSubjectId = subj.id;
+  currentTopicId = topicId || subj.topics[0].id;
+  applySubjectAccent();
+
+  viewHomeEl.classList.add("hidden");
+  viewEmptySubjectEl.classList.add("hidden");
+  viewTopicContainerEl.classList.remove("hidden");
+  sidebarHomeBtn.classList.remove("active");
+
+  renderSidebar();
+  renderMindmap();
+  setMode(mode);
+}
+
+/* ============================================================================
+   RENDERIZAÇÃO DA BARRA LATERAL (MATÉRIAS E TÓPICOS)
+   ============================================================================ */
+function renderSidebar() {
+  applySubjectAccent();
+
+  subjectTabsEl.innerHTML = STUDY_DATA.map((subj) => {
+    const isActive = subj.id === currentSubjectId;
+    const isEmpty = !subj.topics || subj.topics.length === 0;
+    return `
+      <button
+        type="button"
+        class="subject-btn ${isActive ? "active" : ""} ${isEmpty ? "is-empty" : ""}"
+        style="--btn-accent: ${subj.accent}; --btn-bg: ${subj.accentBg};"
+        data-subject="${subj.id}"
+        role="tab"
+        aria-selected="${isActive}"
+      >
+        <span>${subj.icon}</span>
+        <span>${subj.name}</span>
+      </button>
+    `;
+  }).join("");
+
+  const activeSubject = getCurrentSubject();
+  if (sidebarCurrentSubjectEl) {
+    sidebarCurrentSubjectEl.textContent = `${activeSubject.icon} ${activeSubject.name}`;
+  }
+  topicsHeadingEl.textContent = `Tópicos de ${activeSubject.name}`;
+
+  if (!activeSubject.topics || activeSubject.topics.length === 0) {
+    topicListEl.innerHTML = `<div class="topic-empty-hint">Espaço reservado — conteúdos em breve ✨</div>`;
+    return;
+  }
+
+  topicListEl.innerHTML = activeSubject.topics
+    .map((topic) => {
+      const isDone = masteredTopics.has(topic.id);
+      const isSelected = currentView === "topic" && topic.id === currentTopicId;
+      return `
+        <button
+          type="button"
+          class="topic-btn ${isSelected ? "active" : ""}"
+          data-topic="${topic.id}"
+        >
+          <span class="topic-btn-title">${topic.title}</span>
+          <span class="topic-badge ${isDone ? "done" : ""}">
+            ${isDone ? "✓ 100%" : `${topic.flashcards.length} cards`}
+          </span>
+        </button>
+      `;
+    })
+    .join("");
+}
+
+/* ============================================================================
+   SVG DOS 4 GRÁFICOS DO MOVIMENTO UNIFORME (MU)
+   ============================================================================ */
+function buildMuGraphsHtml() {
+  return `
+    <div class="mu-graphs-grid">
+      <div class="mu-graph-card">
+        <svg viewBox="0 0 220 145" xmlns="http://www.w3.org/2000/svg">
+          <text x="110" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#684B93">S × t • Progressivo (v &gt; 0)</text>
+          <line x1="32" y1="122" x2="200" y2="122" stroke="#35234A" stroke-width="1.6"/>
+          <polygon points="200,122 194,119 194,125" fill="#35234A"/>
+          <line x1="32" y1="122" x2="32" y2="28" stroke="#35234A" stroke-width="1.6"/>
+          <polygon points="32,28 29,34 35,34" fill="#35234A"/>
+          <text x="20" y="34" font-size="11" font-weight="700" fill="#35234A">S</text>
+          <text x="196" y="136" font-size="11" font-weight="700" fill="#35234A">t</text>
+          <text x="16" y="102" font-size="10" font-weight="700" fill="#7B5EA7">S₀</text>
+          <line x1="32" y1="98" x2="182" y2="42" stroke="#7B5EA7" stroke-width="2.6" stroke-linecap="round"/>
+          <text x="118" y="92" font-size="10" font-weight="600" fill="#4B3963">Reta crescente</text>
+        </svg>
+      </div>
+
+      <div class="mu-graph-card">
+        <svg viewBox="0 0 220 145" xmlns="http://www.w3.org/2000/svg">
+          <text x="110" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#AD2163">S × t • Retrógrado (v &lt; 0)</text>
+          <line x1="32" y1="106" x2="200" y2="106" stroke="#35234A" stroke-width="1.6"/>
+          <polygon points="200,106 194,103 194,109" fill="#35234A"/>
+          <line x1="32" y1="132" x2="32" y2="28" stroke="#35234A" stroke-width="1.6"/>
+          <polygon points="32,28 29,34 35,34" fill="#35234A"/>
+          <text x="20" y="34" font-size="11" font-weight="700" fill="#35234A">S</text>
+          <text x="196" y="120" font-size="11" font-weight="700" fill="#35234A">t</text>
+          <text x="16" y="48" font-size="10" font-weight="700" fill="#DB2777">S₀</text>
+          <line x1="32" y1="44" x2="184" y2="124" stroke="#DB2777" stroke-width="2.6" stroke-linecap="round"/>
+          <text x="115" y="64" font-size="10" font-weight="600" fill="#AD2163">Reta decrescente</text>
+        </svg>
+      </div>
+
+      <div class="mu-graph-card">
+        <svg viewBox="0 0 220 145" xmlns="http://www.w3.org/2000/svg">
+          <text x="110" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#684B93">v × t • Progressivo (v &gt; 0)</text>
+          <rect x="32" y="54" width="136" height="68" fill="#C3B3D4" opacity="0.55"/>
+          <line x1="32" y1="122" x2="200" y2="122" stroke="#35234A" stroke-width="1.6"/>
+          <polygon points="200,122 194,119 194,125" fill="#35234A"/>
+          <line x1="32" y1="122" x2="32" y2="28" stroke="#35234A" stroke-width="1.6"/>
+          <polygon points="32,28 29,34 35,34" fill="#35234A"/>
+          <text x="20" y="34" font-size="11" font-weight="700" fill="#35234A">v</text>
+          <text x="196" y="136" font-size="11" font-weight="700" fill="#35234A">t</text>
+          <text x="12" y="58" font-size="10" font-weight="700" fill="#7B5EA7">+v</text>
+          <line x1="32" y1="54" x2="184" y2="54" stroke="#7B5EA7" stroke-width="2.6"/>
+          <line x1="168" y1="54" x2="168" y2="122" stroke="#7B5EA7" stroke-width="1.2" stroke-dasharray="3,3"/>
+          <text x="100" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#35234A">Área = ΔS</text>
+        </svg>
+      </div>
+
+      <div class="mu-graph-card">
+        <svg viewBox="0 0 220 145" xmlns="http://www.w3.org/2000/svg">
+          <text x="110" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#AD2163">v × t • Retrógrado (v &lt; 0)</text>
+          <rect x="32" y="52" width="136" height="62" fill="#FCE7F3" opacity="0.85"/>
+          <line x1="32" y1="52" x2="200" y2="52" stroke="#35234A" stroke-width="1.6"/>
+          <polygon points="200,52 194,49 194,55" fill="#35234A"/>
+          <line x1="32" y1="132" x2="32" y2="28" stroke="#35234A" stroke-width="1.6"/>
+          <polygon points="32,28 29,34 35,34" fill="#35234A"/>
+          <text x="20" y="34" font-size="11" font-weight="700" fill="#35234A">v</text>
+          <text x="196" y="45" font-size="11" font-weight="700" fill="#35234A">t</text>
+          <text x="14" y="118" font-size="10" font-weight="700" fill="#DB2777">-v</text>
+          <line x1="32" y1="114" x2="184" y2="114" stroke="#DB2777" stroke-width="2.6"/>
+          <line x1="168" y1="52" x2="168" y2="114" stroke="#DB2777" stroke-width="1.2" stroke-dasharray="3,3"/>
+          <text x="100" y="87" text-anchor="middle" font-size="11" font-weight="700" fill="#AD2163">Área = |ΔS|</text>
+        </svg>
+      </div>
+    </div>
+  `;
+}
+
+/* ============================================================================
+   ILUSTRAÇÕES DIDÁTICAS EM SVG (100% OFF-LINE) PARA OS MAPAS MENTAIS
+   ============================================================================ */
+function buildDiagramHtml(key) {
+  if (key === "geo-fusos-visual") {
+    return `
+      <div class="mm-diagram-duo">
+        <div class="mm-diagram-card">
+          <svg viewBox="0 0 320 205" xmlns="http://www.w3.org/2000/svg">
+            <text x="160" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#35234A">Meridianos &amp; Sentido das Horas (15° = 1h)</text>
+            <circle cx="160" cy="108" r="68" fill="#EFE8F6" stroke="#7B5EA7" stroke-width="2" />
+            <ellipse cx="160" cy="108" rx="46" ry="68" fill="none" stroke="#C3B3D4" stroke-width="1.3" stroke-dasharray="3,2"/>
+            <ellipse cx="160" cy="108" rx="22" ry="68" fill="none" stroke="#C3B3D4" stroke-width="1.3" stroke-dasharray="3,2"/>
+            <line x1="92" y1="108" x2="228" y2="108" stroke="#DACADD" stroke-width="1.2" />
+            <line x1="160" y1="36" x2="160" y2="180" stroke="#7B5EA7" stroke-width="2.6" />
+            <rect x="114" y="96" width="92" height="22" rx="11" fill="#7B5EA7" />
+            <text x="160" y="111" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">Greenwich (0°)</text>
+            <path d="M138 56 L58 56" stroke="#AD2163" stroke-width="2.4" stroke-linecap="round"/>
+            <polygon points="54,56 64,51 64,61" fill="#AD2163"/>
+            <rect x="14" y="65" width="94" height="36" rx="8" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.1"/>
+            <text x="61" y="80" text-anchor="middle" font-size="10" font-weight="800" fill="#AD2163">OESTE (–)</text>
+            <text x="61" y="94" text-anchor="middle" font-size="9" font-weight="700" fill="#4B3963">Horas diminuem</text>
+            <path d="M182 56 L262 56" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+            <polygon points="266,56 256,51 256,61" fill="#059669"/>
+            <rect x="212" y="65" width="94" height="36" rx="8" fill="#E3F7EF" stroke="#059669" stroke-width="1.1"/>
+            <text x="259" y="80" text-anchor="middle" font-size="10" font-weight="800" fill="#047857">LESTE (+)</text>
+            <text x="259" y="94" text-anchor="middle" font-size="9" font-weight="700" fill="#4B3963">Horas aumentam</text>
+            <rect x="40" y="182" width="240" height="20" rx="10" fill="#FAEECD" stroke="#D97706" stroke-width="1"/>
+            <text x="160" y="195" text-anchor="middle" font-size="9.5" font-weight="800" fill="#8A5A0A">Lado oposto (Pacífico): Linha de Data = 180°</text>
+          </svg>
+        </div>
+
+        <div class="mm-diagram-card">
+          <svg viewBox="0 0 320 205" xmlns="http://www.w3.org/2000/svg">
+            <text x="160" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#35234A">Os 4 Fusos Horários do Brasil (Todos a Oeste)</text>
+            <rect x="22" y="34" width="64" height="128" rx="10" fill="#FCEBF3" stroke="#DB2777" stroke-width="1.4"/>
+            <rect x="92" y="34" width="68" height="128" rx="10" fill="#E9ECFD" stroke="#4F46E5" stroke-width="1.4"/>
+            <rect x="166" y="34" width="76" height="128" rx="10" fill="#FAEECD" stroke="#D97706" stroke-width="1.8"/>
+            <rect x="248" y="34" width="52" height="128" rx="10" fill="#E3F7EF" stroke="#059669" stroke-width="1.4"/>
+
+            <text x="54" y="54" text-anchor="middle" font-size="11" font-weight="800" fill="#AD2163">UTC -5</text>
+            <text x="54" y="69" text-anchor="middle" font-size="9" font-weight="700" fill="#4B3963">75° O</text>
+            <text x="54" y="96" text-anchor="middle" font-size="9" font-weight="700" fill="#35234A">AC e</text>
+            <text x="54" y="109" text-anchor="middle" font-size="9" font-weight="700" fill="#35234A">extremo</text>
+            <text x="54" y="122" text-anchor="middle" font-size="9" font-weight="700" fill="#35234A">oeste AM</text>
+            <text x="54" y="148" text-anchor="middle" font-size="10" font-weight="800" fill="#AD2163">ex: 10h</text>
+
+            <text x="126" y="54" text-anchor="middle" font-size="11" font-weight="800" fill="#3D47A8">UTC -4</text>
+            <text x="126" y="69" text-anchor="middle" font-size="9" font-weight="700" fill="#4B3963">60° O</text>
+            <text x="126" y="96" text-anchor="middle" font-size="9" font-weight="700" fill="#35234A">MT, MS,</text>
+            <text x="126" y="109" text-anchor="middle" font-size="9" font-weight="700" fill="#35234A">RO, RR e</text>
+            <text x="126" y="122" text-anchor="middle" font-size="9" font-weight="700" fill="#35234A">maior AM</text>
+            <text x="126" y="148" text-anchor="middle" font-size="10" font-weight="800" fill="#3D47A8">ex: 11h</text>
+
+            <text x="204" y="54" text-anchor="middle" font-size="11" font-weight="800" fill="#8A5A0A">UTC -3 ★</text>
+            <text x="204" y="69" text-anchor="middle" font-size="9" font-weight="700" fill="#4B3963">45° O (Oficial)</text>
+            <text x="204" y="96" text-anchor="middle" font-size="9" font-weight="700" fill="#35234A">Brasília,</text>
+            <text x="204" y="109" text-anchor="middle" font-size="9" font-weight="700" fill="#35234A">Sul, SE, NE,</text>
+            <text x="204" y="122" text-anchor="middle" font-size="9" font-weight="700" fill="#35234A">GO, TO, PA, AP</text>
+            <text x="204" y="148" text-anchor="middle" font-size="10" font-weight="800" fill="#8A5A0A">ex: 12h</text>
+
+            <text x="274" y="54" text-anchor="middle" font-size="10.5" font-weight="800" fill="#047857">UTC -2</text>
+            <text x="274" y="69" text-anchor="middle" font-size="9" font-weight="700" fill="#4B3963">30° O</text>
+            <text x="274" y="100" text-anchor="middle" font-size="8.8" font-weight="700" fill="#35234A">Ilhas</text>
+            <text x="274" y="113" text-anchor="middle" font-size="8.8" font-weight="700" fill="#35234A">(Noronha)</text>
+            <text x="274" y="148" text-anchor="middle" font-size="10" font-weight="800" fill="#047857">ex: 13h</text>
+
+            <path d="M36 180 L282 180" stroke="#7B5EA7" stroke-width="2" stroke-linecap="round"/>
+            <polygon points="286,180 277,176 277,184" fill="#7B5EA7"/>
+            <text x="160" y="196" text-anchor="middle" font-size="9.5" font-weight="800" fill="#684B93">Oeste → Leste: soma +1 hora a cada faixa</text>
+          </svg>
+        </div>
+      </div>
+    `;
+  }
+
+  if (key === "geo-sol-visual") {
+    return `
+      <div class="mm-diagram-duo">
+        <div class="mm-diagram-card">
+          <svg viewBox="0 0 300 215" xmlns="http://www.w3.org/2000/svg">
+            <text x="150" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#35234A">Rosa dos Ventos (Cardeais e Colaterais)</text>
+            <circle cx="150" cy="116" r="56" fill="#EFE8F6" stroke="#C3B3D4" stroke-width="1.5" stroke-dasharray="4,3"/>
+            <polygon points="150,116 184,82 162,116" fill="#DACADD" stroke="#7B5EA7" stroke-width="1"/>
+            <polygon points="150,116 116,82 138,116" fill="#DACADD" stroke="#7B5EA7" stroke-width="1"/>
+            <polygon points="150,116 184,150 162,116" fill="#DACADD" stroke="#7B5EA7" stroke-width="1"/>
+            <polygon points="150,116 116,150 138,116" fill="#DACADD" stroke="#7B5EA7" stroke-width="1"/>
+            <polygon points="150,52 161,105 150,116 139,105" fill="#7B5EA7" />
+            <polygon points="150,180 161,127 150,116 139,127" fill="#C3B3D4" stroke="#7B5EA7" stroke-width="1.2"/>
+            <polygon points="214,116 161,105 150,116 161,127" fill="#FAEECD" stroke="#D97706" stroke-width="1.3"/>
+            <polygon points="86,116 139,105 150,116 139,127" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.3"/>
+            <circle cx="150" cy="116" r="5" fill="#FFFFFF" stroke="#35234A" stroke-width="1.8"/>
+
+            <text x="150" y="37" text-anchor="middle" font-size="11" font-weight="800" fill="#684B93">N (Norte)</text>
+            <text x="150" y="48" text-anchor="middle" font-size="8.5" font-weight="700" fill="#705B8A">Setentrional / Boreal</text>
+
+            <text x="150" y="196" text-anchor="middle" font-size="11" font-weight="800" fill="#684B93">S (Sul)</text>
+            <text x="150" y="208" text-anchor="middle" font-size="8.5" font-weight="700" fill="#705B8A">Meridional / Austral</text>
+
+            <text x="256" y="114" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8A5A0A">L (Leste)</text>
+            <text x="256" y="126" text-anchor="middle" font-size="8.5" font-weight="700" fill="#8A5A0A">Oriental / Sol ☀</text>
+
+            <text x="44" y="114" text-anchor="middle" font-size="10.5" font-weight="800" fill="#AD2163">O (Oeste)</text>
+            <text x="44" y="126" text-anchor="middle" font-size="8.5" font-weight="700" fill="#AD2163">Ocidental / Poente</text>
+
+            <text x="103" y="75" text-anchor="middle" font-size="9.5" font-weight="800" fill="#4B3963">NO</text>
+            <text x="197" y="75" text-anchor="middle" font-size="9.5" font-weight="800" fill="#4B3963">NE</text>
+            <text x="103" y="164" text-anchor="middle" font-size="9.5" font-weight="800" fill="#4B3963">SO</text>
+            <text x="197" y="164" text-anchor="middle" font-size="9.5" font-weight="800" fill="#4B3963">SE</text>
+          </svg>
+        </div>
+
+        <div class="mm-diagram-card">
+          <svg viewBox="0 0 320 215" xmlns="http://www.w3.org/2000/svg">
+            <text x="160" y="16" text-anchor="middle" font-size="11.5" font-weight="800" fill="#35234A">Trópicos, Equador &amp; Posição do Sol</text>
+            <circle cx="118" cy="116" r="72" fill="#EFE8F6" stroke="#7B5EA7" stroke-width="2" />
+            <rect x="48" y="88" width="140" height="56" rx="14" fill="#FAEECD" opacity="0.72" />
+            <line x1="54" y1="88" x2="182" y2="88" stroke="#D97706" stroke-width="1.8" stroke-dasharray="4,2"/>
+            <line x1="46" y1="116" x2="190" y2="116" stroke="#7B5EA7" stroke-width="2.2" />
+            <line x1="54" y1="144" x2="182" y2="144" stroke="#D97706" stroke-width="1.8" stroke-dasharray="4,2"/>
+
+            <circle cx="24" cy="116" r="11" fill="#FBBF24" stroke="#D97706" stroke-width="1.5"/>
+            <path d="M38 116 L50 116" stroke="#D97706" stroke-width="2" stroke-linecap="round"/>
+
+            <text x="118" y="83" text-anchor="middle" font-size="8.6" font-weight="800" fill="#8A5A0A">Trópico de Câncer (23°27' N)</text>
+            <text x="118" y="112" text-anchor="middle" font-size="9.2" font-weight="800" fill="#35234A">Linha do Equador (0°)</text>
+            <text x="118" y="156" text-anchor="middle" font-size="8.6" font-weight="800" fill="#8A5A0A">Trópico de Capricórnio (23°27' S)</text>
+
+            <rect x="198" y="42" width="114" height="44" rx="8" fill="#E9ECFD" stroke="#4F46E5" stroke-width="1.2"/>
+            <text x="255" y="59" text-anchor="middle" font-size="9" font-weight="800" fill="#3D47A8">Acima de 23°27' N</text>
+            <text x="255" y="73" text-anchor="middle" font-size="8.8" font-weight="700" fill="#35234A">Sol sempre ao SUL ↓</text>
+
+            <rect x="198" y="96" width="114" height="38" rx="8" fill="#FAEECD" stroke="#D97706" stroke-width="1.2"/>
+            <text x="255" y="112" text-anchor="middle" font-size="8.8" font-weight="800" fill="#8A5A0A">Zona Intertropical</text>
+            <text x="255" y="125" text-anchor="middle" font-size="8.4" font-weight="700" fill="#4B3963">Sol passa a pino (90°)</text>
+
+            <rect x="198" y="146" width="114" height="46" rx="8" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.2"/>
+            <text x="255" y="162" text-anchor="middle" font-size="9" font-weight="800" fill="#AD2163">Abaixo de 23°27' S</text>
+            <text x="255" y="175" text-anchor="middle" font-size="8.5" font-weight="700" fill="#35234A">Ex: Curitiba (25° S)</text>
+            <text x="255" y="186" text-anchor="middle" font-size="8.8" font-weight="800" fill="#AD2163">Sol sempre ao NORTE ↑</text>
+          </svg>
+        </div>
+      </div>
+    `;
+  }
+
+  if (key === "glicidios-ligacao") {
+    return `
+      <div class="mm-diagram-inline">
+        <svg viewBox="0 0 320 96" xmlns="http://www.w3.org/2000/svg">
+          <text x="160" y="14" text-anchor="middle" font-size="10.5" font-weight="800" fill="#684B93">Síntese por Desidratação (Ligação Glicosídica)</text>
+          <polygon points="34,34 54,34 64,52 54,70 34,70 24,52" fill="#EFE8F6" stroke="#7B5EA7" stroke-width="1.8"/>
+          <text x="44" y="55" text-anchor="middle" font-size="8.5" font-weight="800" fill="#35234A">Mono</text>
+          <text x="79" y="56" text-anchor="middle" font-size="13" font-weight="800" fill="#7B5EA7">+</text>
+          <polygon points="104,34 124,34 134,52 124,70 104,70 94,52" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.8"/>
+          <text x="114" y="55" text-anchor="middle" font-size="8.5" font-weight="800" fill="#35234A">Mono</text>
+          <path d="M144 52 L176 52" stroke="#7B5EA7" stroke-width="2" stroke-linecap="round"/>
+          <polygon points="180,52 172,48 172,56" fill="#7B5EA7"/>
+          <polygon points="196,34 214,34 222,52 214,70 196,70 188,52" fill="#EFE8F6" stroke="#7B5EA7" stroke-width="1.6"/>
+          <line x1="222" y1="52" x2="234" y2="52" stroke="#D97706" stroke-width="2.6"/>
+          <polygon points="242,34 260,34 268,52 260,70 242,70 234,52" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.6"/>
+          <text x="228" y="85" text-anchor="middle" font-size="8.5" font-weight="800" fill="#684B93">Dissacarídeo</text>
+          <rect x="275" y="40" width="40" height="24" rx="8" fill="#E3F7EF" stroke="#059669" stroke-width="1.3"/>
+          <text x="295" y="56" text-anchor="middle" font-size="9.5" font-weight="800" fill="#047857">+ H₂O</text>
+        </svg>
+      </div>
+    `;
+  }
+
+  if (key === "lipidios-bicamada") {
+    return `
+      <div class="mm-diagram-inline">
+        <svg viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg">
+          <text x="160" y="14" text-anchor="middle" font-size="10.5" font-weight="800" fill="#3D47A8">Bicamada Fosfolipídica (Molécula Anfipática)</text>
+          <g stroke="#7B5EA7" stroke-width="1.6" fill="none">
+            <circle cx="52" cy="34" r="7" fill="#C3B3D4"/><path d="M49,41 Q47,49 49,56 M55,41 Q57,49 55,56"/>
+            <circle cx="76" cy="34" r="7" fill="#C3B3D4"/><path d="M73,41 Q71,49 73,56 M79,41 Q81,49 79,56"/>
+            <circle cx="100" cy="34" r="7" fill="#C3B3D4"/><path d="M97,41 Q95,49 97,56 M103,41 Q105,49 103,56"/>
+            <circle cx="124" cy="34" r="7" fill="#C3B3D4"/><path d="M121,41 Q119,49 121,56 M127,41 Q129,49 127,56"/>
+            <circle cx="148" cy="34" r="7" fill="#C3B3D4"/><path d="M145,41 Q143,49 145,56 M151,41 Q153,49 151,56"/>
+          </g>
+          <g stroke="#7B5EA7" stroke-width="1.6" fill="none">
+            <circle cx="52" cy="84" r="7" fill="#C3B3D4"/><path d="M49,77 Q47,69 49,62 M55,77 Q57,69 55,62"/>
+            <circle cx="76" cy="84" r="7" fill="#C3B3D4"/><path d="M73,77 Q71,69 73,62 M79,77 Q81,69 79,62"/>
+            <circle cx="100" cy="84" r="7" fill="#C3B3D4"/><path d="M97,77 Q95,69 97,62 M103,77 Q105,69 103,62"/>
+            <circle cx="124" cy="84" r="7" fill="#C3B3D4"/><path d="M121,77 Q119,69 121,62 M127,77 Q129,69 127,62"/>
+            <circle cx="148" cy="84" r="7" fill="#C3B3D4"/><path d="M145,77 Q143,69 145,62 M151,77 Q153,69 151,62"/>
+          </g>
+          <rect x="174" y="25" width="136" height="24" rx="7" fill="#E9ECFD" stroke="#4F46E5" stroke-width="1"/>
+          <text x="242" y="40" text-anchor="middle" font-size="8.8" font-weight="800" fill="#3D47A8">Cabeça Polar (Hidrofílica)</text>
+
+          <rect x="174" y="54" width="136" height="24" rx="7" fill="#FAEECD" stroke="#D97706" stroke-width="1"/>
+          <text x="242" y="69" text-anchor="middle" font-size="8.8" font-weight="800" fill="#8A5A0A">Caudas Apolares (Hidrofóbicas)</text>
+
+          <text x="100" y="105" text-anchor="middle" font-size="8.5" font-weight="700" fill="#705B8A">Meio Aquoso (externo e interno)</text>
+        </svg>
+      </div>
+    `;
+  }
+
+  if (key === "fis-conversao") {
+    return `
+      <div class="mm-diagram-inline">
+        <svg viewBox="0 0 300 94" xmlns="http://www.w3.org/2000/svg">
+          <rect x="24" y="34" width="76" height="32" rx="10" fill="#FAEECD" stroke="#D97706" stroke-width="1.8"/>
+          <text x="62" y="54" text-anchor="middle" font-size="13" font-weight="800" fill="#8A5A0A">km/h</text>
+
+          <rect x="200" y="34" width="76" height="32" rx="10" fill="#EFE8F6" stroke="#7B5EA7" stroke-width="1.8"/>
+          <text x="238" y="54" text-anchor="middle" font-size="13" font-weight="800" fill="#684B93">m/s</text>
+
+          <path d="M104 38 Q150 10 194 36" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+          <polygon points="198,38 189,37 193,30" fill="#059669"/>
+          <rect x="126" y="6" width="48" height="20" rx="10" fill="#E3F7EF" stroke="#059669" stroke-width="1.2"/>
+          <text x="150" y="20" text-anchor="middle" font-size="10.5" font-weight="800" fill="#047857">÷ 3,6</text>
+
+          <path d="M196 62 Q150 88 106 64" fill="none" stroke="#AD2163" stroke-width="2.2" stroke-linecap="round"/>
+          <polygon points="102,62 111,63 107,70" fill="#AD2163"/>
+          <rect x="126" y="68" width="48" height="20" rx="10" fill="#FCEBF3" stroke="#AD2163" stroke-width="1.2"/>
+          <text x="150" y="82" text-anchor="middle" font-size="10.5" font-weight="800" fill="#AD2163">× 3,6</text>
+        </svg>
+      </div>
+    `;
+  }
+
+  return "";
+}
+
+/* ============================================================================
+   RENDERIZAÇÃO DO MAPA MENTAL (3 ESTILOS VISUAIS SELECIONÁVEIS)
+   ============================================================================ */
+function buildNodeInnerHtml(node) {
+  const listHtml = node.items
+    ? `<ul class="mm-list">${node.items.map((item) => `<li>${item}</li>`).join("")}</ul>`
+    : "";
+
+  const formulaHtml = node.formula ? `<div class="mm-formula">${node.formula}</div>` : "";
+
+  const tableHtml = node.table
+    ? `<div class="mm-table-wrap"><table class="mm-table">
+        <thead><tr>${node.table[0].map((h) => `<th>${h}</th>`).join("")}</tr></thead>
+        <tbody>
+          ${node.table
+            .slice(1)
+            .map((row) => `<tr>${row.map((cell) => `<td>${cell}</td>`).join("")}</tr>`)
+            .join("")}
+        </tbody>
+      </table></div>`
+    : "";
+
+  const graphsHtml = node.hasMuGraphs ? buildMuGraphsHtml() : "";
+  const diagramHtml = node.diagramKey ? buildDiagramHtml(node.diagramKey) : "";
+
+  return `${listHtml}${formulaHtml}${tableHtml}${graphsHtml}${diagramHtml}`;
+}
+
 function buildAudioTeacherBarHtml() {
   return `
     <div class="audio-teacher-bar">
       <div class="audio-teacher-info">
         <span class="audio-wave-badge" aria-hidden="true">🎧</span>
-        <span id="audio-teacher-status">Explicação em áudio</span>
+        <span id="audio-teacher-status">Explicação em áudio (Professora)</span>
       </div>
       <div class="audio-teacher-controls">
         <button type="button" class="btn-audio-play" id="audio-play-btn">
@@ -1032,8 +1319,7 @@ function buildAudioTeacherBarHtml() {
         <button type="button" class="btn-audio-stop hidden" id="audio-stop-btn">
           <span>⏹️ Parar</span>
         </button>
-        <select class="audio-speed-select hidden" id="audio-voice-select" aria-label="Escolha a voz"></select>
-        <select class="audio-speed-select" id="audio-speed-select" aria-label="Velocidade da voz">
+        <select class="audio-speed-select" id="audio-speed-select" id="audio-voice-select" aria-label="Velocidade da voz">
           <option value="1" ${speechRate === 1 ? "selected" : ""}>1.0x</option>
           <option value="1.25" ${speechRate === 1.25 ? "selected" : ""}>1.25x</option>
           <option value="1.5" ${speechRate === 1.5 ? "selected" : ""}>1.5x</option>
@@ -1043,13 +1329,224 @@ function buildAudioTeacherBarHtml() {
   `;
 }
 
-function attachAudioEvents() {
+function buildMindmapStyleBarHtml() {
+  return `
+    <div class="mm-style-bar">
+      <span class="mm-style-label">Visual do Mapa:</span>
+      <div class="mm-style-group" role="tablist" aria-label="Escolha o estilo visual do mapa mental">
+        <button type="button" class="mm-style-btn ${currentMindmapStyle === "classic" ? "active" : ""}" data-mm-style="classic">▤ Clássico</button>
+        <button type="button" class="mm-style-btn ${currentMindmapStyle === "organic" ? "active" : ""}" data-mm-style="organic">☁️ Orgânico</button>
+        <button type="button" class="mm-style-btn ${currentMindmapStyle === "editorial" ? "active" : ""}" data-mm-style="editorial">☍ Conectado</button>
+      </div>
+      <button type="button" class="mm-expand-btn ${isMindmapExpanded ? "active" : ""}" id="mm-expand-btn" title="Expandir ou recolher o mapa mental">
+        <span>${isMindmapExpanded ? "✕ Recolher" : "⛶ Expandir mapa"}</span>
+      </button>
+    </div>
+  `;
+}
+
+function buildPracticeSectionHtml(topic) {
+  if (!topic.practice || topic.practice.length === 0) return "";
+  const cardsHtml = topic.practice
+    .map(
+      (item, idx) => `
+      <article class="practice-card">
+        <div class="practice-q-tag">Exemplo ${idx + 1}</div>
+        <p class="practice-q-text">${item.question}</p>
+        <button type="button" class="practice-toggle-btn" data-practice-idx="${idx}">
+          👁️ Ver resolução passo a passo
+        </button>
+        <div class="practice-solution hidden" id="practice-sol-${idx}">
+          <div class="practice-answer">Resposta: ${item.answer}</div>
+          <div>${item.steps}</div>
+        </div>
+      </article>
+    `
+    )
+    .join("");
+
+  return `
+    <section class="mm-practice">
+      <h3 class="mm-practice-heading">
+        <span>📝</span>
+        <span>Na prática: Questões Resolvidas</span>
+      </h3>
+      <div class="mm-practice-grid">
+        ${cardsHtml}
+      </div>
+    </section>
+  `;
+}
+
+function renderMindmap() {
+  const subj = getCurrentSubject();
+  const topic = getCurrentTopic();
+  if (!topic) return;
+  const topicIdx = subj.topics.findIndex((t) => t.id === topic.id) + 1;
+
+  workspaceCrumbEl.textContent = `${subj.icon} ${subj.name.toUpperCase()} • TÓPICO ${topicIdx}`;
+  workspaceTitleEl.textContent = topic.title;
+
+  const mm = topic.mindmap;
+  const styleBarHtml = buildMindmapStyleBarHtml();
+  let mapBodyHtml = "";
+
+  if (currentMindmapStyle === "classic") {
+    const nodesHtml = mm.nodes
+      .map((node) => {
+        const isFull = node.hasMuGraphs || node.fullWidth;
+        return `
+          <article class="mm-node ${node.tone}" ${isFull ? 'style="grid-column: 1 / -1;"' : ""}>
+            <div class="mm-node-header">✦ ${node.title}</div>
+            ${buildNodeInnerHtml(node)}
+          </article>
+        `;
+      })
+      .join("");
+
+    mapBodyHtml = `
+      <div class="mm-root-cloud-wrap">
+        <svg class="mm-cloud-svg" viewBox="0 0 560 120" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M58,98 C24,98 10,78 16,58 C20,42 36,34 52,35 C62,14 96,6 130,14 C156,5 204,4 236,12 C272,4 328,5 362,14 C398,6 446,12 468,30 C494,28 526,38 538,56 C550,74 536,98 502,98 C478,108 426,108 394,102 C356,110 298,110 264,103 C224,110 164,109 132,102 C98,108 72,106 58,98 Z"
+                fill="#FAEECD" stroke="#7B5EA7" stroke-width="2.4" stroke-linejoin="round" />
+          <path d="M28,22 L31,30 L39,33 L31,36 L28,44 L25,36 L17,33 L25,30 Z" fill="#7B5EA7" />
+          <path d="M532,18 L534.5,24.5 L541,27 L534.5,29.5 L532,36 L529.5,29.5 L523,27 L529.5,24.5 Z" fill="#C3B3D4" stroke="#7B5EA7" stroke-width="1" />
+        </svg>
+        <div class="mm-root-content">
+          <h3>${mm.rootTitle}</h3>
+          <p>${mm.rootSub}</p>
+        </div>
+      </div>
+
+      <svg class="mm-doodle-arrow" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M16 3 C15 11, 17 18, 16 26" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M10 21 C13 24, 15 26, 16 28 C17 26, 19 24, 22 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+
+      <div class="mm-grid">
+        ${nodesHtml}
+      </div>
+    `;
+  } else if (currentMindmapStyle === "organic") {
+    const regularNodes = mm.nodes.filter((n) => !n.hasMuGraphs && !n.fullWidth);
+    const fullNodes = mm.nodes.filter((n) => n.hasMuGraphs || n.fullWidth);
+    const splitIdx = Math.ceil(regularNodes.length / 2);
+    const topNodes = regularNodes.slice(0, splitIdx);
+    const bottomNodes = regularNodes.slice(splitIdx);
+
+    const renderOrganicCard = (node, full = false) => `
+      <article class="mm-node ${node.tone}" ${full ? 'style="grid-column: 1 / -1;"' : ""}>
+        <div class="mm-node-header">${node.title}</div>
+        ${buildNodeInnerHtml(node)}
+      </article>
+    `;
+
+    mapBodyHtml = `
+      <div class="mm-organic-wrap">
+        <svg class="mm-connectors-svg" aria-hidden="true"></svg>
+
+        <div class="mm-organic-row mm-organic-top" data-count="${topNodes.length}">
+          ${topNodes.map((n) => renderOrganicCard(n)).join("")}
+        </div>
+
+        <div class="mm-organic-center">
+          <h3>${mm.rootTitle}</h3>
+          <p>${mm.rootSub}</p>
+        </div>
+
+        ${
+          bottomNodes.length > 0
+            ? `<div class="mm-organic-row mm-organic-bottom" data-count="${bottomNodes.length}">${bottomNodes.map((n) => renderOrganicCard(n)).join("")}</div>`
+            : ""
+        }
+        ${
+          fullNodes.length > 0
+            ? `<div class="mm-organic-row" data-count="1">${fullNodes.map((n) => renderOrganicCard(n, true)).join("")}</div>`
+            : ""
+        }
+      </div>
+    `;
+  } else {
+    const regularNodes = mm.nodes.filter((n) => !n.hasMuGraphs && !n.fullWidth);
+    const fullNodes = mm.nodes.filter((n) => n.hasMuGraphs || n.fullWidth);
+    const leftNodes = [];
+    const rightNodes = [];
+    regularNodes.forEach((node, idx) => {
+      if (idx % 2 === 0) leftNodes.push(node);
+      else rightNodes.push(node);
+    });
+
+    const renderEditorialNode = (node) => `
+      <article class="mm-editorial-node ${node.tone}">
+        <div class="mm-editorial-node-title">
+          <span class="mm-editorial-dot" aria-hidden="true"></span>
+          <span>${node.title}</span>
+        </div>
+        ${buildNodeInnerHtml(node)}
+      </article>
+    `;
+
+    const waveSvg = `
+      <svg viewBox="0 0 26 400" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,0 L16,0 Q26,50 12,100 T14,200 T12,300 T16,400 L0,400 Z" fill="#DACADD" />
+      </svg>
+    `;
+
+    mapBodyHtml = `
+      <div class="mm-editorial-board">
+        <div class="mm-editorial-wave left">${waveSvg}</div>
+        <div class="mm-editorial-wave right">${waveSvg}</div>
+
+        <div class="mm-editorial-grid">
+          <svg class="mm-connectors-svg" aria-hidden="true"></svg>
+
+          <div class="mm-editorial-col left">
+            ${leftNodes.map(renderEditorialNode).join("")}
+          </div>
+
+          <div class="mm-editorial-center">
+            <div class="mm-editorial-kicker">MAPA MENTAL</div>
+            <h3>${mm.rootTitle}</h3>
+            <p>${mm.rootSub}</p>
+          </div>
+
+          <div class="mm-editorial-col right">
+            ${rightNodes.map(renderEditorialNode).join("")}
+          </div>
+        </div>
+
+        ${
+          fullNodes.length > 0
+            ? `<div class="mm-editorial-full">${fullNodes.map(renderEditorialNode).join("")}</div>`
+            : ""
+        }
+      </div>
+    `;
+  }
+
+  const audioBarHtml = buildAudioTeacherBarHtml();
+  const practiceHtml = buildPracticeSectionHtml(topic);
+  viewMindmapEl.innerHTML = `${audioBarHtml}${styleBarHtml}${mapBodyHtml}${practiceHtml}`;
+  updateLayoutForMode();
+
+  requestAnimationFrame(syncActiveMindmapConnectors);
+  setTimeout(syncActiveMindmapConnectors, 260);
+
+  viewMindmapEl.querySelectorAll(".practice-toggle-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const sol = document.getElementById(`practice-sol-${btn.dataset.practiceIdx}`);
+      if (!sol) return;
+      const isHidden = sol.classList.toggle("hidden");
+      btn.textContent = isHidden ? "👁️ Ver resolução passo a passo" : "🙈 Ocultar resolução";
+    });
+  });
+
   const audioPlayBtn = document.getElementById("audio-play-btn");
   const audioStopBtn = document.getElementById("audio-stop-btn");
   const audioSpeedSelect = document.getElementById("audio-speed-select");
+
   if (audioPlayBtn) audioPlayBtn.addEventListener("click", toggleTeacherSpeech);
   if (audioStopBtn) audioStopBtn.addEventListener("click", stopTeacherSpeech);
-
   populateVoiceSelector();
   const audioVoiceSelect = document.getElementById("audio-voice-select");
   if (audioVoiceSelect) {
@@ -1084,720 +1581,1076 @@ function attachAudioEvents() {
       }
     });
   }
-}
 
-window.addEventListener("beforeunload", stopTeacherSpeech);
+  viewMindmapEl.querySelectorAll(".mm-style-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const nextStyle = btn.dataset.mmStyle;
+      if (nextStyle && nextStyle !== currentMindmapStyle) {
+        saveMindmapStyle(nextStyle);
+        renderMindmap();
+      }
+    });
+  });
+
+  const expandBtn = document.getElementById("mm-expand-btn");
+  if (expandBtn) {
+    expandBtn.addEventListener("click", () => {
+      isMindmapExpanded = !isMindmapExpanded;
+      updateLayoutForMode();
+      expandBtn.classList.toggle("active", isMindmapExpanded);
+      expandBtn.innerHTML = `<span>${isMindmapExpanded ? "✕ Recolher" : "⛶ Expandir mapa"}</span>`;
+      setTimeout(syncActiveMindmapConnectors, 270);
+    });
+  }
+}
 
 /* ============================================================================
-   ESTADO DA APLICAÇÃO E RENDERIZAÇÃO
+   CONTROLE DE ABAS (MAPA MENTAL VS FLASHCARDS VS COMPLETAR VS QUESTÕES)
    ============================================================================ */
-let currentView = 'home';
-let activeGroup = 'gerais';
-let activeTopicId = STUDY_TOPICS[0].id;
-let completedIds = [];
-let quizAnswers = {};
-let toastTimer = null;
-
-const STORAGE_KEY = 'crprj_fgv_completed_modules_v1';
-
-function loadProgress() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed)) completedIds = parsed;
-    }
-  } catch (e) {
-    completedIds = [];
-  }
-}
-
-function saveProgress() {
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(completedIds));
-  } catch (e) {}
-}
-
-function getTopicsByGroup(group) {
-  return STUDY_TOPICS.filter(t => t.group === group);
-}
-
-function getActiveTopic() {
-  return STUDY_TOPICS.find(t => t.id === activeTopicId) || STUDY_TOPICS[0];
-}
-
-function showToast(msg, isSuccess = true) {
-  const box = document.getElementById('toast-box');
-  const inner = document.getElementById('toast-inner');
-  const msgEl = document.getElementById('toast-msg');
-  if (!box || !inner || !msgEl) return;
-
-  msgEl.textContent = msg;
-  inner.className = isSuccess
-    ? 'bg-[#432f2e] border-2 border-[#c4dae8] text-[#c4dae8] px-4 py-3 rounded-xl shadow-2xl text-xs font-extrabold flex items-center gap-2.5'
-    : 'bg-[#432f2e] border-2 border-[#feefb8] text-[#feefb8] px-4 py-3 rounded-xl shadow-2xl text-xs font-extrabold flex items-center gap-2.5';
-
-  box.classList.remove('opacity-0', 'translate-y-3');
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => {
-    box.classList.add('opacity-0', 'translate-y-3');
-  }, 2800);
-}
-
-window.openHomePage = function() {
+function setMode(mode) {
   stopTeacherSpeech();
-  currentView = 'home';
-  renderAll();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-};
+  const topic = getCurrentTopic();
+  currentMode = topic ? mode : "mindmap";
 
-window.switchModuleGroup = function(group) {
-  stopTeacherSpeech();
-  currentView = 'study';
-  if (activeGroup !== group) {
-    activeGroup = group;
-    const groupTopics = getTopicsByGroup(group);
-    if (groupTopics.length > 0) activeTopicId = groupTopics[0].id;
+  tabMindmapBtn.classList.toggle("active", currentMode === "mindmap");
+  tabMindmapBtn.setAttribute("aria-selected", String(currentMode === "mindmap"));
+  tabFlashcardsBtn.classList.toggle("active", currentMode === "flashcards");
+  tabFlashcardsBtn.setAttribute("aria-selected", String(currentMode === "flashcards"));
+  tabFillblankBtn.classList.toggle("active", currentMode === "fillblank");
+  tabFillblankBtn.setAttribute("aria-selected", String(currentMode === "fillblank"));
+  if (tabVestibularBtn) {
+    tabVestibularBtn.classList.toggle("active", currentMode === "vestibular");
+    tabVestibularBtn.setAttribute("aria-selected", String(currentMode === "vestibular"));
   }
-  renderAll();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-};
 
-function updateHeaderProgress() {
-  const total = STUDY_TOPICS.length;
-  const done = completedIds.length;
-  const pct = Math.round((done / total) * 100);
+  viewMindmapEl.classList.toggle("hidden", currentMode !== "mindmap");
+  viewFlashcardsEl.classList.toggle("hidden", currentMode !== "flashcards");
+  viewFillblankEl.classList.toggle("hidden", currentMode !== "fillblank");
+  if (viewVestibularEl) {
+    viewVestibularEl.classList.toggle("hidden", currentMode !== "vestibular");
+  }
 
-  document.getElementById('progress-text').textContent = `${done}/${total} módulos (${pct}%)`;
-  document.getElementById('progress-bar').style.width = `${pct}%`;
+  updateLayoutForMode();
 
-  const geraisList = getTopicsByGroup('gerais');
-  const espList = getTopicsByGroup('especificos');
-  const geraisDone = geraisList.filter(t => completedIds.includes(t.id)).length;
-  const espDone = espList.filter(t => completedIds.includes(t.id)).length;
+  if (!topic) return;
 
-  document.getElementById('badge-gerais').textContent = `${geraisDone}/${geraisList.length}`;
-  document.getElementById('badge-especificos').textContent = `${espDone}/${espList.length}`;
-
-  const tabGuia = document.getElementById('tab-guia');
-  const tabGerais = document.getElementById('tab-gerais');
-  const tabEsp = document.getElementById('tab-especificos');
-
-  const inactiveClass = 'flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 text-[#feefb8]/85 hover:text-[#feefb8] hover:bg-[#432f2e]';
-  tabGuia.className = inactiveClass;
-  tabGerais.className = inactiveClass;
-  tabEsp.className = inactiveClass;
-
-  if (currentView === 'home') {
-    tabGuia.className = 'flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-extrabold transition-all flex items-center justify-center gap-1.5 bg-[#feefb8] text-[#432f2e] shadow-sm';
-  } else if (activeGroup === 'gerais') {
-    tabGerais.className = 'flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-extrabold transition-all flex items-center justify-center gap-2 bg-[#c4dae8] text-[#432f2e] shadow-sm';
-    document.getElementById('timeline-heading').textContent = 'Módulo I: Conhecimentos Gerais (4 Módulos Integrados • Banca FGV)';
-  } else {
-    tabEsp.className = 'flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-extrabold transition-all flex items-center justify-center gap-2 bg-[#feefb8] text-[#432f2e] shadow-sm';
-    document.getElementById('timeline-heading').textContent = 'Módulo II: Conhecimentos Específicos (4 Módulos Integrados • Banca FGV)';
+  if (currentMode === "mindmap") {
+    requestAnimationFrame(syncActiveMindmapConnectors);
+    setTimeout(syncActiveMindmapConnectors, 260);
+  } else if (currentMode === "flashcards") {
+    resetFlashcardsToWelcome();
+  } else if (currentMode === "fillblank") {
+    startFillBlankSession();
+  } else if (currentMode === "vestibular") {
+    renderVestibular();
   }
 }
 
-function renderTimelineSVG() {
-  const blocksBg = document.getElementById('svg-blocks-bg');
-  const container = document.getElementById('svg-nodes-container');
-  const trackBg = document.getElementById('svg-track-bg');
-  const trackFg = document.getElementById('svg-track-fg');
+function resetFlashcardsToWelcome() {
+  const topic = getCurrentTopic();
+  fcWelcomeTitle.textContent = "FLASHCARDS";
+  fcWelcomeTopic.textContent = topic.title;
+  fcDeckCount.textContent = `${topic.flashcards.length} cartões`;
 
-  blocksBg.innerHTML = '';
-  container.innerHTML = '';
-
-  const groupTopics = getTopicsByGroup(activeGroup);
-  const xPositions = [155, 435, 725, 1005];
-
-  if (activeGroup === 'gerais') {
-    blocksBg.innerHTML = `
-      <rect x="10" y="10" width="560" height="192" rx="14" fill="#fffdf7" stroke="#432f2e" stroke-opacity="0.22" stroke-width="1.5" />
-      <text x="26" y="33" fill="#432f2e" font-size="10.5" font-weight="800" letter-spacing="1">BLOCO A • LINGUAGEM E RACIOCÍNIO LÓGICO (20 QUESTÕES)</text>
-      <rect x="590" y="10" width="560" height="192" rx="14" fill="#fffdf7" stroke="#432f2e" stroke-opacity="0.22" stroke-width="1.5" />
-      <text x="606" y="33" fill="#432f2e" font-size="10.5" font-weight="800" letter-spacing="1">BLOCO B • LEGISLAÇÃO INSTITUCIONAL, ÉTICA E LEIS SOCIAIS (10 QUESTÕES)</text>
-    `;
-  } else {
-    blocksBg.innerHTML = `
-      <rect x="10" y="10" width="560" height="192" rx="14" fill="#fffdf7" stroke="#432f2e" stroke-opacity="0.22" stroke-width="1.5" />
-      <text x="26" y="33" fill="#432f2e" font-size="10.5" font-weight="800" letter-spacing="1">BLOCO A • ADMINISTRAÇÃO, ARQUIVOS E REDAÇÃO OFICIAL</text>
-      <rect x="590" y="10" width="560" height="192" rx="14" fill="#fffdf7" stroke="#432f2e" stroke-opacity="0.22" stroke-width="1.5" />
-      <text x="606" y="33" fill="#432f2e" font-size="10.5" font-weight="800" letter-spacing="1">BLOCO B • PATRIMÔNIO, LICITAÇÕES (14.133/21) E ROTINAS CRP-RJ</text>
-    `;
-  }
-
-  trackBg.setAttribute('x1', '155');
-  trackBg.setAttribute('x2', '1005');
-  trackFg.setAttribute('x1', '155');
-  trackFg.setAttribute('x2', '1005');
-
-  groupTopics.forEach((topic, index) => {
-    const x = xPositions[index];
-    const y = 95;
-    const isSelected = topic.id === activeTopicId;
-    const isCompleted = completedIds.includes(topic.id);
-
-    let fillCol = '#fcfaf2';
-    let strokeCol = '#432f2e';
-    let textCol = '#432f2e';
-    let badgeText = topic.stepNumber;
-
-    if (isCompleted && isSelected) {
-      fillCol = '#432f2e'; strokeCol = '#feefb8'; textCol = '#feefb8'; badgeText = '✓';
-    } else if (isCompleted) {
-      fillCol = '#c4dae8'; strokeCol = '#432f2e'; textCol = '#432f2e'; badgeText = '✓';
-    } else if (isSelected) {
-      fillCol = '#432f2e'; strokeCol = '#feefb8'; textCol = '#feefb8';
-    }
-
-    const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
-    g.setAttribute('class', 'svg-node');
-    g.setAttribute('tabindex', '0');
-    g.setAttribute('role', 'button');
-    g.setAttribute('aria-label', `Abrir módulo ${topic.stepNumber}: ${topic.shortTitle}`);
-
-    if (isSelected) {
-      const pulseRing = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      pulseRing.setAttribute('cx', x); pulseRing.setAttribute('cy', y); pulseRing.setAttribute('r', '28');
-      pulseRing.setAttribute('fill', '#feefb8'); pulseRing.setAttribute('stroke', '#432f2e'); pulseRing.setAttribute('stroke-width', '2');
-      g.appendChild(pulseRing);
-    }
-
-    const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-    circle.setAttribute('cx', x); circle.setAttribute('cy', y); circle.setAttribute('r', '21');
-    circle.setAttribute('fill', fillCol); circle.setAttribute('stroke', strokeCol); circle.setAttribute('stroke-width', isSelected ? '2.5' : '2');
-    g.appendChild(circle);
-
-    const numText = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-    numText.setAttribute('x', x); numText.setAttribute('y', y + 5); numText.setAttribute('text-anchor', 'middle');
-    numText.setAttribute('fill', textCol); numText.setAttribute('font-size', '13.5'); numText.setAttribute('font-weight', '800');
-    numText.textContent = badgeText;
-    g.appendChild(numText);
-
-    const titleText = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-    titleText.setAttribute('x', x); titleText.setAttribute('y', y + 41); titleText.setAttribute('text-anchor', 'middle');
-    titleText.setAttribute('fill', '#432f2e'); titleText.setAttribute('font-size', '11.5'); titleText.setAttribute('font-weight', isSelected ? '800' : '700');
-    titleText.textContent = topic.shortTitle;
-    g.appendChild(titleText);
-
-    const subText = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-    subText.setAttribute('x', x); subText.setAttribute('y', y + 57); subText.setAttribute('text-anchor', 'middle');
-    subText.setAttribute('fill', '#432f2e'); subText.setAttribute('fill-opacity', '0.75'); subText.setAttribute('font-size', '9.5'); subText.setAttribute('font-weight', '600');
-    subText.textContent = topic.discipline;
-    g.appendChild(subText);
-
-    const statusText = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-    statusText.setAttribute('x', x); statusText.setAttribute('y', y + 73); statusText.setAttribute('text-anchor', 'middle');
-    statusText.setAttribute('fill', isCompleted ? '#1e5b43' : (isSelected ? '#432f2e' : '#6b5856'));
-    statusText.setAttribute('font-size', '9'); statusText.setAttribute('font-weight', '800');
-    statusText.textContent = isCompleted ? 'CONCLUÍDO' : (isSelected ? 'ESTUDANDO AGORA' : 'CLIQUE PARA ABRIR');
-    g.appendChild(statusText);
-
-    g.addEventListener('click', () => {
-      stopTeacherSpeech();
-      activeTopicId = topic.id;
-      renderAll();
-    });
-    g.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        stopTeacherSpeech();
-        activeTopicId = topic.id;
-        renderAll();
-      }
-    });
-    container.appendChild(g);
+  const hasPriorityCards = topic.flashcards.some((_, idx) => {
+    const perf = cardPerf[`${topic.id}_${idx}`];
+    return perf && (perf.lastWrong || perf.wrongs > perf.rights);
   });
+  fcPriorityNotice.classList.toggle("hidden", !hasPriorityCards);
+
+  fcWelcomeScreen.classList.remove("hidden");
+  fcStudyScreen.classList.add("hidden");
+  fcSummaryScreen.classList.add("hidden");
 }
 
-function renderStudyContent() {
-  const topic = getActiveTopic();
-  const groupTopics = getTopicsByGroup(activeGroup);
-  const indexInGroup = groupTopics.findIndex(t => t.id === topic.id);
-  const isCompleted = completedIds.includes(topic.id);
-  const container = document.getElementById('study-container');
+/* ============================================================================
+   SISTEMA DE GLITTERS (CANVAS) E NÉVOA VERMELHA
+   ============================================================================ */
+let particles = [];
+let animId = null;
 
-  container.classList.remove('animate-content');
-  void container.offsetWidth;
-  container.classList.add('animate-content');
-
-  const quickNavHTML = topic.sections.map(sec => `
-    <a href="#${sec.id}" class="px-3 py-1.5 rounded-lg bg-[#fcfaf2] hover:bg-[#feefb8] border border-[#432f2e]/20 text-xs font-bold text-[#432f2e] transition-colors">
-      ${sec.heading}
-    </a>
-  `).join('');
-
-  const sectionsHTML = topic.sections.map(sec => `
-    <article id="${sec.id}" class="scroll-mt-28 bg-[#fffdf7] border-2 border-[#432f2e]/15 rounded-2xl p-5 sm:p-6 shadow-sm">
-      <h3 class="text-base sm:text-lg font-extrabold text-[#432f2e] mb-3 flex items-center gap-2.5">
-        <span class="w-2 h-6 rounded-full ${topic.group === 'gerais' ? 'bg-[#c4dae8] border border-[#432f2e]/40' : 'bg-[#feefb8] border border-[#432f2e]/40'} inline-block shrink-0"></span>
-        <span>${sec.heading}</span>
-      </h3>
-      <div class="text-sm sm:text-[15px] font-medium space-y-2.5">
-        ${sec.body}
-      </div>
-    </article>
-  `).join('');
-
-  const trapsHTML = topic.fgvTraps.map((trap, i) => `
-    <li class="flex items-start gap-3 bg-[#feefb8]/55 border border-[#432f2e]/20 rounded-xl p-3.5">
-      <span class="px-2 py-0.5 rounded-md bg-[#432f2e] text-[#feefb8] font-mono text-xs font-extrabold shrink-0 mt-0.5">ALERTA 0${i + 1}</span>
-      <span class="text-sm font-semibold text-[#432f2e] leading-relaxed">${trap}</span>
-    </li>
-  `).join('');
-
-  const quizHTML = topic.quiz.map((q, qIdx) => {
-    const answerKey = `${topic.id}-${qIdx}`;
-    const chosenIndex = quizAnswers[answerKey];
-    const hasAnswered = chosenIndex !== undefined;
-
-    const optionsHTML = q.options.map((opt, optIdx) => {
-      let btnClasses = 'w-full text-left p-3.5 rounded-xl border-2 text-sm font-semibold transition-all flex items-start gap-3 ';
-      const letters = ['A', 'B', 'C', 'D'];
-      if (!hasAnswered) {
-        btnClasses += 'bg-[#fcfaf2] border-[#432f2e]/15 hover:border-[#432f2e] hover:bg-[#feefb8]/50 text-[#432f2e] cursor-pointer';
-      } else if (optIdx === q.correctIndex) {
-        btnClasses += 'bg-[#c4dae8] border-[#432f2e] text-[#432f2e] font-extrabold';
-      } else if (optIdx === chosenIndex && chosenIndex !== q.correctIndex) {
-        btnClasses += 'bg-rose-100 border-rose-700 text-rose-950';
-      } else {
-        btnClasses += 'bg-[#fcfaf2]/60 border-[#432f2e]/10 text-[#432f2e]/55';
-      }
-      return `
-        <button type="button" onclick="handleQuizAnswer('${topic.id}', ${qIdx}, ${optIdx})" class="${btnClasses}">
-          <span class="w-6 h-6 rounded-lg bg-[#432f2e] text-[#feefb8] flex items-center justify-center text-xs font-extrabold shrink-0">${letters[optIdx]}</span>
-          <span class="leading-relaxed">${opt}</span>
-        </button>
-      `;
-    }).join('');
-
-    return `
-      <div class="bg-[#fcfaf2] border-2 border-[#432f2e]/15 rounded-2xl p-4 sm:p-5 space-y-3.5">
-        <p class="text-sm sm:text-[15px] font-extrabold text-[#432f2e] leading-relaxed">${q.question}</p>
-        <div class="space-y-2.5">${optionsHTML}</div>
-        ${hasAnswered ? `
-          <div class="mt-3 p-4 rounded-xl bg-[#432f2e] text-[#feefb8] text-xs sm:text-sm font-medium leading-relaxed">
-            <strong class="block mb-1 uppercase tracking-wider text-[11px] font-extrabold text-[#c4dae8]">
-              ${chosenIndex === q.correctIndex ? '✓ Resposta Correta (Fundamentação do Examinador):' : '✕ Atenção ao Detalhe (Fundamentação do Examinador):'}
-            </strong>
-            ${q.explanation}
-          </div>
-        ` : ''}
-      </div>
-    `;
-  }).join('');
-
-  container.innerHTML = `
-    ${buildAudioTeacherBarHtml()}
-
-    <div class="bg-gradient-to-br from-[#fffdf7] to-[#eef5f9] border-2 border-[#c4dae8] rounded-2xl p-5 sm:p-7 shadow-md">
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-        <div class="space-y-2">
-          <div class="flex items-center gap-2 flex-wrap">
-            <span class="px-2.5 py-1 rounded-lg ${topic.group === 'gerais' ? 'bg-[#c4dae8] text-[#432f2e]' : 'bg-[#feefb8] border border-[#432f2e]/25 text-[#432f2e]'} text-xs font-extrabold">
-              ${topic.moduleTitle.toUpperCase()}
-            </span>
-            <span class="px-2.5 py-1 rounded-lg bg-[#432f2e] text-[#feefb8] text-xs font-bold">${topic.discipline}</span>
-            <span class="px-2.5 py-1 rounded-lg bg-[#fcfaf2] border border-[#432f2e]/20 text-[#432f2e] text-xs font-bold">⏱ ${topic.estimatedTime}</span>
-          </div>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-[#432f2e] tracking-tight">${topic.shortTitle}: ${topic.subtitle}</h2>
-          <p class="text-xs sm:text-sm font-semibold text-[#432f2e]/85"><strong class="font-extrabold text-[#432f2e]">Incidência na Banca FGV:</strong> ${topic.fgvWeight}</p>
-        </div>
-
-        <div class="flex items-center gap-3 shrink-0">
-          <button
-            type="button"
-            onclick="toggleTopicComplete('${topic.id}')"
-            class="w-full sm:w-auto px-5 py-3 rounded-xl font-extrabold text-sm flex items-center justify-center gap-2 transition-all shadow-md ${
-              isCompleted ? 'bg-[#c4dae8] text-[#432f2e] border-2 border-[#432f2e]' : 'bg-[#432f2e] hover:bg-[#573e3d] text-[#feefb8]'
-            }"
-          >
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-            </svg>
-            <span>${isCompleted ? 'Módulo Concluído (Desmarcar)' : 'Marcar Módulo como Concluído'}</span>
-          </button>
-        </div>
-      </div>
-
-      <div class="mt-4 pt-4 border-t border-[#432f2e]/15 flex items-center gap-2 flex-wrap">
-        <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#432f2e] mr-1">Sumário do Módulo:</span>
-        ${quickNavHTML}
-      </div>
-
-      <div class="mt-4 pt-4 border-t border-[#432f2e]/15 text-sm sm:text-[15px] font-medium">
-        ${topic.intro}
-      </div>
-    </div>
-
-    <div class="space-y-5">${sectionsHTML}</div>
-
-    <div class="bg-[#fffdf7] border-2 border-[#432f2e]/15 rounded-2xl p-5 sm:p-6 shadow-sm">
-      <div class="flex items-center justify-between gap-2 mb-3">
-        <h3 class="text-sm sm:text-base font-extrabold text-[#432f2e] flex items-center gap-2">
-          <svg class="w-5 h-5 text-[#432f2e] shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2" />
-          </svg>
-          <span>${topic.svgDiagramTitle}</span>
-        </h3>
-      </div>
-      <div class="w-full overflow-x-auto"><div class="min-w-[660px]">${topic.svgDiagram}</div></div>
-    </div>
-
-    <div class="bg-[#fffdf7] border-2 border-[#432f2e]/20 rounded-2xl p-5 sm:p-6 shadow-sm">
-      <h3 class="text-base sm:text-lg font-extrabold text-[#432f2e] mb-3 flex items-center gap-2">
-        <svg class="w-5 h-5 text-[#432f2e] shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
-        </svg>
-        <span>O que a FGV mais cobra (Pegadinhas e Detalhes Legais)</span>
-      </h3>
-      <ul class="space-y-3">${trapsHTML}</ul>
-    </div>
-
-    <div class="bg-[#fffdf7] border-2 border-[#c4dae8] rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
-      <div>
-        <h3 class="text-base sm:text-lg font-extrabold text-[#432f2e] flex items-center gap-2">
-          <span class="w-3 h-3 rounded-full bg-[#432f2e]"></span>
-          <span>Treino de Prova: Estudos de Caso Comentados (Padrão FGV)</span>
-        </h3>
-        <p class="text-xs font-semibold text-[#432f2e]/75 mt-0.5">Selecione uma alternativa para conferir o gabarito e o raciocínio do examinador.</p>
-      </div>
-      <div class="space-y-4">${quizHTML}</div>
-    </div>
-
-    <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2">
-      <button type="button" onclick="navigateTopic(-1)" ${indexInGroup === 0 ? 'disabled' : ''} class="w-full sm:w-auto px-5 py-3 rounded-xl border-2 border-[#432f2e]/25 bg-[#fffdf7] text-[#432f2e] text-sm font-extrabold hover:bg-[#c4dae8]/50 disabled:opacity-40 disabled:pointer-events-none transition-all">← Módulo Anterior</button>
-      <span class="text-xs text-[#432f2e] font-mono font-bold">${activeGroup === 'gerais' ? 'Módulo I (Gerais)' : 'Módulo II (Específicos)'} • Etapa ${indexInGroup + 1} de ${groupTopics.length}</span>
-      <button type="button" onclick="navigateTopic(1)" ${indexInGroup === groupTopics.length - 1 ? 'disabled' : ''} class="w-full sm:w-auto px-5 py-3 rounded-xl bg-[#432f2e] text-[#feefb8] text-sm font-extrabold hover:bg-[#573e3d] disabled:opacity-40 disabled:pointer-events-none transition-all">Próximo Módulo →</button>
-    </div>
-  `;
-
-  attachAudioEvents();
-  updateAudioBarUI();
+function resizeGlitterCanvas() {
+  glitterCanvas.width = window.innerWidth;
+  glitterCanvas.height = window.innerHeight;
 }
+window.addEventListener("resize", () => {
+  resizeGlitterCanvas();
+  syncActiveMindmapConnectors();
+});
+if (document.fonts && document.fonts.ready) {
+  document.fonts.ready.then(syncActiveMindmapConnectors);
+}
+resizeGlitterCanvas();
 
-function setupSearch() {
-  const input = document.getElementById('search-input');
-  const resultsBox = document.getElementById('search-results');
+function spawnGlitters(targetEl = cardContainerEl) {
+  const rect = (targetEl || cardContainerEl).getBoundingClientRect();
+  const colors = ["#7B5EA7", "#C3B3D4", "#DACADD", "#FAEECD", "#FACC15", "#FFFFFF"];
 
-  function stripHtml(html) {
-    const tmp = document.createElement('div');
-    tmp.innerHTML = html;
-    return tmp.textContent || tmp.innerText || '';
-  }
-
-  input.addEventListener('input', () => {
-    const q = input.value.trim().toLowerCase();
-    if (q.length < 2) {
-      resultsBox.classList.add('hidden');
-      resultsBox.innerHTML = '';
-      return;
-    }
-
-    const matches = [];
-    STUDY_TOPICS.forEach((topic) => {
-      const fullText = stripHtml(
-        topic.shortTitle + ' ' + topic.subtitle + ' ' + topic.intro + ' ' +
-        topic.sections.map(s => s.heading + ' ' + s.body).join(' ') + ' ' +
-        topic.fgvTraps.join(' ')
-      ).toLowerCase();
-      if (fullText.includes(q)) matches.push(topic);
-    });
-
-    if (matches.length === 0) {
-      resultsBox.innerHTML = `<div class="p-3 text-xs font-semibold text-[#432f2e]/75">Nenhum conceito encontrado para "${input.value}".</div>`;
+  for (let i = 0; i < 55; i++) {
+    const side = Math.floor(Math.random() * 4);
+    let x, y;
+    if (side === 0) {
+      x = rect.left + Math.random() * rect.width;
+      y = rect.top + (Math.random() - 0.5) * 20;
+    } else if (side === 1) {
+      x = rect.right + (Math.random() - 0.5) * 20;
+      y = rect.top + Math.random() * rect.height;
+    } else if (side === 2) {
+      x = rect.left + Math.random() * rect.width;
+      y = rect.bottom + (Math.random() - 0.5) * 20;
     } else {
-      resultsBox.innerHTML = matches.map(m => `
-        <button type="button" onclick="selectSearchedTopic('${m.id}', '${m.group}')" class="w-full text-left px-3.5 py-2.5 hover:bg-[#feefb8] border-b border-[#432f2e]/15 last:border-b-0 transition-colors">
-          <div class="text-[11px] font-extrabold text-[#432f2e]">${m.moduleTitle} • ${m.discipline}</div>
-          <div class="text-xs font-extrabold text-[#432f2e]">${m.shortTitle}</div>
-          <div class="text-[11px] font-medium text-[#432f2e]/75 truncate">${m.subtitle}</div>
-        </button>
-      `).join('');
+      x = rect.left + (Math.random() - 0.5) * 20;
+      y = rect.top + Math.random() * rect.height;
     }
-    resultsBox.classList.remove('hidden');
+
+    const angle =
+      Math.atan2(y - (rect.top + rect.height / 2), x - (rect.left + rect.width / 2)) +
+      (Math.random() - 0.5) * 0.8;
+    const speed = 1.8 + Math.random() * 4.2;
+
+    particles.push({
+      x,
+      y,
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed - 1.2,
+      size: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      alpha: 1,
+      decay: 0.018 + Math.random() * 0.015,
+      rotation: Math.random() * Math.PI * 2,
+      vRot: (Math.random() - 0.5) * 0.15,
+      isStar: Math.random() > 0.35
+    });
+  }
+
+  if (!animId) animateGlitters();
+}
+
+function animateGlitters() {
+  ctx.clearRect(0, 0, glitterCanvas.width, glitterCanvas.height);
+
+  for (let i = particles.length - 1; i >= 0; i--) {
+    const p = particles[i];
+    p.x += p.vx;
+    p.y += p.vy;
+    p.vy += 0.06;
+    p.alpha -= p.decay;
+    p.rotation += p.vRot;
+
+    if (p.alpha <= 0) {
+      particles.splice(i, 1);
+      continue;
+    }
+
+    ctx.save();
+    ctx.translate(p.x, p.y);
+    ctx.rotate(p.rotation);
+    ctx.globalAlpha = Math.max(0, p.alpha);
+    ctx.fillStyle = p.color;
+
+    if (p.isStar) {
+      ctx.beginPath();
+      const inner = p.size * 0.32;
+      for (let j = 0; j < 8; j++) {
+        const r = j % 2 === 0 ? p.size : inner;
+        const a = (j * Math.PI) / 4;
+        if (j === 0) ctx.moveTo(Math.cos(a) * r, Math.sin(a) * r);
+        else ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r);
+      }
+      ctx.closePath();
+      ctx.fill();
+    } else {
+      ctx.beginPath();
+      ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  if (particles.length > 0) animId = requestAnimationFrame(animateGlitters);
+  else animId = null;
+}
+
+function triggerRedMist(targetWrapper = cardWrapperEl) {
+  redMistOverlay.classList.remove("active");
+  if (targetWrapper) targetWrapper.classList.remove("card-error-aura");
+  void redMistOverlay.offsetWidth;
+  redMistOverlay.classList.add("active");
+  if (targetWrapper) targetWrapper.classList.add("card-error-aura");
+
+  setTimeout(() => {
+    redMistOverlay.classList.remove("active");
+    if (targetWrapper) targetWrapper.classList.remove("card-error-aura");
+  }, 650);
+}
+
+function triggerSuccessGlitter(targetWrapper = cardWrapperEl, glitterTarget = cardContainerEl) {
+  if (targetWrapper) targetWrapper.classList.add("card-success-aura");
+  spawnGlitters(glitterTarget);
+  setTimeout(() => {
+    if (targetWrapper) targetWrapper.classList.remove("card-success-aura");
+  }, 650);
+}
+
+/* ============================================================================
+   MOTOR DO JOGUINHO "COMPLETAR" (DRAG & DROP + REFORÇO OBRIGATÓRIO)
+   ============================================================================ */
+function shuffleArray(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function startFillBlankSession(customDeck = null) {
+  const topic = getCurrentTopic();
+  fbDeck = customDeck ? [...customDeck] : [...(topic.fillblanks || [])];
+  fbIndex = 0;
+  fbFirstTryCorrect = 0;
+  fbMissedItems = [];
+  fbReinforcementRead = false;
+
+  fbSummaryScreen.classList.add("hidden");
+  fbStudyScreen.classList.remove("hidden");
+  loadFillBlankChallenge();
+}
+
+function loadFillBlankChallenge() {
+  const item = fbDeck[fbIndex];
+  if (!item) return;
+
+  fbAttemptedCurrent = false;
+  fbLocked = false;
+  fbSlots = item.answers.map(() => null);
+
+  const allOptions = shuffleArray([...item.answers, ...item.distractors]);
+  fbChips = allOptions.map((text, idx) => ({
+    id: `chip_${fbIndex}_${idx}`,
+    text,
+    used: false
+  }));
+
+  fbFeedbackEl.classList.add("hidden");
+  fbActionsInitialEl.classList.remove("hidden");
+  fbActionsWrongEl.classList.add("hidden");
+  fbActionsNextEl.classList.add("hidden");
+
+  renderFillBlankUI();
+}
+
+function renderFillBlankUI(validationStates = null) {
+  const total = fbDeck.length;
+  const item = fbDeck[fbIndex];
+
+  fbCounterEl.textContent = `${fbIndex + 1}/${total}`;
+  fbTypeBadgeEl.textContent = `✦ ${item.type}`;
+
+  fbSegmentsEl.innerHTML = "";
+  for (let i = 0; i < total; i++) {
+    const seg = document.createElement("div");
+    seg.className = `fc-segment ${i <= fbIndex ? "filled" : ""}`;
+    fbSegmentsEl.appendChild(seg);
+  }
+
+  const parts = item.template.split("___");
+  fbSentenceEl.innerHTML = "";
+
+  parts.forEach((part, idx) => {
+    fbSentenceEl.appendChild(document.createTextNode(part));
+    if (idx < item.answers.length) {
+      const slotData = fbSlots[idx];
+      const blankEl = document.createElement("span");
+      blankEl.className = "fb-blank";
+      blankEl.dataset.blankIndex = String(idx);
+
+      if (slotData) {
+        blankEl.textContent = slotData.text;
+        blankEl.classList.add("filled");
+        if (!fbLocked) blankEl.title = "Clique para devolver ao banco";
+      } else {
+        blankEl.textContent = "___";
+      }
+
+      if (validationStates && validationStates[idx]) {
+        blankEl.classList.add(validationStates[idx] === "correct" ? "is-correct" : "is-wrong");
+      }
+
+      blankEl.addEventListener("click", () => {
+        if (fbLocked) return;
+        removeChipFromBlank(idx);
+      });
+
+      blankEl.addEventListener("dragover", (e) => {
+        if (fbLocked) return;
+        e.preventDefault();
+        blankEl.classList.add("drag-over");
+      });
+
+      blankEl.addEventListener("dragleave", () => {
+        blankEl.classList.remove("drag-over");
+      });
+
+      blankEl.addEventListener("drop", (e) => {
+        if (fbLocked) return;
+        e.preventDefault();
+        blankEl.classList.remove("drag-over");
+        const chipId = e.dataTransfer.getData("text/plain");
+        if (chipId) placeChipInBlank(chipId, idx);
+      });
+
+      fbSentenceEl.appendChild(blankEl);
+    }
   });
 
-  document.addEventListener('click', (e) => {
-    if (!input.contains(e.target) && !resultsBox.contains(e.target)) resultsBox.classList.add('hidden');
+  fbBankEl.innerHTML = "";
+  fbChips.forEach((chip) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `fb-chip ${chip.used ? "used" : ""}`;
+    btn.textContent = chip.text;
+    btn.draggable = !chip.used && !fbLocked;
+
+    btn.addEventListener("dragstart", (e) => {
+      if (chip.used || fbLocked) {
+        e.preventDefault();
+        return;
+      }
+      e.dataTransfer.setData("text/plain", chip.id);
+    });
+
+    btn.addEventListener("click", () => {
+      if (chip.used || fbLocked) return;
+      const emptyIdx = fbSlots.findIndex((s) => s === null);
+      if (emptyIdx !== -1) {
+        placeChipInBlank(chip.id, emptyIdx);
+      }
+    });
+
+    fbBankEl.appendChild(btn);
   });
 }
 
-window.selectSearchedTopic = function(topicId, group) {
-  stopTeacherSpeech();
-  currentView = 'study';
-  activeGroup = group;
-  activeTopicId = topicId;
-  document.getElementById('search-results').classList.add('hidden');
-  document.getElementById('search-input').value = '';
-  renderAll();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-};
+function placeChipInBlank(chipId, blankIdx) {
+  const chip = fbChips.find((c) => c.id === chipId);
+  if (!chip || chip.used) return;
 
-window.toggleTopicComplete = function(topicId) {
-  const idx = completedIds.indexOf(topicId);
-  if (idx === -1) {
-    completedIds.push(topicId);
-    showToast('Excelente! Módulo marcado como concluído.', true);
-  } else {
-    completedIds.splice(idx, 1);
-    showToast('Módulo desmarcado para nova revisão.', false);
+  if (fbSlots[blankIdx]) {
+    const prevChip = fbChips.find((c) => c.id === fbSlots[blankIdx].chipId);
+    if (prevChip) prevChip.used = false;
   }
-  saveProgress();
-  renderAll();
-};
 
-window.handleQuizAnswer = function(topicId, qIdx, optIdx) {
-  quizAnswers[`${topicId}-${qIdx}`] = optIdx;
-  renderStudyContent();
-};
+  chip.used = true;
+  fbSlots[blankIdx] = { chipId: chip.id, text: chip.text };
+  fbFeedbackEl.classList.add("hidden");
+  renderFillBlankUI();
+}
 
-window.navigateTopic = function(delta) {
-  const groupTopics = getTopicsByGroup(activeGroup);
-  const currentIdx = groupTopics.findIndex(t => t.id === activeTopicId);
-  const nextIdx = currentIdx + delta;
-  if (nextIdx >= 0 && nextIdx < groupTopics.length) {
-    stopTeacherSpeech();
-    activeTopicId = groupTopics[nextIdx].id;
-    renderAll();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-};
+function removeChipFromBlank(blankIdx) {
+  const slot = fbSlots[blankIdx];
+  if (!slot) return;
+  const chip = fbChips.find((c) => c.id === slot.chipId);
+  if (chip) chip.used = false;
+  fbSlots[blankIdx] = null;
+  fbFeedbackEl.classList.add("hidden");
+  renderFillBlankUI();
+}
 
-function renderAll() {
-  updateHeaderProgress();
-  const timelineSection = document.getElementById('timeline-section');
-  const homeContainer = document.getElementById('home-page-container');
-  const studyContainer = document.getElementById('study-container');
+function clearFillBlanks() {
+  if (fbLocked) return;
+  fbSlots = fbSlots.map(() => null);
+  fbChips.forEach((c) => (c.used = false));
+  fbFeedbackEl.classList.add("hidden");
+  renderFillBlankUI();
+}
 
-  if (currentView === 'home') {
-    timelineSection.classList.add('hidden');
-    studyContainer.classList.add('hidden');
-    homeContainer.classList.remove('hidden');
-    homeContainer.classList.remove('animate-content');
-    void homeContainer.offsetWidth;
-    homeContainer.classList.add('animate-content');
-  } else {
-    homeContainer.classList.add('hidden');
-    timelineSection.classList.remove('hidden');
-    studyContainer.classList.remove('hidden');
-    renderTimelineSVG();
-    renderStudyContent();
+function registerFillBlankMiss(item) {
+  if (!fbMissedItems.includes(item)) {
+    fbMissedItems.push(item);
   }
 }
 
-document.getElementById('reset-progress-btn').addEventListener('click', () => {
-  completedIds = [];
-  quizAnswers = {};
+function checkFillBlank() {
+  const item = fbDeck[fbIndex];
+  if (fbSlots.some((s) => s === null)) {
+    fbFeedbackEl.className = "fb-feedback info";
+    fbFeedbackEl.textContent = "Preencha todas as lacunas antes de verificar sua resposta!";
+    fbFeedbackEl.classList.remove("hidden");
+    return;
+  }
+
+  const states = fbSlots.map((slot, idx) => (slot.text === item.answers[idx] ? "correct" : "wrong"));
+  const allCorrect = states.every((st) => st === "correct");
+
+  userStats.answered++;
+
+  if (allCorrect) {
+    if (!fbAttemptedCurrent) fbFirstTryCorrect++;
+    userStats.right++;
+    saveProgress();
+
+    fbLocked = true;
+    renderFillBlankUI(states);
+    triggerSuccessGlitter(fbCardWrapperEl, fbCardWrapperEl);
+
+    fbFeedbackEl.className = "fb-feedback success";
+    fbFeedbackEl.textContent = `✓ Perfeito! ${item.explanation}`;
+    fbFeedbackEl.classList.remove("hidden");
+
+    fbActionsInitialEl.classList.add("hidden");
+    fbActionsWrongEl.classList.add("hidden");
+    fbActionsNextEl.classList.remove("hidden");
+    fbNextBtn.textContent = fbIndex + 1 < fbDeck.length ? "Próximo desafio →" : "Ver resultado";
+  } else {
+    fbAttemptedCurrent = true;
+    registerFillBlankMiss(item);
+    userStats.wrong++;
+    saveProgress();
+
+    renderFillBlankUI(states);
+    triggerRedMist(fbCardWrapperEl);
+
+    fbFeedbackEl.className = "fb-feedback error";
+    fbFeedbackEl.textContent = "Quase lá! As lacunas em vermelho precisam ser ajustadas — clique nelas para devolver e tentar de novo.";
+    fbFeedbackEl.classList.remove("hidden");
+
+    fbActionsInitialEl.classList.add("hidden");
+    fbActionsWrongEl.classList.remove("hidden");
+  }
+}
+
+function retryFillBlankWrongOnly() {
+  const item = fbDeck[fbIndex];
+  fbSlots.forEach((slot, idx) => {
+    if (slot && slot.text !== item.answers[idx]) {
+      const chip = fbChips.find((c) => c.id === slot.chipId);
+      if (chip) chip.used = false;
+      fbSlots[idx] = null;
+    }
+  });
+  fbFeedbackEl.classList.add("hidden");
+  fbActionsWrongEl.classList.add("hidden");
+  fbActionsInitialEl.classList.remove("hidden");
+  renderFillBlankUI();
+}
+
+function revealFillBlankAnswer() {
+  const item = fbDeck[fbIndex];
+  registerFillBlankMiss(item);
+  fbLocked = true;
+  fbSlots = item.answers.map((ans, idx) => ({ chipId: `ans_${idx}`, text: ans }));
+  fbChips.forEach((c) => (c.used = item.answers.includes(c.text)));
+
+  renderFillBlankUI(item.answers.map(() => "correct"));
+
+  fbFeedbackEl.className = "fb-feedback info";
+  fbFeedbackEl.textContent = `Gabarito: ${item.explanation}`;
+  fbFeedbackEl.classList.remove("hidden");
+
+  fbActionsWrongEl.classList.add("hidden");
+  fbActionsNextEl.classList.remove("hidden");
+  fbNextBtn.textContent = fbIndex + 1 < fbDeck.length ? "Próximo desafio →" : "Ver resultado";
+}
+
+function nextFillBlank() {
+  if (fbIndex + 1 < fbDeck.length) {
+    fbIndex++;
+    loadFillBlankChallenge();
+  } else {
+    finishFillBlankSession();
+  }
+}
+
+function formatCompletedTemplate(item) {
+  const parts = item.template.split("___");
+  let result = "";
+  parts.forEach((part, idx) => {
+    result += part;
+    if (idx < item.answers.length) {
+      result += `<span class="term-hl">${item.answers[idx]}</span>`;
+    }
+  });
+  return result;
+}
+
+function finishFillBlankSession() {
+  fbStudyScreen.classList.add("hidden");
+  fbSummaryScreen.classList.remove("hidden");
+
+  const topic = getCurrentTopic();
+  const total = fbDeck.length;
+  const percent = total > 0 ? Math.round((fbFirstTryCorrect / total) * 100) : 0;
+
+  fbScorePercentEl.textContent = `${percent}%`;
+  fbScoreHeadlineEl.textContent = `Você acertou ${fbFirstTryCorrect} de ${total} de primeira!`;
+
+  if (percent === 100) {
+    fbScoreFeedbackEl.textContent = "Excelente domínio! Você completou todas as lacunas e fórmulas sem errar.";
+  } else if (percent >= 60) {
+    fbScoreFeedbackEl.textContent = "Ótimo treino! Leia o resumo de reforço abaixo antes de refazer os desafios em que errou.";
+  } else {
+    fbScoreFeedbackEl.textContent = "Bom aquecimento! Revise com atenção o conteúdo abaixo para liberar uma nova tentativa nos erros.";
+  }
+
+  if (fbMissedItems.length > 0 && fbMissedBoxEl) {
+    fbReinforcementRead = false;
+    fbMissedBoxEl.classList.remove("hidden");
+    if (fbRetryMissedBtn) {
+      fbRetryMissedBtn.classList.remove("hidden");
+      fbRetryMissedBtn.disabled = true;
+    }
+    if (fbLockHintEl) {
+      fbLockHintEl.textContent = "🔒 Leia o resumo acima para liberar o botão de refazer";
+      fbLockHintEl.classList.remove("unlocked");
+    }
+    if (fbAckReadBtn) {
+      fbAckReadBtn.textContent = "✓ Já li e entendi os conteúdos";
+      fbAckReadBtn.classList.remove("confirmed");
+    }
+    if (fbMissedCountEl) fbMissedCountEl.textContent = fbMissedItems.length;
+    if (fbMissedListEl) {
+      fbMissedListEl.innerHTML = fbMissedItems
+        .map((item) => {
+          const completedPhrase = formatCompletedTemplate(item);
+          const detailedLesson =
+            item.lesson ||
+            buildReinforcementLesson(topic, `${item.type} ${item.template} ${item.answers.join(" ")}`, item.explanation);
+          return `
+            <div class="reinforcement-item">
+              <span class="reinforcement-topic-tag">🧩 ${item.type}</span>
+              <div class="reinforcement-q">Frase completa: ${completedPhrase}</div>
+              <div class="reinforcement-lesson">${detailedLesson}</div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+  } else {
+    if (fbMissedBoxEl) fbMissedBoxEl.classList.add("hidden");
+    if (fbRetryMissedBtn) fbRetryMissedBtn.classList.add("hidden");
+  }
+}
+
+/* ============================================================================
+   SEÇÃO DE QUESTÕES DE VESTIBULARES (POR TÓPICO)
+   ============================================================================ */
+function renderVestibular() {
+  const targetEl = vestQuestionsContainerEl || viewVestibularEl;
+  if (!targetEl) return;
+
+  const topic = getCurrentTopic();
+  const questions = topic && Array.isArray(topic.vestibular) ? topic.vestibular : [];
+
+  if (questions.length === 0) {
+    targetEl.innerHTML = `
+      <div class="vest-empty-card">
+        <div class="vest-empty-icon">📝</div>
+        <h3 class="vest-empty-title">Questões de Vestibulares em preparação</h3>
+        <p class="vest-empty-desc">
+          Esta seção já está pronta para receber as questões oficiais selecionadas para <strong>${topic ? topic.title : "este tópico"}</strong>. Assim que forem adicionadas, você poderá resolvê-las aqui com gabarito comentado!
+        </p>
+      </div>
+    `;
+    return;
+  }
+
+  const letters = ["A", "B", "C", "D", "E"];
+
+  targetEl.innerHTML = questions
+    .map((q, qIdx) => {
+      const optionsHtml = q.options
+        .map(
+          (opt, optIdx) => `
+          <button type="button" class="vest-option-btn" data-q-idx="${qIdx}" data-opt-idx="${optIdx}">
+            <span class="vest-option-letter">${letters[optIdx] || optIdx + 1}</span>
+            <span>${opt}</span>
+          </button>
+        `
+        )
+        .join("");
+
+      return `
+        <article class="vest-card" id="vest-card-${qIdx}">
+          <div class="vest-card-top">
+            <span class="vest-exam-badge">${q.exam || "Questão de Vestibular"}</span>
+            <span class="stat-pill">Questão ${qIdx + 1} de ${questions.length}</span>
+          </div>
+          <div class="vest-question-text">${q.statement}</div>
+          <div class="vest-options" id="vest-options-${qIdx}">
+            ${optionsHtml}
+          </div>
+          <div class="vest-explanation hidden" id="vest-exp-${qIdx}">
+            <strong>Resolução comentada:</strong><br>${q.explanation}
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+
+  targetEl.querySelectorAll(".vest-option-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const qIdx = Number(btn.dataset.qIdx);
+      const chosenIdx = Number(btn.dataset.optIdx);
+      const q = questions[qIdx];
+      const cardEl = document.getElementById(`vest-card-${qIdx}`);
+      const optionsBox = document.getElementById(`vest-options-${qIdx}`);
+      const expBox = document.getElementById(`vest-exp-${qIdx}`);
+      if (!q || !optionsBox || optionsBox.dataset.answered === "true") return;
+
+      optionsBox.dataset.answered = "true";
+      const allBtns = optionsBox.querySelectorAll(".vest-option-btn");
+      allBtns.forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === q.correctIndex) b.classList.add("is-correct");
+        else if (idx === chosenIdx) b.classList.add("is-wrong");
+      });
+
+      userStats.answered++;
+      if (chosenIdx === q.correctIndex) {
+        userStats.right++;
+        triggerSuccessGlitter(cardEl, cardEl);
+      } else {
+        userStats.wrong++;
+        triggerRedMist(cardEl);
+      }
+      saveProgress();
+
+      if (expBox) expBox.classList.remove("hidden");
+    });
+  });
+}
+
+/* ============================================================================
+   MOTOR DOS FLASHCARDS (COM REPETIÇÃO INTELIGENTE E REFORÇO OBRIGATÓRIO)
+   ============================================================================ */
+function getCardPerfKey(topicId, origIndex) {
+  return `${topicId}_${origIndex}`;
+}
+
+function buildPrioritizedDeck(topic) {
+  const indexed = topic.flashcards.map((card, origIndex) => {
+    const key = getCardPerfKey(topic.id, origIndex);
+    const perf = cardPerf[key];
+    const needsFocus = Boolean(perf && (perf.lastWrong || perf.wrongs > perf.rights));
+    const priorityScore = perf ? (perf.lastWrong ? 100 : 0) + (perf.wrongs - perf.rights) * 10 : 0;
+    return {
+      ...card,
+      origIndex,
+      needsFocus,
+      priorityScore
+    };
+  });
+
+  indexed.sort((a, b) => {
+    if (b.priorityScore !== a.priorityScore) return b.priorityScore - a.priorityScore;
+    return a.origIndex - b.origIndex;
+  });
+
+  return indexed;
+}
+
+function startFlashcardSession(deck) {
+  activeDeck = [...deck];
+  cardIndex = 0;
+  correctCount = 0;
+  missedCards = [];
+  isFlipped = false;
+  isTransitioning = false;
+  fcReinforcementRead = false;
+
+  fcWelcomeScreen.classList.add("hidden");
+  fcSummaryScreen.classList.add("hidden");
+  fcStudyScreen.classList.remove("hidden");
+
+  renderCard();
+}
+
+function renderCard() {
+  const total = activeDeck.length;
+  const card = activeDeck[cardIndex];
+  isFlipped = false;
+  cardInnerEl.classList.remove("is-flipped");
+
+  cardFrontTextEl.textContent = card.front;
+  cardBackHighlightEl.textContent = card.highlight;
+  cardBackExplanationEl.textContent = card.explanation;
+  cardFocusBadgeEl.classList.toggle("hidden", !card.needsFocus);
+
+  fcCounterEl.textContent = `${cardIndex + 1}/${total}`;
+  fcSegmentsEl.innerHTML = "";
+  for (let i = 0; i < total; i++) {
+    const seg = document.createElement("div");
+    seg.className = `fc-segment ${i <= cardIndex ? "filled" : ""}`;
+    fcSegmentsEl.appendChild(seg);
+  }
+}
+
+function flipCard() {
+  if (isTransitioning) return;
+  isFlipped = !isFlipped;
+  cardInnerEl.classList.toggle("is-flipped", isFlipped);
+}
+
+function evaluateCard(isCorrect) {
+  if (isTransitioning) return;
+  isTransitioning = true;
+
+  const topic = getCurrentTopic();
+  const currentCard = activeDeck[cardIndex];
+  const key = getCardPerfKey(topic.id, currentCard.origIndex);
+  if (!cardPerf[key]) cardPerf[key] = { wrongs: 0, rights: 0, lastWrong: false };
+
+  userStats.answered++;
+
+  if (isCorrect) {
+    correctCount++;
+    userStats.right++;
+    cardPerf[key].rights++;
+    cardPerf[key].lastWrong = false;
+    triggerSuccessGlitter();
+  } else {
+    userStats.wrong++;
+    cardPerf[key].wrongs++;
+    cardPerf[key].lastWrong = true;
+    missedCards.push(currentCard);
+    triggerRedMist();
+  }
+
   saveProgress();
-  renderAll();
-  showToast('Seu progresso foi reiniciado.', false);
+
+  setTimeout(() => {
+    if (cardIndex + 1 < activeDeck.length) {
+      cardIndex++;
+      if (isFlipped) {
+        cardInnerEl.classList.remove("is-flipped");
+        isFlipped = false;
+        setTimeout(() => {
+          renderCard();
+          isTransitioning = false;
+        }, 180);
+      } else {
+        renderCard();
+        isTransitioning = false;
+      }
+    } else {
+      isTransitioning = false;
+      finishFlashcardSession();
+    }
+  }, 480);
+}
+
+function finishFlashcardSession() {
+  fcStudyScreen.classList.add("hidden");
+  fcSummaryScreen.classList.remove("hidden");
+
+  const total = activeDeck.length;
+  const percent = Math.round((correctCount / total) * 100);
+  const topic = getCurrentTopic();
+
+  fcScorePercentEl.textContent = `${percent}%`;
+  fcScoreHeadlineEl.textContent = `Você acertou ${correctCount} de ${total} ${total === 1 ? "cartão" : "cartões"}!`;
+
+  if (percent === 100) {
+    fcScoreFeedbackEl.textContent = "Desempenho impecável! Este tópico foi marcado como dominado no seu painel.";
+    masteredTopics.add(topic.id);
+    saveProgress();
+    renderSidebar();
+  } else if (percent >= 70) {
+    fcScoreFeedbackEl.textContent = "Ótimo resultado! Leia o resumo de reforço abaixo para fechar 100% neste assunto.";
+  } else {
+    fcScoreFeedbackEl.textContent = "Bom treino! Leia atentamente o resumo de reforço abaixo para liberar a revisão dos cartões que você errou.";
+  }
+
+  if (missedCards.length > 0) {
+    fcReinforcementRead = false;
+    fcMissedBoxEl.classList.remove("hidden");
+    fcRetryMissedBtn.classList.remove("hidden");
+    fcRetryMissedBtn.disabled = true;
+
+    if (fcLockHintEl) {
+      fcLockHintEl.textContent = "🔒 Leia o resumo acima para liberar a revisão";
+      fcLockHintEl.classList.remove("unlocked");
+    }
+    if (fcAckReadBtn) {
+      fcAckReadBtn.textContent = "✓ Já li e entendi os conteúdos";
+      fcAckReadBtn.classList.remove("confirmed");
+    }
+
+    fcMissedCountEl.textContent = missedCards.length;
+    fcMissedListEl.innerHTML = missedCards
+      .map((c) => {
+        const detailedLesson =
+          c.lesson || buildReinforcementLesson(topic, `${c.front} ${c.highlight}`, c.explanation);
+        return `
+          <div class="reinforcement-item">
+            <span class="reinforcement-topic-tag">✦ Ponto de atenção</span>
+            <div class="reinforcement-q">${c.front}</div>
+            <div class="reinforcement-ans">✓ Resposta-chave: ${c.highlight}</div>
+            <div class="reinforcement-lesson">${detailedLesson}</div>
+          </div>
+        `;
+      })
+      .join("");
+  } else {
+    fcMissedBoxEl.classList.add("hidden");
+    fcRetryMissedBtn.classList.add("hidden");
+  }
+}
+
+/* ============================================================================
+   EVENTOS DE NAVEGAÇÃO E INTERAÇÃO
+   ============================================================================ */
+brandHomeBtn.addEventListener("click", showHome);
+sidebarHomeBtn.addEventListener("click", showHome);
+emptyBackHomeBtn.addEventListener("click", showHome);
+
+resetProgressBtn.addEventListener("click", () => {
+  resetProgressBtn.classList.add("hidden");
+  resetConfirmBox.classList.remove("hidden");
 });
 
-loadProgress();
-setupSearch();
-renderAll();
+resetConfirmNo.addEventListener("click", () => {
+  resetConfirmBox.classList.add("hidden");
+  resetProgressBtn.classList.remove("hidden");
+});
 
-// =========================================================================
-// CHECKLIST VERTICALIZADO COMPLETO DO EDITAL CRP-RJ 2026 (ABRIR E FECHAR)
-// =========================================================================
-const EDITAL_CHECKLIST_KEY = 'crprj_fgv_edital_checklist_v1';
+resetConfirmYes.addEventListener("click", () => {
+  masteredTopics.clear();
+  userStats = { answered: 0, right: 0, wrong: 0 };
+  cardPerf = {};
+  saveProgress();
+  renderSidebar();
+  resetConfirmBox.classList.add("hidden");
+  resetProgressBtn.classList.remove("hidden");
+});
 
-const EDITAL_DATA = [
-  {
-    id: 'ed-portugues',
-    group: 'GERAIS • MÓDULO I (15 QUESTÕES)',
-    title: 'Língua Portuguesa',
-    badgeClass: 'bg-[#c4dae8] text-[#432f2e]',
-    topics: [
-      '1. Interpretação e compreensão de texto: organização estrutural, coesão, coerência e intertextualidade',
-      'Modos de organização discursiva: descrição, narração, exposição, argumentação e injunção',
-      '2. Tipos textuais: informativo, normativo e didático; textos literários e não literários',
-      'Estrutura da frase portuguesa: deslocamento, substituição, modificação e correção',
-      'Norma culta, pontuação e sinais gráficos',
-      '3. Organização sintática das frases: termos, orações, ordem direta/inversa e tipos de discurso',
-      '4. Linguagem: registros, funções da linguagem e elementos dos atos de comunicação',
-      'Estrutura e formação de palavras e formas de abreviação',
-      'Classes de palavras (aspectos morfológicos, sintáticos, semânticos e textuais) e modalizadores',
-      '5. Semântica: sentido próprio/figurado, sinônimos, antônimos, parônimos, hiperônimos, polissemia e ambiguidade',
-      '6. Os dicionários: tipos e organização de verbetes',
-      '7. Vocabulário: neologismos, arcaísmos, estrangeirismos, latinismos, ortografia e acentuação gráfica'
-    ]
-  },
-  {
-    id: 'ed-rlm',
-    group: 'GERAIS • MÓDULO I (5 QUESTÕES)',
-    title: 'Raciocínio Lógico',
-    badgeClass: 'bg-[#c4dae8] text-[#432f2e]',
-    topics: [
-      '1. Lógica: proposições, conectivos, equivalências lógicas, quantificadores e predicados',
-      '2. Conjuntos e suas operações; diagramas',
-      '3. Números inteiros, racionais e reais e suas operações; porcentagem',
-      '4. Proporcionalidade direta e inversa',
-      '5. Medidas de comprimento, área, volume, massa e tempo',
-      '6. Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos',
-      '7. Raciocínio verbal, matemático, sequencial, padrões, orientação espacial e temporal',
-      '8. Compreensão de dados apresentados em gráficos e tabelas',
-      '9. Problemas de lógica e raciocínio'
-    ]
-  },
-  {
-    id: 'ed-legislacao',
-    group: 'GERAIS • MÓDULO I (10 QUESTÕES)',
-    title: 'Legislação Institucional e Ética (27 Normas do Edital)',
-    badgeClass: 'bg-[#c4dae8] text-[#432f2e]',
-    topics: [
-      '1. Lei nº 5.766/1971: criação, natureza jurídica, finalidade e competências do CFP e CRPs',
-      '2. Decreto nº 79.822/1977: regulamentação da Lei nº 5.766/1971',
-      '3. Lei nº 4.119/1962: regulamentação da profissão de psicólogo',
-      '4. Regimento Interno do Conselho Federal de Psicologia (CFP)',
-      '5. Regimento Interno do CRP-RJ',
-      '6. Código de Ética Profissional do Psicólogo (Resolução CFP nº 010/2005)',
-      '7. Código de Processamento Disciplinar (CPD) do Sistema Conselhos de Psicologia',
-      '8. Resolução CFP nº 010/2017 (Política de Orientação e Fiscalização)',
-      '9. Resolução CFP nº 001/2009 (alterada pela 005/2010): registro documental / prontuários',
-      '10. Resolução CFP nº 006/2019: elaboração de documentos escritos (5 tipos)',
-      '11. Resolução CFP nº 013/2022: diretrizes e deveres para o exercício da psicoterapia',
-      '12. Resolução CFP nº 009/2024: exercício profissional mediado por TDICs (on-line)',
-      '13. Resolução CFP nº 007/2023: caráter laico da prática psicológica',
-      '14. Nota Técnica CFP nº 01/2022: uso profissional das redes sociais e publicidade',
-      '15. Resolução CFP nº 031/2022: Avaliação Psicológica e SATEPSI',
-      '16. Resolução CFP nº 008/2025: Avaliação Psicológica em concursos públicos',
-      '17. Resolução CFP nº 016/2019: registro/cadastro de Pessoas Jurídicas e Responsável Técnico',
-      '18. Resolução CFP nº 023/2022: registro de especialista e especialidades da Psicologia',
-      '19. Lei nº 11.788/2008: Lei do Estágio',
-      '20. Resolução CFP nº 005/2025: orientação, supervisão e coordenação de estágio',
-      '21. Nota Técnica CFP nº 31/2024: acompanhamento de estágios obrigatórios',
-      '22. ECA (Lei nº 8.069/1990): sigilo, quebra de sigilo e notificação compulsória',
-      '23. Estatuto da Pessoa Idosa (10.741/2003) e da Pessoa com Deficiência (13.146/2015): proteção e violências',
-      '24. Resolução CFP nº 017/2022: parâmetros de saúde e Cálculo de Hora-Assistencial',
-      '25. Resolução CFP nº 001/2019: perícia psicológica no contexto do trânsito',
-      '26. Resolução CRP-RJ nº 002/2022 (COMSCC)',
-      '27. Lei nº 13.140/2015: Lei de Mediação de conflitos'
-    ]
-  },
-  {
-    id: 'ed-especificos',
-    group: 'ESPECÍFICOS • MÓDULO II (30 QUESTÕES)',
-    title: 'Conhecimentos Específicos — Agente Administrativo',
-    badgeClass: 'bg-[#feefb8] text-[#432f2e] border border-[#432f2e]/20',
-    topics: [
-      '1. Noções de Administração: funções administrativas (PODC), estruturas, eficiência e eficácia',
-      '2. Rotinas e procedimentos administrativos: controle de documentos, relatórios, agendas, reuniões e prazos',
-      '3. Atendimento ao Público: presencial, telefônico, digital, acessibilidade e resolução de conflitos',
-      '4. Gestão Documental e Arquivologia: protocolo, fases do arquivo, métodos de arquivamento e guarda',
-      '5. Redação Oficial: ofícios, e-mails, atas, comunicados e Manual de Redação da Presidência',
-      '6. Noções de Administração Pública: direta e indireta, atos administrativos e serviços públicos',
-      '7. Gestão de Materiais e Patrimônio: estoque, almoxarifado, inventário e tombamento',
-      '8. Administração Financeira e Contratações: receitas, despesas, pagamentos e Lei nº 14.133/2021',
-      '9. Informática Aplicada: editores de texto, planilhas, apresentações, e-mail, navegadores e segurança digital',
-      '10. Apoio às Atividades dos Conselhos: inscrição, atualização cadastral, orientação e fiscalização'
-    ]
-  }
-];
+quickSubjectSelect.addEventListener("change", (e) => {
+  populateQuickTopics(e.target.value);
+});
 
-let editalChecked = {};
-let openAccordions = new Set(['ed-portugues']);
+quickGoMindmapBtn.addEventListener("click", () => {
+  showTopic(quickSubjectSelect.value, quickTopicSelect.value || null, "mindmap");
+});
 
-function loadEditalChecklist() {
-  try {
-    const raw = localStorage.getItem(EDITAL_CHECKLIST_KEY);
-    if (raw) editalChecked = JSON.parse(raw) || {};
-  } catch (e) {
-    editalChecked = {};
-  }
+quickGoFlashcardsBtn.addEventListener("click", () => {
+  showTopic(quickSubjectSelect.value, quickTopicSelect.value || null, "flashcards");
+});
+
+quickGoFillblankBtn.addEventListener("click", () => {
+  showTopic(quickSubjectSelect.value, quickTopicSelect.value || null, "fillblank");
+});
+
+if (toggleSubjectsBtn) {
+  toggleSubjectsBtn.addEventListener("click", () => {
+    const isCurrentlyHidden = subjectTabsEl.classList.contains("hidden");
+    setSubjectsDrawerOpen(isCurrentlyHidden);
+  });
 }
 
-function saveEditalChecklist() {
-  try {
-    localStorage.setItem(EDITAL_CHECKLIST_KEY, JSON.stringify(editalChecked));
-  } catch (e) {}
-}
+subjectTabsEl.addEventListener("click", (e) => {
+  const btn = e.target.closest(".subject-btn");
+  if (!btn) return;
+  const newSubjId = btn.dataset.subject;
+  setSubjectsDrawerOpen(false);
+  if (newSubjId === currentSubjectId && (currentView === "topic" || currentView === "empty")) return;
 
-window.toggleAccordion = function(id) {
-  if (openAccordions.has(id)) openAccordions.delete(id);
-  else openAccordions.add(id);
-  renderEditalChecklist();
-};
-
-window.toggleAllAccordions = function(open) {
-  if (open) EDITAL_DATA.forEach(item => openAccordions.add(item.id));
-  else openAccordions.clear();
-  renderEditalChecklist();
-};
-
-window.toggleEditalTopic = function(key) {
-  editalChecked[key] = !editalChecked[key];
-  saveEditalChecklist();
-  renderEditalChecklist();
-};
-
-function renderEditalChecklist() {
-  const container = document.getElementById('edital-accordion-container');
-  const progressText = document.getElementById('checklist-progress-text');
-  const progressBar = document.getElementById('checklist-progress-bar');
-  if (!container) return;
-
-  let totalTopics = 0;
-  let checkedTopics = 0;
-
-  container.innerHTML = EDITAL_DATA.map(subject => {
-    const subTotal = subject.topics.length;
-    let subDone = 0;
-    subject.topics.forEach((_, idx) => {
-      if (editalChecked[`${subject.id}-${idx}`]) subDone++;
-    });
-
-    totalTopics += subTotal;
-    checkedTopics += subDone;
-
-    const isOpen = openAccordions.has(subject.id);
-
-    const topicsHtml = subject.topics.map((topic, idx) => {
-      const key = `${subject.id}-${idx}`;
-      const isChecked = !!editalChecked[key];
-      return `
-        <label class="checklist-label ${isChecked ? 'is-checked' : ''}">
-          <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleEditalTopic('${key}')" />
-          <span class="text-xs sm:text-sm font-semibold text-[#432f2e] leading-snug">${topic}</span>
-        </label>
-      `;
-    }).join('');
-
-    return `
-      <div class="accordion-item ${isOpen ? 'is-open' : ''}">
-        <button type="button" class="accordion-header" onclick="toggleAccordion('${subject.id}')">
-          <div class="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-3">
-            <span class="px-2.5 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wider w-fit ${subject.badgeClass}">
-              ${subject.group}
-            </span>
-            <h4 class="text-sm sm:text-base font-extrabold text-[#432f2e]">${subject.title}</h4>
-          </div>
-          <div class="flex items-center gap-3 shrink-0">
-            <span class="font-mono text-xs font-extrabold text-[#432f2e]/80 bg-[#feefb8]/60 border border-[#432f2e]/15 px-2.5 py-1 rounded-lg">
-              ${subDone}/${subTotal}
-            </span>
-            <svg class="accordion-chevron w-5 h-5 text-[#432f2e]" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-            </svg>
-          </div>
-        </button>
-        <div class="accordion-body">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
-            ${topicsHtml}
-          </div>
-        </div>
-      </div>
-    `;
-  }).join('');
-
-  if (progressText && progressBar) {
-    const pct = totalTopics > 0 ? Math.round((checkedTopics / totalTopics) * 100) : 0;
-    progressText.textContent = `${checkedTopics}/${totalTopics} (${pct}%)`;
-    progressBar.style.width = `${pct}%`;
+  currentSubjectId = newSubjId;
+  const subj = getCurrentSubject();
+  if (!subj.topics || subj.topics.length === 0) {
+    showEmptySubject(subj.id);
+  } else {
+    currentTopicId = subj.topics[0].id;
+    showTopic(currentSubjectId, currentTopicId, "mindmap");
   }
+});
+
+topicListEl.addEventListener("click", (e) => {
+  const btn = e.target.closest(".topic-btn");
+  if (!btn) return;
+  showTopic(currentSubjectId, btn.dataset.topic, currentView === "topic" ? currentMode : "mindmap");
+});
+
+tabMindmapBtn.addEventListener("click", () => setMode("mindmap"));
+tabFlashcardsBtn.addEventListener("click", () => setMode("flashcards"));
+tabFillblankBtn.addEventListener("click", () => setMode("fillblank"));
+if (tabVestibularBtn) {
+  tabVestibularBtn.addEventListener("click", () => setMode("vestibular"));
 }
 
-loadEditalChecklist();
-renderEditalChecklist();
+// Eventos dos Flashcards + Confirmação do Resumo de Reforço
+fcStartBtn.addEventListener("click", () => {
+  const topic = getCurrentTopic();
+  if (topic) startFlashcardSession(buildPrioritizedDeck(topic));
+});
+cardContainerEl.addEventListener("click", flipCard);
+fcWrongBtn.addEventListener("click", () => evaluateCard(false));
+fcRightBtn.addEventListener("click", () => evaluateCard(true));
+
+if (fcAckReadBtn) {
+  fcAckReadBtn.addEventListener("click", () => {
+    fcReinforcementRead = true;
+    fcRetryMissedBtn.disabled = false;
+    fcAckReadBtn.textContent = "✓ Leitura confirmada! Revisão liberada";
+    fcAckReadBtn.classList.add("confirmed");
+    if (fcLockHintEl) {
+      fcLockHintEl.textContent = "🔓 Tudo pronto! Agora você pode refazer os cartões errados";
+      fcLockHintEl.classList.add("unlocked");
+    }
+  });
+}
+
+fcRetryMissedBtn.addEventListener("click", () => {
+  if (!fcReinforcementRead) return;
+  if (missedCards.length > 0) startFlashcardSession(missedCards);
+});
+fcRestartAllBtn.addEventListener("click", () => {
+  const topic = getCurrentTopic();
+  if (topic) startFlashcardSession(buildPrioritizedDeck(topic));
+});
+
+// Eventos do joguinho Completar + Confirmação do Resumo de Reforço
+fbClearBtn.addEventListener("click", clearFillBlanks);
+fbCheckBtn.addEventListener("click", checkFillBlank);
+fbRetryBtn.addEventListener("click", retryFillBlankWrongOnly);
+fbRevealBtn.addEventListener("click", revealFillBlankAnswer);
+fbNextBtn.addEventListener("click", nextFillBlank);
+
+if (fbAckReadBtn) {
+  fbAckReadBtn.addEventListener("click", () => {
+    fbReinforcementRead = true;
+    if (fbRetryMissedBtn) fbRetryMissedBtn.disabled = false;
+    fbAckReadBtn.textContent = "✓ Leitura confirmada! Nova tentativa liberada";
+    fbAckReadBtn.classList.add("confirmed");
+    if (fbLockHintEl) {
+      fbLockHintEl.textContent = "🔓 Tudo pronto! Agora você pode refazer os desafios errados";
+      fbLockHintEl.classList.add("unlocked");
+    }
+  });
+}
+
+if (fbRetryMissedBtn) {
+  fbRetryMissedBtn.addEventListener("click", () => {
+    if (!fbReinforcementRead) return;
+    if (fbMissedItems.length > 0) startFillBlankSession(fbMissedItems);
+  });
+}
+
+fbRestartBtn.addEventListener("click", () => startFillBlankSession());
+fbGotoFcBtn.addEventListener("click", () => setMode("flashcards"));
+
+// Atalhos de teclado durante o estudo com Flashcards
+document.addEventListener("keydown", (e) => {
+  if (currentView !== "topic" || currentMode !== "flashcards" || fcStudyScreen.classList.contains("hidden")) return;
+  if (e.code === "Space") {
+    e.preventDefault();
+    flipCard();
+  } else if (e.code === "ArrowLeft") {
+    e.preventDefault();
+    evaluateCard(false);
+  } else if (e.code === "ArrowRight") {
+    e.preventDefault();
+    evaluateCard(true);
+  }
+});
+
+/* ============================================================================
+   EXPORTAR / IMPORTAR PROGRESSO (BACKUP EM ARQUIVO .json)
+   ============================================================================ */
+const exportProgressBtn = document.getElementById("export-progress-btn");
+const importProgressBtn = document.getElementById("import-progress-btn");
+const importProgressInput = document.getElementById("import-progress-input");
+const backupMsgEl = document.getElementById("backup-msg");
+
+function showBackupMsg(text, type) {
+  backupMsgEl.textContent = text;
+  backupMsgEl.className = `backup-msg ${type}`;
+}
+
+function toSafeCount(n) {
+  const v = Number(n);
+  return Number.isFinite(v) && v >= 0 ? Math.floor(v) : 0;
+}
+
+exportProgressBtn.addEventListener("click", () => {
+  const payload = {
+    app: "caderno-digital-enem",
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    mastered: [...masteredTopics],
+    stats: userStats,
+    cardPerf: cardPerf,
+    mindmapStyle: currentMindmapStyle
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  const d = new Date();
+  const stamp = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  a.href = url;
+  a.download = `progresso_caderno_enem_${stamp}.json`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+  showBackupMsg("✓ Backup exportado! Guarde o arquivo em um lugar seguro.", "success");
+});
+
+importProgressBtn.addEventListener("click", () => importProgressInput.click());
+
+importProgressInput.addEventListener("change", () => {
+  const file = importProgressInput.files && importProgressInput.files[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+  reader.onerror = () => showBackupMsg("Não consegui ler esse arquivo. Tente novamente.", "error");
+  reader.onload = () => {
+    try {
+      const data = JSON.parse(reader.result);
+      if (!data || data.app !== "caderno-digital-enem" || typeof data.stats !== "object" || !Array.isArray(data.mastered)) {
+        throw new Error("formato");
+      }
+
+      const validTopicIds = new Set(STUDY_DATA.flatMap((s) => s.topics.map((t) => t.id)));
+      masteredTopics = new Set(data.mastered.filter((id) => validTopicIds.has(id)));
+
+      userStats = {
+        answered: toSafeCount(data.stats.answered),
+        right: toSafeCount(data.stats.right),
+        wrong: toSafeCount(data.stats.wrong)
+      };
+
+      const cleanPerf = {};
+      const rawPerf = data.cardPerf && typeof data.cardPerf === "object" ? data.cardPerf : {};
+      Object.keys(rawPerf).forEach((key) => {
+        const topicId = key.slice(0, key.lastIndexOf("_"));
+        const p = rawPerf[key];
+        if (validTopicIds.has(topicId) && p && typeof p === "object") {
+          cleanPerf[key] = {
+            wrongs: toSafeCount(p.wrongs),
+            rights: toSafeCount(p.rights),
+            lastWrong: Boolean(p.lastWrong)
+          };
+        }
+      });
+      cardPerf = cleanPerf;
+
+      if (["classic", "organic", "editorial"].includes(data.mindmapStyle)) {
+        saveMindmapStyle(data.mindmapStyle);
+      }
+
+      saveProgress();
+      renderSidebar();
+      showBackupMsg("✓ Progresso importado com sucesso! Os dados anteriores deste navegador foram substituídos.", "success");
+    } catch (e) {
+      showBackupMsg("Esse arquivo não parece ser um backup válido do Caderno Digital.", "error");
+    }
+    importProgressInput.value = "";
+  };
+  reader.readAsText(file);
+});
+
+// Inicialização (abre na Página Inicial)
+updateGlobalStats();
+renderHomeQuickSelector();
+showHome();
