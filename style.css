@@ -1,0 +1,377 @@
+/* ==========================================================================
+   VARIÁVEIS DE CORES E TIPOGRAFIA
+   ========================================================================== */
+:root {
+  /* Base neutra e atmosfera de papelaria digital */
+  --bg-parchment: #FAF6EE;
+  --bg-lavender-tint: #EDE8ED;
+  --dot-lavender: #DACADD;
+  --card-surface: #FFFDF9;
+  --text-main: #3A2E28;
+  --text-muted: #6B5B53;
+
+  /* Identidade Botão 1: ENEM / Vestibulares */
+  --enem-bg: #EFE8F6;
+  --enem-bg-hover: #E5DAF1;
+  --enem-accent-soft: #C3B3D4;
+  --enem-border: #7B5EA7;
+  --enem-text: #35234A;
+
+  /* Identidade Botões de Concursos */
+  --concurso-bg: #4E3629;
+  --concurso-bg-hover: #3F2B20;
+  --concurso-text: #FAF6EE;
+  --rfb-gold: #E8C872;
+  --bcb-blue: #C9D8E8;
+  --crp-mint: #CBE5D8;
+
+  /* Destaque de termos-chave (.term-hl) */
+  --hl-bg: rgba(232, 200, 114, 0.35);
+  --hl-border: #D4AF4A;
+
+  /* Fontes */
+  --font-title: 'Fredoka', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+}
+
+/* ==========================================================================
+   RESET E CONFIGURAÇÕES GERAIS
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--text-main);
+  line-height: 1.65;
+  /* Combinação do fundo creme (#FAF6EE) com pontilhado lavanda (#DACADD / #EDE8ED) */
+  background-color: var(--bg-parchment);
+  background-image:
+    radial-gradient(var(--dot-lavender) 1.45px, transparent 1.45px),
+    linear-gradient(180deg, rgba(237, 232, 237, 0.55) 0%, rgba(250, 246, 238, 0.85) 100%);
+  background-size: 22px 22px, 100% 100%;
+  background-position: 0 0, 0 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2.75rem 1.25rem 2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==========================================================================
+   CABEÇALHO
+   ========================================================================== */
+.site-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.stationery-badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--enem-text);
+  background-color: var(--enem-bg);
+  border: 1.5px solid var(--enem-accent-soft);
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.main-title {
+  font-family: var(--font-title);
+  font-size: clamp(2.15rem, 5vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--concurso-bg);
+  text-shadow: 0 2px 0 rgba(218, 202, 221, 0.7);
+}
+
+.title-divider {
+  width: 96px;
+  height: 5px;
+  margin: 0.65rem auto 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--enem-border), var(--rfb-gold), var(--bcb-blue));
+}
+
+/* ==========================================================================
+   BLOCO INTRODUTÓRIO
+   ========================================================================== */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.intro-card {
+  max-width: 780px;
+  margin: 0 auto;
+  background-color: var(--card-surface);
+  border: 1.5px solid #EAE0D5;
+  border-radius: 22px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 10px 28px rgba(78, 54, 41, 0.06);
+  text-align: center;
+}
+
+.intro-card p {
+  font-size: 1.03rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.intro-card p + p {
+  margin-top: 1rem;
+}
+
+/* Destaque padrão para conceitos e termos principais */
+.term-hl {
+  background-color: var(--hl-bg);
+  border-bottom: 2px solid var(--hl-border);
+  padding: 0.05rem 0.3rem;
+  border-radius: 4px;
+  font-weight: 800;
+}
+
+/* ==========================================================================
+   GRADE E BOTÕES DE SELEÇÃO DOS CADERNOS
+   ========================================================================== */
+.notebooks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.35rem;
+}
+
+.notebook-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-decoration: none;
+  border-radius: 24px;
+  padding: 1.75rem 1.5rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.notebook-card:hover,
+.notebook-card:focus-visible {
+  transform: translateY(-5px);
+}
+
+.card-tag {
+  align-self: flex-start;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.9rem;
+}
+
+.card-title {
+  font-family: var(--font-title);
+  font-size: 1.32rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 0.55rem;
+}
+
+.card-subtitle {
+  font-size: 0.92rem;
+  font-weight: 600;
+  opacity: 0.88;
+  margin-bottom: 1.35rem;
+}
+
+.card-action {
+  font-size: 0.88rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: auto;
+}
+
+/* --- Botão 1: ENEM / VESTIBULARES --- */
+.card-enem {
+  background-color: var(--enem-bg);
+  color: var(--enem-text);
+  border: 2.5px solid var(--enem-border);
+  box-shadow: 0 8px 20px rgba(123, 94, 167, 0.14);
+}
+
+.card-enem:hover,
+.card-enem:focus-visible {
+  background-color: var(--enem-bg-hover);
+  box-shadow: 0 14px 28px rgba(123, 94, 167, 0.24);
+}
+
+.card-enem .card-tag {
+  background-color: var(--enem-accent-soft);
+  color: var(--enem-text);
+}
+
+.card-enem .card-action {
+  color: var(--enem-border);
+}
+
+/* --- Botão 2: CONCURSO - RECEITA FEDERAL --- */
+.card-rfb {
+  background-color: var(--concurso-bg);
+  color: var(--concurso-text);
+  border: 2.5px solid var(--rfb-gold);
+  box-shadow: 0 8px 20px rgba(78, 54, 41, 0.18);
+}
+
+.card-rfb:hover,
+.card-rfb:focus-visible {
+  background-color: var(--concurso-bg-hover);
+  box-shadow: 0 14px 28px rgba(78, 54, 41, 0.28);
+}
+
+.card-rfb .card-tag {
+  background-color: rgba(232, 200, 114, 0.18);
+  color: var(--rfb-gold);
+  border: 1px solid rgba(232, 200, 114, 0.45);
+}
+
+.card-rfb .card-title,
+.card-rfb .card-action {
+  color: var(--rfb-gold);
+}
+
+/* --- Botão 3: CONCURSO - BANCO CENTRAL --- */
+.card-bcb {
+  background-color: var(--concurso-bg);
+  color: var(--concurso-text);
+  border: 2.5px solid var(--bcb-blue);
+  box-shadow: 0 8px 20px rgba(78, 54, 41, 0.18);
+}
+
+.card-bcb:hover,
+.card-bcb:focus-visible {
+  background-color: var(--concurso-bg-hover);
+  box-shadow: 0 14px 28px rgba(78, 54, 41, 0.28);
+}
+
+.card-bcb .card-tag {
+  background-color: rgba(201, 216, 232, 0.18);
+  color: var(--bcb-blue);
+  border: 1px solid rgba(201, 216, 232, 0.45);
+}
+
+.card-bcb .card-title,
+.card-bcb .card-action {
+  color: var(--bcb-blue);
+}
+
+/* --- Botão 4: CONCURSO - CRP-RJ --- */
+.card-crp {
+  background-color: var(--concurso-bg);
+  color: var(--concurso-text);
+  border: 2.5px solid var(--crp-mint);
+  box-shadow: 0 8px 20px rgba(78, 54, 41, 0.18);
+}
+
+.card-crp:hover,
+.card-crp:focus-visible {
+  background-color: var(--concurso-bg-hover);
+  box-shadow: 0 14px 28px rgba(78, 54, 41, 0.28);
+}
+
+.card-crp .card-tag {
+  background-color: rgba(203, 229, 216, 0.18);
+  color: var(--crp-mint);
+  border: 1px solid rgba(203, 229, 216, 0.45);
+}
+
+.card-crp .card-title,
+.card-crp .card-action {
+  color: var(--crp-mint);
+}
+
+/* ==========================================================================
+   CAIXA DE AVISO / NOTA FINAL
+   ========================================================================== */
+.notice-box {
+  max-width: 780px;
+  margin: 0 auto;
+  background-color: rgba(237, 232, 237, 0.55);
+  border: 2px dashed var(--enem-accent-soft);
+  border-radius: 18px;
+  padding: 1.25rem 1.75rem;
+  text-align: center;
+}
+
+.notice-box p {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   RODAPÉ DISCRETO
+   ========================================================================== */
+.site-footer {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(218, 202, 221, 0.7);
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.site-footer a {
+  color: var(--enem-border);
+  font-weight: 800;
+  text-decoration: none;
+  border-bottom: 1.5px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: var(--enem-text);
+  border-bottom-color: var(--enem-border);
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE (SEM CARTÕES ISOLADOS NO GRID)
+   ========================================================================== */
+@media (max-width: 860px) {
+  .notebooks-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .intro-card {
+    padding: 1.4rem 1.35rem;
+  }
+
+  .notice-box {
+    padding: 1.1rem 1.25rem;
+  }
+}
