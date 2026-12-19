@@ -38,6 +38,7 @@ STUDY_DATA.push({
           {
             title: "3. Como Decifrar Nomes Químicos por Extenso",
             tone: "tone-amber",
+            fullWidth: true,
             items: [
               "<strong>Divisão da nomenclatura:</strong> Separe mentalmente a <span class=\"term-hl\">função/família química</span> (parte inicial) do elemento ou grupo que vem após a preposição <span class=\"term-hl\">de</span>.",
               "<strong>Família <span class=\"term-hl\">óxido</span>:</strong> Indica a presença de <span class=\"term-hl\">oxigênio (O)</span> combinado a outro elemento. Exemplo: <span class=\"term-hl\">óxido de cálcio (CaO)</span> reúne <span class=\"term-hl\">cálcio</span> e <span class=\"term-hl\">oxigênio</span>.",
