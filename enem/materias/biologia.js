@@ -188,7 +188,35 @@
             distractors: ["sódio", "cálcio", "potássio"],
             explanation: "CHONPS corresponde a Carbono, Hidrogênio, Oxigênio, Nitrogênio (N), Fósforo (P) e Enxofre (S).",
             lesson: "A sigla <span class='term-hl'>CHONPS</span> reúne os seis principais elementos não metálicos da matéria viva: C (carbono), H (hidrogênio), O (oxigênio), <span class='term-hl'>N (nitrogênio)</span>, <span class='term-hl'>P (fósforo)</span> e S (enxofre)."
-          }
+          },
+          {
+            vestibular: [
+        {
+          statement: "Durante uma aula de prática, um estudante testou três amostras aquosas: <strong> sacarose, cloreto de sódio e bicarbonato de sódio</strong>. Considerando o critério de classificação em bioquímica, qual justificativa explica corretamente por que o bicarbonato de sódio exige atenção quanto a sua classificação?",
+          options: [
+            "Por conter carbono, mas comportar-se como composto inorgânico em reações ácido-base.",
+            "Por não possuir ligações covalentes em sua estrutura molecular.",
+            "Por ser um polímero formado por aminoácidos e sais minerais",
+            "Por apresentar apenas ligações iônicas e não possuir carbono em sua composição.",
+            "Por ser um carboidrato simples que se dissolve em água, mas não é considerado orgânico."
+          ],
+          correctIndex: 0,
+          explanation: "Explicação: A presença de carbono não basta para definir função orgânica: carbonatos, bicarbonatos e óxidos simples são tratados como substâncias inorgânicas."
+        }
+      ]
+    },
+     {
+          statement: "Em um ecossistema aquático, a decomposição aeróbica de matéria orgânica libera gás carbônico e íons minerais que retornam ao meio. Esse processo evidencia que as substâncias inorgânicas:",
+          options: [
+            "Substituem totalmente os carboidratos na produção de ATP.",
+            "Participam do ciclo biogeoquímico sustentando a síntese orgânica.",
+            "São produzidas apenas por organismos heterotróficos.",
+            "Possuem maior densidade energética por grama que os lipídios.",
+            "Não sofrem ionização em soluções aquosas."
+          ],
+          correctIndex: 2,
+          explanation: "Explicação: A mineralização devolve nutrientes inorgânicos ao ambiente, permitindo que produtores refaçam moléculas orgânicas."
+        },
         ]
       },
       {

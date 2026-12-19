@@ -302,12 +302,14 @@ STUDY_DATA.push({
           distractors: ["Ricardo Antunes", "servidão digital", "cidadania mutilada"],
           explanation: "Jessé Souza aponta a escravidão como base estrutural que divide a sociedade e rebaixa trabalhadores manuais e de serviços."
         },
-        {
-          type: "Repertório: Florestan Fernandes",
-          template: "Segundo Florestan Fernandes, em 'A Integração do Negro na Sociedade de Classes', a abolição formal não rompeu com a ___, mantendo relações de trabalho autoritárias e ___.",
-          answers: ["mentalidade senhorial", "excludentes"],
-          distractors: ["autonomia digital", "igualitárias", "consciência crítica"],
-          explanation:
-             }
+          {
+        type: "Repertório: Florestan Fernandes",
+        template: "Segundo Florestan Fernandes, em 'A Integração do Negro na Sociedade de Classes', ...",
+        answers: ["mentalidade senhorial", "excludentes"],
+        distractors: ["autonomia digital", "igualitárias", "consciência crítica"],
+        explanation: "Florestan Fernandes analisa como a <span class='term-hl'>mentalidade senhorial</span> e estruturas <span class='term-hl'>excludentes</span> persistiram após a abolição."
+      }
+    ]
+  }
   ]
 });
