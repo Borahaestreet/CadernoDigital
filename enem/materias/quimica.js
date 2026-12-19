@@ -452,7 +452,131 @@ STUDY_DATA.push({
           template: "Para separar areia e sal de cozinha misturados, adiciona-se água para dissolver apenas o sal, etapa chamada de ___, e, em seguida, retém-se a areia no papel por meio de ___.",
           answers: ["dissolução fracionada", "filtração"],
           distractors: ["fusão fracionada", "centrifugação", "separação magnética"],
-          explanation: "A dissolução fracionada dissolve apenas o componente solúvel (sal), permitindo reter o insolúvel (areia) na filtração."
+          explanation: "A dissolução fracionada dissolve apenas o componente solúvel (sal), permitindo reter o insolúvel (areia) na filtração.",
+       vestibular: [
+  // ==================== FUVEST (3 QUESTÕES) ====================
+  {
+    exam: "Fuvest (modelo)",
+    statement: "Em um laboratório, três frascos sem rótulo contêm: (I) água destilada recém-fervida; (II) soro fisiológico comercial; (III) mistura de gelo fundente e água líquida em equilíbrio térmico a 0 °C, sob pressão de 1 atm. Considerando a classificação química dos sistemas, é correto afirmar que:",
+    options: [
+      "I e III são substâncias puras; II é mistura homogênea.",
+      "I é substância simples; II e III são misturas heterogêneas.",
+      "I, II e III são sistemas bifásicos de composição constante.",
+      "Apenas I é substância composta; II e III são substâncias puras.",
+      "I e II são misturas azeotrópicas; III é solução aquosa."
+    ],
+    correctIndex: 0,
+    explanation: "A água destilada (I) é <span class='term-hl'>substância composta</span> pura; o soro fisiológico (II) é <span class='term-hl'>mistura homogênea</span> (solução); e gelo com água a 0 °C (III) é sistema bifásico formado por uma única <span class='term-hl'>substância pura</span>."
+  },
+  {
+    exam: "Fuvest (modelo)",
+    statement: "Considere os sistemas representados por esferas: X contém apenas moléculas diatômicas formadas por átomos idênticos; Y contém moléculas formadas por dois elementos diferentes; Z contém uma mistura homogênea de dois gases nobres. Assinale a alternativa correta.",
+    options: [
+      "X e Y são substâncias simples; Z é mistura heterogênea.",
+      "X é substância simples; Y é substância composta; Z é mistura homogênea.",
+      "X é mistura gasosa; Y e Z são substâncias puras.",
+      "Apenas Z é sistema homogêneo; X e Y são coloides.",
+      "X e Z são substâncias puras; Y é mistura eutética."
+    ],
+    correctIndex: 1,
+    explanation: "Sistemas com um único tipo de molécula homonuclear correspondem a <span class='term-hl'>substância simples</span> (X); moléculas com elementos distintos formam <span class='term-hl'>substância composta</span> (Y); e gases nobres combinados constituem <span class='term-hl'>mistura homogênea</span> (Z)."
+  },
+  {
+    exam: "Fuvest (modelo)",
+    statement: "Uma amostra líquida incolor foi aquecida continuamente ao nível do mar. Durante a ebulição, a temperatura permaneceu constante em 78,4 °C, mas o líquido inicial havia sido obtido pela mistura de dois componentes voláteis em proporção específica que impede a separação por destilação simples. Esse comportamento caracteriza:",
+    options: [
+      "uma substância simples com ponto de fusão variável.",
+      "uma mistura eutética de comportamento térmico constante.",
+      "uma mistura azeotrópica de ponto de ebulição constante.",
+      "um coloide estabilizado por emulsificante.",
+      "uma suspensão aquosa decantável."
+    ],
+    correctIndex: 2,
+    explanation: "A <span class='term-hl'>mistura azeotrópica</span> apresenta temperatura constante durante a ebulição, simulando <span class='term-hl'>substância pura</span> nesse patamar, embora continue sendo mistura."
+  },
+
+  // ==================== ENEM (3 QUESTÕES) ====================
+  {
+    exam: "ENEM (modelo)",
+    statement: "Durante o controle de qualidade de um biocombustível, um técnico analisa três amostras: etanol anidro, gasolina comum (com aditivos e frações de hidrocarbonetos) e água deionizada. Sob o ponto de vista da composição química, a diferença fundamental entre a água deionizada e a gasolina comum é que a primeira:",
+    options: [
+      "apresenta densidade menor que a de qualquer hidrocarboneto.",
+      "é formada por um único componente químico definido, enquanto a gasolina é mistura.",
+      "não sofre mudanças de estado físico sob variação de pressão.",
+      "é uma mistura heterogênea de sais minerais dissolvidos.",
+      "possui faixa de ebulição mais ampla que o petróleo bruto."
+    ],
+    correctIndex: 1,
+    explanation: "A água deionizada comporta-se como <span class='term-hl'>substância pura</span> (composição fixa), ao passo que a gasolina é <span class='term-hl'>mistura homogênea</span> de vários compostos com faixas de destilação."
+  },
+  {
+    exam: "ENEM (modelo)",
+    statement: "Em comunidades ribeirinhas, o tratamento doméstico da água costuma incluir repouso para sedimentação de partículas de barro, filtração em areia e adição de cloro. No contexto de classificação da matéria, a água turva coletada no rio caracteriza-se inicialmente como:",
+    options: [
+      "substância composta em fase única.",
+      "mistura homogênea saturada.",
+      "mistura heterogênea com fases visíveis ou dispersas.",
+      "liga metálica em meio aquoso.",
+      "substância simples allotrópica."
+    ],
+    correctIndex: 2,
+    explanation: "A presença de particulados insolúveis torna o sistema uma <span class='term-hl'>mistura heterogênea</span>, passível de separação mecânica por <span class='term-hl'>decantação</span> e <span class='term-hl'>filtração</span>."
+  },
+  {
+    exam: "ENEM (modelo)",
+    statement: "Um estudante observa que o leite integral, ao microscópio óptico, não parece uniforme como o soro fisiológico, mas também não separa espontaneamente em camadas nítidas em poucos minutos como óleo e água. Na química de materiais, o leite é classificado como:",
+    options: [
+      "substância pura de ponto de fusão tabelado.",
+      "mistura heterogênea do tipo dispersão coloidal.",
+      "solução verdadeira insaturada de um único soluto.",
+      "mistura gasosa dissolvida em solvente apolar.",
+      "composto iônico de retículo cristalino."
+    ],
+    correctIndex: 1,
+    explanation: "Sistemas com partículas dispersas de tamanho intermediário, como o leite, formam <span class='term-hl'>coloide</span> (um tipo de <span class='term-hl'>mistura heterogênea</span>), evidenciado pelo <span class='term-hl'>efeito Tyndall</span>."
+  },
+
+  // ==================== FGV (3 QUESTÕES) ====================
+  {
+    exam: "FGV (modelo)",
+    statement: "Assinale a opção que relaciona corretamente o sistema ao critério de pureza ou homogeneidade: (1) ar atmosférico filtrado e seco; (2) ozônio (O3); (3) granito.",
+    options: [
+      "1: substância composta; 2: mistura homogênea; 3: substância simples.",
+      "1: mistura homogênea; 2: substância simples; 3: mistura heterogênea.",
+      "1: mistura heterogênea; 2: mistura eutética; 3: substância composta.",
+      "1: substância pura; 2: solução; 3: mistura homogênea.",
+      "1: coloide; 2: mistura azeotrópica; 3: substância pura."
+    ],
+    correctIndex: 1,
+    explanation: "O ar filtrado e seco é <span class='term-hl'>mistura homogênea</span>; o <span class='term-hl'>O3</span> é <span class='term-hl'>substância simples</span>; e o granito, por apresentar minerais distintos a olho nu, é <span class='term-hl'>mistura heterogênea</span>."
+  },
+  {
+    exam: "FGV (modelo)",
+    statement: "Em relação às curvas de aquecimento à pressão constante, é correto afirmar que uma mistura eutética se distingue de uma substância pura comum porque:",
+    options: [
+      "mantém constante a temperatura de fusão, mas varia a temperatura de ebulição.",
+      "não apresenta patamar de mudança de fase em nenhuma temperatura.",
+      "apresenta ponto de fusão constante, mas não possui alotropia.",
+      "é formada exclusivamente por elementos metálicos em estado sólido.",
+      "possui densidade inferior à da fase gasosa correspondente."
+    ],
+    correctIndex: 0,
+    explanation: "A <span class='term-hl'>mistura eutética</span> tem <span class='term-hl'>fusão constante</span> (patamar horizontal), porém exibe variação de temperatura durante a ebulição, diferindo da <span class='term-hl'>substância pura</span>."
+  },
+  {
+    exam: "FGV (modelo)",
+    statement: "Considere as afirmações sobre substâncias e misturas: I. Todo sistema monofásico é necessariamente uma substância pura. II. A água mineral engarrafada é uma mistura. III. O oxigênio molecular (O2) e o gás ozônio (O3) são formas alotrópicas de um mesmo elemento. Está correto o que se afirma em:",
+    options: [
+      "I, apenas.",
+      "II, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "I, II e III."
+    ],
+    correctIndex: 3,
+    explanation: "Sistemas monofásicos podem ser soluções (como água com açúcar), logo I é falsa. II é verdadeira pela presença de íons dissolvidos, e III caracteriza <span class='term-hl'>alotropia</span> em <span class='term-hl'>substâncias simples</span>."
+         }
+      ] 
         }
       ]
     },
