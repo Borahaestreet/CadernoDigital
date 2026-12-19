@@ -217,6 +217,18 @@
           correctIndex: 2,
           explanation: "Explicação: A mineralização devolve nutrientes inorgânicos ao ambiente, permitindo que produtores refaçam moléculas orgânicas."
         },
+        {
+    statement: "Ao analisar o rótulo nutricional de um suplemento, um aluno identificou glicose, ácido ascórbico, fosfato de cálcio e água. Qual conjunto reúne apenas substâncias orgânicas desse rótulo?",
+    options: [
+      "Glicose e água.",
+      "Ácido ascórbico e fosfato de cálcio.",
+      "Glicose e ácido ascórbico.",
+      "Fosfato de cálcio e água.",
+      "Glicose, água e fosfato de cálcio."
+    ],
+    correctIndex: 2,
+    explanation: "<span class='term-hl'>Glicose</span> e <span class='term-hl'>ácido ascórbico</span> são orgânicos; <span class='term-hl'>água</span> e <span class='term-hl'>fosfato de cálcio</span> são inorgânicos."
+  },
         ]
       },
       {
