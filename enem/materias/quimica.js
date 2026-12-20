@@ -455,7 +455,6 @@ STUDY_DATA.push({
           distractors: ["fusão fracionada", "centrifugação", "separação magnética"],
           explanation: "A dissolução fracionada dissolve apenas o componente solúvel (sal), permitindo reter o insolúvel (areia) na filtração.",
        vestibular: [
-  // ==================== FUVEST (3 QUESTÕES) ====================
   {
         statement: "Em um laboratório, três frascos sem rótulo contêm: (I) água destilada recém-fervida; (II) soro fisiológico comercial; (III) mistura de gelo fundente e água líquida em equilíbrio térmico a 0 °C, sob pressão de 1 atm. Considerando a classificação química dos sistemas, é correto afirmar que:",
     options: [
@@ -492,8 +491,6 @@ STUDY_DATA.push({
     correctIndex: 2,
     explanation: "A <span class='term-hl'>mistura azeotrópica</span> apresenta temperatura constante durante a ebulição, simulando <span class='term-hl'>substância pura</span> nesse patamar, embora continue sendo mistura."
   },
-
-  // ==================== ENEM (3 QUESTÕES) ====================
   {
         statement: "Durante o controle de qualidade de um biocombustível, um técnico analisa três amostras: etanol anidro, gasolina comum (com aditivos e frações de hidrocarbonetos) e água deionizada. Sob o ponto de vista da composição química, a diferença fundamental entre a água deionizada e a gasolina comum é que a primeira:",
     options: [
@@ -530,8 +527,6 @@ STUDY_DATA.push({
     correctIndex: 1,
     explanation: "Sistemas com partículas dispersas de tamanho intermediário, como o leite, formam <span class='term-hl'>coloide</span> (um tipo de <span class='term-hl'>mistura heterogênea</span>), evidenciado pelo <span class='term-hl'>efeito Tyndall</span>."
   },
-
-  // ==================== FGV (3 QUESTÕES) ====================
   {
         statement: "Assinale a opção que relaciona corretamente o sistema ao critério de pureza ou homogeneidade: (1) ar atmosférico filtrado e seco; (2) ozônio (O3); (3) granito.",
     options: [
@@ -693,7 +688,127 @@ STUDY_DATA.push({
           answers: ["Lavoisier", "Proust", "isóbaros"],
           distractors: ["Thomson", "Dalton", "isótopos"],
           explanation: "Lavoisier trata da conservação das massas, Proust das proporções definidas e isóbaros têm mesmo número de massa (A)."
+        },
+        {
+      id: "qui-atomo-modelos-distribuicao",
+      title: "Átomo: Leis Ponderais, Modelos, Quânticos e Distribuição",
+      mindmap: {
+        rootTitle: "Átomo e Eletrosfera",
+        rootSub: "Leis ponderais, modelos atômicos, semelhanças, números quânticos, distribuição de Pauling e magnetismo",
+        nodes: [
+          {
+            title: "1. Leis Ponderais e Teoria do Flogisto",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Origem histórica:</strong> Empédocles (4 elementos: terra, fogo, ar e água) e Demócrito (partículas indivisíveis). A <span class='term-hl'>teoria do flogisto</span> supunha um 'princípio do fogo' liberado na combustão, superada por Lavoisier.",
+              "<strong>Lei de Lavoisier (Conservação das Massas):</strong> 'Na natureza nada se perde, nada se cria, tudo se transforma.' A soma das massas dos reagentes é igual à soma das massas dos produtos (ex.: palha de aço enferrujando com <span class='term-hl'>O₂</span>).",
+              "<strong>Lei de Proust (Proporções Definidas):</strong> Substâncias compostas mantêm proporções fixas em massa. Se um reagente dobra, o outro e o produto acompanham na mesma proporção; o que sobra acima da proporção é o <span class='term-hl'>excesso</span>."
+            ]
+          },
+          {
+            title: "2. Modelos Atômicos e Modelo Atual",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Dalton (1808):</strong> esfera maciça e indivisível ('bola de bilhar'); reações são rearranjos de átomos.",
+              "<strong>Thomson (1897):</strong> raios catódicos revelaram o <span class='term-hl'>elétron</span> ('pudim de passas'), átomo neutro com carga negativa em massa positiva.",
+              "<strong>Rutherford (1911):</strong> partículas alfa em lâmina de ouro mostraram <span class='term-hl'>núcleo</span> denso e positivo com eletrosfera ao redor.",
+              "<strong>Bohr (1913):</strong> órbitas estacionárias (camadas <span class='term-hl'>K, L, M, N, O, P, Q</span>); saltos quânticos absorvem ou emitem fótons (<span class='term-hl'>E = h · f</span>), base de incandescência, fluorescência e bioluminescência.",
+              "<strong>Modelo atual:</strong> Sommerfeld, De Broglie, Heisenberg e Schrödinger (orbitais probabilísticos)."
+            ]
+          },
+          {
+            title: "3. Semelhanças Atômicas, Cargas e Massas",
+            tone: "tone-indigo",
+            items: [
+              "<strong>Identidade:</strong> <span class='term-hl'>Z</span> (prótons) define o elemento; <span class='term-hl'>A = P + N</span>. Átomo neutro: p = e; cátion perde e⁻ (+); ânion ganha e⁻ (-).",
+              "<strong>Relações:</strong> <span class='term-hl'>Isótopos</span> (mesmo Z), <span class='term-hl'>Isóbaros</span> (mesmo A), <span class='term-hl'>Isótonos</span> (mesmo N) e <span class='term-hl'>Isoeletrônicos</span> (mesmo nº de e⁻).",
+              "<strong>Partículas:</strong> próton (+1,6·10⁻¹⁹ C, massa rel. 1), nêutron (0, massa rel. 1), elétron (-1,6·10⁻¹⁹ C, massa rel. 1/1840)."
+            ]
+          },
+          {
+            title: "4. Números Quânticos e Distribuição Eletrônica",
+            tone: "tone-amber",
+            fullWidth: true,
+            items: [
+              "<strong>Quânticos:</strong> <span class='term-hl'>n</span> (camada, máx. 2n²), <span class='term-hl'>l</span> (subnível: s=0, p=1, d=2, f=3), <span class='term-hl'>m</span> (orbital), <span class='term-hl'>s</span> (spin: +1/2 ou -1/2).",
+              "<strong>Regras:</strong> <span class='term-hl'>Pauli</span> (spins opostos no mesmo orbital), <span class='term-hl'>Hund</span> (preenche um por orbital antes de emparelhar) e <span class='term-hl'>Pauling</span> (ordem crescente de energia, desempate pelo maior n).",
+              "<strong>Íons e exceções:</strong> em cátions, retire elétrons da <strong>camada mais externa</strong> (ex.: Fe³⁺). Subníveis semipreenchidos ou cheios dão estabilidade extra (ex.: <span class='term-hl'>₂₄Cr</span> e <span class='term-hl'>₂₉Cu</span>).",
+              "<strong>Magnetismo:</strong> <span class='term-hl'>diamagnético</span> (todos emparelhados) vs. <span class='term-hl'>paramagnético</span> (ao menos 1 desemparelhado; se muito intenso, ferromagnetismo)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "Na reação N₂ + 3 H₂ → 2 NH₃, se 28 g de N₂ reagem com 6 g de H₂ formando 34 g de NH₃, qual massa de NH₃ se forma a partir de 56 g de N₂ e 12 g de H₂?",
+          answer: "68 g de NH₃, sem excesso.",
+          steps: "A proporção dobrou em ambos os reagentes (28 → 56 e 6 → 12), logo a massa do produto também dobra: 34 · 2 = 68 g."
+        },
+        {
+          question: "Qual é a distribuição eletrônica do cátion Fe³⁺ (Z = 26)?",
+          answer: "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵.",
+          steps: "No átomo neutro (₂₆Fe), termina em 4s² 3d⁶. Para formar Fe³⁺, removem-se 3 elétrons da camada mais externa (2 do 4s e 1 do 3d), restando 3d⁵ (subnível semipreenchido)."
         }
+      ],
+      flashcards: [
+        {
+          front: "Por que o ferro perde primeiro os elétrons de 4s ao formar Fe³⁺?",
+          highlight: "Camada mais externa (n = 4)",
+          explanation: "Na ionização de cátions, a remoção ocorre na camada de maior número quântico principal, não na última preenchida pelo diagrama."
+        },
+        {
+          front: "Qual a diferença entre substância diamagnética e paramagnética?",
+          highlight: "Presença de elétrons desemparelhados",
+          explanation: "Sem elétrons desemparelhados é diamagnética; com pelo menos um desemparelhado é paramagnética."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Leis Ponderais",
+          template: "A conservação das massas em reações fechadas é a Lei de ___, enquanto a proporção fixa em massa é a Lei de ___.",
+          answers: ["Lavoisier", "Proust"],
+          distractors: ["Dalton", "Bohr", "Hund"],
+          explanation: "Lavoisier trata da soma das massas; Proust trata da proporção constante entre participantes."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "Um metal representativo, sólido à temperatura ambiente e abundante na crosta terrestre, apresenta subnível mais energético 3p. Considerando os dados Z = 6 (C), Z = 13 (Al), Z = 11 (Na) e Z = 26 (Fe), esse elemento é:",
+          options: [
+            "C.",
+            "Al.",
+            "Na.",
+            "Fe."
+          ],
+          correctIndex: 1,
+          explanation: "A distribuição de <span class='term-hl'>Al (Z = 13)</span> é 1s² 2s² 2p⁶ 3s² 3p¹, encerrando no subnível <span class='term-hl'>3p</span>."
+        },
+        {
+          statement: "Em uma espécie isoeletrônica ao Neônio (10 elétrons), o íon ²⁴Mg²⁺ apresenta quantos prótons, nêutrons e elétrons, respectivamente?",
+          options: [
+            "12, 12 e 10.",
+            "10, 12 e 12.",
+            "12, 10 e 12.",
+            "14, 12 e 10.",
+            "12, 12 e 12."
+          ],
+          correctIndex: 0,
+          explanation: "Para <span class='term-hl'>²⁴Mg²⁺</span>, Z = 12 prótons, N = 24 - 12 = 12 nêutrons e e⁻ = 12 - 2 = 10 elétrons."
+        },
+        {
+          statement: "Ao comparar o comportamento magnético de espécies com base na distribuição eletrônica, o critério que distingue uma espécie diamagnética de uma paramagnética é:",
+          options: [
+            "o número de prótons no núcleo ser par ou ímpar.",
+            "a ausência ou presença de elétrons desemparelhados nos orbitais.",
+            "a massa atômica ser superior à do carbono-12.",
+            "a presença de subnível f completo na camada de valência.",
+            "a carga total do íon ser negativa."
+          ],
+          correctIndex: 1,
+          explanation: "Espécies <span class='term-hl'>paramagnéticas</span> possuem ao menos um elétron desemparelhado; as <span class='term-hl'>diamagnéticas</span> têm todos emparelhados."
+        }
+      ]
+    }
       ]
     }
   ]

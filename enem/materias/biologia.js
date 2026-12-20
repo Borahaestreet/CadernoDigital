@@ -1487,7 +1487,7 @@ STUDY_DATA.push({
     },
     {
       id: "bio-acidos-nucleicos-basico",
-      title: "Ácidos Nucleicos: Estrutura do DNA e do RNA",
+      title: "Ácidos Nucleicos - parte 1",
       mindmap: {
         rootTitle: "Ácidos Nucleicos (DNA e RNA)",
         rootSub: "Nucleotídeos, pentoses, bases nitrogenadas, regra de Chargaff e diferenças estruturais entre DNA e RNA",
@@ -1625,7 +1625,7 @@ STUDY_DATA.push({
     },
     {
       id: "bio-dogma-central-sintese",
-      title: "Replicação, Transcrição e Tradução (Síntese Proteica)",
+      title: "Ácidos Nucleicos - parte 2 (síntese proteica)",
       mindmap: {
         rootTitle: "Fluxo da Informação Genética",
         rootSub: "Replicação semiconservativa do DNA, transcrição e splicing do RNA, código genético e tradução nos ribossomos",
@@ -1766,6 +1766,347 @@ STUDY_DATA.push({
           ],
           correctIndex: 0,
           explanation: "Na <span class='term-hl'>tradução</span>, o <span class='term-hl'>RNAt</span> reconhece o <span class='term-hl'>códon</span> do RNAm por meio do <span class='term-hl'>anticódon</span> e entrega o aminoácido correspondente."
+        },
+        {
+          id: "bio-transcricao-rna-regulacao",
+          title: "Transcrição, Splicing, Operons, Tipos de RNA e Retrovírus",
+          mindmap: {
+            rootTitle: "Ácidos Nucleicos II: Transcrição e RNA",
+            rootSub: "Conceito de gene, DNA não codificante, splicing alternativo, operons, RNAs e transcrição reversa",
+            nodes: [
+              {
+                title: "1. Gene, Promotor e DNA Não Codificante",
+                tone: "tone-lilac",
+                items: [
+                  "<strong>Evolução do conceito:</strong> De Mendel e Morgan (cromossomos) a Griffith (DNA transformante) e Beadle e Tatum ('1 gene, 1 enzima' → '1 gene, 1 peptídio'), hoje revisto por regulação e edição.",
+                  "<strong>Unidade de transcrição:</strong> Segmento de DNA delimitado por <span class='term-hl'>região promotora</span> (onde a RNA polimerase se liga) e sequência de término; apenas uma fita serve de molde.",
+                  "<strong>DNA não codificante (~98,5% no humano):</strong> Inclui <span class='term-hl'>íntrons</span> e regiões intergênicas/hipervariáveis (pseudogenes e vestígios virais), usadas em testes de identificação genética."
+                ]
+              },
+              {
+                title: "2. Splicing, Splicing Alternativo e Silenciamento",
+                tone: "tone-emerald",
+                items: [
+                  "<strong>Splicing:</strong> O <span class='term-hl'>espliciossomo</span> (proteínas + snRNA) remove íntrons do pré-RNAm e emenda éxons antes da tradução (ex.: gene da distrofina).",
+                  "<strong>Splicing alternativo:</strong> Combinações distintas de éxons de um mesmo pré-RNAm geram múltiplas proteínas, explicando a alta complexidade com cerca de 25 mil genes.",
+                  "<strong>MicroRNA:</strong> Pareia com trechos de RNAm formando fita dupla e promove <span class='term-hl'>silenciamento gênico</span>."
+                ]
+              },
+              {
+                title: "3. Procariontes (Operon) vs. Eucariontes",
+                tone: "tone-indigo",
+                fullWidth: true,
+                table: [
+                  ["Critério", "Procariontes", "Eucariontes"],
+                  ["<strong>Organização</strong>", "Genes justapostos em <span class='term-hl'>operon</span> (ex.: operon lac), sem íntrons e com colinearidade.", "Genes interrompidos por <span class='term-hl'>íntrons</span>, separados por regiões não codificantes."],
+                  ["<strong>RNAm</strong>", "<span class='term-hl'>Policistrônico</span> (vários peptídios a partir de um transcrito).", "<span class='term-hl'>Monocistrônico</span> (em geral um peptídio após splicing)."],
+                  ["<strong>Regulação (lac)</strong>", "Gene regulador, promotor, operador e indutor (lactose inativa o repressor).", "Controle em múltiplas etapas, cromatina, splicing e hormônios."]
+                ]
+              },
+              {
+                title: "4. RNAs, Vírus e Transcrição Reversa",
+                tone: "tone-amber",
+                fullWidth: true,
+                items: [
+                  "<strong>Tipos de RNA:</strong> <span class='term-hl'>RNAr</span> (~80%, ribossomos e atividade de ribozima), <span class='term-hl'>RNAm</span> (códons, polirribossomos) e <span class='term-hl'>RNAt</span> ('folha de trevo', anticódon e extremidade CCA ligada por aminoacil-RNAt sintetase).",
+                  "<strong>Exceções virais a Chargaff:</strong> Em fita simples, A ≠ T/U e G ≠ C não são obrigatórios; em RNA fita dupla, A = U e G = C.",
+                  "<strong>Transcrição reversa:</strong> Retrovírus (como o HIV) usam <span class='term-hl'>transcriptase reversa</span> para gerar DNA a partir de RNA; antirretrovirais (como AZT) inibem essa enzima."
+                ]
+              }
+            ]
+          },
+          practice: [
+            {
+              question: "(Estilo ENEM) Em células eucarióticas, o gene da distrofina possui cerca de 2 milhões de nucleotídeos, mas o RNAm maduro tem cerca de 14 mil. Além disso, o genoma humano reúne aproximadamente 25 mil genes e mais de 100 mil proteínas. O processo que explica a retirada de trechos não codificantes e a ampliação do repertório proteico é:",
+              answer: "o splicing e o splicing alternativo.",
+              steps: "O pré-RNAm transcreve íntrons e éxons; o espliciossomo remove íntrons (splicing) e diferentes combinações de éxons (splicing alternativo) produzem proteínas variadas."
+            }
+          ],
+          flashcards: [
+            {
+              front: "Qual é a diferença entre RNAm policistrônico e monocistrônico?",
+              highlight: "Policistrônico = vários genes/peptídios (procariontes); Monocistrônico = em geral um peptídio (eucariontes)",
+              explanation: "Em bactérias, operons como o da lactose são transcritos em um único RNAm com múltiplos sítios de tradução."
+            },
+            {
+              front: "Como atuam os inibidores da transcriptase reversa no tratamento do HIV?",
+              highlight: "Bloqueiam a síntese de DNA a partir do RNA viral",
+              explanation: "Não eliminam o vírus já integrado, mas reduzem a replicação e retardam a imunodepressão."
+            }
+          ],
+          fillblanks: [
+            {
+              type: "Regulação Gênica",
+              template: "No <span class='term-hl'>operon da lactose</span>, a ligação da lactose ao repressor o inativa, liberando a ___ para transcrever os genes estruturais.",
+              answers: ["RNA polimerase"],
+              distractors: ["transcriptase reversa", "DNA ligase", "espliciossomo"],
+              explanation: "Sem repressor bloqueando o operador, a RNA polimerase avança pelo operon."
+            }
+          ],
+          vestibular: [
+            {
+              statement: "Em uma análise laboratorial do genoma de um vírus, verificou-se que os percentuais de bases nitrogenadas não obedeciam às igualdades A = T e C = G, enquanto outro vírus de RNA apresentava fita dupla com pareamento complementar. Considerando as exceções virais ao fluxo gênico e às regras de pareamento, é correto afirmar que:",
+              options: [
+                "todo vírus de fita simples segue obrigatoriamente a paridade de Chargaff.",
+                "a ausência de paridade em fita simples é compatível com genoma viral monocatenário, e retrovírus como o HIV utilizam transcriptase reversa para sintetizar DNA a partir de RNA.",
+                "a enzima transcriptase reversa atua exclusivamente na remoção de íntrons em bactérias.",
+                "o RNAm policistrônico é a regra em células somáticas humanas.",
+                "o microRNA aumenta a tradução ao impedir o pareamento com o RNAm."
+              ],
+              correctIndex: 1,
+              explanation: "Vírus monocatenários podem não seguir <span class='term-hl'>Chargaff</span>, e retrovírus dependem da <span class='term-hl'>transcriptase reversa</span> para converter RNA em DNA."
+            },
+            {
+              statement: "No modelo do operon da lactose em Escherichia coli, na ausência de lactose no meio, a expressão das enzimas associadas ao metabolismo desse açúcar permanece bloqueada porque:",
+              options: [
+                "o splicing alternativo remove todos os éxons estruturais.",
+                "a proteína repressora liga-se ao operador, impedindo o avanço da RNA polimerase.",
+                "a ribozima do RNAr degrada o promotor bacteriano.",
+                "o RNAm policistrônico perde a extremidade CCA.",
+                "a transcrição reversa converte o operon em RNA de fita simples."
+              ],
+              correctIndex: 1,
+              explanation: "Sem o indutor (lactose), o repressor ativo bloqueia o <span class='term-hl'>operador</span>; com lactose, ele é inativado e a transcrição ocorre."
+            },
+            {
+              statement: "Durante a síntese proteica, o RNA transportador atua como adaptador molecular ao parear seu anticódon ao códon do RNAm e carregar o aminoácido correspondente na extremidade CCA. O erro na ação da aminoacil-RNAt sintetase comprometeria diretamente:",
+              options: [
+                "a abertura da dupla hélice pela helicase na fase S.",
+                "a correspondência correta entre códon e aminoácido, alterando a estrutura primária da proteína.",
+                "a formação da membrana nuclear após a mitose.",
+                "a conversão de glicose em amido no cloroplasto.",
+                "a regra de Chargaff no DNA mitocondrial."
+              ],
+              correctIndex: 1,
+              explanation: "A <span class='term-hl'>aminoacil-RNAt sintetase</span> garante que o <span class='term-hl'>RNAt</span> carregue o aminoácido certo para a cadeia polipeptídica."
+            },
+            {
+              id: "bio-eng-genetica-diagnostico",
+              title: "Engenharia Genética - parte 1",
+              mindmap: {
+                rootTitle: "Biotecnologia, Diagnóstico e Células-Tronco",
+                rootSub: "Foco ENEM: teste de paternidade, eletroforese em gel e células-tronco",
+                nodes: [
+                  {
+                    title: "1. Teste de Paternidade e Eletroforese (Alta Relevância ENEM)",
+                    tone: "tone-lilac",
+                    fullWidth: true,
+                    items: [
+                      "<strong>Base genética:</strong> Regiões de <span class='term-hl'>DNA hipervariável</span> (impressão digital de DNA / DNA fingerprint) são herdadas 50% do pai e 50% da mãe; testes de DNA não distinguem clones (como gêmeos univitelinos).",
+                      "<strong>Etapas do teste:</strong> 1) corte por <span class='term-hl'>enzimas de restrição</span>; 2) separação por <span class='term-hl'>eletroforese em gel</span>; 3) hibridização com sondas; 4) comparação de bandas.",
+                      "<strong>Leitura do gel:</strong> Toda banda da criança que não aparece na mãe precisa ter origem no pai biológico."
+                    ]
+                  },
+                  {
+                    title: "2. Células-Tronco (Alta Relevância ENEM)",
+                    tone: "tone-emerald",
+                    items: [
+                      "<strong>Definição:</strong> Células indiferenciadas capazes de se autorrenovar e diferenciar-se em outros tipos celulares, com alto potencial terapêutico e regenerativo."
+                    ]
+                  },
+                  {
+                    title: "3. Biotecnologia Geral e Clonagem",
+                    tone: "tone-indigo",
+                    items: [
+                      "<strong>Biotecnologia:</strong> Uso de organismos para obter produtos (fermentações, biofármacos e <span class='term-hl'>DNA recombinante</span>).",
+                      "<strong>Clonagem:</strong> Produção de cópias geneticamente idênticas, exigindo atenção a limites éticos e biológicos."
+                    ]
+                  }
+                ]
+              },
+              practice: [
+                {
+                  question: "(Estilo ENEM) Em um exame de paternidade por eletroforese em gel, comparam-se as bandas da criança, da mãe e de dois supostos pais. Qual regra orienta a confirmação do pai biológico?",
+                  answer: "As bandas da criança ausentes no perfil materno devem corresponder às bandas do pai biológico.",
+                  steps: "Como o filho herda metade do genoma de cada genitor, as marcas não maternas identificam o genitor paterno no gel."
+                }
+              ],
+              flashcards: [
+                {
+                  front: "Por que um teste de DNA não diferencia gêmeos univitelinos?",
+                  highlight: "Genoma 100% idêntico",
+                  explanation: "Clones compartilham a mesma sequência de bases, inclusive nas regiões hipervariáveis."
+                },
+                {
+                  front: "O que separa os fragmentos de DNA após o corte por enzimas de restrição no teste de paternidade?",
+                  highlight: "Eletroforese em gel",
+                  explanation: "A técnica organiza os fragmentos em bandas comparáveis entre mãe, criança e supostos pais."
+                }
+              ],
+              fillblanks: [
+                {
+                  type: "Diagnóstico Molecular",
+                  template: "No exame de paternidade, as bandas da criança que não ocorrem na mãe devem estar presentes no ___, analisadas após o corte por ___ e a separação por eletroforese.",
+                  answers: ["pai biológico", "enzimas de restrição"],
+                  distractors: ["ribossomo", "plasmídeo", "spliciossomo"],
+                  explanation: "A comparação de bandas após digestão e eletroforese permite atribuir a contribuição paterna."
+                }
+              ],
+              vestibular: [
+                {
+                  statement: "Em uma investigação forense e de paternidade, o perfil de bandas obtido por eletroforese em gel mostra que a criança apresenta seis faixas de DNA: três coincidem com o perfil materno e três não aparecem na mãe. Para confirmar a paternidade entre dois candidatos, é necessário que o suposto pai apresente:",
+                  options: [
+                    "apenas as três faixas já presentes na mãe.",
+                    "todas as três faixas da criança que não ocorrem na mãe.",
+                    "nenhuma faixa em comum com a criança, por mutação somática.",
+                    "exatamente o dobro de faixas do perfil materno.",
+                    "apenas DNA mitocondrial idêntico ao do zigoto."
+                  ],
+                  correctIndex: 1,
+                  explanation: "A herança biparental exige que as faixas da criança não atribuídas à mãe correspondam ao <span class='term-hl'>pai biológico</span>."
+                },
+                {
+                  statement: "Sobre o uso de células-tronco e testes de DNA na biomedicina, o destaque de relevância em provas de vestibular reside no fato de que:",
+                  options: [
+                    "células-tronco já são totalmente diferenciadas e incapazes de divisão.",
+                    "a eletroforese em gel diferencia gêmeos univitelinos com base no DNA hipervariável.",
+                    "as células-tronco combinam autorrenovação e potencial de diferenciação, enquanto o DNA hipervariável distingue indivíduos não clonais.",
+                    "o teste de paternidade dispensa enzimas de restrição e comparação de bandas.",
+                    "clones apresentam perfis eletroforéticos distintos em todas as células somáticas."
+                  ],
+                  correctIndex: 2,
+                  explanation: "<span class='term-hl'>Células-tronco</span> têm potencial de diferenciação, e o <span class='term-hl'>DNA hipervariável</span> identifica indivíduos, exceto clones."
+                },
+                {
+                  statement: "Em um laboratório de genética forense, o DNA de uma criança, da mãe e de três supostos pais (P1, P2 e P3) foi digerido por enzimas de restrição e submetido à eletroforese em gel. Observou-se que a criança possui cinco bandas: duas coincidem com as da mãe, e três não estão presentes no perfil materno. Entre os candidatos, P1 compartilha apenas uma dessas três bandas, P2 compartilha todas as três e P3 não compartilha nenhuma. Com base na herança do DNA hipervariável, é correto concluir que:",
+                  options: [
+                    "P1 é o pai biológico, pois possui menos bandas em comum com a criança.",
+                    "P2 é o pai biológico, pois todas as bandas paternas da criança estão presentes em seu perfil.",
+                    "P3 é o pai biológico, pois a ausência de bandas comuns indica mutação compensatória.",
+                    "nenhum dos três pode ser o pai, pois o exame de paternidade exige apenas DNA mitocondrial.",
+                    "a comparação de bandas é inválida porque enzimas de restrição alteram a sequência do zigoto."
+                  ],
+                  correctIndex: 1,
+                  explanation: "As bandas da criança que não vêm da mãe precisam estar no <span class=\"term-hl\">pai biológico</span> após a <span class=\"term-hl\">eletroforese em gel</span>."
+                },
+                {
+                  statement: "Pesquisadores avaliam o uso de células-tronco embrionárias e adultas em protocolos de regeneração tecidual. Sobre as características que justificam a relevância dessas células na medicina, afirma-se corretamente que:",
+                  options: [
+                    "elas já perderam a capacidade de divisão mitótica após a fecundação.",
+                    "elas mantêm indiferenciação relativa, podendo autorrenovar-se e diferenciar-se em células especializadas.",
+                    "elas possuem genoma diferente do restante do organismo por sofrerem transcrição reversa contínua.",
+                    "elas substituem a necessidade de compatibilidade imunológica em qualquer transplante.",
+                    "elas atuam apenas em organismos procariontes com plasmídeos."
+                  ],
+                  correctIndex: 1,
+                  explanation: "<span class=\"term-hl\">Células-tronco</span> reúnem autorrenovação e potencial de diferenciação, o que explica seu destaque em provas."
+                }
+              ]
+            },
+            {
+              id: "bio-eng-genetica-aplicacoes",
+              title: "Engenharia Genética 2: Terapia Gênica, Transgênicos e Edição",
+              mindmap: {
+                rootTitle: "DNA Recombinante, Terapia Gênica e Transgênicos",
+                rootSub: "Foco ENEM: terapia gênica, transgênicos e aplicações/riscos moleculares",
+                nodes: [
+                  {
+                    title: "1. Terapia Gênica (Alta Relevância ENEM)",
+                    tone: "tone-lilac",
+                    fullWidth: true,
+                    items: [
+                      "<strong>Conceito:</strong> Correção de defeitos genéticos pela inserção de genes funcionais, frequentemente mediada por vetores virais."
+                    ]
+                  },
+                  {
+                    title: "2. Transgênicos e OGM (Alta Relevância ENEM)",
+                    tone: "tone-emerald",
+                    fullWidth: true,
+                    items: [
+                      "<strong>OGM vs. Transgênico:</strong> Todo <span class='term-hl'>transgênico</span> é um OGM, mas carrega gene de outra espécie; na técnica do <span class='term-hl'>DNA recombinante</span>, enzimas de restrição cortam, DNA ligase une e vetores (como plasmídeos) transferem por transfecção.",
+                      "<strong>Usos e riscos:</strong> Produção de biofármacos (como insulina) e culturas resistentes; riscos incluem alergias, perda de biodiversidade e fluxo gênico para plantas silvestres."
+                    ]
+                  },
+                  {
+                    title: "3. CRISPR-Cas9, Vacinas de RNA e Bioética",
+                    tone: "tone-amber",
+                    items: [
+                      "<strong>CRISPR-Cas9 e vacinas de RNA:</strong> Edição direcionada do genoma e imunização baseada em instruções genéticas (e doping gênico como desvio ético).",
+                      "<strong>Bioética e PGH:</strong> Mapeamento genômico exige cautela contra discriminação genética e eugenia."
+                    ]
+                  }
+                ]
+              },
+              practice: [
+                {
+                  question: "(Estilo ENEM) Qual diferença conceitual separa um organismo geneticamente modificado (OGM) qualquer de um transgênico?",
+                  answer: "O transgênico incorpora material genético proveniente de outra espécie.",
+                  steps: "Enquanto OGM abrange qualquer alteração por engenharia genética, o transgênico envolve transferência interespecífica."
+                }
+              ],
+              flashcards: [
+                {
+                  front: "Qual é o objetivo central da terapia gênica?",
+                  highlight: "Corrigir defeitos genéticos por inserção de genes",
+                  explanation: "Costuma empregar vetores para entregar a cópia funcional do gene às células-alvo."
+                },
+                {
+                  front: "Cite dois riscos ambientais associados a lavouras transgênicas.",
+                  highlight: "Redução da biodiversidade e transferência de transgenes a plantas selvagens",
+                  explanation: "Além de possíveis reações alérgicas e necessidade de rotulagem/monitoramento."
+                }
+              ],
+              fillblanks: [
+                {
+                  type: "Engenharia Genética",
+                  template: "Na técnica do <span class='term-hl'>DNA recombinante</span>, as ___ cortam o DNA e a ___ liga o gene de interesse ao vetor.",
+                  answers: ["enzimas de restrição", "DNA ligase"],
+                  distractors: ["transcriptase reversa", "amilase", "helicase"],
+                  explanation: "Corte e colagem permitem montar vetores recombinantes para transfecção."
+                }
+              ],
+              vestibular: [
+                {
+                  statement: "A produção de insulina humana em bactérias e o cultivo de variedades agrícolas resistentes a pragas ilustram aplicações da engenharia genética. Em relação aos riscos associados aos transgênicos, destaca-se:",
+                  options: [
+                    "a impossibilidade total de cruzar plantas cultivadas com parentes silvestres.",
+                    "a ocorrência potencial de reações alérgicas, redução da biodiversidade e fluxo de transgenes para populações selvagens.",
+                    "a eliminação automática de qualquer necessidade de regulação ou rotulagem.",
+                    "a transformação de todo OGM em clone sem alteração de sequência.",
+                    "a substituição definitiva da imunidade adaptativa por anticorpos sintéticos."
+                  ],
+                  correctIndex: 1,
+                  explanation: "Entre os riscos listados na engenharia genética estão alergias, perda de biodiversidade e transferência de <span class='term-hl'>transgenes</span>."
+                },
+                {
+                  statement: "Em estratégias de terapia gênica voltadas a doenças hereditárias monogênicas, a intervenção busca:",
+                  options: [
+                    "remover todas as mitocôndrias do tecido muscular.",
+                    "inserir um gene funcional para compensar ou corrigir um defeito genético.",
+                    "converter o RNA ribossômico em plasmídeo bacteriano.",
+                    "bloquear a síntese de proteínas em células saudáveis.",
+                    "anular a transcrição em todos os cromossomos."
+                  ],
+                  correctIndex: 1,
+                  explanation: "A <span class='term-hl'>terapia gênica</span> visa restaurar função por meio da introdução de material genético adequado."
+                },
+                {
+                  statement: "Uma empresa de biotecnologia inseriu o gene humano da insulina em plasmídeos bacterianos utilizando enzimas de restrição e DNA ligase, criando biofábricas capazes de produzir o hormônio em larga escala. Em paralelo, cultivares transgênicos receberam genes de resistência a herbicidas. Uma consequência ambiental associada ao cultivo extensivo desses transgênicos é:",
+                  options: [
+                    "a eliminação completa de qualquer fluxo gênico entre plantas cultivadas e silvestres.",
+                    "a possibilidade de transferência de transgenes para espécies aparentadas e redução da biodiversidade.",
+                    "a conversão de bactérias em organismos multicelulares eucarióticos.",
+                    "a perda da universalidade do código genético nas células receptoras.",
+                    "a impossibilidade de identificar o produto por testes moleculares."
+                  ],
+                  correctIndex: 1,
+                  explanation: "A técnica do <span class=\"term-hl\">DNA recombinante</span> usa enzimas de restrição e <span class=\"term-hl\">DNA ligase</span>, mas o uso de <span class=\"term-hl\">transgênicos</span> envolve riscos como redução da biodiversidade e fluxo gênico[cite: 62, 63]."
+                },
+                {
+                  statement: "Em debates contemporâneos sobre bioética e manipulação do genoma, o uso de vetores virais para entregar cópias funcionais de um gene em pacientes com doenças hereditárias corresponde à terapia gênica. Já a introdução de genes com o objetivo de ampliar artificialmente o desempenho atlético caracteriza:",
+                  options: [
+                    "o splicing alternativo em células somáticas.",
+                    "o doping gênico, prática condenada do ponto de vista ético e esportivo.",
+                    "a transcrição reversa natural em linfócitos saudáveis.",
+                    "a formação de híbridos de Chargaff sem nucleotídeos.",
+                    "a clonagem reprodutiva por meiose."
+                  ],
+                  correctIndex: 1,
+                  explanation: "Enquanto a <span class=\"term-hl\">terapia gênica</span> busca corrigir defeitos, o <span class=\"term-hl\">doping gênico</span> visa elevar desempenho de forma artificial[cite: 63]."
+                }
+              ]
+            }
+          ]
         }
       ]
     }

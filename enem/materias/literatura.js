@@ -170,7 +170,251 @@ STUDY_DATA.push({
           answers: ["conotação", "final"],
           distractors: ["denotação", "título técnico", "índice"],
           explanation: "O desfecho ('Me ajuda a olhar!') condensa o sentido simbólico e conotativo de toda a narrativa."
+        },
+        {
+      id: "lit-generos-narrativos",
+      title: "Gêneros Narrativos: Novela, Fábula, Conto de Fadas e Biográficos",
+      mindmap: {
+        rootTitle: "Gêneros Narrativos",
+        rootSub: "Características de novela, fábula, conto de fadas, autobiografia, biografia e carta",
+        nodes: [
+          {
+            title: "1. Novela",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Posição literária:</strong> Situa-se entre o <span class='term-hl'>romance</span> (mais longo e complexo) e o <span class='term-hl'>conto</span> (mais curto e concentrado).",
+              "<strong>Estrutura:</strong> Diversos capítulos que incentivam a curiosidade, <span class='term-hl'>enredo linear</span>, linguagem objetiva, tempo cronológico aliado ao espaço e número reduzido de personagens (ex.: <em>O Alienista</em>, de Machado de Assis)."
+            ]
+          },
+          {
+            title: "2. Fábula",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Narrativa alegórica:</strong> História curta que costuma personificar animais para retratar atitudes humanas (ex.: <em>A raposa e as uvas</em>, de Esopo).",
+              "<strong>Ensinamento:</strong> Sempre encerra com uma <span class='term-hl'>moral da história</span> explícita ou implícita."
+            ]
+          },
+          {
+            title: "3. Conto de Fadas e Outros Gêneros",
+            tone: "tone-amber",
+            fullWidth: true,
+            items: [
+              "<strong>Conto de fadas:</strong> Personagens fantásticas (fadas, bruxas, monstros), <span class='term-hl'>conflitos existenciais</span> (realização pessoal), enfrentamento de obstáculos e <span class='term-hl'>final feliz</span>.",
+              "<strong>Memória e correspondência:</strong> <span class='term-hl'>Autobiografia</span> (narrativa da própria vida em 1ª pessoa), <span class='term-hl'>biografia</span> (vida de outra pessoa escrita por um terceiro) e <span class='term-hl'>carta/epístola</span> (comunicação escrita direta)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Em uma narrativa curta, animais agem e falam como seres humanos, culminando na frase 'É fácil desdenhar daquilo que não se alcança'. Qual gênero literário está representado?",
+          answer: "Fábula.",
+          steps: "A personificação de animais unida a uma lição final (moral da história) caracteriza a fábula."
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a principal característica estrutural da novela em comparação ao romance e ao conto?",
+          highlight: "Extensão intermediária, capítulos que incentivam a curiosidade e enredo linear",
+          explanation: "Na novela, o tempo costuma ser cronológico e o número de personagens é mais reduzido que no romance."
+        },
+        {
+          front: "O que diferencia uma autobiografia de uma biografia?",
+          highlight: "Na autobiografia, o autor narra a própria vida; na biografia, um terceiro narra a vida de alguém",
+          explanation: "Ambas pertencem ao campo dos relatos de memória e não ficção."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Gêneros Narrativos",
+          template: "A ___ costuma usar animais personificados para transmitir uma ___ da história, enquanto o ___ envolve seres fantásticos e geralmente termina com um final feliz.",
+          answers: ["fábula", "moral", "conto de fadas"],
+          distractors: ["novela", "biografia", "crônica"],
+          explanation: "A fábula foca no ensinamento moral; o conto de fadas articula fantasia, obstáculos e realização pessoal."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "No texto 'A raposa e as uvas', de Esopo, a personagem desiste de alcançar os frutos e afirma que eles estariam azedos. O gênero literário desse texto caracteriza-se principalmente por:",
+          options: [
+            "apresentar enredo longo com múltiplos núcleos simultâneos.",
+            "utilizar personagens animais personificados para conduzir a uma moral da história.",
+            "narrar em primeira pessoa a trajetória real do autor.",
+            "exigir a presença obrigatória de fadas e bruxas.",
+            "substituir a prosa pela métrica épica clássica."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>fábula</span> emprega alegoria com animais para ilustrar comportamentos humanos e encerrar com uma <span class='term-hl'>moral</span>."
+        },
+        {
+          statement: "Em relação à organização estrutural da novela literária, é correto afirmar que ela:",
+          options: [
+            "possui apenas um parágrafo e não admite divisão em capítulos.",
+            "situa-se entre o romance e o conto, com enredo linear e capítulos que estimulam a curiosidade.",
+            "dispensa qualquer relação entre tempo cronológico e espaço.",
+            "é sempre escrita em forma de carta direcionada ao leitor.",
+            "reúne necessariamente centenas de personagens principais."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>novela</span> ocupa posição intermediária entre o conto e o romance, mantendo <span class='term-hl'>enredo linear</span> e linguagem objetiva."
+        },
+        {
+          statement: "Os contos de fadas tradicionais preservam uma estrutura recorrente que combina:",
+          options: [
+            "personagens fantásticos, enfrentamento de obstáculos, conflitos existenciais e final feliz.",
+            "relatos históricos documentados sem elementos imaginários.",
+            "ausência total de conflito entre bem e mal.",
+            "uso exclusivo de linguagem técnica e científica.",
+            "foco restrito na crítica política contemporânea."
+          ],
+          correctIndex: 0,
+          explanation: "O <span class='term-hl'>conto de fadas</span> une o maravilhoso (fadas, bruxas, monstros) à superação de desafios e ao <span class='term-hl'>final feliz</span>."
+        },
+        {
+          statement: "Obras como 'Rita Lee: uma autobiografia' e 'Leonardo da Vinci', de Walter Isaacson, ilustram respectivamente:",
+          options: [
+            "fábula e conto de fadas.",
+            "autobiografia e biografia.",
+            "novela e epopeia.",
+            "drama e sátira.",
+            "carta e soneto."
+          ],
+          correctIndex: 1,
+          explanation: "Na <span class='term-hl'>autobiografia</span>, a própria pessoa conta sua trajetória; na <span class='term-hl'>biografia</span>, outro autor investiga e narra a vida do biografado."
+        },
+        {
+          statement: "A novela 'O Alienista', de Machado de Assis, aproxima-se da definição clássica de novela por:",
+          options: [
+            "ter extensão intermediária, enredo concentrado em um eixo principal e divisões que conduzem a leitura.",
+            "apresentar apenas diálogos teatrais sem narrador.",
+            "ser uma coleção de cartas pessoais trocadas entre amigos.",
+            "evitar qualquer crítica ao comportamento humano.",
+            "utilizar animais falantes como personagens centrais."
+          ],
+          correctIndex: 0,
+          explanation: "Na <span class='term-hl'>novela</span>, a narrativa mantém agilidade, foco temático e progressão clara de capítulos."
         }
       ]
-    }]
+    },
+    {
+      id: "lit-humanismo",
+      title: "Humanismo",
+      mindmap: {
+        rootTitle: "Humanismo (Séc. XV)",
+        rootSub: "Transição entre a Idade Média e o Renascimento em Portugal",
+        nodes: [
+          {
+            title: "1. Contexto e Características",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Transição:</strong> Passagem do <span class='term-hl'>teocentrismo</span> medieval para o <span class='term-hl'>antropocentrismo</span> renascentista.",
+              "<strong>Valorização humana:</strong> A razão, o equilíbrio clássico e a observação da realidade ganham espaço ao lado da religiosidade.",
+              "<strong>Marco inicial (Portugal):</strong> Nomeação de <span class='term-hl'>Fernão Lopes</span> como cronista-mor da Torre do Tombo (1418)."
+            ]
+          },
+          {
+            title: "2. Produções Principais",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Crônicas historiográficas:</strong> <span class='term-hl'>Fernão Lopes</span> analisa fatos com rigor documental e destaque para a participação popular.",
+              "<strong>Poesia palaciana:</strong> Reunida no <em>Cancioneiro Geral</em> de Garcia de Resende, separa a poesia da música.",
+              "<strong>Teatro (Auto e Farsa):</strong> <span class='term-hl'>Gil Vicente</span> critica vícios da sociedade (clero, nobreza e povo) em peças alegóricas e satíricas."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Por que o Humanismo é chamado de período de transição na literatura portuguesa?",
+          answer: "Porque combina elementos medievais (como a fé cristã) com valores renascentistas (como o antropocentrismo e a razão).",
+          steps: "O movimento marca a passagem gradual da visão teocêntrica da Idade Média para a valorização do ser humano típica do Renascimento."
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a principal diferença entre a poesia do Trovadorismo e a poesia palaciana do Humanismo?",
+          highlight: "No Humanismo, a poesia se separa da música",
+          explanation: "As cantigas medievais eram feitas para serem cantadas; a poesia palaciana do Cancioneiro Geral foi composta para declamação e leitura."
+        },
+        {
+          front: "Qual é o objetivo central das críticas presentes nos autos e farsas de Gil Vicente?",
+          highlight: "Criticar vícios morais e sociais de todas as classes (clero, nobreza e povo)",
+          explanation: "Gil Vicente usava o humor e a alegoria para moralizar e retratar os costumes da sociedade portuguesa."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Humanismo Português",
+          template: "O Humanismo marca a transição do ___ medieval para o ___ renascentista, tendo em ___ o grande nome do teatro satírico e moralizante.",
+          answers: ["teocentrismo", "antropocentrismo", "Gil Vicente"],
+          distractors: ["paganismo", "cientificismo", "Luís de Camões"],
+          explanation: "A mudança de eixo filosófico e o teatro vicentino definem o período em Portugal."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "O Humanismo português do século XV é tradicionalmente compreendido como um momento de transição cultural porque:",
+          options: [
+            "elimina completamente toda influência religiosa cristã da sociedade.",
+            "articula a transição do teocentrismo medieval para o antropocentrismo renascentista.",
+            "antecipa a estética industrial do século XIX.",
+            "rejeita qualquer registro historiográfico em língua portuguesa.",
+            "substitui o teatro pela epopeia clássica em latim."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class='term-hl'>Humanismo</span> mantém marcas medievais enquanto introduz a valorização do <span class='term-hl'>antropocentrismo</span> e da razão."
+        },
+        {
+          statement: "Na obra dramática de Gil Vicente, como os autos e as farsas, o recurso à alegoria e ao humor serve principalmente para:",
+          options: [
+            "defender a infalibilidade moral da nobreza e do alto clero.",
+            "criticar vícios e desvios de comportamento de diversos grupos sociais.",
+            "narrar apenas batalhas navais do Império Romano.",
+            "descrever a vida idealizada de pastores na Arcádia.",
+            "promover a separação imediata entre Portugal e o Atlântico."
+          ],
+          correctIndex: 1,
+          explanation: "O teatro de <span class='term-hl'>Gil Vicente</span> expõe falhas morais de toda a hierarquia social com intenção crítica e moralizante."
+        },
+        {
+          statement: "A historiografia de Fernão Lopes, considerada marco inicial do Humanismo em Portugal, inovou em relação às crônicas medievais anteriores ao:",
+          options: [
+            "basear-se exclusivamente em mitos gregos sobre a fundação de Lisboa.",
+            "buscar maior rigor documental e incluir o povo como agente histórico relevante.",
+            "limitar os relatos aos feitos privados da família real sem contexto social.",
+            "escrever apenas em verso musical acompanhado por alaúde.",
+            "ignorar as crises políticas e sucessórias do século XIV."
+          ],
+          correctIndex: 1,
+          explanation: "<span class='term-hl'>Fernão Lopes</span> valorizou fontes documentais e destacou o papel coletivo do <span class='term-hl'>povo</span> na história."
+        },
+        {
+          statement: "A chamada poesia palaciana, reunida no Cancioneiro Geral por Garcia de Resende, diferencia-se das cantigas trovadorescas sobretudo por:",
+          options: [
+            "desvincular o texto poético do acompanhamento musical.",
+            "abandonar totalmente a corte e o ambiente urbano.",
+            "utilizar somente o verso livre modernista.",
+            "proibir qualquer referência ao amor ou à sátira.",
+            "retornar ao formato exclusivo de novela de cavalaria."
+          ],
+          correctIndex: 0,
+          explanation: "No <span class='term-hl'>Humanismo</span>, a poesia palaciana passa a existir de forma autônoma, separada da música."
+        },
+        {
+          statement: "Em uma leitura contextualizada do Humanismo, o resgate de referências da Antiguidade Clássica e o foco na experiência humana preparam diretamente o terreno para:",
+          options: [
+            "o Classicismo e o Renascimento.",
+            "o Trovadorismo medieval.",
+            "o Realismo industrial.",
+            "o Parnasianismo brasileiro.",
+            "o Romantismo indianista."
+          ],
+          correctIndex: 0,
+          explanation: "O <span class='term-hl'>Humanismo</span> funciona como ponte histórica para a consolidação estética do <span class='term-hl'>Renascimento</span>."
+        }
+      ]
+    }
+  ]
+  }
+]
 });

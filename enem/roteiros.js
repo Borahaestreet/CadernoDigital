@@ -99,6 +99,14 @@ const AUDIO_SCRIPTS = {
     Por fim, a tradução acontece nos ribossomos, onde o erre ene a mensageiro é lido de três em três bases. Cada trinca é um códon, que se encaixa no anticódon complementar do erre ene a transportador, trazendo o aminoácido certo. O códon A U G inicia a leitura trazendo metionina, e os códons U A A, U A G e U G A encerram a tradução sem adicionar aminoácido.
     Lembre-se de duas características do código genético: ele é degenerado, pois vários códons podem indicar o mesmo aminoácido, e é universal, sendo praticamente igual em todos os seres vivos, o que torna possível a transgenia. Agora é só praticar nos flashcards, no jogo completar e nas questões!
   `,
+  "bio-transcricao-rna-regulacao": `
+    Olá! Vamos complementar o estudo de ácidos nucleicos com transcrição, processamento do erre ene a, operons e retrovírus.
+    A ideia de gene evoluiu dos fatores de Mendel e dos cromossomos de Morgan até a genética molecular, mostrando que o controle da expressão gênica envolve regulação e edição, não apenas uma leitura linear fixa.
+    Na unidade de transcrição, a erre ene a polimerase se liga à região promotora e transcreve o gene até o término. Em eucariontes, o pré erre ene a mensageiro passa pelo splicing, em que o espliciossomo retira os íntrons e junta os éxons. Graças ao splicing alternativo, um mesmo gene pode gerar proteínas diferentes, ajudando a explicar por que cerca de vinte e cinco mil genes humanos dão conta de mais de cem mil proteínas.
+    Já as regiões não codificantes, que somam cerca de noventa e oito vírgula cinco por cento do dê ene a humano, incluem trechos hipervariáveis usados em exames de identificação. Os micro erres ene as também ajudam a regular a expressão ao silenciar mensageiros.
+    Compare agora procariontes e eucariontes: bactérias costumam ter operons com erre ene a mensageiro policistrônico, como o operon da lactose, em que a lactose inativa o repressor e libera a transcrição. Em eucariontes, o transcrito costuma ser monocistrônico após o splicing.
+    Entre os tipos de erre ene a, o ribossômico forma os ribossomos e tem função catalítica de ribozima; o mensageiro leva os códons; e o transportador, em folha de trevo, usa o anticódon e a extremidade cê cê a para encaixar o aminoácido certo. Por fim, em vírus, as regras de pareamento podem variar conforme a fita seja simples ou dupla, e retrovírus como o a ga i vê usam transcriptase reversa para fazer dê ene a a partir de erre ene a, alvo de medicamentos antirretrovirais. Bons estudos!
+  `,
   // --------------------------------------------------------------------------
   // QUÍMICA
   // --------------------------------------------------------------------------
@@ -132,6 +140,14 @@ const AUDIO_SCRIPTS = {
     Temos também a quimiluminescência, quando a luz vem de uma reação química; a bioluminescência, quando essa reação química acontece em seres vivos, como os vaga-lumes; e a triboluminescência, quando a luz surge pelo atrito ou impacto mecânico ao quebrar certos cristais.
     Para fechar, o número atômico indica o número de prótons e define o elemento químico, enquanto o número de massa é a soma de prótons e nêutrons. Átomos com mesmo número atômico são isótopos; com mesmo número de massa, isóbaros; com mesmos nêutrons, isótonos; e espécies com o mesmo número de elétrons são isoeletrônicas.
     Na distribuição eletrônica pelo diagrama de Linus Pauling, os elétrons preenchem os subníveis seguindo a ordem crescente de energia, respeitando os limites de dois elétrons no subnível s, seis no p, dez no d e quatorze no f. Por exemplo, no oxigênio, de número atômico oito, a distribuição fica um éssi dois, dois éssi dois, dois pê quatro. Bons estudos!
+  `,
+  "qui-atomo-modelos-distribuicao": `
+    Olá! Vamos aprofundar o estudo do átomo, conectando as leis ponderais, os modelos atômicos, as semelhanças entre espécies, os números quânticos, a distribuição eletrônica e o magnetismo.
+    Nas leis ponderais, a história passa pelos gregos, como Empédocles e Demócrito, e pela antiga teoria do flogisto. Com Lavoisier, temos a conservação das massas: em sistema fechado, a massa dos reagentes é igual à dos produtos. Com Proust, temos as proporções definidas: se um reagente dobra, o outro e o produto acompanham, e o que sobra além da proporção é o excesso.
+    Na evolução dos modelos, Dalton propôs a esfera maciça; Thomson descobriu o elétron nos raios catódicos; Rutherford identificou o núcleo positivo com a eletrosfera ao redor; Bohr organizou as camadas de energia de K a Q e os saltos quânticos; e o modelo atual reúne Sommerfeld, De Broglie, Heisenberg e Schrödinger.
+    Para identificar espécies, o número atômico define o elemento e a massa é prótons mais nêutrons. Átomos com mesmo número atômico são isótopos; com mesma massa, isóbaros; com mesmos nêutrons, isótonos; e com mesmo número de elétrons, isoeletrônicos.
+    Nos números quânticos, temos principal, secundário, magnético e spin, respeitando a exclusão de Pauli, a regra de Hund e o diagrama de Linus Pauling. Em cátions, lembre-se de tirar elétrons da camada mais externa, como no ferro três mais. Já em subníveis semipreenchidos ou cheios, como no cromo e no cobre, há estabilidade extra.
+    Por fim, no magnetismo, espécies diamagnéticas têm todos os elétrons emparelhados, e as paramagnéticas têm ao menos um elétron desemparelhado. Bons estudos!
   `,
   // --------------------------------------------------------------------------
   // HISTORIA
@@ -180,5 +196,61 @@ const AUDIO_SCRIPTS = {
     Platão, discípulo de Sócrates e fundador da Academia, formula o idealismo dos dois mundos: o mundo das ideias, imutável e inteligível, e o mundo dos sentidos, mutável e enganoso. Ele articula a teoria da reminiscência, o amor platônico como ascensão ao belo e ao bem, a dialética e a alegoria da caverna, além do ideal do homem perfeito como alma harmoniosa governada pela razão.
     Aristóteles, por sua vez, adota o realismo: a essência está nas próprias coisas, o conhecimento começa pelos sentidos e a mudança se explica por ato, potência e quatro causas. Na ética, busca a felicidade pela virtude do justo meio; na política, define o ser humano como animal político.
     Por fim, no período helenístico, com a perda de autonomia da pólis, cinismo, ceticismo, epicurismo e estoicismo passam a buscar a ataraxia, a paz de espírito individual.
+  `,
+  // --------------------------------------------------------------------------
+  // GEOGRAFIA
+  // --------------------------------------------------------------------------
+  "geo-fusos": `
+    Olá! Vamos revisar fusos horários e a Linha Internacional de Data, um tema que parte do movimento de rotação da Terra. Como o planeta gira trezentos e sessenta graus em vinte e quatro horas, cada fuso corresponde, em teoria, a quinze graus de longitude.
+    O meridiano de Greenwich, a zero grau, é a referência inicial. Caminhando para leste, as horas aumentam, porque o sol nasce primeiro lá. Caminhando para oeste, as horas diminuem. Na extremidade oposta, perto de cento e oitenta graus, fica a Linha Internacional de Data, no Oceano Pacífico: cruzar de leste para oeste avança um dia no calendário, e cruzar de oeste para leste faz voltar um dia.
+    O Brasil tem quatro fusos horários, todos a oeste de Greenwich: menos dois nas ilhas oceânicas, menos três no horário oficial de Brasília, menos quatro na maior parte da Amazônia e do Centro-Oeste, e menos cinco no Acre e no extremo oeste do Amazonas.
+    Para resolver questões sem errar, compare os hemisférios: iguais, subtrai; opostos, soma. Divida por quinze, aplique o sentido de leste ou oeste e, se houver viagem, some o tempo de voo no final. Bons estudos!
+  `,
+
+  "geo-sol": `
+    Agora vamos revisar orientação geográfica e a posição aparente do sol. Na rosa dos ventos, leste é oriental ou nascente, oeste é ocidental ou poente, norte é setentrional ou boreal, e sul é meridional ou austral.
+    Pela manhã, o sol está mais a leste; ao meio-dia, atinge seu ponto mais alto; e à tarde, desloca-se para oeste. Na prova, sempre desenhe a cruz dos pontos cardeais e gire o sentido do deslocamento antes de decidir o que fica à esquerda ou à direita.
+    Quanto à latitude, os raios solares incidem perpendicularmente apenas entre os trópicos de Câncer e de Capricórnio. Por isso, em cidades ao sul do Trópico de Capricórnio, como Curitiba ou Porto Alegre, o sol aparece sempre deslocado para o norte ao longo do ano. Já acima do Trópico de Câncer, como na Europa ou nos Estados Unidos, ele aparece sempre deslocado para o sul. Bons estudos!
+  `,
+
+  "geo-cartografia": `
+    Vamos fechar esta revisão com Cartografia, reunindo coordenadas, projeções, escalas, mapas temáticos, curvas de nível e geotecnologias.
+    As latitudes variam de zero a noventa graus a partir da Linha do Equador, e as longitudes variam de zero a cento e oitenta graus a partir de Greenwich.
+    Toda projeção distorce a esfera terrestre de algum jeito. A cilíndrica de Mercator preserva formas e ângulos, favorecendo a navegação, mas exagera áreas em altas latitudes. A de Peters preserva a proporção real das áreas. As cônicas atendem bem às médias latitudes, as planas ou azimutais destacam polos e recortes geopolíticos, e as afiláticas equilibram as distorções.
+    Na escala, lembre-se da relação inversa: denominador menor significa escala grande, com mais detalhes e menor área; denominador maior significa escala pequena, com mais generalização. Para converter centímetros em quilômetros na escala numérica, corte cinco zeros.
+    Em mapas temáticos, a anamorfose deforma áreas conforme um dado estatístico, e nas curvas de nível, linhas próximas indicam relevo íngreme, enquanto linhas afastadas indicam declividade suave. Por fim, no sensoriamento remoto, sensores passivos dependem do albedo, ou seja, da reflexão solar, enquanto sensores ativos emitem a própria energia, e o sistema de informação geográfica cruza camadas de dados. Bons estudos!
+  `,
+  "geo-fenomenos-enos": `
+    Olá! Vamos revisar fenômenos atmosféricos e o ciclo do êne ó éssi, que envolve o El Niño e a La Niña.
+    Na dinâmica do ar, sistemas de alta pressão costumam ter ar frio e descendente, enquanto áreas de baixa pressão favorecem subida e convergência. A rotação da Terra gera o efeito Coriolis, organizando ciclones tropicais, furacões e tufões, avaliados pela escala Saffir-Simpson, além de ciclones extratropicais, como o ciclone bomba no Sul, e tornados na escala Fujita[cite: 61, 62, 65, 66, 67, 68].
+    No Pacífico Equatorial, o El Niño representa o aquecimento anômalo com enfraquecimento dos alísios, deixando o Norte e o Nordeste mais secos e aumentando chuvas no Sul; já a La Niña corresponde ao resfriamento, alterando o regime global de chuvas[cite: 91, 93, 94]. Bons estudos!
+  `,
+
+  "geo-massas-sistemas-br": `
+    Agora vamos revisar as massas de ar e os sistemas atmosféricos que comandam o tempo no Brasil.
+    Entre as principais massas, a equatorial continental e a equatorial atlântica são quentes e úmidas; a tropical atlântica leva umidade ao litoral; a tropical continental é quente e seca; e a polar atlântica traz ar frio, avançando sobretudo no inverno[cite: 85, 86, 89].
+    Em escala regional, a Zona de Convergência Intertropical reúne os alísios na faixa equatorial com chuvas intensas, enquanto a Zona de Convergência do Atlântico Sul forma uma faixa persistente de nebulosidade do sul da Amazônia ao Atlântico, e as frentes frias marcam contrastes térmicos nas cartas sinóticas[cite: 83, 84, 87, 88]. Bons estudos!
+  `,
+
+  "geo-climas-climogramas-br": `
+    Para fechar este bloco, vamos revisar tipos de clima, leitura de climogramas e os climas do Brasil.
+    No climograma, as colunas mostram a chuva e a linha mostra a temperatura média, permitindo observar sazonalidade e amplitude térmica[cite: 77, 78].
+    No Brasil, o equatorial úmido tem calor e chuva constantes; o tropical semiárido tem chuvas escassas e irregulares; o tropical típico alterna verão úmido e inverno seco; o tropical de altitude suaviza o calor pelo relevo; e o subtropical úmido tem maior amplitude térmica[cite: 70, 71, 72, 74]. Fora do país, vale comparar o mediterrâneo, de inverno mais úmido, com climas temperados, polares e de montanha[cite: 79, 80, 81]. Bons estudos!
+  `,
+  // --------------------------------------------------------------------------
+  // LITERATURA
+  // --------------------------------------------------------------------------
+  "lit-generos-narrativos": `
+    Olá! Vamos revisar alguns gêneros narrativos muito úteis para interpretação de texto: novela, fábula, conto de fadas e relatos biográficos.
+    A novela literária costuma ficar entre o romance e o conto. Ela tem vários capítulos que despertam a curiosidade, enredo linear, linguagem objetiva, tempo cronológico ligado ao espaço e um número reduzido de personagens, como em O Alienista, de Machado de Assis.
+    A fábula é uma narrativa curta e alegórica, muitas vezes com animais que falam e agem como pessoas, sempre trazendo uma moral da história, como em A raposa e as uvas, de Esopo.
+    Já o conto de fadas apresenta seres fantásticos, como fadas, bruxas e monstros, colocando os personagens diante de conflitos existenciais e obstáculos que geralmente levam a um final feliz. Por fim, nos relatos reais, lembre-se da diferença básica: na autobiografia a própria pessoa conta sua vida, na biografia outra pessoa escreve sobre ela, e a carta traz uma comunicação escrita direta. Bons estudos!
+  `,
+
+  "lit-humanismo": `
+    Agora vamos revisar o Humanismo em Portugal, movimento do século quinze que faz a ponte entre a Idade Média e o Renascimento.
+    A grande mudança é a transição do teocentrismo medieval, focado em Deus, para o antropocentrismo renascentista, que valoriza o ser humano e a razão.
+    O marco inicial é Fernão Lopes, nomeado cronista-mor da Torre do Tombo em mil quatrocentos e dezoito. Ele renovou a historiografia ao buscar rigor documental e dar voz ao povo.
+    Na poesia palaciana, reunida no Cancioneiro Geral por Garcia de Resende, a principal novidade é que o texto se separa da música, passando a ser feito para leitura e declamação. E no teatro, o grande nome é Gil Vicente, que usava autos e farsas com humor e alegoria para criticar vícios morais do clero, da nobreza e do povo. Bons estudos!
   `
   };

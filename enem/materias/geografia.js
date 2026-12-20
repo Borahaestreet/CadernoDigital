@@ -629,7 +629,344 @@ STUDY_DATA.push({
           ],
           correctIndex: 1,
           explanation: "<span class='term-hl'>Curvas de nível</span> próximas indicam grande desnível em curta distância horizontal."
+        },
+        {
+      id: "geo-fenomenos-enos",
+      title: "Fenômenos Atmosféricos e ENOS (El Niño / La Niña)",
+      mindmap: {
+        rootTitle: "Dinâmica Atmosférica e ENOS",
+        rootSub: "Pressão, Coriolis, ciclones, tornados, El Niño e La Niña",
+        nodes: [
+          {
+            title: "1. Pressão, Coriolis e Vórtices",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Pressão atmosférica:</strong> Ar frio e denso desce (alta pressão, divergente); ar quente sobe (baixa pressão, convergente)[cite: 61, 62].",
+              "<strong>Efeito Coriolis:</strong> Desvia ventos e ciclones pela rotação da Terra, organizando furacões, tufões e ciclones tropicais (escala Saffir-Simpson) e ciclones extratropicais (como o ciclone bomba no Sul)[cite: 62, 64, 65, 66].",
+              "<strong>Tornados:</strong> Vórtices de curta duração e alta intensidade (escala Fujita)[cite: 67, 68]."
+            ]
+          },
+          {
+            title: "2. El Niño vs. La Niña (ENOS)",
+            tone: "tone-amber",
+            fullWidth: true,
+            items: [
+              "<strong>El Niño:</strong> Aquecimento anômalo do Pacífico Equatorial com enfraquecimento dos alísios; tende a deixar Norte e Nordeste mais secos e aumentar chuvas no Sul[cite: 91, 93].",
+              "<strong>La Niña:</strong> Resfriamento anômalo do Pacífico Equatorial, invertendo padrões de temperatura e precipitação em escala global[cite: 91, 94]."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Durante um episódio intenso de El Niño, o enfraquecimento dos ventos alísios altera a distribuição de chuvas na América do Sul. Qual contraste regional costuma se destacar no Brasil?",
+          answer: "Maior seca no Norte e Nordeste e tendência a chuvas mais frequentes no Sul.",
+          steps: "O aquecimento do Pacífico Equatorial reorganiza a convecção e o trajeto de frentes frias sobre o país[cite: 91, 93]."
         }
+      ],
+      flashcards: [
+        {
+          front: "O que diferencia um ciclone extratropical ('ciclone bomba') de um tornado?",
+          highlight: "Escala, duração e queda brusca de pressão em área subtropical vs. vórtice concentrado",
+          explanation: "Ciclones extratropicais envolvem forte contraste térmico e queda rápida de pressão; tornados têm funil estreito avaliado pela escala Fujita[cite: 66, 67, 68]."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "ENOS",
+          template: "No <span class='term-hl'>El Niño</span> ocorre ___ das águas do Pacífico Equatorial; na <span class='term-hl'>La Niña</span>, ocorre ___.",
+          answers: ["aquecimento", "resfriamento"],
+          distractors: ["congelamento", "salinização", "estabilização"],
+          explanation: "Ambas as fases integram a oscilação oceano-atmosfera do Pacífico Equatorial[cite: 91, 93, 94]."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "Em episódios de El Niño, o enfraquecimento dos ventos alísios associa-se ao aquecimento anômalo das águas superficiais do Pacífico Equatorial. Em relação ao Brasil, esse padrão costuma favorecer:",
+          options: [
+            "chuvas torrenciais uniformes no sertão nordestino e seca severa no Rio Grande do Sul.",
+            "tempo mais seco no Norte e Nordeste e maior frequência de frentes frias e chuvas no Sul.",
+            "ausência total de massas de ar no Centro-Oeste durante o verão.",
+            "resfriamento imediato do Atlântico Sul com extinção da ZCIT.",
+            "substituição dos ciclones extratropicais por marés de sizígia."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class='term-hl'>El Niño</span> altera a circulação tropical, reduzindo chuvas no Norte/Nordeste e elevando a umidade no Sul[cite: 91, 93]."
+        },
+        {
+          statement: "A escala Saffir-Simpson é empregada para classificar a intensidade de ciclones tropicais, furacões e tufões com base em:",
+          options: [
+            "profundidade do manto superior.",
+            "velocidade dos ventos associados ao sistema.",
+            "concentração de ozônio estratosférico.",
+            "altitude das curvas de nível litorâneas.",
+            "salinidade média das correntes polares."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>escala Saffir-Simpson</span> organiza tempestades tropicais e furacões por faixas de velocidade do vento[cite: 65]."
+        },
+        {
+          statement: "Um ciclone bomba registrado no Sul do Brasil caracteriza-se, do ponto de vista meteorológico, por:",
+          options: [
+            "formar-se exclusivamente sobre o Equador sem contraste térmico.",
+            "ser um ciclone extratropical marcado por queda abrupta de pressão e forte contraste de temperaturas.",
+            "apresentar ausência de ventos intensos na superfície.",
+            "corresponder a um anticiclone permanente de ar seco.",
+            "resultar apenas da evaporação de lagos glaciais."
+          ],
+          correctIndex: 1,
+          explanation: "O termo associa-se à intensificação rápida com queda acentuada de pressão em área extratropical/subtropical[cite: 66]."
+        },
+        {
+          statement: "A deflexão aparente dos ventos e das trajetórias de sistemas ciclônicos em escala planetária decorre principalmente:",
+          options: [
+            "do efeito Coriolis associado à rotação terrestre.",
+            "da inclinação das placas tectônicas oceânicas.",
+            "da variação diária do meridiano de Greenwich.",
+            "da absorção de radiação pela litosfera.",
+            "da ausência de vapor d'água na troposfera."
+          ],
+          correctIndex: 0,
+          explanation: "O <span class='term-hl'>efeito Coriolis</span> desvia fluxos em movimento sobre a Terra em rotação[cite: 62, 63]."
+        },
+        {
+          statement: "Ao comparar o ENOS em suas duas fases extremas, o monitoramento por anomalia de temperatura da superfície do mar permite distinguir:",
+          options: [
+            "El Niño (resfriamento) e La Niña (aquecimento).",
+            "El Niño (aquecimento do Pacífico Equatorial) e La Niña (resfriamento do Pacífico Equatorial).",
+            "El Niño (fluxo restrito ao Índico) e La Niña (fluxo restrito ao Ártico).",
+            "ambas como fenômenos exclusivamente continentais sem relação oceânica.",
+            "ambas como sinônimos de tornados da escala Fujita."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class='term-hl'>ENOS</span> alterna fases quentes (El Niño) e frias (La Niña) no Pacífico Equatorial[cite: 91, 93, 94]."
+        }
+      ]
+    },
+    {
+      id: "geo-massas-sistemas-br",
+      title: "Massas de Ar e Sistemas Atmosféricos do Brasil",
+      mindmap: {
+        rootTitle: "Massas de Ar e Sistemas no Brasil",
+        rootSub: "mEc, mEa, mTc, mTa, mPa, ZCIT, ZCAS e frentes frias",
+        nodes: [
+          {
+            title: "1. Principais Massas de Ar",
+            tone: "tone-emerald",
+            fullWidth: true,
+            items: [
+              "<strong>Equatoriais e Tropicais:</strong> <span class='term-hl'>mEc</span> (quente e úmida, Amazônia), <span class='term-hl'>mEa</span> (quente e úmida, Atlântico equatorial), <span class='term-hl'>mTa</span> (quente e úmida, Atlântico tropical) e <span class='term-hl'>mTc</span> (quente e seca, interior continental)[cite: 85, 86, 89].",
+              "<strong>Polar:</strong> <span class='term-hl'>mPa</span> (fria e úmida, avança do sul para o interior no inverno, podendo provocar friagem)[cite: 85, 86, 87, 89]."
+            ]
+          },
+          {
+            title: "2. Convergências e Sazonalidade",
+            tone: "tone-indigo",
+            items: [
+              "<strong>ZCIT:</strong> Convergência dos alísios na faixa equatorial, com forte nebulosidade e chuvas[cite: 83, 84, 88].",
+              "<strong>ZCAS e frentes:</strong> Banda persistente de chuva no sentido noroeste-sudeste (Sul da Amazônia ao Atlântico) e choque de massas em cartas sinóticas[cite: 84, 87, 88]."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) No inverno austral, o avanço intenso da massa polar atlântica (mPa) pelo interior sul-americano pode alcançar a Amazônia ocidental. Como esse evento é chamado?",
+          answer: "Friagem.",
+          steps: "A mPa transporta ar frio para latitudes baixas, derrubando temporariamente as temperaturas[cite: 85, 86, 87, 88, 89]."
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença básica de umidade entre mTc e mTa no Brasil?",
+          highlight: "mTc é continental/seca; mTa é atlântica/úmida",
+          explanation: "A origem oceânica ou continental define a disponibilidade de vapor da massa de ar[cite: 85, 86, 89]."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Sistemas Atmosféricos",
+          template: "A <span class='term-hl'>ZCIT</span> resulta do encontro dos ventos ___, enquanto a <span class='term-hl'>ZCAS</span> estende-se do sul da Amazônia ao ___.",
+          answers: ["alísios", "Atlântico Sul"],
+          distractors: ["polares", "Pacífico Norte", "monções"],
+          explanation: "Ambos os sistemas organizam faixas relevantes de precipitação na América do Sul[cite: 83, 84, 88]."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "A massa de ar que se origina no sul do continente e do oceano adjacente, deslocando-se em direção ao interior e podendo atingir o Centro-Oeste no inverno com queda térmica, é:",
+          options: [
+            "mEc.",
+            "mTc.",
+            "mPa.",
+            "mEa.",
+            "mTp."
+          ],
+          correctIndex: 2,
+          explanation: "A <span class='term-hl'>mPa</span> (massa polar atlântica) avança para latitudes menores no inverno[cite: 85, 86, 87, 89]."
+        },
+        {
+          statement: "Sobre a Zona de Convergência Intertropical (ZCIT), é correto afirmar que ela:",
+          options: [
+            "decorre da divergência de ar seco nos polos.",
+            "resulta da convergência dos ventos alísios e favorece instabilidade e chuvas na faixa equatorial.",
+            "atua apenas sobre o deserto do Saara sem umidade.",
+            "impede a formação de nebulosidade convectiva.",
+            "substitui as estações do ano em altas latitudes."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>ZCIT</span> concentra umidade e convecção na faixa equatorial[cite: 83, 84, 88]."
+        },
+        {
+          statement: "A Zona de Convergência do Atlântico Sul (ZCAS) destaca-se na dinâmica climática brasileira por:",
+          options: [
+            "formar uma banda persistente de chuva orientada de noroeste para sudeste.",
+            "provocar secas contínuas do Acre ao Espírito Santo.",
+            "restringir-se ao litoral da Patagônia.",
+            "anular a atuação da mEc no verão.",
+            "ocorrer apenas em cartas sinóticas do hemisfério norte."
+          ],
+          correctIndex: 0,
+          explanation: "A <span class='term-hl'>ZCAS</span> conecta umidade amazônica ao Atlântico Sul-Central[cite: 84]."
+        },
+        {
+          statement: "Entre as massas que atuam no Brasil, aquela de atuação predominantemente continental, quente e seca, associada ao interior sul-americano, é a:",
+          options: [
+            "mEa.",
+            "mTa.",
+            "mTc.",
+            "mPa.",
+            "mEq."
+          ],
+          correctIndex: 2,
+          explanation: "A <span class='term-hl'>mTc</span> (massa tropical continental) apresenta ar quente e seco[cite: 85, 86]."
+        },
+        {
+          statement: "Em uma carta sinótica, o avanço de uma frente fria sobre o Sudeste e o Sul do Brasil costuma indicar:",
+          options: [
+            "substituição de ar mais quente por ar mais frio e denso, com instabilidade.",
+            "ausência de contraste térmico entre massas.",
+            "estagnação definitiva do anticiclone polar no Equador.",
+            "redução da umidade relativa a zero em todo o litoral.",
+            "inversão da rotação terrestre na superfície."
+          ],
+          correctIndex: 0,
+          explanation: "Frentes frias marcam o encontro de massas com propriedades distintas e mudanças rápidas no tempo[cite: 87, 88]."
+        }
+      ]
+    },
+    {
+      id: "geo-climas-climogramas-br",
+      title: "Tipos de Clima, Climogramas e Climas do Brasil",
+      mindmap: {
+        rootTitle: "Climas do Mundo, do Brasil e Climogramas",
+        rootSub: "Leitura termopluviométrica, amplitude térmica e domínios climáticos",
+        nodes: [
+          {
+            title: "1. Como Ler um Climograma",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Barras vs. linha:</strong> Barras mostram precipitação (mm); linha mostra temperatura média (°C)[cite: 77, 78].",
+              "<strong>Amplitude e sazonalidade:</strong> Baixa amplitude indica proximidade equatorial; inversão da curva térmica indica hemisfério oposto[cite: 70, 77, 78, 81]."
+            ]
+          },
+          {
+            title: "2. Climas do Brasil e Globais",
+            tone: "tone-emerald",
+            fullWidth: true,
+            items: [
+              "<strong>Brasil:</strong> Equatorial úmido (quente e muito úmido), tropical semiárido (chuvas escassas e irregulares), tropical típico (verão chuvoso e inverno seco), tropical de altitude (ameno pelo relevo), tropical úmido/litorâneo e subtropical úmido (maior amplitude térmica e chuvas mais distribuídas)[cite: 70, 71, 72, 73, 74].",
+              "<strong>Mundo:</strong> Árido, mediterrâneo (inverno mais úmido), temperado continental/oceânico, polar, subpolar e de montanha[cite: 79, 80, 81]."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Ao comparar um climograma de São Gabriel da Cachoeira (AM) com o de São Joaquim (SC), qual contraste térmico é mais nítido?",
+          answer: "Menor amplitude térmica anual na Amazônia e temperaturas mais baixas no inverno serrano do Sul.",
+          steps: "A latitude equatorial mantém médias elevadas o ano todo, enquanto altitude e latitude elevadas ampliam a variação no Sul[cite: 70, 74]."
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual característica distingue o clima tropical típico do clima subtropical úmido no Brasil?",
+          highlight: "Sazonalidade das chuvas e amplitude térmica",
+          explanation: "O tropical típico concentra chuvas no verão; o subtropical apresenta temperaturas médias mais baixas e maior amplitude[cite: 71, 74]."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Climogramas",
+          template: "Em um climograma, as colunas indicam a ___ e a linha contínua indica a ___.",
+          answers: ["precipitação", "temperatura média"],
+          distractors: ["pressão", "altitude", "umidade relativa"],
+          explanation: "A leitura conjunta permite identificar estação seca, úmida e amplitude anual[cite: 77, 78]."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "Um climograma apresenta temperaturas médias elevadas o ano inteiro (em torno de 24 °C a 26 °C), baixa amplitude térmica anual e chuvas abundantes em praticamente todos os meses. Esse padrão corresponde, no Brasil, ao clima:",
+          options: [
+            "subtropical úmido.",
+            "tropical semiárido.",
+            "equatorial úmido.",
+            "frio de montanha.",
+            "mediterrâneo."
+          ],
+          correctIndex: 2,
+          explanation: "O <span class='term-hl'>equatorial úmido</span> reúne calor constante e elevada pluviosidade[cite: 70]."
+        },
+        {
+          statement: "No Brasil, o clima tropical semiárido (como em áreas do sertão nordestino) associa-se principalmente:",
+          options: [
+            "à distribuição regular de chuvas orográficas durante todo o inverno.",
+            "a temperaturas elevadas e precipitação reduzida e irregular, influenciada pela dinâmica das massas de ar.",
+            "a invernos rigorosos com ocorrência frequente de neve.",
+            "à ausência de estação seca em qualquer mês do ano.",
+            "ao domínio exclusivo de massas polares marítimas."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class='term-hl'>tropical semiárido</span> combina calor e escassez/irregularidade pluviométrica[cite: 71, 79]."
+        },
+        {
+          statement: "Ao comparar o clima tropical típico (como em Cuiabá) com o tropical de altitude (como em Belo Horizonte), o fator que mais explica temperaturas mais amenas em áreas serranas de latitude semelhante é:",
+          options: [
+            "a altitude.",
+            "a maritimidade equatorial.",
+            "a ausência de radiação solar.",
+            "a proximidade com a Linha Internacional de Data.",
+            "a corrente fria das Malvinas."
+          ],
+          correctIndex: 0,
+          explanation: "A <span class='term-hl'>altitude</span> reduz as médias térmicas mesmo em faixas tropicais[cite: 71, 72]."
+        },
+        {
+          statement: "Em climogramas de latitudes médias do hemisfério norte, como o mediterrâneo (ex.: Argel), a concentração relativa de chuvas tende a ocorrer:",
+          options: [
+            "no pico do verão seco.",
+            "no semestre de inverno, em contraste com verões mais secos.",
+            "de modo idêntico ao polar antártico.",
+            "apenas em altitudes acima de 4.000 m.",
+            "sem qualquer variação térmica anual."
+          ],
+          correctIndex: 1,
+          explanation: "O clima <span class='term-hl'>mediterrâneo</span> apresenta verões mais secos e invernos mais úmidos[cite: 79]."
+        },
+        {
+          statement: "No Sul do Brasil, o clima subtropical úmido difere da faixa amazônica por apresentar:",
+          options: [
+            "maior amplitude térmica anual e invernos mais frios.",
+            "ausência de influência de frentes frias.",
+            "pluviosidade anual inferior a 100 mm.",
+            "temperaturas médias superiores a 35 °C em julho.",
+            "predomínio de vegetação xerófita de caatinga."
+          ],
+          correctIndex: 0,
+          explanation: "A latitude mais elevada e a atuação de massas polares ampliam a <span class='term-hl'>amplitude térmica</span> no Sul[cite: 74]."
+        }
+      ]
+    }
       ]
     }
   ]

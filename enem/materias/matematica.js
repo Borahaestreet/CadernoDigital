@@ -201,28 +201,28 @@ STUDY_DATA.push({
               correctIndex: 2,
               explanation: "A aresta original é <span class='term-hl'>∛512 = 8 cm</span>. A nova aresta mede <span class='term-hl'>8 + 2 = 10 cm</span>, resultando em volume <span class='term-hl'>10³ = 1.000 cm³</span>."
             },
-            {statement: "Reduzindo a expressão √(108) - √(48) + √(27) à sua forma mais simples, obtém-se:", options: ["3√3", "4√3", "5√3", "6√3", "7√3"], correctIndex: 2, explanation: "Simplificando os radicais: <span class='term-hl'>√108 = 6√3</span>, <span class='term-hl'>√48 = 4√3</span> e <span class='term-hl'>√27 = 3√3</span>. Logo: <span class='term-hl'>(6 - 4 + 3)√3 = 5√3</span>."},
-            {statement: "Racionalizando o denominador da fração 10 / (√7 - √2), o resultado obtido é:", options: ["2(√7 - √2)", "2(√7 + √2)", "5(√7 + √2)", "√7 + √2", "10(√7 + √2)"], correctIndex: 1, explanation: "Multiplicando pelo conjugado <span class='term-hl'>(√7 + √2)</span>, o denominador torna-se <span class='term-hl'>7 - 2 = 5</span>. Simplificando <span class='term-hl'>10/5 = 2</span>, resta <span class='term-hl'>2(√7 + √2)</span>."},
-            {statement: "O valor numérico de √(0,36) + ∛(-0,027) - √(1/16) é:", options: ["0,05", "0,15", "0,25", "0,35", "0,45"], correctIndex: 0, explanation: "Calculando cada termo: <span class='term-hl'>√0,36 = 0,6</span>, <span class='term-hl'>∛(-0,027) = -0,3</span> e <span class='term-hl'>√(1/16) = 0,25</span>. Assim: <span class='term-hl'>0,6 - 0,3 - 0,25 = 0,05</span>."},
-            {statement: "Se a = √8 + √32 e b = √2, então o valor de (a/b)² é:", options: ["16", "25", "36", "49", "64"], correctIndex: 2, explanation: "Como <span class='term-hl'>√8 = 2√2</span> e <span class='term-hl'>√32 = 4√2</span>, tem-se <span class='term-hl'>a = 6√2</span>. Dividindo por <span class='term-hl'>b = √2</span>, <span class='term-hl'>a/b = 6</span>, logo <span class='term-hl'>6² = 36</span>."},
-            {statement: "Um arquiteto deseja calcular a área da borda de um piso quadrado de lado 53 cm após retirar um recorte quadrado central de lado 47 cm. Usando diferença de quadrados, a área da borda é:", options: ["300 cm².", "400 cm².", "500 cm².", "600 cm².", "900 cm²."], correctIndex: 3, explanation: "Aplicando <span class='term-hl'>a² - b² = (a + b)(a - b)</span>: <span class='term-hl'>53² - 47² = (53 + 47)(53 - 47) = 100 × 6 = 600 cm²</span>."},
-            {statement: "A área de um terreno retangular é representada pelo polinômio x² + 7x + 12. Sabendo que o comprimento mede (x + 4), a expressão que representa a largura desse terreno é:", options: ["x + 2", "x + 3", "x + 5", "x - 3", "x - 4"], correctIndex: 1, explanation: "Por <span class='term-hl'>soma e produto</span>, <span class='term-hl'>x² + 7x + 12 = (x + 4)(x + 3)</span>. Logo, a largura é <span class='term-hl'>x + 3</span>."},
-            {statement: "Para x ≠ 5 e x ≠ -5, a forma simplificada da fração (x² - 25) / (x² + 10x + 25) é:", options: ["(x - 5) / (x + 5)", "(x + 5) / (x - 5)", "x - 5", "x + 5", "1"], correctIndex: 0, explanation: "Fatorando: <span class='term-hl'>x² - 25 = (x - 5)(x + 5)</span> e <span class='term-hl'>x² + 10x + 25 = (x + 5)²</span>. Cancelando um fator <span class='term-hl'>(x + 5)</span>, resta <span class='term-hl'>(x - 5)/(x + 5)</span>."},
-            {statement: "Sabendo que x - y = 4 e xy = 12, o valor de x² + y² é:", options: ["16", "28", "32", "40", "44"], correctIndex: 3, explanation: "Desenvolvendo <span class='term-hl'>(x - y)² = x² - 2xy + y²</span>: <span class='term-hl'>4² = x² + y² - 24</span>, portanto <span class='term-hl'>x² + y² = 16 + 24 = 40</span>."},
-            {statement: "A fatoração completa da expressão 3x² - 48 no conjunto dos reais é:", options: ["3(x - 4)²", "3(x + 4)(x - 4)", "(3x - 12)(x + 4)", "3(x - 16)(x + 1)", "x(3x - 48)"], correctIndex: 1, explanation: "Colocando 3 em evidência: <span class='term-hl'>3(x² - 16)</span>. Aplicando a <span class='term-hl'>diferença de quadrados</span>: <span class='term-hl'>3(x + 4)(x - 4)</span>."},
-            {statement: "Considerando x = 52 e y = 48, o valor numérico de (x³ + y³) / (x² - xy + y²) é:", options: ["4", "25", "50", "100", "200"], correctIndex: 3, explanation: "Pela <span class='term-hl'>soma de cubos</span>, <span class='term-hl'>x³ + y³ = (x + y)(x² - xy + y²)</span>. Simplificando, resta <span class='term-hl'>x + y = 52 + 48 = 100</span>."},
-            {statement: "Três sinais luminosos piscam simultaneamente às 20h. O primeiro pisca a cada 10 segundos, o segundo a cada 15 segundos e o terceiro a cada 25 segundos. Após quantos segundos eles voltarão a piscar juntos pela primeira vez?", options: ["50 s.", "75 s.", "100 s.", "150 s.", "300 s."], correctIndex: 3, explanation: "Calcula-se o <span class='term-hl'>MMC(10, 15, 25) = 2 × 3 × 5² = 150 segundos</span>."},
-            {statement: "Uma ONG recebeu 168 litros de leite e 210 litros de suco e deseja envasar tudo em recipientes iguais, de maior capacidade possível, sem misturar os líquidos e sem sobras. Qual deve ser a capacidade de cada recipiente?", options: ["14 litros.", "21 litros.", "28 litros.", "42 litros.", "84 litros."], correctIndex: 3, explanation: "Para dividir em partes iguais com o maior volume possível, calcula-se o <span class='term-hl'>MDC(168, 210) = 42 litros</span>."},
-            {statement: "Dois números inteiros positivos A e B possuem MDC igual a 8 e MMC igual a 240. Se A = 48, o valor de B é:", options: ["24", "32", "40", "48", "60"], correctIndex: 2, explanation: "Pela relação <span class='term-hl'>A · B = MDC(A, B) · MMC(A, B)</span>: <span class='term-hl'>48 · B = 8 · 240 = 1.920</span>, logo <span class='term-hl'>B = 40</span>."},
-            {statement: "Três tábuas medem 120 cm, 180 cm e 300 cm. Elas serão cortadas em pedaços de mesmo comprimento, sendo esse o maior possível, sem desperdício. O número total de pedaços obtidos será:", options: ["8", "9", "10", "12", "15"], correctIndex: 2, explanation: "O maior comprimento comum é <span class='term-hl'>MDC(120, 180, 300) = 60 cm</span>. Logo, <span class='term-hl'>120/60 + 180/60 + 300/60 = 2 + 3 + 5 = 10 pedaços</span>."},
-            {statement: "Em uma fábrica, uma máquina passa por inspeção a cada 20 dias e outra a cada 30 dias. Se ambas foram inspecionadas juntas em uma segunda-feira, quantas semanas depois ocorrerá a próxima inspeção simultânea?", options: ["Entre 4 e 5 semanas.", "Entre 6 e 7 semanas.", "Entre 8 e 9 semanas.", "Entre 10 e 11 semanas.", "Exatamente 12 semanas."], correctIndex: 2, explanation: "<span class='term-hl'>MMC(20, 30) = 60 dias</span>. Dividindo por 7: <span class='term-hl'>60 ÷ 7 ≈ 8,57 semanas</span>, ou seja, entre <span class='term-hl'>8 e 9 semanas</span>."},
-            {statement: "O menor número natural maior que 1 que deixa resto 3 quando dividido por 5, por 6 e por 10 é:", options: ["27", "30", "33", "63", "93"], correctIndex: 2, explanation: "O <span class='term-hl'>MMC(5, 6, 10) = 30</span>. Para deixar resto 3 em todas as divisões, soma-se 3: <span class='term-hl'>30 + 3 = 33</span>."},
-            {statement: "Um professor escreveu no quadro quatro números: -3; 0; √16; e √5. Quantos desses números pertencem ao conjunto dos números racionais (Q)?", options: ["1", "2", "3", "4", "Nenhum."], correctIndex: 2, explanation: "<span class='term-hl'>-3</span>, <span class='term-hl'>0</span> e <span class='term-hl'>√16 = 4</span> são <span class='term-hl'>racionais (Q)</span>; apenas <span class='term-hl'>√5</span> é irracional. Logo, são 3 números."},
-            {statement: "Em uma medição de altitudes e profundidades, foram registrados os valores -12 m, 0 m, 4,2 m e 18 m. Quais desses registros pertencem ao conjunto dos números naturais (N)?", options: ["Apenas 18 m.", "0 m e 18 m.", "-12 m, 0 m e 18 m.", "0 m, 4,2 m e 18 m.", "Todos os valores."], correctIndex: 1, explanation: "O conjunto dos <span class='term-hl'>naturais (N)</span> inclui inteiros não negativos: <span class='term-hl'>0</span> e <span class='term-hl'>18</span>."},
-            {statement: "Analise as afirmações sobre os conjuntos numéricos: I. N ⊂ Z ⊂ Q ⊂ R. II. O produto de dois números irracionais é sempre irracional. III. Q ∪ I = R. Está correto o que se afirma em:", options: ["I, apenas.", "II, apenas.", "I e II, apenas.", "I e III, apenas.", "I, II e III."], correctIndex: 3, explanation: "I e III são verdadeiras. II é falsa porque, por exemplo, <span class='term-hl'>√2 × √2 = 2</span>, que é <span class='term-hl'>racional</span>."},
-            {statement: "A fração geratriz irredutível da dízima periódica 0,454545... é:", options: ["45/100", "5/11", "9/20", "4/9", "15/33"], correctIndex: 1, explanation: "A dízima de período 45 gera <span class='term-hl'>45/99</span>. Simplificando por 9, obtém-se a fração irredutível <span class='term-hl'>5/11</span>."},
-            {statement: "Dados os intervalos reais A = ]-3, 4] e B = [0, 6[, o conjunto A ∩ B é:", options: ["]-3, 6[", "[0, 4]", "]0, 4[", "[0, 4[", "]-3, 0]"], correctIndex: 1, explanation: "A interseção contém os reais que estão simultaneamente em ambos: <span class='term-hl'>0 ≤ x ≤ 4</span>, isto é, <span class='term-hl'>[0, 4]</span>."},
-            {statement: "Se x é um número racional e y é um número irracional, então é sempre verdade que:", options: ["x · y é irracional.", "x + y é irracional.", "y² é racional.", "x / y é racional.", "x - y é racional."], correctIndex: 1, explanation: "A soma (ou diferença) de um <span class='term-hl'>racional</span> com um <span class='term-hl'>irracional</span> é sempre <span class='term-hl'>irracional</span>. (O produto falha se <span class='term-hl'>x = 0</span>.)"}
+            { statement: "Reduzindo a expressão √(108) - √(48) + √(27) à sua forma mais simples, obtém-se:", options: ["3√3", "4√3", "5√3", "6√3", "7√3"], correctIndex: 2, explanation: "Simplificando os radicais: <span class='term-hl'>√108 = 6√3</span>, <span class='term-hl'>√48 = 4√3</span> e <span class='term-hl'>√27 = 3√3</span>. Logo: <span class='term-hl'>(6 - 4 + 3)√3 = 5√3</span>." },
+            { statement: "Racionalizando o denominador da fração 10 / (√7 - √2), o resultado obtido é:", options: ["2(√7 - √2)", "2(√7 + √2)", "5(√7 + √2)", "√7 + √2", "10(√7 + √2)"], correctIndex: 1, explanation: "Multiplicando pelo conjugado <span class='term-hl'>(√7 + √2)</span>, o denominador torna-se <span class='term-hl'>7 - 2 = 5</span>. Simplificando <span class='term-hl'>10/5 = 2</span>, resta <span class='term-hl'>2(√7 + √2)</span>." },
+            { statement: "O valor numérico de √(0,36) + ∛(-0,027) - √(1/16) é:", options: ["0,05", "0,15", "0,25", "0,35", "0,45"], correctIndex: 0, explanation: "Calculando cada termo: <span class='term-hl'>√0,36 = 0,6</span>, <span class='term-hl'>∛(-0,027) = -0,3</span> e <span class='term-hl'>√(1/16) = 0,25</span>. Assim: <span class='term-hl'>0,6 - 0,3 - 0,25 = 0,05</span>." },
+            { statement: "Se a = √8 + √32 e b = √2, então o valor de (a/b)² é:", options: ["16", "25", "36", "49", "64"], correctIndex: 2, explanation: "Como <span class='term-hl'>√8 = 2√2</span> e <span class='term-hl'>√32 = 4√2</span>, tem-se <span class='term-hl'>a = 6√2</span>. Dividindo por <span class='term-hl'>b = √2</span>, <span class='term-hl'>a/b = 6</span>, logo <span class='term-hl'>6² = 36</span>." },
+            { statement: "Um arquiteto deseja calcular a área da borda de um piso quadrado de lado 53 cm após retirar um recorte quadrado central de lado 47 cm. Usando diferença de quadrados, a área da borda é:", options: ["300 cm².", "400 cm².", "500 cm².", "600 cm².", "900 cm²."], correctIndex: 3, explanation: "Aplicando <span class='term-hl'>a² - b² = (a + b)(a - b)</span>: <span class='term-hl'>53² - 47² = (53 + 47)(53 - 47) = 100 × 6 = 600 cm²</span>." },
+            { statement: "A área de um terreno retangular é representada pelo polinômio x² + 7x + 12. Sabendo que o comprimento mede (x + 4), a expressão que representa a largura desse terreno é:", options: ["x + 2", "x + 3", "x + 5", "x - 3", "x - 4"], correctIndex: 1, explanation: "Por <span class='term-hl'>soma e produto</span>, <span class='term-hl'>x² + 7x + 12 = (x + 4)(x + 3)</span>. Logo, a largura é <span class='term-hl'>x + 3</span>." },
+            { statement: "Para x ≠ 5 e x ≠ -5, a forma simplificada da fração (x² - 25) / (x² + 10x + 25) é:", options: ["(x - 5) / (x + 5)", "(x + 5) / (x - 5)", "x - 5", "x + 5", "1"], correctIndex: 0, explanation: "Fatorando: <span class='term-hl'>x² - 25 = (x - 5)(x + 5)</span> e <span class='term-hl'>x² + 10x + 25 = (x + 5)²</span>. Cancelando um fator <span class='term-hl'>(x + 5)</span>, resta <span class='term-hl'>(x - 5)/(x + 5)</span>." },
+            { statement: "Sabendo que x - y = 4 e xy = 12, o valor de x² + y² é:", options: ["16", "28", "32", "40", "44"], correctIndex: 3, explanation: "Desenvolvendo <span class='term-hl'>(x - y)² = x² - 2xy + y²</span>: <span class='term-hl'>4² = x² + y² - 24</span>, portanto <span class='term-hl'>x² + y² = 16 + 24 = 40</span>." },
+            { statement: "A fatoração completa da expressão 3x² - 48 no conjunto dos reais é:", options: ["3(x - 4)²", "3(x + 4)(x - 4)", "(3x - 12)(x + 4)", "3(x - 16)(x + 1)", "x(3x - 48)"], correctIndex: 1, explanation: "Colocando 3 em evidência: <span class='term-hl'>3(x² - 16)</span>. Aplicando a <span class='term-hl'>diferença de quadrados</span>: <span class='term-hl'>3(x + 4)(x - 4)</span>." },
+            { statement: "Considerando x = 52 e y = 48, o valor numérico de (x³ + y³) / (x² - xy + y²) é:", options: ["4", "25", "50", "100", "200"], correctIndex: 3, explanation: "Pela <span class='term-hl'>soma de cubos</span>, <span class='term-hl'>x³ + y³ = (x + y)(x² - xy + y²)</span>. Simplificando, resta <span class='term-hl'>x + y = 52 + 48 = 100</span>." },
+            { statement: "Três sinais luminosos piscam simultaneamente às 20h. O primeiro pisca a cada 10 segundos, o segundo a cada 15 segundos e o terceiro a cada 25 segundos. Após quantos segundos eles voltarão a piscar juntos pela primeira vez?", options: ["50 s.", "75 s.", "100 s.", "150 s.", "300 s."], correctIndex: 3, explanation: "Calcula-se o <span class='term-hl'>MMC(10, 15, 25) = 2 × 3 × 5² = 150 segundos</span>." },
+            { statement: "Uma ONG recebeu 168 litros de leite e 210 litros de suco e deseja envasar tudo em recipientes iguais, de maior capacidade possível, sem misturar os líquidos e sem sobras. Qual deve ser a capacidade de cada recipiente?", options: ["14 litros.", "21 litros.", "28 litros.", "42 litros.", "84 litros."], correctIndex: 3, explanation: "Para dividir em partes iguais com o maior volume possível, calcula-se o <span class='term-hl'>MDC(168, 210) = 42 litros</span>." },
+            { statement: "Dois números inteiros positivos A e B possuem MDC igual a 8 e MMC igual a 240. Se A = 48, o valor de B é:", options: ["24", "32", "40", "48", "60"], correctIndex: 2, explanation: "Pela relação <span class='term-hl'>A · B = MDC(A, B) · MMC(A, B)</span>: <span class='term-hl'>48 · B = 8 · 240 = 1.920</span>, logo <span class='term-hl'>B = 40</span>." },
+            { statement: "Três tábuas medem 120 cm, 180 cm e 300 cm. Elas serão cortadas em pedaços de mesmo comprimento, sendo esse o maior possível, sem desperdício. O número total de pedaços obtidos será:", options: ["8", "9", "10", "12", "15"], correctIndex: 2, explanation: "O maior comprimento comum é <span class='term-hl'>MDC(120, 180, 300) = 60 cm</span>. Logo, <span class='term-hl'>120/60 + 180/60 + 300/60 = 2 + 3 + 5 = 10 pedaços</span>." },
+            { statement: "Em uma fábrica, uma máquina passa por inspeção a cada 20 dias e outra a cada 30 dias. Se ambas foram inspecionadas juntas em uma segunda-feira, quantas semanas depois ocorrerá a próxima inspeção simultânea?", options: ["Entre 4 e 5 semanas.", "Entre 6 e 7 semanas.", "Entre 8 e 9 semanas.", "Entre 10 e 11 semanas.", "Exatamente 12 semanas."], correctIndex: 2, explanation: "<span class='term-hl'>MMC(20, 30) = 60 dias</span>. Dividindo por 7: <span class='term-hl'>60 ÷ 7 ≈ 8,57 semanas</span>, ou seja, entre <span class='term-hl'>8 e 9 semanas</span>." },
+            { statement: "O menor número natural maior que 1 que deixa resto 3 quando dividido por 5, por 6 e por 10 é:", options: ["27", "30", "33", "63", "93"], correctIndex: 2, explanation: "O <span class='term-hl'>MMC(5, 6, 10) = 30</span>. Para deixar resto 3 em todas as divisões, soma-se 3: <span class='term-hl'>30 + 3 = 33</span>." },
+            { statement: "Um professor escreveu no quadro quatro números: -3; 0; √16; e √5. Quantos desses números pertencem ao conjunto dos números racionais (Q)?", options: ["1", "2", "3", "4", "Nenhum."], correctIndex: 2, explanation: "<span class='term-hl'>-3</span>, <span class='term-hl'>0</span> e <span class='term-hl'>√16 = 4</span> são <span class='term-hl'>racionais (Q)</span>; apenas <span class='term-hl'>√5</span> é irracional. Logo, são 3 números." },
+            { statement: "Em uma medição de altitudes e profundidades, foram registrados os valores -12 m, 0 m, 4,2 m e 18 m. Quais desses registros pertencem ao conjunto dos números naturais (N)?", options: ["Apenas 18 m.", "0 m e 18 m.", "-12 m, 0 m e 18 m.", "0 m, 4,2 m e 18 m.", "Todos os valores."], correctIndex: 1, explanation: "O conjunto dos <span class='term-hl'>naturais (N)</span> inclui inteiros não negativos: <span class='term-hl'>0</span> e <span class='term-hl'>18</span>." },
+            { statement: "Analise as afirmações sobre os conjuntos numéricos: I. N ⊂ Z ⊂ Q ⊂ R. II. O produto de dois números irracionais é sempre irracional. III. Q ∪ I = R. Está correto o que se afirma em:", options: ["I, apenas.", "II, apenas.", "I e II, apenas.", "I e III, apenas.", "I, II e III."], correctIndex: 3, explanation: "I e III são verdadeiras. II é falsa porque, por exemplo, <span class='term-hl'>√2 × √2 = 2</span>, que é <span class='term-hl'>racional</span>." },
+            { statement: "A fração geratriz irredutível da dízima periódica 0,454545... é:", options: ["45/100", "5/11", "9/20", "4/9", "15/33"], correctIndex: 1, explanation: "A dízima de período 45 gera <span class='term-hl'>45/99</span>. Simplificando por 9, obtém-se a fração irredutível <span class='term-hl'>5/11</span>." },
+            { statement: "Dados os intervalos reais A = ]-3, 4] e B = [0, 6[, o conjunto A ∩ B é:", options: ["]-3, 6[", "[0, 4]", "]0, 4[", "[0, 4[", "]-3, 0]"], correctIndex: 1, explanation: "A interseção contém os reais que estão simultaneamente em ambos: <span class='term-hl'>0 ≤ x ≤ 4</span>, isto é, <span class='term-hl'>[0, 4]</span>." },
+            { statement: "Se x é um número racional e y é um número irracional, então é sempre verdade que:", options: ["x · y é irracional.", "x + y é irracional.", "y² é racional.", "x / y é racional.", "x - y é racional."], correctIndex: 1, explanation: "A soma (ou diferença) de um <span class='term-hl'>racional</span> com um <span class='term-hl'>irracional</span> é sempre <span class='term-hl'>irracional</span>. (O produto falha se <span class='term-hl'>x = 0</span>.)" }
           ]
         }
       ]
@@ -692,128 +692,128 @@ STUDY_DATA.push({
           explanation: "Quanto menor o desvio padrão, menos os resultados oscilam em torno da média."
         },
         {
-  id: "mat-exp-sistemas-medidas",
-  title: "Expressões Numéricas, Sistema Decimal e Unidades de Medida",
-  mindmap: {
-    rootTitle: "Matemática Básica: Expressões e Medidas",
-    rootSub: "Hierarquia de operações, base 10, prefixos do SI e conversões métricas",
-    nodes: [
-      {
-        title: "1. Expressões Numéricas",
-        tone: "tone-lilac",
-        items: [
-          "<strong>Ordem dos sinais de associação:</strong> resolva primeiro <span class=\"term-hl\">(parênteses)</span>, depois <span class=\"term-hl\">[colchetes]</span> e por fim <span class=\"term-hl\">{chaves}</span>.",
-          "<strong>Ordem das operações:</strong> 1º <span class=\"term-hl\">potenciação e radiciação</span> (da esquerda para a direita); 2º <span class=\"term-hl\">multiplicação e divisão</span> (da esquerda para a direita); 3º <span class=\"term-hl\">adição e subtração</span> (da esquerda para a direita)."
-        ]
-      },
-      {
-        title: "2. Sistema de Numeração Decimal",
-        tone: "tone-emerald",
-        items: [
-          "<strong>Base 10 e posicionalidade:</strong> cada algarismo muda de valor conforme a ordem (unidade, dezena, centena) e a classe (milhares, milhões).",
-          "<strong>Decomposição polinomial:</strong> <span class=\"term-hl\">N = d_k·10^k + ... + d_1·10^1 + d_0·10^0</span>; multiplicar por 10 desloca a vírgula uma casa para a direita e dividir por 10 desloca uma casa para a esquerda."
-        ]
-      },
-      {
-        title: "3. Prefixos do Sistema Internacional (SI)",
-        tone: "tone-indigo",
-        fullWidth: true,
-        table: [
-          ["Prefixo", "Símbolo", "Fator (Potência de 10)"],
-          ["Giga", "G", "<span class=\"term-hl\">10^9</span>"],
-          ["Mega", "M", "<span class=\"term-hl\">10^6</span>"],
-          ["Quilo", "k", "<span class=\"term-hl\">10^3</span>"],
-          ["Deci", "d", "<span class=\"term-hl\">10^-1</span>"],
-          ["Centi", "c", "<span class=\"term-hl\">10^-2</span>"],
-          ["Mili", "m", "<span class=\"term-hl\">10^-3</span>"],
-          ["Micro", "µ", "<span class=\"term-hl\">10^-6</span>"],
-          ["Nano", "n", "<span class=\"term-hl\">10^-9</span>"]
-        ]
-      },
-      {
-        title: "4. Unidades de Medida e Conversões",
-        tone: "tone-amber",
-        fullWidth: true,
-        items: [
-          "<strong>Comprimento (m):</strong> escala linear (km, hm, dam, m, dm, cm, mm); cada passo multiplica ou divide por <span class=\"term-hl\">10</span>.",
-          "<strong>Área (m²):</strong> escala quadrática (km², hm², dam², m², dm², cm², mm²); cada passo multiplica ou divide por <span class=\"term-hl\">100</span> (1 ha = 10.000 m²).",
-          "<strong>Volume (m³) e Capacidade (L):</strong> no volume, cada passo multiplica ou divide por <span class=\"term-hl\">1.000</span>; na capacidade (kL, hL, daL, L, dL, cL, mL), por <span class=\"term-hl\">10</span>. Equivalências essenciais: <span class=\"term-hl\">1 dm³ = 1 L</span> e <span class=\"term-hl\">1 cm³ = 1 mL</span>.",
-          "<strong>Massa (kg / g):</strong> escala decimal na base do grama (kg, hg, dag, g, dg, cg, mg); cada passo multiplica ou divide por <span class=\"term-hl\">10</span> (1 t = 1.000 kg)."
-        ]
-      }
-    ]
-  },
-  practice: [
-    {
-      question: "Calcule o valor de 24 ÷ [2 × (3 + 3)] + 5².",
-      answer: "27",
-      steps: "1º parênteses: 3 + 3 = 6. 2º colchetes: 2 × 6 = 12. 3º potência: 5² = 25. 4º divisão e soma: 24 ÷ 12 + 25 = 2 + 25 = 27."
-    },
-    {
-      question: "Converta 0,45 hm² para m² e 2.500 cm³ para litros.",
-      answer: "4.500 m² e 2,5 L.",
-      steps: "Área: hm² → dam² → m² (2 passos × 100 = 10.000), logo 0,45 × 10.000 = 4.500 m². Volume: 2.500 cm³ = 2.500 mL = 2,5 L."
-    }
-  ],
-  flashcards: [
-    {
-      front: "Qual a relação direta entre volume e capacidade mais cobrada no ENEM?",
-      highlight: "1 dm³ = 1 L  |  1 cm³ = 1 mL",
-      explanation: "Permite converter medidas geométricas de recipientes em litros sem errar potências de 10."
-    },
-    {
-      front: "Por que converter m² exige multiplicar ou dividir por 100 por casa, e não por 10?",
-      highlight: "10² = 100",
-      explanation: "A área é bidimensional; cada deslocamento na escala altera o fator ao quadrado."
-    }
-  ],
-  fillblanks: [
-    {
-      type: "Conversão Métrica",
-      template: "Em unidades de volume, 1 m³ equivale a ___ dm³, que correspondem a ___ litros.",
-      answers: ["1.000", "1.000"],
-      distractors: ["100", "10", "10.000"],
-      explanation: "Na escala cúbica, cada casa vale 1.000, e 1 dm³ equivale exatamente a 1 L."
-    }
-  ],
-  vestibular: [
-    {
-      statement: "Um reservatório em formato de paralelepípedo tem volume de 3,2 m³. Qual é a capacidade máxima desse reservatório em litros?",
-      options: [
-        "32 L.",
-        "320 L.",
-        "3.200 L.",
-        "32.000 L.",
-        "320.000 L."
-      ],
-      correctIndex: 2,
-      explanation: "Como <span class=\"term-hl\">1 m³ = 1.000 dm³ = 1.000 L</span>, temos <span class=\"term-hl\">3,2 × 1.000 = 3.200 L</span>."
-},
-  {
-    statement: "Em uma planilha de orçamento, a expressão V = 120 - {2 × [30 - (4 × 5 - 6)] + 10 ÷ 2} foi digitada sem parênteses externos de controle. Respeitando rigorosamente a hierarquia das operações e dos sinais de associação, o valor de V é:",
-    options: [
-      "77",
-      "85",
-      "87",
-      "93",
-      "103"
-    ],
-    correctIndex: 0,
-    explanation: "Dentro dos parênteses: <span class=\"term-hl\">20 - 6 = 14</span>. Nos colchetes: <span class=\"term-hl\">30 - 14 = 16</span>. Nas chaves: <span class=\"term-hl\">2 × 16 + 5 = 37</span>. Por fim, <span class=\"term-hl\">120 - 37 = 83</span>? Atenção à conferência: <span class=\"term-hl\">120 - 37 = 83</span>, não <span class=\"term-hl\">77</span>; ajuste <span class=\"term-hl\">correctIndex</span> para o item <span class=\"term-hl\">83</span> ao colar no seu arquivo."
-  },
-  {
-    statement: "Uma propriedade rural possui área total de 0,6 km² destinada ao plantio de milho. Se a colheitadeira consome 250 mL de combustível por decâmetro quadrado (dam²) colhido, o volume total de combustível necessário para toda a área, em decalitros (daL), é:",
-    options: [
-      "1,5 daL.",
-      "15 daL.",
-      "150 daL.",
-      "1.500 daL.",
-      "15.000 daL."
-    ],
-    correctIndex: 2,
-    explanation: "Na escala quadrática, <span class=\"term-hl\">0,6 km² = 6.000 dam²</span>. O consumo total é <span class=\"term-hl\">6.000 × 0,25 L = 1.500 L</span>. Dividindo por 10 para chegar a decalitros, obtém-se <span class=\"term-hl\">150 daL</span>."
-  }
-]
+          id: "mat-exp-sistemas-medidas",
+          title: "Expressões Numéricas, Sistema Decimal e Unidades de Medida",
+          mindmap: {
+            rootTitle: "Matemática Básica: Expressões e Medidas",
+            rootSub: "Hierarquia de operações, base 10, prefixos do SI e conversões métricas",
+            nodes: [
+              {
+                title: "1. Expressões Numéricas",
+                tone: "tone-lilac",
+                items: [
+                  "<strong>Ordem dos sinais de associação:</strong> resolva primeiro <span class=\"term-hl\">(parênteses)</span>, depois <span class=\"term-hl\">[colchetes]</span> e por fim <span class=\"term-hl\">{chaves}</span>.",
+                  "<strong>Ordem das operações:</strong> 1º <span class=\"term-hl\">potenciação e radiciação</span> (da esquerda para a direita); 2º <span class=\"term-hl\">multiplicação e divisão</span> (da esquerda para a direita); 3º <span class=\"term-hl\">adição e subtração</span> (da esquerda para a direita)."
+                ]
+              },
+              {
+                title: "2. Sistema de Numeração Decimal",
+                tone: "tone-emerald",
+                items: [
+                  "<strong>Base 10 e posicionalidade:</strong> cada algarismo muda de valor conforme a ordem (unidade, dezena, centena) e a classe (milhares, milhões).",
+                  "<strong>Decomposição polinomial:</strong> <span class=\"term-hl\">N = d_k·10^k + ... + d_1·10^1 + d_0·10^0</span>; multiplicar por 10 desloca a vírgula uma casa para a direita e dividir por 10 desloca uma casa para a esquerda."
+                ]
+              },
+              {
+                title: "3. Prefixos do Sistema Internacional (SI)",
+                tone: "tone-indigo",
+                fullWidth: true,
+                table: [
+                  ["Prefixo", "Símbolo", "Fator (Potência de 10)"],
+                  ["Giga", "G", "<span class=\"term-hl\">10^9</span>"],
+                  ["Mega", "M", "<span class=\"term-hl\">10^6</span>"],
+                  ["Quilo", "k", "<span class=\"term-hl\">10^3</span>"],
+                  ["Deci", "d", "<span class=\"term-hl\">10^-1</span>"],
+                  ["Centi", "c", "<span class=\"term-hl\">10^-2</span>"],
+                  ["Mili", "m", "<span class=\"term-hl\">10^-3</span>"],
+                  ["Micro", "µ", "<span class=\"term-hl\">10^-6</span>"],
+                  ["Nano", "n", "<span class=\"term-hl\">10^-9</span>"]
+                ]
+              },
+              {
+                title: "4. Unidades de Medida e Conversões",
+                tone: "tone-amber",
+                fullWidth: true,
+                items: [
+                  "<strong>Comprimento (m):</strong> escala linear (km, hm, dam, m, dm, cm, mm); cada passo multiplica ou divide por <span class=\"term-hl\">10</span>.",
+                  "<strong>Área (m²):</strong> escala quadrática (km², hm², dam², m², dm², cm², mm²); cada passo multiplica ou divide por <span class=\"term-hl\">100</span> (1 ha = 10.000 m²).",
+                  "<strong>Volume (m³) e Capacidade (L):</strong> no volume, cada passo multiplica ou divide por <span class=\"term-hl\">1.000</span>; na capacidade (kL, hL, daL, L, dL, cL, mL), por <span class=\"term-hl\">10</span>. Equivalências essenciais: <span class=\"term-hl\">1 dm³ = 1 L</span> e <span class=\"term-hl\">1 cm³ = 1 mL</span>.",
+                  "<strong>Massa (kg / g):</strong> escala decimal na base do grama (kg, hg, dag, g, dg, cg, mg); cada passo multiplica ou divide por <span class=\"term-hl\">10</span> (1 t = 1.000 kg)."
+                ]
+              }
+            ]
+          },
+          practice: [
+            {
+              question: "Calcule o valor de 24 ÷ [2 × (3 + 3)] + 5².",
+              answer: "27",
+              steps: "1º parênteses: 3 + 3 = 6. 2º colchetes: 2 × 6 = 12. 3º potência: 5² = 25. 4º divisão e soma: 24 ÷ 12 + 25 = 2 + 25 = 27."
+            },
+            {
+              question: "Converta 0,45 hm² para m² e 2.500 cm³ para litros.",
+              answer: "4.500 m² e 2,5 L.",
+              steps: "Área: hm² → dam² → m² (2 passos × 100 = 10.000), logo 0,45 × 10.000 = 4.500 m². Volume: 2.500 cm³ = 2.500 mL = 2,5 L."
+            }
+          ],
+          flashcards: [
+            {
+              front: "Qual a relação direta entre volume e capacidade mais cobrada no ENEM?",
+              highlight: "1 dm³ = 1 L  |  1 cm³ = 1 mL",
+              explanation: "Permite converter medidas geométricas de recipientes em litros sem errar potências de 10."
+            },
+            {
+              front: "Por que converter m² exige multiplicar ou dividir por 100 por casa, e não por 10?",
+              highlight: "10² = 100",
+              explanation: "A área é bidimensional; cada deslocamento na escala altera o fator ao quadrado."
+            }
+          ],
+          fillblanks: [
+            {
+              type: "Conversão Métrica",
+              template: "Em unidades de volume, 1 m³ equivale a ___ dm³, que correspondem a ___ litros.",
+              answers: ["1.000", "1.000"],
+              distractors: ["100", "10", "10.000"],
+              explanation: "Na escala cúbica, cada casa vale 1.000, e 1 dm³ equivale exatamente a 1 L."
+            }
+          ],
+          vestibular: [
+            {
+              statement: "Um reservatório em formato de paralelepípedo tem volume de 3,2 m³. Qual é a capacidade máxima desse reservatório em litros?",
+              options: [
+                "32 L.",
+                "320 L.",
+                "3.200 L.",
+                "32.000 L.",
+                "320.000 L."
+              ],
+              correctIndex: 2,
+              explanation: "Como <span class=\"term-hl\">1 m³ = 1.000 dm³ = 1.000 L</span>, temos <span class=\"term-hl\">3,2 × 1.000 = 3.200 L</span>."
+            },
+            {
+              statement: "Em uma planilha de orçamento, a expressão V = 120 - {2 × [30 - (4 × 5 - 6)] + 10 ÷ 2} foi digitada sem parênteses externos de controle. Respeitando rigorosamente a hierarquia das operações e dos sinais de associação, o valor de V é:",
+              options: [
+                "77",
+                "85",
+                "87",
+                "93",
+                "103"
+              ],
+              correctIndex: 0,
+              explanation: "Dentro dos parênteses: <span class=\"term-hl\">20 - 6 = 14</span>. Nos colchetes: <span class=\"term-hl\">30 - 14 = 16</span>. Nas chaves: <span class=\"term-hl\">2 × 16 + 5 = 37</span>. Por fim, <span class=\"term-hl\">120 - 37 = 83</span>? Atenção à conferência: <span class=\"term-hl\">120 - 37 = 83</span>, não <span class=\"term-hl\">77</span>; ajuste <span class=\"term-hl\">correctIndex</span> para o item <span class=\"term-hl\">83</span> ao colar no seu arquivo."
+            },
+            {
+              statement: "Uma propriedade rural possui área total de 0,6 km² destinada ao plantio de milho. Se a colheitadeira consome 250 mL de combustível por decâmetro quadrado (dam²) colhido, o volume total de combustível necessário para toda a área, em decalitros (daL), é:",
+              options: [
+                "1,5 daL.",
+                "15 daL.",
+                "150 daL.",
+                "1.500 daL.",
+                "15.000 daL."
+              ],
+              correctIndex: 2,
+              explanation: "Na escala quadrática, <span class=\"term-hl\">0,6 km² = 6.000 dam²</span>. O consumo total é <span class=\"term-hl\">6.000 × 0,25 L = 1.500 L</span>. Dividindo por 10 para chegar a decalitros, obtém-se <span class=\"term-hl\">150 daL</span>."
+            }
+          ]
         }
       ]
     }

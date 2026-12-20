@@ -9,7 +9,7 @@ STUDY_DATA.push({
   accent: "#3B73D1",
   accentBg: "#E3EEFF",
   topics: [
-     {
+    {
       id: "fis-basica",
       title: "Física Básica",
       mindmap: {
@@ -23,7 +23,7 @@ STUDY_DATA.push({
             items: [
               "<strong>Grandeza Escalar:</strong> Fica perfeitamente definida apenas com <span class='term-hl'>valor numérico</span> + <span class='term-hl'>unidade</span> (ex.: massa, tempo, temperatura, energia, distância).",
               "<strong>Grandeza Vetorial:</strong> Exige <span class='term-hl'>valor numérico</span> + <span class='term-hl'>unidade</span> + <span class='term-hl'>orientação</span> (direção e sentido) (ex.: força, velocidade, aceleração, deslocamento).",
-              "<strong>Análise de Proporção nas Fórmulas:</strong><br>• <strong><em>Diretamente proporcional:</em></strong> Grandezas no mesmo nível (ambas no numerador). <p>Ex.: em <span class='term-hl'>F = m · a</span>, dobrando <em>a</em> (com <em>m</em> fixo), dobra <em>F</em>.</p><br>• <strong><em>Inversamente proporcional:</em></strong> Uma no numerador e outra no denominador. Ex.: em <span class='term-hl'>v = ΔS / Δt</span>, dobrando Δt (com ΔS fixo), <em>v</em> cai pela metade.<br>• <em>Atenção aos expoentes:</em> Na Lei da Gravitação <br>F = G · m₁ · m₂ / d², F é <span class='term-hl'>inversamente proporcional</span> ao quadrado da distância (d²). Se <em>d</em> triplica, F fica <strong>9 vezes menor</strong>!"
+              "<strong>Análise de Proporção nas Fórmulas:</strong><br>• <strong><em>Diretamente proporcional:</em></strong> Grandezas no mesmo nível (ambas no numerador). <p>Ex.: em <span class='term-hl'>F = m · a</span>, dobrando <em>a</em> (com <em>m</em> fixo), dobra <em>F</em>.</p><br>• <strong><em>Inversamente proporcional:</em></strong> Uma no numerador e outra no denominador. Ex.: em <span class='term-hl'>v = ΔS / Δt</span>, dobrando Δt (com ΔS fixo), <em>v</em> cai pela metade.<br>• <em>Atenção aos expoentes:</em> Na Lei da Gravitação <br>F = G · m₁ · m₂ / d², F é <span class='term-hl'>inversamente proporcional</span> ao quadrado da distância (d²). Se <em>d</em> triplica, F fica <strong>9 vezes menor</strong>."
             ]
           },
           {
@@ -31,7 +31,7 @@ STUDY_DATA.push({
             tone: "tone-amber",
             fullWidth: true,
             items: [
-              "<strong>Operações com Potência de 10:</strong><br>• <em>Multiplicação:</em> 10<sup>a</sup> · 10<sup>b</sup> = 10<sup>a+b</sup> (conserva a base e <strong>soma</strong> os expoentes).<br>• <em>Divisão:</em> 10<sup>a</sup> ÷ 10<sup>b</sup> = 10<sup>a-b</sup> (conserva a base e <strong>subtrai</strong> os expoentes).<br>• <em>Potenciação:</em> (10<sup>a</sup>)<sup>n</sup> = 10<sup>a·n</sup> (conserva a base e <strong>multiplica</strong> os expoentes).<br>• <em>Soma/Subtração:</em> SÓ pode fazer se os expoentes forem <strong>iguais</strong>! <br>Ex.: 3 · 10<sup>4</sup> + 2,5 · 10<sup>5</sup>.<br>Iguala os expoentes em 10<sup>5</sup>: 3 · 10<sup>4</sup> = 0,3 · 10<sup>5</sup> (andando 1 casa para a esquerda, soma 1 no expoente);<br>Realiza a soma: 0,3 + 2,5 = <strong>2,8 · 10<sup>5</sup></strong>.",
+              "<strong>Operações com Potência de 10:</strong><br>• <em>Multiplicação:</em> 10<sup>a</sup> · 10<sup>b</sup> = 10<sup>a+b</sup> (conserva a base e <strong>soma</strong> os expoentes).<br>• <em>Divisão:</em> 10<sup>a</sup> ÷ 10<sup>b</sup> = 10<sup>a-b</sup> (conserva a base e <strong>subtrai</strong> os expoentes).<br>• <em>Potenciação:</em> (10<sup>a</sup>)<sup>n</sup> = 10<sup>a·n</sup> (conserva a base e <strong>multiplica</strong> os expoentes).<br>• <em>Soma/Subtração:</em> SÓ pode fazer se os expoentes forem <strong>iguais</strong>. <br>Ex.: 3 · 10<sup>4</sup> + 2,5 · 10<sup>5</sup>.<br>Iguala os expoentes em 10<sup>5</sup>: 3 · 10<sup>4</sup> = 0,3 · 10<sup>5</sup> (andando 1 casa para a esquerda, soma 1 no expoente);<br>Realiza a soma: 0,3 + 2,5 = <strong>2,8 · 10<sup>5</sup></strong>.",
               "<strong>Ordem de Grandeza (OG):</strong> Potência de 10 mais próxima do valor em notação científica (N · 10ˣ, com 1 ≤ N &lt; 10)."
             ],
             formula: "<strong>Ponto de corte exponencial: √10 ≈ 3,16</strong><br>Se N &lt; 3,16 ⇒ OG = 10ˣ (mantém o expoente)<br>Se N ≥ 3,16 ⇒ OG = 10ˣ⁺¹ (soma 1 ao expoente; cuidado: -8 + 1 = -7)"
@@ -63,11 +63,11 @@ STUDY_DATA.push({
           },
           {
             title: "Triângulo Retângulo & Trigonometria na Física",
-            fullWidth: true,
             tone: "tone-pink",
+            fullWidth: true,
             items: [
               "<strong>Teorema de Pitágoras:</strong> Fundamental para somar vetores perpendiculares (ex.: deslocamentos Norte-Leste ou forças a 90°).<br>• <em><strong>a² = b² + c²</strong></em> (a = hipotenusa, oposta ao ângulo de 90°; b, c = catetos).<br>• <em><span class='term-hl'>Triângulo Pitagórico</span> Clássico (3, 4, 5):</em> Catetos 3 e 4 ⇒ Hipotenusa = 5 (vale para múltiplos: 6, 8, 10 / 9, 12, 15).",
-              "<strong>Relações Trigonométricas (SOH-CAH-TOA):</strong> Muito usadas na decomposição de forças (Plano Inclinado) e lançamento oblíquo.<br>• <strong>sen(α)</strong> = Cateto Oposto / Hipotenusa<br>• <strong>cos(α)</strong> = Cateto Adjacente / Hipotenusa<br>• <strong>tg(α)</strong>= Cateto Oposto / Cateto Adjacente"
+              "<strong>Relações Trigonométricas (SOH-CAH-TOA):</strong> Muito usadas na decomposição de forças (Plano Inclinado) e lançamento oblíquo.<br>• <strong>sen(α)</strong> = Cateto Oposto / Hipotenusa<br>• <strong>cos(α)</strong> = Cateto Adjacente / Hipotenusa<br>• <strong>tg(α)</strong> = Cateto Oposto / Cateto Adjacente"
             ],
             formula: "<strong>Ângulos Notáveis:</strong><br>30°: sen = 1/2 | cos = √3/2 | tg = √3/3<br>45°: sen = √2/2 | cos = √2/2 | tg = 1<br>60°: sen = √3/2 | cos = 1/2 | tg = √3"
           }
@@ -129,7 +129,7 @@ STUDY_DATA.push({
         {
           front: "Em um triângulo retângulo, como calcular o seno e o cosseno de um ângulo α?",
           highlight: "sen(α) = Oposto / Hipotenusa e cos(α) = Adjacente / Hipotenusa",
-          explanation: "Dica: o cosseno está colado no ângulo!"
+          explanation: "Dica: o cosseno está colado no ângulo."
         }
       ],
       fillblanks: [
@@ -198,8 +198,8 @@ STUDY_DATA.push({
             tone: "tone-amber",
             items: [
               "Potência de 10 mais próxima do valor real (corte exponencial: √10 ≈ <strong>3,16</strong>).",
-              "Se <strong><span class='term-hl>N &lt; 3,16</span></strong> → OG = <strong>10ˣ</strong> (mantém expoente).",
-              "Se <strong><span class='term-hl>N ≥ 3,16</span></strong> → OG = <strong>10ˣ⁺¹</strong> (soma 1 ao expoente; cuidado com negativos: -8 + 1 = -7)."
+              "Se <strong><span class='term-hl'>N &lt; 3,16</span></strong> → OG = <strong>10ˣ</strong> (mantém expoente).",
+              "Se <strong><span class='term-hl'>N ≥ 3,16</span></strong> → OG = <strong>10ˣ⁺¹</strong> (soma 1 ao expoente; cuidado com negativos: -8 + 1 = -7)."
             ]
           },
           {
@@ -225,7 +225,7 @@ STUDY_DATA.push({
           {
             title: "ΔS vs. Distância (d)",
             tone: "tone-emerald",
-            fullWidth:true,
+            fullWidth: true,
             items: [
               "<strong>Deslocamento (ΔS = S_final - S_inicial):</strong> Variação entre fim e início (volta completa na pista → ΔS = 0).",
               "<strong>Distância (d):</strong> Tudo que o móvel efetivamente percorreu."
@@ -269,7 +269,7 @@ STUDY_DATA.push({
         {
           front: "Qual a diferença entre Ponto Material e Corpo Extenso?",
           highlight: "Desprezibilidade das dimensões",
-          explanation: "Ponto material tem dimensões desprezíveis no fenômeno; corpo extenso tem dimensões relevantes (ex: baliza)."
+          explanation: "Ponto material tem dimensões desprezíveis no fenômeno; corpo extenso tem dimensões relevantes (ex.: baliza)."
         },
         {
           front: "Um atleta dá 3 voltas completas em uma pista circular de 400 m. Qual o ΔS e qual a distância d?",
@@ -331,7 +331,7 @@ STUDY_DATA.push({
             title: "Pegadinha: Ida e Volta",
             tone: "tone-pink",
             items: [
-              "Nunca faça média aritmética simples (V₁ + V₂)/2!",
+              "Nunca faça média aritmética simples (V₁ + V₂)/2.",
               "Calcule o tempo de ida (t₁ = d/V₁) e de volta (t₂ = d/V₂) e divida 2d por (t₁ + t₂)."
             ],
             formula: "Atalho (distâncias iguais): Vm = (2 · V₁ · V₂) / (V₁ + V₂)"
@@ -340,7 +340,7 @@ STUDY_DATA.push({
             title: "Trechos com Paradas",
             tone: "tone-indigo",
             items: [
-              "O tempo em que o veículo fica parado (abastecendo/descansando) <strong>entra</strong> no Δt total!",
+              "O tempo em que o veículo fica parado (abastecendo/descansando) <strong>entra</strong> no Δt total.",
               "Δt_total = t_viagem + t_parado."
             ]
           }
@@ -350,7 +350,7 @@ STUDY_DATA.push({
         {
           question: "Um carro faz um trajeto de ida a 90 km/h e volta pelo mesmo caminho a 60 km/h. Qual é a velocidade média no percurso total?",
           answer: "Vm = 72 km/h",
-          steps: "Não faça (90+60)/2! Como as distâncias de ida e volta são iguais, use a média harmônica: Vm = (2 · 90 · 60) / (90 + 60) = 10.800 / 150 = 72 km/h."
+          steps: "Não faça (90+60)/2. Como as distâncias de ida e volta são iguais, use a média harmônica: Vm = (2 · 90 · 60) / (90 + 60) = 10.800 / 150 = 72 km/h."
         },
         {
           question: "Um ônibus percorre 240 km em 3 horas, mas fica mais 1 hora parado no meio do caminho para refeição. Qual foi sua Vm total?",
@@ -407,6 +407,20 @@ STUDY_DATA.push({
           distractors: ["40 m", "4 km", "4.000 m"],
           explanation: "ΔS = 10 × 40 = 400 m. Como 1 km = 1.000 m, 400 ÷ 1.000 = 0,4 km."
         }
+      ],
+      vestibular: [
+        {
+          statement: "Em uma viagem retilínea descrita por um gráfico v × t, um carro mantém 20 km/h por 2 horas, permanece parado (0 km/h) por 1 hora para um lanche e segue a 10 km/h por mais 2 horas. A velocidade média nas primeiras 5 horas é:",
+          options: [
+            "10 km/h.",
+            "12 km/h.",
+            "15 km/h.",
+            "30 km/h.",
+            "60 km/h."
+          ],
+          correctIndex: 1,
+          explanation: "A área sob o gráfico dá <span class='term-hl'>ΔS = (20 × 2) + (0 × 1) + (10 × 2) = 60 km</span>. Dividindo pelo tempo total (<span class='term-hl'>5 h</span>), <span class='term-hl'>Vm = 60 / 5 = 12 km/h</span>."
+        }
       ]
     },
     {
@@ -435,21 +449,23 @@ STUDY_DATA.push({
             ]
           },
           {
-            title: "Velocidade Relativa (Encontro/Ultrapassagem)",
+            title: "Velocidade Relativa, Ultrapassagem e Travessia",
             tone: "tone-indigo",
             fullWidth: true,
             items: [
               "<strong>Sentidos opostos:</strong> Vrel = Va + Vb (soma).",
               "<strong>Mesmo sentido:</strong> Vrel = |Va - Vb| (subtrai).",
-              "Tempo de encontro: t = ΔSinicial / Vrel."
+              "<strong>Encontro:</strong> t = ΔSinicial / Vrel.",
+              "<strong>Corpos extensos / Ponte:</strong> <span class='term-hl'>ΔS_total = L1 + L2</span> (ou L_trem + L_ponte); na travessia de ponte por um veículo, <span class='term-hl'>L1 + L2 = v · t</span>."
             ]
           },
           {
             title: "Os 4 Gráficos do Movimento Uniforme",
             tone: "tone-emerald",
+            fullWidth: true,
             items: [
-              "<strong>S × t:</strong> Reta inclinada (inclinação = velocidade).",
-              "<strong>v × t:</strong> Reta horizontal (área sob a reta = deslocamento ΔS)."
+              "<strong>S × t:</strong> Reta inclinada (<span class='term-hl'>v = tg θ</span>, com sinal negativo se decrescente). Trechos horizontais indicam <span class='term-hl'>repouso</span>; retorno à origem zera ΔS, não a distância.",
+              "<strong>v × t:</strong> Reta horizontal (área sob a reta = deslocamento ΔS). Com inversão de sinal, a <strong>distância</strong> soma módulos e o <strong>deslocamento</strong> soma com sinal."
             ],
             hasMuGraphs: true
           }
@@ -490,8 +506,8 @@ STUDY_DATA.push({
         },
         {
           front: "Como é o formato do gráfico Posição × Tempo (S × t) no Movimento Uniforme?",
-          highlight: "Reta inclinada",
-          explanation: "Crescente se v > 0 (progressivo) e decrescente se v < 0 (retrógrado)."
+          highlight: "Reta inclinada (v = tg θ)",
+          explanation: "Crescente se v > 0 (progressivo) e decrescente se v < 0 (retrógrado); trechos horizontais indicam repouso."
         },
         {
           front: "O que representa numericamente a ÁREA abaixo da linha no gráfico Velocidade × Tempo (v × t)?",
@@ -520,10 +536,67 @@ STUDY_DATA.push({
           answers: ["área", "deslocamento (ΔS)"],
           distractors: ["inclinação", "aceleração (a)", "tempo inicial"],
           explanation: "A área do retângulo formado sob a reta v × t corresponde a base (Δt) × altura (v) = deslocamento (ΔS)."
+        },
+        {
+          type: "Ultrapassagem",
+          template: "Na ultrapassagem de corpos extensos, o deslocamento relativo total é ___ e, no mesmo sentido, usa-se v_rel = ___.",
+          answers: ["L1 + L2", "|v1 - v2|"],
+          distractors: ["L1 - L2", "v1 + v2", "L1 · L2"],
+          explanation: "É preciso somar os comprimentos para que o corpo termine a ultrapassagem."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "Em um gráfico de posição por tempo (S × t) de um movimento retilíneo e uniforme, a reta é decrescente e forma ângulo de 45° com a horizontal no sentido do decréscimo, enquanto em outro trecho o gráfico de um trem apresenta dois patamares horizontais (de 1 h a 2 h e de 4 h a 5 h) antes de retornar à origem em 8 h. Sobre a leitura desses gráficos, é correto afirmar que:",
+          options: [
+            "a inclinação negativa indica movimento retrógrado, e os patamares horizontais indicam intervalos em repouso.",
+            "a inclinação negativa indica aceleração constante positiva, e o trem para em quatro estações distintas.",
+            "a tangente do ângulo de 45° vale zero, indicando ausência de deslocamento em todo o trajeto.",
+            "o retorno à posição inicial em 8 h significa que a distância total percorrida foi nula.",
+            "em trechos horizontais de S × t, a velocidade escalar é máxima e constante."
+          ],
+          correctIndex: 0,
+          explanation: "No gráfico <span class='term-hl'>S × t</span>, a inclinação dá a velocidade (<span class='term-hl'>v = tg θ</span>); trechos horizontais representam <span class='term-hl'>repouso</span>, e o retorno à origem zera <span class='term-hl'>ΔS</span>, não a distância."
+        },
+        {
+          statement: "Uma moto desloca-se em estrada retilínea segundo um gráfico v × t com velocidade de +10 m/s de 0 a 30 s e de -5 m/s de 30 s a 70 s. Ao final dos 70 s, a distância percorrida e o deslocamento escalar valem, respectivamente:",
+          options: [
+            "300 m e 500 m.",
+            "500 m e 100 m.",
+            "100 m e 500 m.",
+            "300 m e 100 m.",
+            "500 m e 500 m."
+          ],
+          correctIndex: 1,
+          explanation: "No primeiro trecho, <span class='term-hl'>ΔS1 = 10 × 30 = 300 m</span>; no segundo, <span class='term-hl'>ΔS2 = -5 × 40 = -200 m</span>. A distância soma módulos (<span class='term-hl'>300 + 200 = 500 m</span>) e o deslocamento soma sinais (<span class='term-hl'>300 - 200 = 100 m</span>)."
+        },
+        {
+          statement: "Uma corveta de 100 m (20 m/s) ultrapassa uma fragata de 130 m (10 m/s) no mesmo sentido, e em outro cenário duas carretas de 25 m cruzam-se em sentidos opostos a 36 km/h e 54 km/h. Para o caso das embarcações no mesmo sentido, o intervalo de tempo da ultrapassagem completa é:",
+          options: [
+            "6,5 s.",
+            "8,0 s.",
+            "13,0 s.",
+            "23,0 s.",
+            "30,0 s."
+          ],
+          correctIndex: 3,
+          explanation: "O percurso relativo é <span class='term-hl'>ΔS = 100 + 130 = 230 m</span> e a velocidade relativa no mesmo sentido é <span class='term-hl'>v_rel = 20 - 10 = 10 m/s</span>, logo <span class='term-hl'>t = 230 / 10 = 23,0 s</span>."
+        },
+        {
+          statement: "Um trem de carga de 120 m trafega a 50 km/h e leva 15 s para atravessar completamente uma ponte. Considerando a conversão para o SI (50 km/h ≈ 13,89 m/s), o comprimento aproximado da ponte é:",
+          options: [
+            "100,0 m.",
+            "88,5 m.",
+            "80,0 m.",
+            "75,5 m.",
+            "70,0 m."
+          ],
+          correctIndex: 1,
+          explanation: "Na travessia completa, <span class='term-hl'>L_trem + L_ponte = v · t</span>. Com <span class='term-hl'>v = 50 / 3,6 m/s</span>, <span class='term-hl'>(50 / 3,6) × 15 ≈ 208,3 m</span>; subtraindo <span class='term-hl'>120 m</span>, obtém-se cerca de <span class='term-hl'>88,5 m</span>."
         }
       ]
     },
-     {
+    {
       id: "fis-cinematica-muv-graficos",
       title: "Cinemática - parte 4 (MUV)",
       mindmap: {
@@ -534,9 +607,9 @@ STUDY_DATA.push({
             title: "MUV: Aceleração & Classificação do Movimento",
             tone: "tone-lilac",
             items: [
-              "<strong>Movimento Uniformemente Variado (MUV):</strong> A velocidade <span='term-hl'>varia</span> de maneira uniforme porque a <strong><span='term-hl'>aceleração (a)</span> é constante</strong> e diferente de zero. Unidade no SI: <strong>m/s²</strong>.",
+              "<strong>Movimento Uniformemente Variado (MUV):</strong> A velocidade <span class='term-hl'>varia</span> de maneira uniforme porque a <strong><span class='term-hl'>aceleração (a)</span> é constante</strong> e diferente de zero. Unidade no SI: <strong>m/s²</strong>.",
               "<strong>Aceleração Escalar Média:</strong> <strong>a = Δv / Δt</strong> (lembre-se: Δ sempre indica <em>final − inicial</em>).",
-              "<strong>Progressivo vs. Retrógrado (olhe o sinal de v):</strong><br>• <em>Progressivo <span='term-hl'>(v &gt; 0)</span>:</em> a favor da trajetória.<br>• <em>Retrógrado <span='term-hl'>(v &lt; 0)</span>:</em> contra a trajetória.",
+              "<strong>Progressivo vs. Retrógrado (olhe o sinal de v):</strong><br>• <em>Progressivo <span class='term-hl'>(v &gt; 0)</span>:</em> a favor da trajetória.<br>• <em>Retrógrado <span class='term-hl'>(v &lt; 0)</span>:</em> contra a trajetória.",
               "<strong>Acelerado vs. Retardado (compare os sinais de v e a):</strong><br>• <strong>Acelerado</strong> (ganha velocidade em módulo): <em>v</em> e <em>a</em> têm o <strong>mesmo sinal</strong> (<strong>v</strong> &gt; 0, <strong>a</strong> &gt; 0 ou <strong>v</strong> &lt; 0, <strong>a</strong> &lt; 0).<br>• <strong>Retardado</strong> (freia / perde velocidade): <em>v</em> e <em>a</em> têm <strong>sinais opostos</strong> (<strong>v</strong> &gt; 0, <strong>a</strong> &lt; 0 ou <strong>v</strong> &lt; 0, <strong>a</strong> &gt; 0)."
             ]
           },
@@ -556,14 +629,14 @@ STUDY_DATA.push({
             tone: "tone-emerald",
             fullWidth: true,
             items: [
-              "<strong>Queda Livre:</strong> Corpo abandonado do repouso (<strong>v₀ = 0</strong>) sem resistência do ar, sujeito apenas à gravidade (<strong>g ≈ 10 m/s²</strong>). <span class='term-hl'>Fórmula direta da altura: <strong>h = (g · t²) / 2</span></strong>.<br>• <em>Curiosidade ENEM:</em> Um paraquedista com paraquedas aberto <strong>não</strong> está em queda livre, pois a resistência do ar o faz atingir velocidade constante!",
+              "<strong>Queda Livre:</strong> Corpo abandonado do repouso (<strong>v₀ = 0</strong>) sem resistência do ar, sujeito apenas à gravidade (<strong>g ≈ 10 m/s²</strong>). <span class='term-hl'>Fórmula direta da altura: <strong>h = (g · t²) / 2</strong></span>.<br>• <em>Curiosidade ENEM:</em> Um paraquedista com paraquedas aberto <strong>não</strong> está em queda livre, pois a resistência do ar o faz atingir velocidade constante.",
               "<strong>Relação de Galileu (atalho):</strong> Quando um corpo parte do <strong><span class='term-hl'>repouso</span></strong> (v₀ = 0) com <strong><span class='term-hl'>aceleração constante</span></strong>, as distâncias percorridas em intervalos de tempo iguais crescem na sequência dos <strong><span class='term-hl'>números ímpares</span></strong>: <strong>x, 3x, 5x, 7x...</strong> (com g = 10 m/s², a cada segundo cai <em>5 m, 15 m, 25 m, 35 m...</em>).",
               "<strong>Lançamento Vertical para Cima:</strong> Parte com <strong>v₀ &gt; 0</strong> e sofre gravidade contrária (a = −g). No ponto mais alto, a velocidade se anula (<strong>v = 0</strong>).<br>• <span class='term-hl'>Tempo de subida: <strong>tₛ = v₀ / g</strong></span> | <span class='term-hl'>Altura máxima: <strong>Hₘₐₓ = v₀² / (2g)</strong></span>.",
               "<strong>Lançamento Vertical para Baixo:</strong> Parte com v₀ &gt; 0 a favor da gravidade (a = +g); aplicam-se normalmente as fórmulas do MUV."
             ]
           },
           {
-            title: "Leitura de Gráficos: MU × MUV (Campeão no ENEM!)",
+            title: "Leitura de Gráficos: MU × MUV (Campeão no ENEM)",
             tone: "tone-indigo",
             fullWidth: true,
             table: [
@@ -571,7 +644,7 @@ STUDY_DATA.push({
               ["<strong>Espaço × Tempo (S × t)</strong>", "<strong>Reta inclinada</strong> (crescente se v &gt; 0; decrescente se v &lt; 0). Cruza o eixo t na origem S = 0.", "<strong>Parábola</strong> (concavidade para cima se a &gt; 0; para baixo se a &lt; 0). O <strong>vértice</strong> indica inversão do movimento (v = 0)."],
               ["<strong>Velocidade × Tempo (v × t)</strong>", "<strong>Reta horizontal</strong> paralela ao eixo t (acima se v &gt; 0; abaixo se v &lt; 0).", "<strong>Reta inclinada</strong> (tg θ = a). Quando a reta cruza o eixo t (v = 0), ocorre a <strong>inversão do sentido</strong> do movimento."]
             ],
-            formula: "<strong>Propriedade de Ouro (MU e MUV):</strong> A <strong>ÁREA</strong> sob o gráfico <strong>v × t</strong> é numericamente igual ao deslocamento <strong>ΔS</strong>!"
+            formula: "<strong>Propriedade de Ouro (MU e MUV):</strong> A <strong>ÁREA</strong> sob o gráfico <strong>v × t</strong> é numericamente igual ao deslocamento <strong>ΔS</strong>."
           },
           {
             title: "Esquema Visual: Gráficos do MU e do MUV",
@@ -587,7 +660,7 @@ STUDY_DATA.push({
         {
           question: "(Estilo ENEM — Torricelli) Um automóvel trafega a 72 km/h em uma rodovia quando o motorista avista um obstáculo e aciona os freios, imprimindo uma desaceleração constante de módulo 4 m/s² até parar completamente. Qual é a distância percorrida pelo veículo durante a frenagem?<br>a) 25 m | b) 40 m | c) 50 m | d) 80 m | e) 100 m",
           answer: "c) 50 m",
-          steps: "<strong>1. Converter a velocidade para o SI (÷ 3,6):</strong><br>v₀ = 72 km/h ÷ 3,6 = 20 m/s. Como o carro para, v = 0 e a = −4 m/s².<br><br><strong>2. Aplicar Torricelli (o tempo não foi dado!):</strong><br>v² = v₀² + 2 · a · ΔS<br>0² = 20² + 2 · (−4) · ΔS<br>0 = 400 − 8 · ΔS ⇒ 8 · ΔS = 400 ⇒ ΔS = <strong>50 m</strong>.<br><br><strong>Gabarito: C</strong>"
+          steps: "<strong>1. Converter a velocidade para o SI (÷ 3,6):</strong><br>v₀ = 72 km/h ÷ 3,6 = 20 m/s. Como o carro para, v = 0 e a = −4 m/s².<br><br><strong>2. Aplicar Torricelli (o tempo não foi dado):</strong><br>v² = v₀² + 2 · a · ΔS<br>0² = 20² + 2 · (−4) · ΔS<br>0 = 400 − 8 · ΔS ⇒ 8 · ΔS = 400 ⇒ ΔS = <strong>50 m</strong>.<br><br><strong>Gabarito: C</strong>"
         },
         {
           question: "(Estilo ENEM — Lançamento Vertical) Uma bola é lançada verticalmente para cima a partir do solo com velocidade inicial de 30 m/s. Desprezando a resistência do ar e adotando g = 10 m/s², qual é o tempo de subida e a altura máxima atingida pela bola?<br>a) 2 s e 20 m | b) 3 s e 45 m | c) 3 s e 90 m | d) 6 s e 45 m | e) 6 s e 90 m",
@@ -604,7 +677,7 @@ STUDY_DATA.push({
         {
           front: "Quando um movimento no MUV é classificado como 'acelerado' e quando é 'retardado'?",
           highlight: "Acelerado = v e a têm o mesmo sinal; Retardado = v e a têm sinais contrários",
-          explanation: "Atenção: se v < 0 e a < 0, o movimento é retrógrado e ACELERADO (o módulo da velocidade está aumentando!)."
+          explanation: "Atenção: se v < 0 e a < 0, o movimento é retrógrado e ACELERADO (o módulo da velocidade está aumentando)."
         },
         {
           front: "Qual é a fórmula da Equação de Torricelli e qual é a dica para saber quando usá-la?",
@@ -660,6 +733,86 @@ STUDY_DATA.push({
           answers: ["parábola", "área"],
           distractors: ["reta horizontal", "altura", "origem"],
           explanation: "Como o espaço varia com t² no MUV, S × t é uma parábola; e a área sob v × t sempre dá ΔS."
+        }
+      ]
+    },
+    {
+      id: "fis-lancamentos-horizontal-obliquo",
+      title: "Lançamentos Horizontal e Oblíquo",
+      mindmap: {
+        rootTitle: "Lançamentos Horizontal e Oblíquo",
+        rootSub: "Princípio da independência dos movimentos (Galileu), decomposição vetorial e alcance",
+        nodes: [
+          {
+            title: "1. Independência dos Movimentos",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Princípio de Galileu:</strong> Desprezando a resistência do ar, um lançamento bidimensional é a soma de dois movimentos independentes que ocorrem no <span class='term-hl'>mesmo tempo (t)</span>.",
+              "<strong>Eixo Horizontal (x):</strong> É sempre <span class='term-hl'>MU</span> (velocidade horizontal <span class='term-hl'>vx</span> constante). Fórmula: <span class='term-hl'>x = vx · t</span>.",
+              "<strong>Eixo Vertical (y):</strong> É sempre <span class='term-hl'>MUV</span> sob ação exclusiva da gravidade <span class='term-hl'>g</span>."
+            ]
+          },
+          {
+            title: "2. Lançamento Horizontal",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Velocidade inicial:</strong> No instante inicial, toda a velocidade está no eixo x (<span class='term-hl'>vx = v0</span>) e a velocidade vertical inicial é nula (<span class='term-hl'>v0y = 0</span>).",
+              "<strong>Tempo de queda (eixo y):</strong> Depende apenas da altura h: <span class='term-hl'>h = (g · t²) / 2</span>.",
+              "<strong>Alcance horizontal (eixo x):</strong> <span class='term-hl'>A = v0 · t_queda</span>."
+            ]
+          },
+          {
+            title: "3. Lançamento Oblíquo (Ângulo θ)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Decomposição da velocidade inicial v0:</strong> <span class='term-hl'>vx = v0 · cos(θ)</span> (constante em todo o trajeto) e <span class='term-hl'>v0y = v0 · sen(θ)</span> (varia devido à gravidade).",
+              "<strong>Ponto mais alto (altura máxima):</strong> A velocidade vertical se anula (<span class='term-hl'>vy = 0</span>), mas a velocidade total não é zero, pois permanece <span class='term-hl'>v = vx</span>.",
+              "<strong>Fórmulas de bolso (mesmo nível):</strong> Tempo de subida <span class='term-hl'>ts = v0y / g</span>; tempo total <span class='term-hl'>ttotal = 2 · ts</span>; altura máxima <span class='term-hl'>Hmax = v0y² / (2g)</span>; alcance máximo ocorre para <span class='term-hl'>θ = 45°</span>."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "Uma esfera rola em uma mesa horizontal de altura 5 m e abandona a borda com velocidade de 4 m/s (adote g = 10 m/s²). Qual o tempo de queda e a distância horizontal atingida?",
+          answer: "t = 1 s e alcance = 4 m.",
+          steps: "Eixo y: h = g·t² / 2 → 5 = 10·t² / 2 → t² = 1 → t = 1 s. Eixo x: A = v0 · t = 4 · 1 = 4 m."
+        }
+      ],
+      flashcards: [
+        {
+          front: "No ponto mais alto da trajetória de um lançamento oblíquo (sem atrito do ar), a velocidade do projétil é zero?",
+          highlight: "Não. Apenas vy = 0; a componente horizontal vx continua igual a v0·cos(θ).",
+          explanation: "Se a velocidade total fosse zero, o projétil cairia verticalmente em vez de seguir em parábola."
+        },
+        {
+          front: "Para uma mesma velocidade inicial v0 (sem resistência do ar), qual ângulo de lançamento gera o maior alcance horizontal?",
+          highlight: "θ = 45°",
+          explanation: "Ângulos complementares (como 30° e 60°) produzem o mesmo alcance horizontal."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Lançamento Oblíquo",
+          template: "No lançamento oblíquo sem resistência do ar, o movimento horizontal é ___ (vx constante) e o movimento vertical é ___ (sob ação da gravidade).",
+          answers: ["MU", "MUV"],
+          distractors: ["MCU", "estático", "acelerado no eixo x"],
+          explanation: "A gravidade atua exclusivamente na vertical, deixando a velocidade horizontal inalterada."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "Em uma demonstração escolar, um projétil é lançado obliquamente a partir do solo plano com velocidade inicial v0 = 20 m/s, formando ângulo de 30° com a horizontal. Desprezando a resistência do ar e adotando g = 10 m/s² e sen(30°) = 0,5, a altura máxima atingida pelo projétil é de:",
+          options: [
+            "2,5 m.",
+            "5,0 m.",
+            "10,0 m.",
+            "15,0 m.",
+            "20,0 m."
+          ],
+          correctIndex: 1,
+          explanation: "Primeiro calcula-se a componente vertical: <span class='term-hl'>v0y = v0 · sen(30°) = 20 · 0,5 = 10 m/s</span>. Na altura máxima, <span class='term-hl'>Hmax = v0y² / (2g) = 10² / (2 · 10) = 100 / 20 = 5,0 m</span>."
         }
       ]
     }
