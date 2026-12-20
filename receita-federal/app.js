@@ -700,6 +700,85 @@ const STUDY_TOPICS = [
         <text x="738" y="102" text-anchor="middle" fill="#432f2e" font-size="14" font-weight="bold">4. Balancete</text>
         <text x="738" y="126" text-anchor="middle" fill="#432f2e" font-size="12">Conferência</text>
       </svg>
-    `
+    `,
+    
   }
 ]
+function setActiveTab(activeId) {
+  const tabs = {
+    guia: document.getElementById('tab-guia'),
+    basicos: document.getElementById('tab-basicos'),
+    especificos: document.getElementById('tab-especificos'),
+    material: document.getElementById('tab-material'),
+  };
+
+  Object.entries(tabs).forEach(([key, el]) => {
+    if (!el) return;
+    const isActive = key === activeId;
+    el.classList.toggle('bg-[#feefb8]', isActive);
+    el.classList.toggle('text-[#432f2e]', isActive);
+    el.classList.toggle('font-extrabold', isActive);
+    el.classList.toggle('text-[#feefb8]/85', !isActive);
+    el.classList.toggle('font-bold', !isActive);
+  });
+}
+
+window.openHomePage = function openHomePage() {
+  document.getElementById('panel-material')?.classList.add('hidden');
+  document.getElementById('timeline-section')?.classList.add('hidden');
+  document.getElementById('study-container')?.classList.add('hidden');
+  document.getElementById('home-page-container')?.classList.remove('hidden');
+  setActiveTab('guia');
+};
+
+window.switchModuleGroup = function switchModuleGroup(group) {
+  const panelMaterial = document.getElementById('panel-material');
+  const homeContainer = document.getElementById('home-page-container');
+  const studyContainer = document.getElementById('study-container');
+  const timelineSection = document.getElementById('timeline-section');
+
+  if (group === 'material') {
+    homeContainer?.classList.add('hidden');
+    studyContainer?.classList.add('hidden');
+    timelineSection?.classList.add('hidden');
+    panelMaterial?.classList.remove('hidden');
+    setActiveTab('material');
+    return;
+  }
+
+  panelMaterial?.classList.add('hidden');
+  homeContainer?.classList.add('hidden');
+  timelineSection?.classList.remove('hidden');
+  studyContainer?.classList.remove('hidden');
+  setActiveTab(group);
+
+  const heading = document.getElementById('timeline-heading');
+  if (heading) {
+    heading.textContent =
+      group === 'especificos'
+        ? 'Módulo II: Conhecimentos Específicos (6 Módulos Integrados • Banca FGV)'
+        : 'Módulo I: Conhecimentos Básicos (5 Módulos Integrados • Banca FGV)';
+  }
+
+  const filtered = STUDY_TOPICS.filter((item) => item.group === group);
+  if (studyContainer && filtered.length) {
+    const first = filtered[0];
+    studyContainer.innerHTML = `
+      <article class="bg-[#fffdf7] border-2 border-[#c4dae8] rounded-2xl p-6 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="px-3 py-1 rounded-lg bg-[#432f2e] text-[#feefb8] text-xs font-extrabold">${first.moduleTitle}</span>
+          <span class="text-xs font-mono font-bold text-[#432f2e]/75">${first.discipline}</span>
+        </div>
+        <h2 class="text-2xl font-extrabold text-[#432f2e]">${first.shortTitle} — ${first.subtitle}</h2>
+        ${first.intro}
+        ${first.svgDiagram || ''}
+      </article>
+    `;
+  }
+};
+
+window.toggleAllAccordions = function toggleAllAccordions(open) {
+  document.querySelectorAll('#edital-accordion-container details').forEach((el) => {
+    el.open = Boolean(open);
+  });
+};
