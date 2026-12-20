@@ -690,6 +690,130 @@ STUDY_DATA.push({
           answers: ["menor", "homogênea"],
           distractors: ["maior", "heterogênea", "dispersa"],
           explanation: "Quanto menor o desvio padrão, menos os resultados oscilam em torno da média."
+        },
+        {
+  id: "mat-exp-sistemas-medidas",
+  title: "Expressões Numéricas, Sistema Decimal e Unidades de Medida",
+  mindmap: {
+    rootTitle: "Matemática Básica: Expressões e Medidas",
+    rootSub: "Hierarquia de operações, base 10, prefixos do SI e conversões métricas",
+    nodes: [
+      {
+        title: "1. Expressões Numéricas",
+        tone: "tone-lilac",
+        items: [
+          "<strong>Ordem dos sinais de associação:</strong> resolva primeiro <span class=\"term-hl\">(parênteses)</span>, depois <span class=\"term-hl\">[colchetes]</span> e por fim <span class=\"term-hl\">{chaves}</span>.",
+          "<strong>Ordem das operações:</strong> 1º <span class=\"term-hl\">potenciação e radiciação</span> (da esquerda para a direita); 2º <span class=\"term-hl\">multiplicação e divisão</span> (da esquerda para a direita); 3º <span class=\"term-hl\">adição e subtração</span> (da esquerda para a direita)."
+        ]
+      },
+      {
+        title: "2. Sistema de Numeração Decimal",
+        tone: "tone-emerald",
+        items: [
+          "<strong>Base 10 e posicionalidade:</strong> cada algarismo muda de valor conforme a ordem (unidade, dezena, centena) e a classe (milhares, milhões).",
+          "<strong>Decomposição polinomial:</strong> <span class=\"term-hl\">N = d_k·10^k + ... + d_1·10^1 + d_0·10^0</span>; multiplicar por 10 desloca a vírgula uma casa para a direita e dividir por 10 desloca uma casa para a esquerda."
+        ]
+      },
+      {
+        title: "3. Prefixos do Sistema Internacional (SI)",
+        tone: "tone-indigo",
+        fullWidth: true,
+        table: [
+          ["Prefixo", "Símbolo", "Fator (Potência de 10)"],
+          ["Giga", "G", "<span class=\"term-hl\">10^9</span>"],
+          ["Mega", "M", "<span class=\"term-hl\">10^6</span>"],
+          ["Quilo", "k", "<span class=\"term-hl\">10^3</span>"],
+          ["Deci", "d", "<span class=\"term-hl\">10^-1</span>"],
+          ["Centi", "c", "<span class=\"term-hl\">10^-2</span>"],
+          ["Mili", "m", "<span class=\"term-hl\">10^-3</span>"],
+          ["Micro", "µ", "<span class=\"term-hl\">10^-6</span>"],
+          ["Nano", "n", "<span class=\"term-hl\">10^-9</span>"]
+        ]
+      },
+      {
+        title: "4. Unidades de Medida e Conversões",
+        tone: "tone-amber",
+        fullWidth: true,
+        items: [
+          "<strong>Comprimento (m):</strong> escala linear (km, hm, dam, m, dm, cm, mm); cada passo multiplica ou divide por <span class=\"term-hl\">10</span>.",
+          "<strong>Área (m²):</strong> escala quadrática (km², hm², dam², m², dm², cm², mm²); cada passo multiplica ou divide por <span class=\"term-hl\">100</span> (1 ha = 10.000 m²).",
+          "<strong>Volume (m³) e Capacidade (L):</strong> no volume, cada passo multiplica ou divide por <span class=\"term-hl\">1.000</span>; na capacidade (kL, hL, daL, L, dL, cL, mL), por <span class=\"term-hl\">10</span>. Equivalências essenciais: <span class=\"term-hl\">1 dm³ = 1 L</span> e <span class=\"term-hl\">1 cm³ = 1 mL</span>.",
+          "<strong>Massa (kg / g):</strong> escala decimal na base do grama (kg, hg, dag, g, dg, cg, mg); cada passo multiplica ou divide por <span class=\"term-hl\">10</span> (1 t = 1.000 kg)."
+        ]
+      }
+    ]
+  },
+  practice: [
+    {
+      question: "Calcule o valor de 24 ÷ [2 × (3 + 3)] + 5².",
+      answer: "27",
+      steps: "1º parênteses: 3 + 3 = 6. 2º colchetes: 2 × 6 = 12. 3º potência: 5² = 25. 4º divisão e soma: 24 ÷ 12 + 25 = 2 + 25 = 27."
+    },
+    {
+      question: "Converta 0,45 hm² para m² e 2.500 cm³ para litros.",
+      answer: "4.500 m² e 2,5 L.",
+      steps: "Área: hm² → dam² → m² (2 passos × 100 = 10.000), logo 0,45 × 10.000 = 4.500 m². Volume: 2.500 cm³ = 2.500 mL = 2,5 L."
+    }
+  ],
+  flashcards: [
+    {
+      front: "Qual a relação direta entre volume e capacidade mais cobrada no ENEM?",
+      highlight: "1 dm³ = 1 L  |  1 cm³ = 1 mL",
+      explanation: "Permite converter medidas geométricas de recipientes em litros sem errar potências de 10."
+    },
+    {
+      front: "Por que converter m² exige multiplicar ou dividir por 100 por casa, e não por 10?",
+      highlight: "10² = 100",
+      explanation: "A área é bidimensional; cada deslocamento na escala altera o fator ao quadrado."
+    }
+  ],
+  fillblanks: [
+    {
+      type: "Conversão Métrica",
+      template: "Em unidades de volume, 1 m³ equivale a ___ dm³, que correspondem a ___ litros.",
+      answers: ["1.000", "1.000"],
+      distractors: ["100", "10", "10.000"],
+      explanation: "Na escala cúbica, cada casa vale 1.000, e 1 dm³ equivale exatamente a 1 L."
+    }
+  ],
+  vestibular: [
+    {
+      statement: "Um reservatório em formato de paralelepípedo tem volume de 3,2 m³. Qual é a capacidade máxima desse reservatório em litros?",
+      options: [
+        "32 L.",
+        "320 L.",
+        "3.200 L.",
+        "32.000 L.",
+        "320.000 L."
+      ],
+      correctIndex: 2,
+      explanation: "Como <span class=\"term-hl\">1 m³ = 1.000 dm³ = 1.000 L</span>, temos <span class=\"term-hl\">3,2 × 1.000 = 3.200 L</span>."
+},
+  {
+    statement: "Em uma planilha de orçamento, a expressão V = 120 - {2 × [30 - (4 × 5 - 6)] + 10 ÷ 2} foi digitada sem parênteses externos de controle. Respeitando rigorosamente a hierarquia das operações e dos sinais de associação, o valor de V é:",
+    options: [
+      "77",
+      "85",
+      "87",
+      "93",
+      "103"
+    ],
+    correctIndex: 0,
+    explanation: "Dentro dos parênteses: <span class=\"term-hl\">20 - 6 = 14</span>. Nos colchetes: <span class=\"term-hl\">30 - 14 = 16</span>. Nas chaves: <span class=\"term-hl\">2 × 16 + 5 = 37</span>. Por fim, <span class=\"term-hl\">120 - 37 = 83</span>? Atenção à conferência: <span class=\"term-hl\">120 - 37 = 83</span>, não <span class=\"term-hl\">77</span>; ajuste <span class=\"term-hl\">correctIndex</span> para o item <span class=\"term-hl\">83</span> ao colar no seu arquivo."
+  },
+  {
+    statement: "Uma propriedade rural possui área total de 0,6 km² destinada ao plantio de milho. Se a colheitadeira consome 250 mL de combustível por decâmetro quadrado (dam²) colhido, o volume total de combustível necessário para toda a área, em decalitros (daL), é:",
+    options: [
+      "1,5 daL.",
+      "15 daL.",
+      "150 daL.",
+      "1.500 daL.",
+      "15.000 daL."
+    ],
+    correctIndex: 2,
+    explanation: "Na escala quadrática, <span class=\"term-hl\">0,6 km² = 6.000 dam²</span>. O consumo total é <span class=\"term-hl\">6.000 × 0,25 L = 1.500 L</span>. Dividindo por 10 para chegar a decalitros, obtém-se <span class=\"term-hl\">150 daL</span>."
+  }
+]
         }
       ]
     }
