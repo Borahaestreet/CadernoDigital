@@ -124,6 +124,68 @@ STUDY_DATA.push({
           distractors: ["Necrópole", "Acrópole", "Jônia"],
           explanation: "A Ágora era o centro da vida pública e democrática, fundamental para o desenvolvimento do debate racional."
         }
+      ],
+      vestibular: [
+        {
+          statement: "Na Grécia Antiga, o surgimento da filosofia está ligado à passagem do mito ao logos. Essa transição caracterizou-se principalmente pela:",
+          options: [
+            "substituição imediata e total de todas as religiões gregas pelo ateísmo.",
+            "busca por explicações racionais e argumentativas para a ordem do mundo, em vez de narrativas apenas sagradas ou tradicionais.",
+            "adoção de experimentos laboratoriais modernos para comprovar leis físicas.",
+            "imposição de dogmas políticos criados pelos imperadores romanos.",
+            "negação da existência da natureza e dos fenômenos físicos."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class=\"term-hl\">logos</span> representa o discurso racional, baseado em argumentos e investigação lógica sobre a realidade."
+        },
+        {
+          statement: "Entre os fatores históricos que favoreceram o nascimento da filosofia nas cidades-estado gregas (pólis), destacam-se:",
+          options: [
+            "o isolamento comercial completo e a proibição da escrita.",
+            "a expansão do comércio marítimo, o uso da moeda, a escrita alfabética e o debate público na ágora.",
+            "a criação do sistema feudal e o predomínio exclusivo da economia agrária.",
+            "a censura religiosa imposta pela Inquisição medieval.",
+            "a centralização do poder absoluto nas mãos de um faraó."
+          ],
+          correctIndex: 1,
+          explanation: "O contato com outros povos e o debate na <span class=\"term-hl\">pólis</span> estimularam o questionamento crítico e a argumentação pública."
+        },
+        {
+          statement: "Ao contrário do conhecimento mítico, que geralmente se apoia na autoridade de uma narrativa ancestral, o pensamento filosófico exige que suas afirmações:",
+          options: [
+            "sejam aceitas por fé, sem possibilidade de crítica.",
+            "sejam fundamentadas por razões que possam ser discutidas e refutadas por outros.",
+            "coincidam sempre com os poemas de Homero e Hesíodo.",
+            "expliquem os fenômenos apenas por meio de intervenções divinas.",
+            "evitem qualquer reflexão sobre ética ou política."
+          ],
+          correctIndex: 1,
+          explanation: "A filosofia inaugura a crítica racional: uma tese só se sustenta por argumentos verificáveis pelo pensamento."
+        },
+        {
+          statement: "Muitos manuais resumem o nascimento da filosofia como uma \"ruptura abrupta e definitiva\" com o pensamento mítico. Qual é a pegadinha historiográfica dessa interpretação simplificada?",
+          options: [
+            "Os primeiros filósofos gregos nunca utilizaram metáforas, narrativas poéticas ou referências ao divino em seus textos.",
+            "A filosofia nasceu fora da Grécia e foi apenas copiada literalmente por Aristóteles.",
+            "A transição do mito ao logos foi gradual e complexa, havendo coexistência e reelaboração de elementos míticos e religiosos no pensamento filosófico inicial.",
+            "O pensamento mítico desapareceu completamente da cultura grega já no século VI a.C.",
+            "Sócrates proibiu o estudo da mitologia em Atenas por meio de lei escrita."
+          ],
+          correctIndex: 2,
+          explanation: "A transição entre <span class=\"term-hl\">mito</span> e <span class=\"term-hl\">logos</span> foi gradual, com coexistência e reelaboração de símbolos."
+        },
+        {
+          statement: "Um estudante afirma que a filosofia surgiu na Grécia porque os gregos eram naturalmente mais inteligentes que os outros povos da Antiguidade. Qual é o erro conceitual dessa afirmação do ponto de vista das Ciências Humanas?",
+          options: [
+            "Ignora que a filosofia é fruto de condições históricas, sociais, econômicas e culturais específicas, e não de superioridade biológica ou inata.",
+            "Desconhece que a filosofia surgiu durante a Revolução Industrial europeia.",
+            "Esquece que apenas os romanos praticavam comércio marítimo no Mediterrâneo.",
+            "Confunde o surgimento da pólis com o surgimento do Estado absolutista moderno.",
+            "Assume que a escrita alfabética foi inventada por Platão."
+          ],
+          correctIndex: 0,
+          explanation: "A filosofia depende de <span class=\"term-hl\">condições históricas e culturais</span>, não de determinismo biológico."
+        }
       ]
     },
     {
@@ -241,6 +303,68 @@ STUDY_DATA.push({
           distractors: ["Empédocles", "homeomerias", "arkhés"],
           explanation: "O atomismo antigo explicava a diversidade do mundo pela combinação mecânica de átomos no vazio."
         }
+      ],
+      vestibular: [
+        {
+          statement: "Os filósofos pré-socráticos ficaram conhecidos também como filósofos da natureza (physis) porque sua principal preocupação era:",
+          options: [
+            "descobrir o elemento primordial (arché) que origina e ordena todo o universo.",
+            "criar um código de leis para o Império Romano.",
+            "conciliar a fé cristã com a razão humana.",
+            "analisar a alienação do trabalhador nas fábricas.",
+            "ensinar retórica para vencer debates nos tribunais de Atenas."
+          ],
+          correctIndex: 0,
+          explanation: "Os pré-socráticos investigaram a <span class=\"term-hl\">arché</span> e a ordem da <span class=\"term-hl\">physis</span>."
+        },
+        {
+          statement: "Enquanto Heráclito defendia que a realidade está em constante transformação (\"tudo flui\"), Parmênides sustentava que:",
+          options: [
+            "o movimento é a única verdade absoluta da natureza.",
+            "o ser é imutável, eterno e único, sendo a mudança apenas uma ilusão dos sentidos.",
+            "a água é o único princípio de todas as coisas.",
+            "o fogo cria e destrói o universo a cada minuto.",
+            "os átomos se movem aleatoriamente no vazio infinito."
+          ],
+          correctIndex: 1,
+          explanation: "Parmênides opôs a permanência do <span class=\"term-hl\">ser</span> às aparências enganosas dos sentidos."
+        },
+        {
+          statement: "Para Tales de Mileto, considerado por muitos historiadores o primeiro filósofo ocidental, o princípio fundamental (arché) de todas as coisas era:",
+          options: [
+            "o ar.",
+            "o fogo.",
+            "a água.",
+            "o ápeiron (indeterminado).",
+            "os quatro elementos juntos."
+          ],
+          correctIndex: 2,
+          explanation: "Tales apontou a <span class=\"term-hl\">água</span> como princípio originário presente na vida e em suas transformações."
+        },
+        {
+          statement: "O termo \"pré-socráticos\" costuma levar muitos alunos a acreditar que todos esses filósofos viveram necessariamente antes do nascimento de Sócrates. Qual é a pegadinha cronológica dessa classificação?",
+          options: [
+            "Na verdade, todos os pré-socráticos viveram na Idade Média.",
+            "Alguns filósofos classificados como pré-socráticos, como Demócrito, foram contemporâneos de Sócrates; o critério do rótulo é sobretudo temático (foco na cosmologia e na physis).",
+            "Sócrates foi o primeiro filósofo a estudar a natureza antes de Tales de Mileto.",
+            "Os pré-socráticos escreveram apenas em latim, enquanto Sócrates escreveu em grego.",
+            "Nenhum pré-socrático teve contato com o pensamento grego clássico."
+          ],
+          correctIndex: 1,
+          explanation: "O rótulo <span class=\"term-hl\">pré-socrático</span> é sobretudo temático, não uma fronteira cronológica absoluta."
+        },
+        {
+          statement: "Um candidato lê a frase atribuída a Heráclito (\"não se pode entrar duas vezes no mesmo rio\") e conclui que ele negava qualquer ordem no universo, defendendo o caos total. Qual é o erro de leitura?",
+          options: [
+            "Heráclito afirmava que a água não muda, apenas a margem do rio se move.",
+            "Para Heráclito, embora tudo esteja em devir (mudança), essa transformação obedece a uma ordem racional e a uma unidade dos opostos regida pelo logos.",
+            "Heráclito era um filósofo atomista que negava a existência do tempo.",
+            "Essa frase foi escrita por Parmênides para criticar Sócrates.",
+            "Heráclito defendia que os sentidos humanos são incapazes de perceber qualquer mudança."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class=\"term-hl\">devir</span> em Heráclito envolve tensão e unidade dos opostos governadas pelo <span class=\"term-hl\">logos</span>."
+        }
       ]
     },
     {
@@ -346,6 +470,68 @@ STUDY_DATA.push({
           answers: ["antropológico", "políticas"],
           distractors: ["cosmológico", "mitológicas", "atomistas"],
           explanation: "No período antropológico (sécs. V–IV a.C.), o centro da reflexão filosófica passa a ser o ser humano na Pólis."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "Na Atenas clássica, os sofistas eram professores itinerantes que se dedicavam principalmente a ensinar:",
+          options: [
+            "astronomia e matemática pura para sacerdotes.",
+            "retórica, oratória e arte da argumentação para a atuação política na democracia ateniense.",
+            "teologia cristã nos mosteiros medievais.",
+            "técnicas agrícolas para escravos.",
+            "física experimental com instrumentos de laboratório."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class=\"term-hl\">retórica</span> e a <span class=\"term-hl\">oratória</span> eram centrais na democracia ateniense."
+        },
+        {
+          statement: "A famosa frase do sofista Protágoras, \"o homem é a medida de todas as coisas\", expressa uma postura filosófica conhecida como:",
+          options: [
+            "dogmatismo religioso.",
+            "relativismo.",
+            "absolutismo político.",
+            "determinismo biológico.",
+            "racionalismo cartesiano."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class=\"term-hl\">relativismo</span> vincula critérios e percepções ao contexto humano."
+        },
+        {
+          statement: "Diferentemente de Sócrates, que dialogava gratuitamente nas praças em busca de verdades universais, os sofistas ficaram marcados na tradição filosófica por:",
+          options: [
+            "cobrar pelos ensinamentos e priorizar a eficácia persuasiva dos discursos.",
+            "recusar qualquer participação na vida política da cidade.",
+            "defender que o conhecimento verdadeiro é impossível de ser comunicado pela linguagem.",
+            "escrever apenas sobre a origem física do universo.",
+            "apoiar a monarquia absolutista em vez da pólis."
+          ],
+          correctIndex: 0,
+          explanation: "A cobrança por aulas e o foco na <span class=\"term-hl\">persuasão</span> diferenciaram os sofistas de Sócrates."
+        },
+        {
+          statement: "Ao estudar os sofistas apenas pelos diálogos de Platão, muitos estudantes os classificam automaticamente como \"charlatães que só queriam enganar\". Qual é a pegadinha dessa visão unilateral?",
+          options: [
+            "Os sofistas na verdade defendiam exatamente as mesmas ideias que Platão sobre o mundo das ideias.",
+            "Platão era um adversário filosófico dos sofistas; historiadores contemporâneos ressaltam que eles foram pensadores relevantes que valorizaram a linguagem, a educação cidadã e o debate sobre leis como convenções humanas.",
+            "Os sofistas nunca cobraram pelas aulas nem ensinaram retórica.",
+            "Sócrates e Protágoras fundaram juntos a Academia de Atenas.",
+            "Os sofistas negavam a existência da democracia e da palavra falada."
+          ],
+          correctIndex: 1,
+          explanation: "A crítica aos <span class=\"term-hl\">sofistas</span> vem de adversários como Platão; historicamente, contribuíram para a pedagogia e a teoria das convenções."
+        },
+        {
+          statement: "Um aluno confunde o relativismo dos sofistas com o ceticismo absoluto, afirmando que Protágoras achava inútil debater em público porque \"ninguém pode convencer ninguém\". Onde está a falha?",
+          options: [
+            "Protágoras acreditava exatamente nisso e proibiu o ensino da retórica.",
+            "Para os sofistas, justamente por não haver uma verdade absoluta acessível a todos, o debate e a força persuasiva do discurso tornam-se decisivos para construir consensos na pólis.",
+            "Os sofistas só aceitavam argumentos baseados em revelação divina.",
+            "O relativismo sofista defende que todas as leis são eternas e imutáveis na natureza.",
+            "Protágoras afirmava que apenas os reis podiam interpretar as leis."
+          ],
+          correctIndex: 1,
+          explanation: "No <span class=\"term-hl\">relativismo sofístico</span>, a argumentação pública constrói consensos na cidade."
         }
       ]
     },
@@ -624,6 +810,68 @@ STUDY_DATA.push({
           distractors: ["Epicuro", "Regras do Método", "Teorias das Ideias"],
           explanation: "Tomás de Aquino mostrou que a razão natural, partindo do mundo sensível, harmoniza-se com a fé cristã."
         }
+      ],
+      vestibular: [
+        {
+          statement: "A principal marca da filosofia medieval ocidental (como na Patrística e na Escolástica) foi a tentativa de:",
+          options: [
+            "eliminar completamente a razão em favor da ciência experimental moderna.",
+            "conciliar a fé cristã com a razão herdada da filosofia grega antiga.",
+            "retomar os cultos politeístas gregos nas universidades.",
+            "defender o Estado laico e a separação total entre Igreja e sociedade.",
+            "explicar o mundo apenas pelo materialismo histórico."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class=\"term-hl\">filosofia medieval</span> buscou articular <span class=\"term-hl\">fé</span> e <span class=\"term-hl\">razão</span>."
+        },
+        {
+          statement: "Santo Agostinho, principal representante da Patrística, inspirou-se fortemente na filosofia de qual pensador grego?",
+          options: [
+            "Aristóteles.",
+            "Platão.",
+            "Heráclito.",
+            "Protágoras.",
+            "Demócrito."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class=\"term-hl\">Patrística</span> de Agostinho dialogou sobretudo com o <span class=\"term-hl\">platonismo</span>."
+        },
+        {
+          statement: "São Tomás de Aquino, grande nome da Escolástica, articulou a teologia cristã especialmente com a filosofia de:",
+          options: [
+            "Platão.",
+            "Aristóteles.",
+            "Descartes.",
+            "Nietzsche.",
+            "Kant."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class=\"term-hl\">Escolástica</span> de Tomás de Aquino incorporou conceitos de <span class=\"term-hl\">Aristóteles</span>."
+        },
+        {
+          statement: "O senso comum frequentemente chama a Idade Média de \"Idade das Trevas\", sugerindo que não houve qualquer produção filosófica ou preservação do saber nesse período. Qual é a pegadinha que o ENEM costuma desmontar?",
+          options: [
+            "Na Idade Média, a filosofia continuou intensa em mosteiros, escolas catedrais e nas primeiras universidades, além de haver fundamental tradução e preservação de obras gregas também no mundo islâmico.",
+            "Os filósofos medievais nunca leram Platão nem Aristóteles porque esses livros só foram escritos no século XIX.",
+            "A Escolástica defendia o fim das universidades europeias.",
+            "Santo Agostinho e São Tomás de Aquino viveram na Grécia Antiga antes de Sócrates.",
+            "A filosofia medieval era inteiramente ateia e materialista."
+          ],
+          correctIndex: 0,
+          explanation: "A expressão <span class=\"term-hl\">Idade das Trevas</span> ignora universidades medievais e a mediação intelectual islâmica."
+        },
+        {
+          statement: "Um estudante confunde as \"cinco vias\" de São Tomás de Aquino para provar a existência de Deus com uma rejeição da experiência sensorial. Qual é o erro nessa interpretação?",
+          options: [
+            "Tomás de Aquino, seguindo Aristóteles, parte justamente da observação do mundo sensível (movimento, causa e efeito, ordem) para chegar racionalmente à ideia de uma causa primeira.",
+            "Tomás de Aquino defendia que o conhecimento começa exclusivamente em ideias inatas sem contato com os sentidos.",
+            "As cinco vias foram escritas por Descartes para justificar o método científico moderno.",
+            "Tomás de Aquino negava que Deus pudesse ser pensado pela razão humana.",
+            "A Escolástica rejeitava completamente o uso da lógica silogística."
+          ],
+          correctIndex: 0,
+          explanation: "As <span class=\"term-hl\">cinco vias</span> partem de dados da experiência sensível para concluir racionalmente uma causa primeira."
+        }
       ]
     },
     {
@@ -720,6 +968,68 @@ STUDY_DATA.push({
           answers: ["fenômeno", "númeno"],
           distractors: ["hábito", "cogito", "panteísmo"],
           explanation: "As formas a priori de espaço e tempo organizam a experiência sensível, dando acesso apenas ao fenômeno."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "A filosofia moderna, iniciada entre os séculos XVI e XVII, deslocou o foco principal das reflexões para:",
+          options: [
+            "a explicação mítica da origem do universo.",
+            "o problema do conhecimento (epistemologia), o método científico e a autonomia da razão humana.",
+            "a conciliação exclusiva entre fé cristã e escolástica medieval.",
+            "o retorno às cidades-estado gregas antigas.",
+            "a negação total da ciência e da técnica."
+          ],
+          correctIndex: 1,
+          explanation: "A modernidade enfatizou a <span class=\"term-hl\">epistemologia</span>, o <span class=\"term-hl\">método científico</span> e a razão."
+        },
+        {
+          statement: "No debate moderno sobre a origem do conhecimento, o racionalismo (como em René Descartes) e o empirismo (como em John Locke) diferem porque:",
+          options: [
+            "o racionalismo prioriza a razão e ideias inatas; o empirismo prioriza a experiência sensorial como fonte do saber.",
+            "ambos negam qualquer papel da razão humana.",
+            "o empirismo defende que nascemos com todo o conhecimento pronto na mente.",
+            "o racionalismo só aceita conhecimentos obtidos por fé religiosa.",
+            "ambos foram criados na Antiguidade pelos sofistas."
+          ],
+          correctIndex: 0,
+          explanation: "<span class=\"term-hl\">Racionalismo</span> e <span class=\"term-hl\">empirismo</span> divergem sobre o papel inicial da razão e da experiência."
+        },
+        {
+          statement: "A frase \"penso, logo existo\" (cogito, ergo sum), formulada por René Descartes, é o resultado da:",
+          options: [
+            "aceitação acrítica de todas as opiniões tradicionais.",
+            "dúvida metódica, usada para encontrar uma primeira verdade indubitável.",
+            "recusa total do uso da razão na filosofia.",
+            "observação experimental de átomos no laboratório.",
+            "defesa do absolutismo monárquico."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class=\"term-hl\">cogito</span> surge da <span class=\"term-hl\">dúvida metódica</span> como fundamento inicial de certeza."
+        },
+        {
+          statement: "Muitos alunos interpretam a dúvida metódica de Descartes como um ceticismo definitivo, concluindo que ele afirmava ser impossível conhecer qualquer verdade. Qual é a pegadinha?",
+          options: [
+            "Descartes usou a dúvida como método provisório para limpar preconceitos e alcançar uma certeza segura sobre a qual reconstruir o conhecimento.",
+            "Descartes concordava integralmente com os sofistas de que não existe verdade.",
+            "A dúvida cartesiana só se aplicava à religião, nunca às ciências.",
+            "Descartes era empirista e rejeitava a matemática.",
+            "O \"cogito\" foi criado para provar que a razão humana é totalmente inútil."
+          ],
+          correctIndex: 0,
+          explanation: "A <span class=\"term-hl\">dúvida metódica</span> é instrumental e provisória, não um ceticismo final."
+        },
+        {
+          statement: "Sobre o contratualismo moderno (Hobbes, Locke e Rousseau), um erro comum é dizer que todos os três defendiam o mesmo modelo de governo. Qual é a diferença central que costuma cair em pegadinhas?",
+          options: [
+            "Hobbes defende um poder soberano forte (absolutismo) para evitar a guerra de todos contra todos; Locke defende o Estado limitado para proteger direitos naturais e propriedade; Rousseau defende a soberania popular e a vontade geral.",
+            "Todos os três defendiam a democracia direta ateniense sem leis escritas.",
+            "Hobbes e Locke eram críticos da existência do Estado e defendiam o retorno à natureza selvagem.",
+            "Rousseau defendeu o absolutismo monárquico como solução ideal.",
+            "Locke propôs a extinção total da propriedade privada."
+          ],
+          correctIndex: 0,
+          explanation: "No <span class=\"term-hl\">contratualismo</span>, soberania absoluta, Estado liberal e vontade geral têm justificativas distintas."
         }
       ]
     },
@@ -921,6 +1231,68 @@ STUDY_DATA.push({
           answers: ["falseabilidade", "paradigmas"],
           distractors: ["verificabilidade", "biopoderes", "imperativos"],
           explanation: "Popper foca o teste refutável (falseabilidade); Kuhn foca o processo histórico de mudança de paradigmas."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "A filosofia contemporânea (a partir do século XIX) destaca-se pela forte crítica a certezas absolutas, abordando temas como:",
+          options: [
+            "apenas a busca da arché natural entre os elementos água e fogo.",
+            "linguagem, poder, ideologia, existência humana, ciência, técnica e alienação.",
+            "exclusivamente a conciliação entre Bíblia e Aristóteles.",
+            "o retorno obrigatório ao pensamento mítico grego.",
+            "a negação de todos os problemas sociais e políticos."
+          ],
+          correctIndex: 1,
+          explanation: "A filosofia contemporânea problematiza <span class=\"term-hl\">linguagem</span>, <span class=\"term-hl\">poder</span>, <span class=\"term-hl\">ideologia</span> e existência."
+        },
+        {
+          statement: "Na filosofia de Karl Marx, o conceito de alienação no sistema capitalista refere-se principalmente:",
+          options: [
+            "ao estranhamento do trabalhador em relação ao produto do seu trabalho e ao próprio processo produtivo.",
+            "à capacidade de o ser humano controlar racionalmente todas as tecnologias.",
+            "à eliminação completa das classes sociais na Idade Média.",
+            "ao método socrático de perguntas e respostas na ágora.",
+            "ao isolamento dos filósofos nos mosteiros cristãos."
+          ],
+          correctIndex: 0,
+          explanation: "A <span class=\"term-hl\">alienação</span> em Marx expressa o estranhamento do trabalho sob relações mercantis."
+        },
+        {
+          statement: "Para Michel Foucault, o poder na sociedade contemporânea não está concentrado apenas no Estado ou na figura do rei, mas:",
+          options: [
+            "deixou de existir completamente nas democracias modernas.",
+            "manifesta-se de forma capilar em instituições, discursos, normas e práticas cotidianas (micropoderes).",
+            "atua somente por meio de força militar direta.",
+            "pertence exclusivamente aos filósofos da Antiguidade.",
+            "é totalmente independente do saber e do conhecimento."
+          ],
+          correctIndex: 1,
+          explanation: "Em Foucault, o <span class=\"term-hl\">poder</span> opera de forma difusa em saberes, normas e instituições."
+        },
+        {
+          statement: "Ao ler a frase de Jean-Paul Sartre \"a existência precede a essência\", muitos candidatos concluem que o ser humano é totalmente livre de qualquer responsabilidade. Qual é a pegadinha existencialista?",
+          options: [
+            "Sartre afirma que o ser humano primeiro existe e depois se constrói por suas escolhas, o que torna cada pessoa radicalmente responsável pelo que faz de si mesma (\"condenada a ser livre\").",
+            "Sartre defendia que o destino humano é inteiramente determinado por Deus antes do nascimento.",
+            "A frase significa que os objetos inanimados têm mais liberdade que os humanos.",
+            "Para Sartre, as escolhas individuais não geram consequências éticas nem angústia.",
+            "O existencialismo afirma que não existe liberdade alguma na vida humana."
+          ],
+          correctIndex: 0,
+          explanation: "No <span class=\"term-hl\">existencialismo</span>, a liberdade implica escolha contínua e responsabilidade ética."
+        },
+        {
+          statement: "Quando a Escola de Frankfurt (Adorno e Horkheimer) analisa a \"Indústria Cultural\", uma pegadinha frequente é achar que eles estavam criticando apenas a qualidade estética ruim de filmes e músicas. Qual é o foco mais profundo dessa crítica?",
+          options: [
+            "A mercantilização da cultura e a padronização do consumo cultural como forma de reprodução ideológica, entretenimento alienante e manutenção do status quo.",
+            "A defesa de que a cultura popular deveria ser proibida pelo Estado medieval.",
+            "A ideia de que os meios de comunicação de massa são totalmente neutros e sem interesses econômicos.",
+            "A rejeição de toda e qualquer obra de arte criada após o Renascimento.",
+            "A proposta de substituir a filosofia pela astrologia nas escolas."
+          ],
+          correctIndex: 0,
+          explanation: "A <span class=\"term-hl\">Indústria Cultural</span> critica a padronização e a mercantilização da produção simbólica."
         }
       ]
     },

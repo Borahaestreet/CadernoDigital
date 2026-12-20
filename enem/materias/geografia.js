@@ -52,7 +52,7 @@ STUDY_DATA.push({
               "<strong>1. Graus:</strong> Hemisférios iguais = subtrai | Diferentes = soma.",
               "<strong>2. Horas:</strong> Divide o resultado por <strong>15°</strong>.",
               "<strong>3. Sentido:</strong> Destino a Leste = soma horas | Oeste = subtrai.",
-              "<strong>4. Viagem:</strong> Sempre <strong>some o tempo de voo</strong> ao final!"
+              "<strong>4. Viagem:</strong> Sempre <strong>some o tempo de voo</strong> ao final."
             ]
           },
           {
@@ -89,7 +89,7 @@ STUDY_DATA.push({
         {
           front: "O que acontece no calendário ao cruzar a Linha Internacional de Data (180°) de Leste para Oeste?",
           highlight: "Avança 1 dia (perde-se um dia)",
-          explanation: "Ex: sair dos EUA (Leste) rumo ao Japão (Oeste) avança o calendário em 1 dia."
+          explanation: "Ex.: sair dos EUA (Leste) rumo ao Japão (Oeste) avança o calendário em 1 dia."
         },
         {
           front: "Quantos fusos horários oficiais o Brasil possui e em qual hemisfério estão?",
@@ -129,6 +129,68 @@ STUDY_DATA.push({
           distractors: ["UTC -2", "60° Oeste", "45° Leste"],
           explanation: "O horário oficial de Brasília é UTC -3, cujo meridiano central é 45° Oeste."
         }
+      ],
+      vestibular: [
+        {
+          statement: "A Terra realiza um giro completo em torno do próprio eixo em cerca de 24 horas, o que deu origem à divisão em 24 fusos horários de aproximadamente 15 graus de longitude cada. Considerando esse sistema, se um voo parte de uma cidade situada no fuso -3 GMT às 8h, em que horário local chegará a uma cidade no fuso 0 GMT supondo uma viagem instantânea apenas para fins de cálculo?",
+          options: [
+            "5h",
+            "8h",
+            "11h",
+            "12h",
+            "14h"
+          ],
+          correctIndex: 2,
+          explanation: "Explicação: O fuso 0 GMT está 3 horas à frente do fuso -3 GMT (para leste, soma-se horas: 8 + 3 = 11h)."
+        },
+        {
+          statement: "Ao atravessar a Linha Internacional de Data (LID) no sentido de leste para oeste no Oceano Pacífico, um viajante deve:",
+          options: [
+            "Subtrair 24 horas e atrasar o calendário em um dia.",
+            "Somar 24 horas e adiantar o calendário em um dia.",
+            "Manter a mesma data, mas alterar o ano.",
+            "Subtrair 12 horas e manter o dia da semana.",
+            "Somar 3 horas por causa do meridiano de Greenwich."
+          ],
+          correctIndex: 1,
+          explanation: "Explicação: Ao cruzar a LID de leste para oeste, avança-se um dia no calendário (por exemplo, de domingo para segunda-feira)."
+        },
+        {
+          statement: "O horário oficial de Brasília corresponde, em regra, ao fuso -3 em relação ao UTC. Quando são 15h em Brasília (sem horário de verão), que horas são em uma cidade localizada a 60° Leste?",
+          options: [
+            "11h",
+            "17h",
+            "19h",
+            "22h",
+            "23h"
+          ],
+          correctIndex: 3,
+          explanation: "Explicação: 60° Leste equivalem a +4h (60 ÷ 15). A diferença entre +4 e -3 é de 7 horas (15 + 7 = 22h)."
+        },
+        {
+          statement: "Um navio de pesquisa parte do porto de Manaus (aproximadamente 60° Oeste) na segunda-feira às 22h (hora local) e cruza a Linha Internacional de Data no sentido oeste para leste durante uma travessia de 48 horas no relógio. Qual é a principal armadilha de interpretação ao calcular o dia da semana de chegada sem consultar o fuso do destino?",
+          options: [
+            "Somar 15° por hora em vez de dividir a longitude por 15.",
+            "Ignorar que a travessia de leste para oeste atrasa o calendário, enquanto o sentido inverso (oeste para leste) retrocede um dia no calendário, somando-se ao tempo decorrido.",
+            "Considerar que a LID coincide exatamente com o meridiano de 0°.",
+            "Subtrair o fuso de Brasília duas vezes antes de aplicar o deslocamento solar.",
+            "Assumir que o horário solar verdadeiro é idêntico ao fuso legal em qualquer latitude."
+          ],
+          correctIndex: 1,
+          explanation: "Explicação: A pegadinha clássica é inverter o sinal da LID: cruzar de oeste para leste faz retroceder um dia no calendário, e o cálculo exige separar tempo decorrido do fuso local de destino."
+        },
+        {
+          statement: "Em uma transmissão ao vivo simultânea entre Tóquio (fuso +9), Londres (fuso 0) e Rio de Janeiro (fuso -3), o evento começa no Rio de Janeiro às 21h de terça-feira. Em Tóquio, o relógio marca 9h de quarta-feira. Qual é a pegadinha que leva muitos candidatos a errar o dia da semana nesses problemas?",
+          options: [
+            "Esquecer que o fuso -3 é mais antigo que o fuso 0.",
+            "Não perceber que a soma das diferenças horárias ultrapassou a meia-noite (21h + 12h = 33h, ou seja, 9h do dia seguinte).",
+            "Dividir 12 por 24 em vez de multiplicar por 15.",
+            "Aplicar a regra da Linha Internacional de Data dentro do continente asiático.",
+            "Desconsiderar a inclinação axial da Terra na contagem de horas."
+          ],
+          correctIndex: 1,
+          explanation: "Explicação: Entre -3 e +9 há 12 horas de diferença. Somar 12 horas às 21h de terça-feira cruza a meia-noite e muda o dia para quarta-feira."
+        }
       ]
     },
     {
@@ -144,7 +206,7 @@ STUDY_DATA.push({
             items: [
               "<strong>Eixo horizontal (Leste / Oeste):</strong> Oriental = Leste <span class='term-hl'>(Nascente)</span> | Ocidental = Oeste <span class='term-hl'>(Poente)</span>.",
               "<strong>Eixo vertical (Norte / Sul):</strong> Setentrional / Boreal = Norte | Meridional / Austral = Sul.",
-              "Dica p/ prova: Desenha a cruz (Norte em cima, Sul em baixo, Leste à direita, Oeste à esquerda) e gira a seta do veículo para o sentido do movimento antes de decidir esquerda ou direita."
+              "Dica para prova: Desenhe a cruz (Norte em cima, Sul embaixo, Leste à direita, Oeste à esquerda) e gire a seta do veículo para o sentido do movimento antes de decidir esquerda ou direita."
             ]
           },
           {
@@ -161,8 +223,8 @@ STUDY_DATA.push({
             tone: "tone-pink",
             items: [
               "O Sol incide perpendicularmente apenas entre os <strong>Trópicos (23°27' N e 23°27' S)</strong>.",
-              "<strong>Abaixo de 23°27' S</strong> (ex: Paraná 25° S, RS, SC): O Sol está <strong>sempre ao Norte</strong> o ano inteiro!",
-              "<strong>Acima de 23°27' N (ex: EUA, Europa):</strong> O Sol está <strong>sempre ao Sul</strong> o ano inteiro!"
+              "<strong>Abaixo de 23°27' S</strong> (ex.: Paraná 25° S, RS, SC): O Sol está <strong>sempre ao Norte</strong> o ano inteiro.",
+              "<strong>Acima de 23°27' N (ex.: EUA, Europa):</strong> O Sol está <strong>sempre ao Sul</strong> o ano inteiro."
             ]
           },
           {
@@ -243,9 +305,71 @@ STUDY_DATA.push({
           distractors: ["Leste", "Oeste"],
           explanation: "O Sol incide perpendicularmente apenas entre os Trópicos; fora dessa faixa, fica sempre deslocado em direção à Linha do Equador."
         }
+      ],
+      vestibular: [
+        {
+          statement: "Em um dia ensolarado no hemisfério sul, ao meio-dia solar, um observador voltado para o norte tem o Sol:",
+          options: [
+            "exatamente às suas costas, ao sul.",
+            "à sua esquerda, a oeste.",
+            "à sua direita, a leste.",
+            "no horizonte oeste, indicando o pôr do sol.",
+            "no polo celeste austral."
+          ],
+          correctIndex: 0,
+          explanation: "Em latitudes extratropicais do <span class='term-hl'>hemisfério sul</span>, o Sol culmina ao norte ao meio-dia solar, projetando a sombra para o sul."
+        },
+        {
+          statement: "Durante o movimento aparente diário do Sol, o ponto cardeal em que ele nasce no horizonte é aproximadamente:",
+          options: [
+            "o sul.",
+            "o norte.",
+            "o leste.",
+            "o oeste.",
+            "o zênite."
+          ],
+          correctIndex: 2,
+          explanation: "A <span class='term-hl'>rotação da Terra</span> de oeste para leste faz o Sol nascer aparentemente a leste."
+        },
+        {
+          statement: "Se a sombra de um poste ao meio-dia solar aponta para o sul, em qual hemisfério o observador está mais provavelmente situado (fora da faixa tropical)?",
+          options: [
+            "Hemisfério norte.",
+            "Hemisfério sul.",
+            "Sobre a linha do Equador no equinócio.",
+            "Sobre o Círculo Polar Ártico na meia-noite.",
+            "Em qualquer ponto de longitude 0°."
+          ],
+          correctIndex: 1,
+          explanation: "Se a sombra aponta para o sul, a incidência vem do norte, o que é típico do <span class='term-hl'>hemisfério sul</span> fora da faixa tropical."
+        },
+        {
+          statement: "Um arquiteto projeta uma janela em Copacabana (hemisfério sul, próximo ao Trópico de Capricórnio) para captar o máximo de insolação no inverno austral (junho). Ele afirma que, durante todo o dia de junho, o Sol nascerá a noroeste e se porá a sudoeste, mantendo-se sempre ao norte. Qual é a pegadinha dessa afirmação?",
+          options: [
+            "No solstício de junho, o Sol nasce a nordeste e se põe a noroeste, não a noroeste e sudoeste.",
+            "No inverno do hemisfério sul, o Sol nasce a sudeste e se põe a sudoeste.",
+            "O movimento aparente do Sol independe da estação do ano em qualquer latitude.",
+            "Em junho, o Sol permanece no quadrante sul durante todo o dia no Rio de Janeiro.",
+            "A declinação solar em junho é nula sobre o Equador."
+          ],
+          correctIndex: 0,
+          explanation: "No <span class='term-hl'>solstício de junho</span>, o nascente desloca-se para nordeste e o poente para noroeste."
+        },
+        {
+          statement: "Um estudante observa que, às 6h da manhã em uma cidade brasileira, a sombra de uma árvore aponta para oeste. Ele conclui que o Sol está a oeste. Onde está o erro de raciocínio?",
+          options: [
+            "A sombra sempre aponta na mesma direção do Sol.",
+            "A sombra projeta-se no sentido oposto ao da fonte luminosa; se aponta para oeste, o Sol está a leste.",
+            "Às 6h da manhã não existe sombra em latitudes tropicais.",
+            "O fenômeno só ocorre em fusos positivos.",
+            "A rosa dos ventos inverte leste e oeste em áreas urbanas."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>sombra</span> projeta-se sempre no sentido oposto à posição aparente do Sol."
+        }
       ]
     },
-  {
+    {
       id: "geo-cartografia",
       title: "Cartografia",
       mindmap: {
@@ -263,7 +387,7 @@ STUDY_DATA.push({
             ]
           },
           {
-            title: "Projeções Cartográficas (Campeão no ENEM!)",
+            title: "Projeções Cartográficas (Campeão no ENEM)",
             tone: "tone-indigo",
             fullWidth: true,
             items: [
@@ -290,9 +414,9 @@ STUDY_DATA.push({
             title: "Escala Cartográfica (Numérica & Gráfica)",
             tone: "tone-emerald",
             items: [
-              "<strong>Escala Numérica (ex.: 1:1.000.000):</strong> Indica que 1 cm no mapa equivale a 1.000.000 cm (ou <strong>10 km</strong>) na realidade. <em>Atalho:</em> corte 5 zeros para converter cm em km!",
-              "<strong>Escala Gráfica:</strong> Segmento de reta graduado que indica diretamente a distância real — vantagem: continua válida mesmo se o mapa for ampliado ou reduzido.",
-              "<strong>Relação Inversa (Atenção!):</strong><br>• <strong>Escala Grande</strong> (denominador pequeno, ex.: 1:10.000 — <em>Planta</em>): área menor, <strong>mais detalhes</strong>, menos generalização.<br>• <strong>Escala Pequena</strong> (denominador grande, ex.: 1:50.000.000 — <em>Mapa-múndi</em>): área maior, <strong>menos detalhes</strong>, mais generalização."
+              "<strong>Escala Numérica (ex.: 1:1.000.000):</strong> Indica que 1 cm no mapa equivale a 1.000.000 cm (ou <strong>10 km</strong>) na realidade. <em>Atalho:</em> corte 5 zeros para converter cm em km.",
+              "<strong>Escala Gráfica:</strong> Segmento de reta graduado que indica diretamente a distância real; continua válida mesmo se o mapa for ampliado ou reduzido.",
+              "<strong>Relação Inversa (Atenção):</strong><br>• <strong>Escala Grande</strong> (denominador pequeno, ex.: 1:10.000 — <em>Planta</em>): área menor, <strong>mais detalhes</strong>, menos generalização.<br>• <strong>Escala Pequena</strong> (denominador grande, ex.: 1:50.000.000 — <em>Mapa-múndi</em>): área maior, <strong>menos detalhes</strong>, mais generalização."
             ],
             formula: "D = d × E  |  d = D / E  |  E = D / d  (D = Distância real; d = Distância no mapa)"
           },
@@ -341,7 +465,7 @@ STUDY_DATA.push({
             formula: "360° = 24 h  |  15° = 1 h  |  Leste = + horas  |  Oeste = - horas"
           }
         ]
-         },
+      },
       practice: [
         {
           question: "(Fuvest) Considerando a distância de 6 cm entre dois municípios em um mapa com escala numérica de 1:1.000.000, qual é a distância real, em linha reta, entre eles?<br>a) 0,6 km | b) 6 km | c) 6,6 km | d) 60 km | e) 600 km",
@@ -443,6 +567,68 @@ STUDY_DATA.push({
           answers: ["15°", "somar"],
           distractors: ["30°", "subtrair", "90°"],
           explanation: "360° ÷ 24 h = 15° por hora; regiões a Leste têm horários adiantados (+ horas)."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "Em um mapa com escala numérica de 1:250.000, cada 1 centímetro medido no papel corresponde, na realidade, a:",
+          options: [
+            "250 metros.",
+            "2,5 quilômetros.",
+            "25 quilômetros.",
+            "250 quilômetros.",
+            "2.500 quilômetros."
+          ],
+          correctIndex: 1,
+          explanation: "Na <span class='term-hl'>escala cartográfica</span>, 250.000 cm equivalem a 2.500 m, isto é, 2,5 km."
+        },
+        {
+          statement: "As linhas imaginárias que medem a distância em graus a partir da linha do Equador, variando de 0° a 90° para norte ou para sul, são chamadas de:",
+          options: [
+            "longitudes.",
+            "meridianos.",
+            "latitudes.",
+            "isóbatas.",
+            "azimutes."
+          ],
+          correctIndex: 2,
+          explanation: "<span class='term-hl'>Latitudes</span> são distâncias angulares em relação ao Equador."
+        },
+        {
+          statement: "Qual projeção cartográfica mantém os ângulos locais (conformidade), sendo muito usada na navegação, mas distorce fortemente as áreas em altas latitudes como a Groenlândia?",
+          options: [
+            "Projeção de Peters.",
+            "Projeção cilíndrica conforme de Mercator.",
+            "Projeção azimutal equidistante.",
+            "Projeção cônica descontínua.",
+            "Projeção anamórfica."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>projeção de Mercator</span> preserva ângulos e formas locais, ampliando áreas próximas aos polos."
+        },
+        {
+          statement: "Um aluno compara dois mapas da mesma região: o Mapa A tem escala 1:10.000 e o Mapa B tem escala 1:100.000. Ele afirma que o Mapa B é um mapa de \"escala grande\", pois o denominador 100.000 é maior. Qual é a pegadinha conceitual?",
+          options: [
+            "Escalas são medidas em milhas, não em denominadores.",
+            "Quanto maior o denominador, menor é a escala (menos detalhamento e maior área abrangida); 1:10.000 é escala maior que 1:100.000.",
+            "Mapas de escala grande não possuem legenda nem curvas de nível.",
+            "A escala 1:100.000 só se aplica a projeções planas.",
+            "Não existe diferença de detalhe entre 1:10.000 e 1:100.000."
+          ],
+          correctIndex: 1,
+          explanation: "Como fração, <span class='term-hl'>1/10.000</span> é maior que <span class='term-hl'>1/100.000</span>; logo, maior denominador significa menor escala."
+        },
+        {
+          statement: "Em um mapa topográfico com curvas de nível equidistantes de 20 metros, duas curvas muito próximas entre si indicam, naquele trecho do relevo:",
+          options: [
+            "uma planície aluvial extensa.",
+            "um terreno de declividade acentuada (encosta íngreme).",
+            "um fundo oceânico plano.",
+            "ausência de variação altimétrica.",
+            "erro de generalização cartográfica."
+          ],
+          correctIndex: 1,
+          explanation: "<span class='term-hl'>Curvas de nível</span> próximas indicam grande desnível em curta distância horizontal."
         }
       ]
     }
