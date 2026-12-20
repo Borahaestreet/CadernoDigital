@@ -616,7 +616,7 @@ const STUDY_TOPICS = [
         A Contabilidade tem como objeto o <span class="term-hl">Patrimônio</span> das entidades, definido como o conjunto de <span class="term-hl">Bens, Direitos e Obrigações</span> avaliado em moeda. Seu objetivo principal é fornecer informações úteis sobre a posição patrimonial e financeira, o desempenho e os fluxos de caixa da entidade para a tomada de decisões econômicas por usuários internos (administradores) e externos (Fisco, investidores e credores).
       </p>
       <p class="leading-relaxed text-[#432f2e]/90 mt-3">
-        Toda a mecânica contábil apóia-se na <span class="term-hl">Equação Fundamental do Patrimônio</span>: <span class="term-hl">Ativo = Passivo + Patrimônio Líquido</span>. O <span class="term-hl">Ativo</span> representa as aplicações de recursos (bens e direitos controlados pela entidade dos quais se esperam benefícios econômicos futuros). O <span class="term-hl">Passivo</span> (Passivo Exigível) representa as obrigações presentes derivadas de eventos passados cuja liquidação exige a saída de recursos. O <span class="term-hl">Patrimônio Líquido (PL)</span> é o interesse residual nos ativos após deduzidos todos os passivos (<span class="term-hl">PL = Ativo - Passivo</span>), representando o capital próprio dos sócios.
+        Toda a mecânica contábil apoia-se na <span class="term-hl">Equação Fundamental do Patrimônio</span>: <span class="term-hl">Ativo = Passivo + Patrimônio Líquido</span>. O <span class="term-hl">Ativo</span> representa as aplicações de recursos (bens e direitos controlados pela entidade dos quais se esperam benefícios econômicos futuros). O <span class="term-hl">Passivo</span> (Passivo Exigível) representa as obrigações presentes derivadas de eventos passados cuja liquidação exige a saída de recursos. O <span class="term-hl">Patrimônio Líquido (PL)</span> é o interesse residual nos ativos após deduzidos todos os passivos (<span class="term-hl">PL = Ativo - Passivo</span>), representando o capital próprio dos sócios.
       </p>
     `,
     sections: [
@@ -683,4 +683,23 @@ const STUDY_TOPICS = [
     ],
     svgDiagramTitle: 'Fluxo Contábil: Do Fato Gerador ao Balancete de Verificação',
     svgDiagram: `
-      <svg viewBox="0 0 840 235" class="w-full h-auto rounded-xl bg-[#432f2e] border-2 border
+      <svg viewBox="0 0 840 235" class="w-full h-auto rounded-xl bg-[#432f2e] border-2 border-[#7e5aa6]">
+        <rect x="24" y="58" width="170" height="118" rx="12" fill="#efe3f5" stroke="#c7b2de" stroke-width="2" />
+        <text x="109" y="102" text-anchor="middle" fill="#432f2e" font-size="14" font-weight="bold">1. Fato Gerador</text>
+        <text x="109" y="126" text-anchor="middle" fill="#432f2e" font-size="12">Competência</text>
+        <line x1="194" y1="117" x2="236" y2="117" stroke="#feefb8" stroke-width="3" />
+        <rect x="236" y="58" width="170" height="118" rx="12" fill="#fffdf7" stroke="#c7b2de" stroke-width="2" />
+        <text x="321" y="102" text-anchor="middle" fill="#432f2e" font-size="14" font-weight="bold">2. Lançamento</text>
+        <text x="321" y="126" text-anchor="middle" fill="#432f2e" font-size="12">Débito = Crédito</text>
+        <line x1="406" y1="117" x2="448" y2="117" stroke="#feefb8" stroke-width="3" />
+        <rect x="448" y="58" width="170" height="118" rx="12" fill="#efe3f5" stroke="#c7b2de" stroke-width="2" />
+        <text x="533" y="102" text-anchor="middle" fill="#432f2e" font-size="14" font-weight="bold">3. Razonetes</text>
+        <text x="533" y="126" text-anchor="middle" fill="#432f2e" font-size="12">Saldos D / C</text>
+        <line x1="618" y1="117" x2="660" y2="117" stroke="#feefb8" stroke-width="3" />
+        <rect x="660" y="58" width="156" height="118" rx="12" fill="#feefb8" stroke="#c7b2de" stroke-width="2" />
+        <text x="738" y="102" text-anchor="middle" fill="#432f2e" font-size="14" font-weight="bold">4. Balancete</text>
+        <text x="738" y="126" text-anchor="middle" fill="#432f2e" font-size="12">Conferência</text>
+      </svg>
+    `
+  }
+]

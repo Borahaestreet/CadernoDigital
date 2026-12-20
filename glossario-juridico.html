@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glossário Jurídico Básico • Caderno Digital</title>
+  <style>
+    :root {
+      --bg-page: #f7f2e4;
+      --bg-card: #fffdf7;
+      --brown-dark: #432f2e;
+      --brown-soft: #6e5554;
+      --lilac: #7e5aa6;
+      --lilac-bg: #efe3f5;
+      --lilac-border: #c7b2de;
+      --highlight-bg: #feefb8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--brown-dark);
+      line-height: 1.55;
+      padding: 20px 14px 48px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--brown-dark);
+      color: var(--highlight-bg);
+      padding: 18px 22px;
+      border-radius: 16px;
+      margin-bottom: 18px;
+      border: 2px solid var(--lilac);
+    }
+
+    .topbar h1 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .topbar p {
+      font-size: 0.9rem;
+      color: #f4ead2;
+      margin-top: 2px;
+    }
+
+    .btn-voltar {
+      background: var(--lilac-bg);
+      color: var(--brown-dark);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--lilac-border);
+      transition: transform 0.15s ease;
+    }
+
+    .btn-voltar:hover {
+      transform: translateY(-1px);
+    }
+
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .search-box {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(67, 47, 46, 0.25);
+      background: var(--bg-card);
+      color: var(--brown-dark);
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    .search-box:focus {
+      border-color: var(--lilac);
+      box-shadow: 0 0 0 3px rgba(126, 90, 166, 0.18);
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      background: var(--bg-card);
+      color: var(--brown-dark);
+      border: 1.5px solid rgba(67, 47, 46, 0.2);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .filter-btn.is-active {
+      background: var(--lilac);
+      color: #ffffff;
+      border-color: var(--lilac);
+    }
+
+    .esquema-card {
+      background: var(--lilac-bg);
+      border: 1.5px solid var(--lilac-border);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+
+    .esquema-card h2 {
+      font-size: 1rem;
+      margin-bottom: 10px;
+      color: var(--brown-dark);
+    }
+
+    .esquema-card svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1.5px solid rgba(67, 47, 46, 0.16);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .card-badge {
+      align-self: flex-start;
+      background: var(--lilac-bg);
+      color: var(--lilac);
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      color: var(--brown-dark);
+      margin-top: 2px;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: var(--brown-soft);
+    }
+
+    .term-hl {
+      background: var(--highlight-bg);
+      color: var(--brown-dark);
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 32px;
+      background: var(--bg-card);
+      border-radius: 14px;
+      border: 1.5px dashed rgba(67, 47, 46, 0.25);
+      color: var(--brown-soft);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div>
+        <h1>Glossário Jurídico Básico</h1>
+        <p>Consulta rápida de termos jurídicos e administrativos para qualquer concurso</p>
+      </div>
+      <a class="btn-voltar" href="javascript:history.back()">← Voltar ao caderno</a>
+    </header>
+
+    <section class="esquema-card">
+      <h2>Mapa Rápido: Caminho do Processo (Instâncias)</h2>
+      <svg viewBox="0 0 820 120" xmlns="http://www.w3.org/2000/svg">
+        <rect x="8" y="18" width="240" height="84" rx="12" fill="#fffdf7" stroke="#7e5aa6" stroke-width="2" />
+        <text x="128" y="48" text-anchor="middle" fill="#432f2e" font-size="14" font-weight="800">1ª Instância (1º Grau)</text>
+        <text x="128" y="70" text-anchor="middle" fill="#6e5554" font-size="12">Juiz singular (Vara / Fórum)</text>
+        <text x="128" y="88" text-anchor="middle" fill="#7e5aa6" font-size="11" font-weight="700">Proferida a sentença</text>
+
+        <line x1="252" y1="60" x2="286" y2="60" stroke="#432f2e" stroke-width="2.5" />
+        <polygon points="290,60 280,54 280,66" fill="#432f2e" />
+
+        <rect x="292" y="18" width="240" height="84" rx="12" fill="#fffdf7" stroke="#7e5aa6" stroke-width="2" />
+        <text x="412" y="48" text-anchor="middle" fill="#432f2e" font-size="14" font-weight="800">2ª Instância (2º Grau)</text>
+        <text x="412" y="70" text-anchor="middle" fill="#6e5554" font-size="12">Tribunal (TJ, TRF, TRT)</text>
+        <text x="412" y="88" text-anchor="middle" fill="#7e5aa6" font-size="11" font-weight="700">Desembargadores • Acórdão</text>
+
+        <line x1="536" y1="60" x2="570" y2="60" stroke="#432f2e" stroke-width="2.5" />
+        <polygon points="574,60 564,54 564,66" fill="#432f2e" />
+
+        <rect x="576" y="18" width="236" height="84" rx="12" fill="#feefb8" stroke="#432f2e" stroke-width="2" />
+        <text x="694" y="48" text-anchor="middle" fill="#432f2e" font-size="14" font-weight="800">Tribunais Superiores</text>
+        <text x="694" y="70" text-anchor="middle" fill="#432f2e" font-size="12">STJ, TST, TSE e STF</text>
+        <text x="694" y="88" text-anchor="middle" fill="#432f2e" font-size="11" font-weight="700">Ministros • Questões de lei/CF</text>
+      </svg>
+    </section>
+
+    <div class="controls">
+      <input
+        id="busca"
+        class="search-box"
+        type="search"
+        placeholder="Buscar termo (ex.: autarquia, quórum, licitação, improbidade, deferido)..."
+      />
+      <div class="filters" id="filtros"></div>
+    </div>
+
+    <main id="lista" class="grid"></main>
+  </div>
+
+  <script>
+    const TERMOS = [
+      {
+        termo: "Deferido / Indeferido",
+        categoria: "Vocabulário Administrativo",
+        explicacao: "<span class='term-hl'>Deferido</span> significa aceito, atendido ou aprovado. <span class='term-hl'>Indeferido</span> significa negado ou rejeitado pela autoridade."
+      },
+      {
+        termo: "Autarquia",
+        categoria: "Vocabulário Administrativo",
+        explicacao: "Entidade da Administração Pública <span class='term-hl'>indireta</span> criada por lei, com personalidade jurídica de direito público e autonomia administrativa e financeira (ex.: INSS, Banco Central)."
+      },
+      {
+        termo: "Conselho de Classe",
+        categoria: "Vocabulário Administrativo",
+        explicacao: "Entidade de fiscalização profissional (geralmente com natureza de <span class='term-hl'>autarquia especial</span>) que regula, orienta e fiscaliza o exercício de profissões regulamentadas (ex.: CRP, CRM, CREA)."
+      },
+      {
+        termo: "Ato Vinculado vs. Discricionário",
+        categoria: "Vocabulário Administrativo",
+        explicacao: "No <span class='term-hl'>ato vinculado</span>, a lei não dá margem de escolha ao agente público. No <span class='term-hl'>ato discricionário</span>, há margem de escolha dentro da lei por conveniência e oportunidade."
+      },
+      {
+        termo: "Quórum",
+        categoria: "Vocabulário Administrativo",
+        explicacao: "Número <span class='term-hl'>mínimo de presentes ou de votos</span> exigido por lei, regimento ou estatuto para que uma reunião, deliberação ou votação seja válida."
+      },
+      {
+        termo: "Licitação",
+        categoria: "Vocabulário Administrativo",
+        explicacao: "Procedimento administrativo formal usado pelo poder público para selecionar a <span class='term-hl'>proposta mais vantajosa</span> antes de comprar bens, contratar obras ou serviços."
+      },
+      {
+        termo: "Improbidade Administrativa",
+        categoria: "Vocabulário Administrativo",
+        explicacao: "Conduta dolosa que causa <span class='term-hl'>enriquecimento ilícito</span>, prejuízo ao erário ou viola princípios da Administração Pública, sujeita a sanções civis e políticas."
+      },
+      {
+        termo: "Despachar / Despacho",
+        categoria: "Rotina Processual",
+        explicacao: "Ato do juiz ou autoridade para dar <span class='term-hl'>andamento</span> ao processo (ex.: mandar intimar uma parte ou juntar um documento), sem resolver o mérito principal."
+      },
+      {
+        termo: "1ª e 2ª Instâncias",
+        categoria: "Organização Judiciária",
+        explicacao: "A <span class='term-hl'>1ª instância</span> é onde o processo começa, julgado por um juiz singular. A <span class='term-hl'>2ª instância</span> revisa os recursos nos tribunais (TJ, TRF, TRT)."
+      },
+      {
+        termo: "Juiz, Desembargador e Ministro",
+        categoria: "Funções e Hierarquia",
+        explicacao: "Todos são magistrados que julgam: <span class='term-hl'>juiz</span> atua em 1º grau; <span class='term-hl'>desembargador</span> atua em 2º grau (tribunais estaduais, regionais federais ou do trabalho); <span class='term-hl'>ministro</span> atua nos Tribunais Superiores (STJ, STF, TST)."
+      },
+      {
+        termo: "Promotor vs. Procurador",
+        categoria: "Funções e Hierarquia",
+        explicacao: "No Ministério Público, o <span class='term-hl'>promotor</span> atua geralmente na 1ª instância estadual e o <span class='term-hl'>procurador</span> atua na 2ª instância ou na Justiça Federal. Eles são fiscais da lei e não são subordinados aos juízes."
+      },
+      {
+        termo: "Sentença vs. Acórdão",
+        categoria: "Rotina Processual",
+        explicacao: "<span class='term-hl'>Sentença</span> é a decisão do juiz de 1ª instância que encerra aquela fase. <span class='term-hl'>Acórdão</span> é a decisão coletiva proferida por um tribunal (2ª instância ou superior)."
+      },
+      {
+        termo: "Trânsito em julgado",
+        categoria: "Rotina Processual",
+        explicacao: "Momento em que a decisão judicial se torna <span class='term-hl'>definitiva</span> porque não cabe mais nenhum recurso."
+      },
+      {
+        termo: "Citação vs. Intimação",
+        categoria: "Rotina Processual",
+        explicacao: "<span class='term-hl'>Citação</span> é o ato que chama o réu pela primeira vez para se defender no processo. <span class='term-hl'>Intimação</span> é a comunicação de atos e prazos durante o andamento."
+      },
+      {
+        termo: "Recurso",
+        categoria: "Rotina Processual",
+        explicacao: "Instrumento usado pela parte que perdeu (ou discordou) para pedir a <span class='term-hl'>revisão</span> da decisão por uma instância superior."
+      },
+      {
+        termo: "Jurisprudência",
+        categoria: "Vocabulário Jurídico",
+        explicacao: "Conjunto de <span class='term-hl'>decisões repetidas</span> dos tribunais no mesmo sentido sobre um tema, servindo de referência para novos julgamentos."
+      },
+      {
+        termo: "Súmula (e Súmula Vinculante)",
+        categoria: "Vocabulário Jurídico",
+        explicacao: "Resumo oficial de um entendimento pacificado por um tribunal. A <span class='term-hl'>vinculante</span> (criada pelo STF) obriga todo o Judiciário e a Administração Pública."
+      },
+      {
+        termo: "Liminar (Tutela de Urgência)",
+        categoria: "Rotina Processual",
+        explicacao: "Decisão <span class='term-hl'>provisória e rápida</span> tomada antes do julgamento final, para evitar um dano imediato ou irreparável."
+      },
+      {
+        termo: "De ofício (Ex officio)",
+        categoria: "Vocabulário Administrativo",
+        explicacao: "Ato praticado pela própria autoridade por <span class='term-hl'>iniciativa própria</span>, sem precisar que alguém peça ou requeira."
+      },
+      {
+        termo: "Revogação vs. Anulação",
+        categoria: "Vocabulário Administrativo",
+        explicacao: "<span class='term-hl'>Revogação</span> retira um ato válido por conveniência ou oportunidade (efeito daqui para frente). <span class='term-hl'>Anulação</span> retira um ato ilegal (efeito retroativo)."
+      },
+      {
+        termo: "Prescrição vs. Decadência",
+        categoria: "Vocabulário Jurídico",
+        explicacao: "Na <span class='term-hl'>prescrição</span>, perde-se a pretensão de cobrar um direito na Justiça pelo tempo. Na <span class='term-hl'>decadência</span>, perde-se o próprio direito de agir."
+      },
+      {
+        termo: "Competência",
+        categoria: "Organização Judiciária",
+        explicacao: "Parcela de poder atribuída por lei a um órgão ou juiz específico para <span class='term-hl'>julgar ou decidir</span> determinado assunto ou território."
+      }
+    ];
+
+    const categorias = ["Todos", ...new Set(TERMOS.map((t) => t.categoria))];
+    let categoriaAtiva = "Todos";
+
+    const filtrosEl = document.getElementById("filtros");
+    const listaEl = document.getElementById("lista");
+    const buscaEl = document.getElementById("busca");
+
+    function renderFiltros() {
+      filtrosEl.innerHTML = categorias
+        .map(
+          (cat) => `
+          <button
+            type="button"
+            class="filter-btn ${cat === categoriaAtiva ? "is-active" : ""}"
+            data-cat="${cat}"
+          >${cat}</button>
+        `
+        )
+        .join("");
+
+      filtrosEl.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          categoriaAtiva = btn.dataset.cat;
+          renderFiltros();
+          renderLista();
+        });
+      });
+    }
+
+    function renderLista() {
+      const q = buscaEl.value.trim().toLowerCase();
+      const filtrados = TERMOS.filter((item) => {
+        const matchCat = categoriaAtiva === "Todos" || item.categoria === categoriaAtiva;
+        const matchTexto =
+          !q ||
+          item.termo.toLowerCase().includes(q) ||
+          item.categoria.toLowerCase().includes(q) ||
+          item.explicacao.toLowerCase().includes(q);
+        return matchCat && matchTexto;
+      });
+
+      if (filtrados.length === 0) {
+        listaEl.innerHTML = `<div class="empty">Nenhum termo encontrado para "${buscaEl.value}".</div>`;
+        return;
+      }
+
+      listaEl.innerHTML = filtrados
+        .map(
+          (item) => `
+          <article class="card">
+            <span class="card-badge">${item.categoria}</span>
+            <h3>${item.termo}</h3>
+            <p>${item.explicacao}</p>
+          </article>
+        `
+        )
+        .join("");
+    }
+
+    buscaEl.addEventListener("input", renderLista);
+    renderFiltros();
+    renderLista();
+  </script>
+</body>
+</html>
