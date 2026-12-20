@@ -55,7 +55,6 @@
 
       <!-- Controles Direitos: Alternador de Etapa, Busca e Progresso -->
       <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
-        <!-- Seletor de Etapa (Guia Inicial vs Módulo I vs Módulo II) -->
         <div class="bg-[#2f201f] p-1 rounded-xl border border-[#feefb8]/20 flex items-center gap-1 flex-wrap">
           <button
             id="tab-guia"
@@ -84,7 +83,7 @@
             class="flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 text-[#feefb8]/85 hover:text-[#feefb8] hover:bg-[#432f2e]"
           >
             <span>Módulo II: Específicos</span>
-            <span id="badge-especificos" class="px-1.5 py-0.5 rounded bg-[#432f2e] text-[#feefb8] font-mono text-[10px] font-bold">0/6</span>
+            <span id="badge-especificos" class="px-1.5 py-0.5 rounded bg-[#432f2e] text-[#c4dae8] font-mono text-[10px] font-bold">0/6</span>
           </button>
           <button
             id="tab-material"
@@ -93,55 +92,19 @@
             class="flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 text-[#feefb8]/85 hover:text-[#feefb8] hover:bg-[#432f2e]"
           >
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
             </svg>
-         <span>Material</span>
-        </button>
+            <span>Material</span>
+          </button>
+          <a
+            href="../glossario-juridico.html"
+            class="flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-extrabold transition-all flex items-center justify-center gap-1.5 bg-[#efe3f5] text-[#432f2e] border border-[#c7b2de] hover:brightness-95"
+          >
+            <span>Glossário</span>
+          </a>
         </div>
 
         <!-- Campo de Pesquisa Rápida nos 11 Módulos -->
-        <section id="panel-material" class="hidden mt-4 rounded-2xl border border-[#c4dae8]/40 bg-[#432f2e] p-5 text-[#feefb8]">
-  <h2 class="text-base font-bold mb-4">Material de Apoio — Receita Federal (RFB)</h2>
-
-  <div class="grid gap-4 sm:grid-cols-2">
-    <div class="rounded-xl bg-[#2f201f] border border-[#c4dae8]/25 p-4">
-      <h3 class="text-sm font-bold text-[#c4dae8] mb-2">PDFs criados aqui</h3>
-      <ul class="space-y-2 text-xs">
-        <li>
-          <a href="pdfs/direito-constitucional.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
-            Direito Constitucional (PDF)
-          </a>
-        </li>
-        <li>
-          <a href="pdfs/direito-tributario.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
-            Direito Tributário (PDF)
-          </a>
-        </li>
-      </ul>
-    </div>
-
-    <div class="rounded-xl bg-[#2f201f] border border-[#c4dae8]/25 p-4">
-      <h3 class="text-sm font-bold text-[#c4dae8] mb-2">Links úteis</h3>
-      <ul class="space-y-2 text-xs">
-        <li>
-          <a href="https://conhecimento.fgv.br/" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
-            Edital e comunicados (FGV)
-          </a>
-        </li>
-        <li>
-          <a href="https://www.gov.br/receitafederal" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
-            Portal da Receita Federal
-          </a>
-        </li>
-        <li>
-          <a href="https://www.qconcursos.com/questoes-de-concursos/provas" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
-            Provas antigas e gabaritos
-          </a>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
         <div class="relative w-full sm:w-64">
           <input
             id="search-input"
@@ -170,7 +133,7 @@
     </div>
   </header>
 
-  <!-- Seção Superior: Linha do Tempo Interativa em SVG (Oculta na Página Inicial do Guia) -->
+  <!-- Linha do Tempo Interativa em SVG -->
   <section id="timeline-section" aria-label="Linha do Tempo Interativa de Estudos" class="hidden border-b border-[#432f2e]/15 bg-[#e6eff5]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5">
@@ -198,11 +161,52 @@
     </div>
   </section>
 
-  <!-- Área Principal: Página Inicial (Guia/Tutorial) ou Conteúdo de Estudo em Largura Total -->
+  <!-- Área Principal -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
-    <!-- PÁGINA 1: GUIA INICIAL E TUTORIAL DA PLATAFORMA (Primeira tela ao entrar) -->
+    <!-- Painel de Material de Apoio -->
+    <section id="panel-material" class="hidden mb-6 rounded-2xl border border-[#c4dae8]/40 bg-[#432f2e] p-5 text-[#feefb8]">
+      <h2 class="text-base font-bold mb-4">Material de Apoio — Receita Federal (RFB)</h2>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div class="rounded-xl bg-[#2f201f] border border-[#c4dae8]/25 p-4">
+          <h3 class="text-sm font-bold text-[#c4dae8] mb-2">PDFs criados aqui</h3>
+          <ul class="space-y-2 text-xs">
+            <li>
+              <a href="pdfs/direito-constitucional.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
+                Direito Constitucional (PDF)
+              </a>
+            </li>
+            <li>
+              <a href="pdfs/direito-tributario.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
+                Direito Tributário (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="rounded-xl bg-[#2f201f] border border-[#c4dae8]/25 p-4">
+          <h3 class="text-sm font-bold text-[#c4dae8] mb-2">Links úteis</h3>
+          <ul class="space-y-2 text-xs">
+            <li>
+              <a href="https://conhecimento.fgv.br/" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
+                Edital e comunicados (FGV)
+              </a>
+            </li>
+            <li>
+              <a href="https://www.gov.br/receitafederal" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
+                Portal da Receita Federal
+              </a>
+            </li>
+            <li>
+              <a href="https://www.qconcursos.com/questoes-de-concursos/provas" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
+                Provas antigas e gabaritos
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 1: GUIA INICIAL -->
     <div id="home-page-container" class="animate-content space-y-6">
-      <!-- Hero de Apresentação -->
       <section class="bg-gradient-to-br from-[#fffdf7] via-[#fcfaf2] to-[#edf4f8] border-2 border-[#c4dae8] rounded-2xl p-6 sm:p-9 shadow-lg relative overflow-hidden">
         <div class="max-w-4xl space-y-4">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-[#c4dae8]/65 border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold uppercase tracking-wider">
@@ -224,7 +228,6 @@
             O objetivo desta plataforma é funcionar como sua <span class="term-hl">base estruturada de estudo ativo</span> para que você avance diariamente com clareza e sem dispersão, sabendo exatamente o que estudar e em qual ordem, sem substituir a leitura complementar da legislação seca e materiais extensos de aprofundamento.
           </p>
 
-          <!-- Botões de Ação Direta para Começar -->
           <div class="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
             <button
               type="button"
@@ -251,7 +254,7 @@
         </div>
       </section>
 
-      <!-- Seção 2: Tutorial em 3 Passos (Grade Responsiva) -->
+      <!-- Tutorial em 3 Passos -->
       <section class="space-y-4">
         <div class="flex items-center gap-2.5">
           <span class="w-2.5 h-6 rounded-full bg-[#432f2e]"></span>
@@ -261,7 +264,6 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <!-- Passo 1 -->
           <div class="bg-[#fffdf7] border-2 border-[#432f2e]/15 rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
             <div class="space-y-3">
               <div class="flex items-center gap-3">
@@ -269,7 +271,7 @@
                 <h4 class="text-base font-extrabold text-[#432f2e] leading-snug">Estudo Ativo pelo Caderno</h4>
               </div>
               <p class="text-sm font-medium text-[#432f2e]/90 leading-relaxed">
-                Alterne entre os módulos pela <span class="term-hl">linha do tempo interativa em SVG</span>, leia a teoria estruturada, analise os diagramas comparativos e resolva as <span class="term-hl">questões comentadas</span> ao final de cada etapa. Ao concluir a leitura, clique em <span class="term-hl">Marcar Módulo como Concluído</span> para registrar seu avanço automaticamente no navegador.
+                Alterne entre os módulos pela <span class="term-hl">linha do tempo interativa em SVG</span>, leia a teoria estruturada, analise os diagramas comparativos e resolva as <span class="term-hl">questões comentadas</span> ao final de cada etapa.
               </p>
             </div>
             <div class="pt-2.5 border-t border-[#432f2e]/15 text-xs text-[#432f2e] font-bold">
@@ -277,7 +279,6 @@
             </div>
           </div>
 
-          <!-- Passo 2 -->
           <div class="bg-[#fffdf7] border-2 border-[#c4dae8] rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
             <div class="space-y-3">
               <div class="flex items-center gap-3">
@@ -285,7 +286,7 @@
                 <h4 class="text-base font-extrabold text-[#432f2e] leading-snug">Leitura da Lei Seca na Fonte</h4>
               </div>
               <p class="text-sm font-medium text-[#432f2e]/90 leading-relaxed">
-                Para as disciplinas jurídicas, complemente cada módulo estudado lendo diretamente os artigos correspondentes nos textos oficiais do <span class="term-hl">Portal da Legislação</span>: <span class="term-hl">Constituição Federal</span>, <span class="term-hl">CTN</span>, <span class="term-hl">Lei nº 14.133/2021</span>, <span class="term-hl">LC nº 225/2026</span> e <span class="term-hl">Regulamento Aduaneiro (Decreto nº 6.759/2009)</span>.
+                Para as disciplinas jurídicas, complemente cada módulo lendo <span class="term-hl">Constituição Federal</span>, <span class="term-hl">CTN</span>, <span class="term-hl">Lei nº 14.133/2021</span>, <span class="term-hl">LC nº 225/2026</span> e <span class="term-hl">Regulamento Aduaneiro</span>.
               </p>
             </div>
             <div class="pt-2.5 border-t border-[#432f2e]/15 text-xs text-[#432f2e] font-bold">
@@ -293,7 +294,6 @@
             </div>
           </div>
 
-          <!-- Passo 3 -->
           <div class="bg-[#fffdf7] border-2 border-[#432f2e]/15 rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
             <div class="space-y-3">
               <div class="flex items-center gap-3">
@@ -301,151 +301,7 @@
                 <h4 class="text-base font-extrabold text-[#432f2e] leading-snug">Aprofundamento e Baterias FGV</h4>
               </div>
               <p class="text-sm font-medium text-[#432f2e]/90 leading-relaxed">
-                Após consolidar cada bloco, utilize a <span class="term-hl">barra de pesquisa superior</span> para revisar conceitos e fórmulas rapidamente e avance para baterias extensivas de <span class="term-hl">questões anteriores da banca FGV</span> e materiais detalhados sobre temas específicos (como <span class="term-hl">CPCs contábeis</span> e legislação tributária).
+                Use a <span class="term-hl">barra de pesquisa superior</span> para revisar conceitos e avance para baterias de <span class="term-hl">questões anteriores da FGV</span> e <span class="term-hl">CPCs contábeis</span>.
               </p>
             </div>
-            <div class="pt-2.5 border-t border-[#432f2e]/15 text-xs text-[#432f2e] font-bold">
-              Foco: Velocidade de resolução e treino de prova.
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Seção 3: Mapa Rápido dos 11 Módulos e Nota sobre Cargos (ATRFB vs AFRFB) -->
-      <section class="grid grid-cols-1 lg:grid-cols-3 gap-5">
-        <!-- Resumo Módulo I -->
-        <div class="bg-[#fffdf7] border-2 border-[#c4dae8] rounded-2xl p-5 sm:p-6 space-y-3 shadow-sm">
-          <div class="flex items-center justify-between">
-            <span class="px-2.5 py-1 rounded-lg bg-[#c4dae8] text-[#432f2e] text-xs font-extrabold">MÓDULO I • BÁSICOS</span>
-            <span class="text-xs text-[#432f2e]/75 font-mono font-bold">5 Módulos</span>
-          </div>
-          <h4 class="text-base font-extrabold text-[#432f2e]">Conhecimentos Básicos (B1 a B5)</h4>
-          <ul class="text-xs sm:text-sm font-medium text-[#432f2e]/90 space-y-1.5 list-disc list-inside">
-            <li><span class="font-extrabold text-[#432f2e]">B1:</span> Língua Portuguesa (FGV) e Inglês Técnico</li>
-            <li><span class="font-extrabold text-[#432f2e]">B2:</span> Raciocínio Lógico-Matemático e Estatística</li>
-            <li><span class="font-extrabold text-[#432f2e]">B3:</span> Direito Constitucional e Administrativo</li>
-            <li><span class="font-extrabold text-[#432f2e]">B4:</span> Administração, Economia e Finanças Públicas</li>
-            <li><span class="font-extrabold text-[#432f2e]">B5:</span> Fluência em Dados, SQL, Python/R e IA (2026)</li>
-          </ul>
-          <button type="button" onclick="switchModuleGroup('basicos')" class="w-full mt-2 py-2.5 rounded-xl bg-[#c4dae8]/60 hover:bg-[#c4dae8] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold transition-colors">
-            Abrir Trilha do Módulo I →
-          </button>
-        </div>
-
-
-        <!-- Resumo Módulo II -->
-        <div class="bg-[#fffdf7] border-2 border-[#f2dc94] rounded-2xl p-5 sm:p-6 space-y-3 shadow-sm">
-          <div class="flex items-center justify-between">
-            <span class="px-2.5 py-1 rounded-lg bg-[#feefb8] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold">MÓDULO II • ESPECÍFICOS</span>
-            <span class="text-xs text-[#432f2e]/75 font-mono font-bold">6 Módulos</span>
-          </div>
-          <h4 class="text-base font-extrabold text-[#432f2e]">Conhecimentos Específicos (E1 a E6)</h4>
-          <ul class="text-xs sm:text-sm font-medium text-[#432f2e]/90 space-y-1.5 list-disc list-inside">
-            <li><span class="font-extrabold text-[#432f2e]">E1:</span> Contabilidade Geral (Patrimônio e Competência)</li>
-            <li><span class="font-extrabold text-[#432f2e]">E2:</span> Contabilidade Avançada (DRE, DFC e CPCs)</li>
-            <li><span class="font-extrabold text-[#432f2e]">E3:</span> Direito Tributário Constitucional (CF/88)</li>
-            <li><span class="font-extrabold text-[#432f2e]">E4:</span> Código Tributário Nacional (Crédito e Prazos)</li>
-            <li><span class="font-extrabold text-[#432f2e]">E5 e E6:</span> Tributos, Reforma (CBS/IS), Aduana e Custeio</li>
-          </ul>
-          <button type="button" onclick="switchModuleGroup('especificos')" class="w-full mt-2 py-2.5 rounded-xl bg-[#feefb8] hover:bg-[#f9e396] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold transition-colors">
-            Abrir Trilha do Módulo II →
-          </button>
-          <a
-            href="../glossario-juridico.html"
-            class="flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-extrabold transition-all flex items-center justify-center gap-1.5 bg-[#efe3f5] text-[#432f2e] border border-[#c7b2de] hover:brightness-95"
-          >
-            <span>Glossário Jurídico</span>
-          </a>
-        </div>
-
-        <!-- Nota sobre Cargos -->
-        <div class="bg-[#432f2e] text-[#feefb8] border-2 border-[#432f2e] rounded-2xl p-5 sm:p-6 flex flex-col justify-between space-y-4 shadow-md">
-          <div class="space-y-3">
-            <div class="flex items-center gap-2 text-[#c4dae8] text-xs font-extrabold uppercase tracking-wider">
-              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-              <span>Abrangência dos Cargos RFB</span>
-            </div>
-            <h4 class="text-base font-extrabold text-[#feefb8]">Analista-Tributário vs. Auditor-Fiscal</h4>
-            <p class="text-xs sm:text-sm font-medium text-[#f5ecd2] leading-relaxed">
-              Este caderno cobre a estrutura completa das disciplinas previstas para o cargo de <span class="px-1.5 py-0.5 rounded bg-[#feefb8] text-[#432f2e] font-bold">Analista-Tributário da Receita Federal (ATRFB)</span> e cerca de 80% do conteúdo programático de <span class="px-1.5 py-0.5 rounded bg-[#c4dae8] text-[#432f2e] font-bold">Auditor-Fiscal (AFRFB)</span>.
-            </p>
-            <p class="text-xs sm:text-sm font-medium text-[#e5dcc5] leading-relaxed">
-              Candidatos que também disputarem o cargo de Auditor-Fiscal deverão complementar seu cronograma com as disciplinas exclusivas de <strong class="text-[#feefb8]">Auditoria</strong> e <strong class="text-[#feefb8]">Comércio Internacional</strong>.
-            </p>
-          </div>
-          <div class="text-[11px] font-semibold text-[#c4dae8] border-t border-[#feefb8]/20 pt-3">
-            Dica: Volte a esta página inicial a qualquer momento clicando na aba <strong class="text-[#feefb8]">Guia Inicial</strong> no topo.
-          </div>
-        </div>
-      </section>
-      <!-- SEÇÃO 4: CHECKLIST VERTICALIZADO DO EDITAL (ABRIR E FECHAR) -->
-<section id="edital-checklist-section" class="space-y-4 mt-8">
-  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#fffdf7] border-2 border-[#432f2e]/15 rounded-2xl p-5 shadow-sm">
-    <div class="space-y-1">
-      <div class="flex items-center gap-2.5">
-        <span class="w-2.5 h-6 rounded-full bg-[#432f2e]"></span>
-        <h3 class="text-lg sm:text-xl font-extrabold text-[#432f2e] tracking-tight">
-          Checklist Completo do Edital (Tópico por Tópico)
-        </h3>
-      </div>
-      <p class="text-xs sm:text-sm font-medium text-[#432f2e]/80">
-        Clique em uma disciplina para abrir ou fechar os tópicos. Seu progresso fica salvo automaticamente no navegador.
-      </p>
-    </div>
-
-    <!-- Barra de Progresso do Checklist -->
-    <div class="flex flex-col sm:items-end gap-1.5 min-w-[220px]">
-      <div class="flex items-center justify-between sm:justify-end gap-3 text-xs w-full">
-        <span class="font-bold text-[#432f2e]/75">Progresso do Edital:</span>
-        <span id="checklist-progress-text" class="font-mono font-extrabold text-[#432f2e]">0/0 (0%)</span>
-      </div>
-      <div class="w-full h-2.5 bg-[#e6eff5] rounded-full overflow-hidden border border-[#432f2e]/15">
-        <div id="checklist-progress-bar" class="h-full bg-[#432f2e] transition-all duration-300" style="width: 0%"></div>
-      </div>
-      <div class="flex items-center gap-2 pt-1">
-        <button type="button" onclick="toggleAllAccordions(true)" class="text-[11px] font-extrabold text-[#432f2e] hover:underline">
-          Abrir todos
-        </button>
-        <span class="text-[#432f2e]/40">•</span>
-        <button type="button" onclick="toggleAllAccordions(false)" class="text-[11px] font-extrabold text-[#432f2e] hover:underline">
-          Fechar todos
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Os acordeões das matérias serão injetados aqui pelo app.js -->
-  <div id="edital-accordion-container" class="space-y-3"></div>
-</section>
-    </div>
-
-    <!-- PÁGINA 2: CONTEÚDO DETALHADO DO MÓDULO SELECIONADO (Largura total quando em estudo) -->
-    <div id="study-container" class="hidden animate-content space-y-6">
-      <!-- Conteúdo dinâmico do módulo selecionado -->
-    </div>
-  </main>
-
-  <!-- Rodapé -->
-  <footer class="border-t-2 border-[#432f2e]/15 bg-[#f3ede0] py-5 mt-8">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-semibold text-[#432f2e]/80">
-      <p>Caderno Digital - RFB • Concurso Receita Federal do Brasil (Banca FGV) • Edição Atualizada (CBS/IS e LC nº 225/2026).</p>
-      <button id="reset-progress-btn" type="button" class="text-[#432f2e] hover:text-rose-700 font-bold transition-colors underline underline-offset-4">
-        Reiniciar progresso salvo
-      </button>
-    </div>
-  </footer>
-
-  <!-- Notificação Toast (Sem alert()) -->
-  <div id="toast-box" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
-    <div id="toast-inner" class="bg-[#432f2e] border-2 border-[#feefb8] text-[#feefb8] px-4 py-3 rounded-xl shadow-2xl text-xs font-bold flex items-center gap-2.5">
-      <span class="w-2.5 h-2.5 rounded-full bg-[#c4dae8]"></span>
-      <span id="toast-msg">Progresso atualizado!</span>
-    </div>
-  </div>
-
-  <script src="roteiros.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+            <div class="pt-2.5 border-t border-[#432f2e]/15 text-xs text-[#432f2e]

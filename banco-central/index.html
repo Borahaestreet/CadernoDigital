@@ -84,7 +84,7 @@
             class="flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 text-[#feefb8]/85 hover:text-[#feefb8] hover:bg-[#432f2e]"
           >
             <span>Módulo II: Específicos</span>
-            <span id="badge-especificos" class="px-1.5 py-0.5 rounded bg-[#432f2e] text-[#feefb8] font-mono text-[10px] font-bold">0/6</span>
+            <span id="badge-especificos" class="px-1.5 py-0.5 rounded bg-[#432f2e] text-[#c4dae8] font-mono text-[10px] font-bold">0/6</span>
           </button>
           <a
             href="../glossario-juridico.html"
@@ -325,50 +325,51 @@
             Dica: Volte a esta página inicial a qualquer momento clicando na aba <strong class="text-[#feefb8]">Guia Inicial</strong> no topo.
           </div>
         </div>
-        <!-- CHECKLIST COMPLETO DO EDITAL (ACORDEÃO INTERATIVO) -->
-<section class="bg-[#fffdf7] border-2 border-[#c4dae8] rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
-  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#432f2e]/15 pb-3.5">
-    <div>
-      <div class="flex items-center gap-2">
-        <span class="w-2.5 h-6 rounded-full bg-[#432f2e] inline-block"></span>
-        <h3 class="text-lg sm:text-xl font-extrabold text-[#432f2e] tracking-tight">
-          Checklist Completo do Edital (Tópico por Tópico)
-        </h3>
-      </div>
-      <p class="text-xs sm:text-sm font-medium text-[#432f2e]/80 mt-1">
-        Clique em cada disciplina para <span class="term-hl">abrir ou fechar</span> a lista de tópicos e marque o que você já estudou.
-      </p>
-    </div>
+      </section>
 
-    <div class="flex items-center gap-2 shrink-0 flex-wrap">
-      <span id="checklist-global-badge" class="px-3 py-1.5 rounded-lg bg-[#432f2e] text-[#feefb8] font-mono text-xs font-extrabold">
-        0/0 tópicos (0%)
-      </span>
-      <button
-        type="button"
-        onclick="toggleAllChecklistAccordions(true)"
-        class="px-3 py-1.5 rounded-lg bg-[#c4dae8] hover:bg-[#b2cde0] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold transition-colors"
-      >
-        Expandir tudo
-      </button>
-      <button
-        type="button"
-        onclick="toggleAllChecklistAccordions(false)"
-        class="px-3 py-1.5 rounded-lg bg-[#fcfaf2] hover:bg-[#feefb8] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold transition-colors"
-      >
-        Recolher tudo
-      </button>
-    </div>
-  </div>
+      <!-- CHECKLIST COMPLETO DO EDITAL (ACORDEÃO INTERATIVO) -->
+      <section class="bg-[#fffdf7] border-2 border-[#c4dae8] rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#432f2e]/15 pb-3.5">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-6 rounded-full bg-[#432f2e] inline-block"></span>
+              <h3 class="text-lg sm:text-xl font-extrabold text-[#432f2e] tracking-tight">
+                Checklist Completo do Edital (Tópico por Tópico)
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm font-medium text-[#432f2e]/80 mt-1">
+              Clique em cada disciplina para <span class="term-hl">abrir ou fechar</span> a lista de tópicos e marque o que você já estudou.
+            </p>
+          </div>
 
-  <!-- Barra de progresso do checklist -->
-  <div class="w-full h-2.5 bg-[#e6eff5] rounded-full overflow-hidden border border-[#432f2e]/15">
-    <div id="checklist-global-bar" class="h-full bg-gradient-to-r from-[#c4dae8] to-[#432f2e] transition-all duration-300" style="width: 0%"></div>
-  </div>
+          <div class="flex items-center gap-2 shrink-0 flex-wrap">
+            <span id="checklist-global-badge" class="px-3 py-1.5 rounded-lg bg-[#432f2e] text-[#feefb8] font-mono text-xs font-extrabold">
+              0/0 tópicos (0%)
+            </span>
+            <button
+              type="button"
+              onclick="toggleAllChecklistAccordions(true)"
+              class="px-3 py-1.5 rounded-lg bg-[#c4dae8] hover:bg-[#b2cde0] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold transition-colors"
+            >
+              Expandir tudo
+            </button>
+            <button
+              type="button"
+              onclick="toggleAllChecklistAccordions(false)"
+              class="px-3 py-1.5 rounded-lg bg-[#fcfaf2] hover:bg-[#feefb8] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold transition-colors"
+            >
+              Recolher tudo
+            </button>
+          </div>
+        </div>
 
-  <!-- Container onde o app.js renderiza as disciplinas em acordeão -->
-  <div id="edital-checklist-container" class="space-y-3"></div>
-</section>
+        <!-- Barra de progresso do checklist -->
+        <div class="w-full h-2.5 bg-[#e6eff5] rounded-full overflow-hidden border border-[#432f2e]/15">
+          <div id="checklist-global-bar" class="h-full bg-gradient-to-r from-[#c4dae8] to-[#432f2e] transition-all duration-300" style="width: 0%"></div>
+        </div>
+
+        <!-- Container onde o app.js renderiza as disciplinas em acordeão -->
+        <div id="edital-checklist-container" class="space-y-3"></div>
       </section>
     </div>
 
