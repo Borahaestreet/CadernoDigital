@@ -215,7 +215,259 @@ STUDY_DATA.push({
           answers: ["satrapias", "zoroastrismo"],
           distractors: ["nomos", "politeísmo egípcio", "monoteísmo ético"],
           explanation: "As satrapias eram governadas por sátrapas, e o zoroastrismo (de Zaratustra) opunha Ahura-Mazda (bem) a Arimã (mal)."
+        },
+         {
+      id: "his-egito-antigo",
+      title: "Egito Antigo",
+      mindmap: {
+        rootTitle: "Egito Antigo",
+        rootSub: "Sociedade hidráulica do Nilo, teocracia faraônica, religião e escrita",
+        nodes: [
+          {
+            title: "1. O Nilo e o Modo de Produção Asiático",
+            tone: "tone-amber",
+            fullWidth: true,
+            items: [
+              "<strong>Dádiva do Nilo:</strong> As cheias previsíveis depositavam limo fértil e exigiam obras de irrigação e diques, fortalecendo o <span class='term-hl'>Estado centralizado</span>.",
+              "<strong>Modo de produção asiático:</strong> A terra pertencia formalmente ao <span class='term-hl'>faraó</span>, havia servidão coletiva das comunidades camponesas e inexistia propriedade privada plena da terra nos moldes clássicos."
+            ]
+          },
+          {
+            title: "2. Poder Teocrático e Pirâmide Social",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Faraó:</strong> Monarca absoluto e divindade viva na Terra, responsável pela ordem cósmica (<span class='term-hl'>Maat</span>) e pela justiça.",
+              "<strong>Camadas:</strong> Sacerdotes (grande poder econômico e político), escribas, militares, artesãos, camponeses (maioria) e escravos (em geral prisioneiros de guerra)."
+            ]
+          },
+          {
+            title: "3. Religião, Mumificação e Escrita",
+            tone: "tone-indigo",
+            items: [
+              "<strong>Politeísmo e além-túmulo:</strong> Crença no tribunal de <span class='term-hl'>Osíris</span> e na preservação do corpo (<span class='term-hl'>mumificação</span>) para a sobrevivência do <em>ka</em>.",
+              "<strong>Sistemas gráficos:</strong> <span class='term-hl'>Hieroglífica</span> (monumental e sagrada), <span class='term-hl'>hierática</span> (cursiva, sacerdotal) e <span class='term-hl'>demótica</span> (cotidiana e administrativa)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM / Vestibular) Por que o controle das cheias do rio Nilo favoreceu a consolidação de um Estado altamente centralizado no Egito Antigo?",
+          answer: "Porque a construção e a manutenção de canais, diques e reservatórios exigiam coordenação de mão de obra em larga escala e registro fiscal contínuo.",
+          steps: "A gestão hidráulica centralizou o poder nas mãos do faraó e de sua burocracia (especialmente escribas e sacerdotes)."
         }
+      ],
+      flashcards: [
+        {
+          front: "Qual é o papel dos escribas na estrutura do Egito Antigo?",
+          highlight: "Burocratas responsáveis por impostos, registros e mobilidade social relativa",
+          explanation: "Dominar a escrita permitia administrar colheitas, estoques e obras públicas."
+        },
+        {
+          front: "Qual era a função da mumificação na religião egípcia?",
+          highlight: "Preservar o corpo para a continuidade espiritual após a morte",
+          explanation: "Ligava-se à crença na imortalidade da alma e no julgamento perante Osíris."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Economia e Poder",
+          template: "No Egito Antigo, o ___ concentrava o poder político e religioso, enquanto a escrita ___ era usada sobretudo em inscrições monumentais.",
+          answers: ["faraó", "hieroglífica"],
+          distractors: ["pólis", "cuneiforme", "alfabética"],
+          explanation: "A teocracia faraônica apoiava-se na sacralidade do governante e em diferentes registros de escrita."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "A expressão 'o Egito é uma dádiva do Nilo', consagrada na Antiguidade, relaciona-se diretamente ao fato de que:",
+          options: [
+            "o rio impedia qualquer atividade agrícola, forçando o comércio marítimo exclusivo.",
+            "as cheias periódicas fertilizavam o solo e estimulavam a centralização administrativa para obras hidráulicas.",
+            "a ausência de desertos dispensava fortificações e fronteiras naturais.",
+            "o vale do Nilo era controlado por cidades-Estado independentes sem monarquia.",
+            "a navegação fluvial substituía totalmente a tributação sobre a terra."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class='term-hl'>Nilo</span> garantia fertilidade pelo limo e exigia gestão coletiva da irrigação, base do <span class='term-hl'>Estado centralizado</span>."
+        },
+        {
+          statement: "Na organização social do Egito Antigo, os escribas ocupavam posição estratégica porque:",
+          options: [
+            "comandavam as frotas comerciais no Mediterrâneo oriental.",
+            "controlavam a contabilidade, os tributos e os registros oficiais do Estado.",
+            "formavam a classe de camponeses sem direitos sobre a colheita.",
+            "substituíam o faraó nos rituais de coroação.",
+            "atuavam como cidadãos com voto em assembleias populares."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>burocracia letrada</span> sustentava a arrecadação e o controle das reservas estatais."
+        },
+        {
+          statement: "Sobre a religião egípcia antiga, é correto afirmar que ela:",
+          options: [
+            "era estritamente monoteísta durante todo o Império Antigo e Médio.",
+            "rejeitava qualquer ideia de vida após a morte.",
+            "era politeísta, antropozoomórfica e valorizava rituais funerários como a mumificação.",
+            "proibia a construção de templos dedicados a divindades solares.",
+            "reduzia o culto religioso a práticas domésticas sem sacerdócio."
+          ],
+          correctIndex: 2,
+          explanation: "A <span class='term-hl'>religião egípcia</span> combinava deuses com formas humanas e animais e ritos de preservação corporal."
+        },
+        {
+          statement: "Qual é a principal armadilha conceitual ao comparar a escravidão no Egito Antigo com a escravidão greco-romana clássica?",
+          options: [
+            "Supor que o Egito não tinha templos nem sacerdotes.",
+            "Tratar o trabalho compulsório egípcio como a base única e exclusiva de toda a economia, ignorando o peso da servidão coletiva camponesa.",
+            "Afirmar que os faraós eram eleitos por sufrágio universal.",
+            "Considerar que a escrita hieroglífica surgiu apenas no período helenístico.",
+            "Negar a importância do comércio fluvial no Nilo."
+          ],
+          correctIndex: 1,
+          explanation: "No <span class='term-hl'>modo de produção asiático</span>, a base produtiva envolvia sobretudo comunidades camponesas sob tutela estatal."
+        },
+        {
+          statement: "As formas de escrita hierática e demótica, no Egito Antigo, atendiam respectivamente a:",
+          options: [
+            "códigos penais gravados em pedra e poesia épica oral.",
+            "simplificações práticas para fins sacerdotais e administrativos/cotidianos em relação aos hieróglifos.",
+            "alfabetos vocálicos criados por navegadores fenícios.",
+            "sistemas numéricos exclusivamente astronômicos.",
+            "registros comerciais cunhados em moedas de ouro."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>hierática</span> e a <span class='term-hl'>demótica</span> agilizavam a escrita em papiro frente ao traçado monumental."
+        }
+      ]
+    },
+    {
+      id: "his-fenicios-hebreus",
+      title: "Fenícios e Hebreus",
+      mindmap: {
+        rootTitle: "Fenícios e Hebreus",
+        rootSub: "Talassocracia e alfabeto fonético x monoteísmo ético e identidade cultural",
+        nodes: [
+          {
+            title: "1. Fenícios: Talassocracia e Feitorias",
+            tone: "tone-indigo",
+            items: [
+              "<strong>Geografia:</strong> Faixa estreita entre o Mediterrâneo e os montes do Líbano, com pouca terra fértil e madeira de cedro.",
+              "<strong>Organização:</strong> <span class='term-hl'>Cidades-Estado</span> independentes (Tiro, Sídon, Biblos), unidas por redes de <span class='term-hl'>feitorias</span> e colônias (como Cartago).",
+              "<strong>Legado:</strong> Difusão do <span class='term-hl'>alfabeto fonético</span> (consonantal), facilitando o comércio entre povos diversos."
+            ]
+          },
+          {
+            title: "2. Hebreus: Monoteísmo e Lei Escrita",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Singularidade religiosa:</strong> Consolidação do <span class='term-hl'>monoteísmo ético</span> (Javé/Yahweh), rompendo com o politeísmo da região.",
+              "<strong>Trajetória:</strong> Origem seminômade, diásporas, reinos unificados (Davi e Salomão), divisão (Israel e Judá) e cativeiros.",
+              "<strong>Legado:</strong> Codificação moral e jurídica na <span class='term-hl'>Torá</span> / Antigo Testamento e preservação identitária pela escrita."
+            ]
+          },
+          {
+            title: "3. Contraste de Prova (Semelhanças e Diferenças)",
+            tone: "tone-amber",
+            fullWidth: true,
+            items: [
+              "<strong>Ponto em comum:</strong> Ambos são povos do Crescente Fértil / Levante que marcaram a história pela <span class='term-hl'>escrita</span> e pela resistência cultural diante de impérios vizinhos.",
+              "<strong>Diferença central:</strong> Fenícios priorizaram a <span class='term-hl'>expansão marítima e mercantil</span> em cidades-Estado; hebreus estruturaram-se em torno da <span class='term-hl'>aliança religiosa monoteísta</span> e da memória textual."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM / Vestibular) De que maneira o comércio marítimo fenício contribuiu para a transformação da escrita na Antiguidade?",
+          answer: "A necessidade de registrar transações rápidas com diferentes povos favoreceu um sistema fonético mais simples e adaptável que os ideogramas.",
+          steps: "O alfabeto consonantal reduziu a quantidade de sinais em relação a sistemas pictográficos complexos."
+        }
+      ],
+      flashcards: [
+        {
+          front: "O que era uma feitoria no comércio fenício?",
+          highlight: "Posto comercial fortificado no litoral para trocas e abastecimento",
+          explanation: "Permitía ampliar rotas pelo Mediterrâneo sem exigir um exército de ocupação continental."
+        },
+        {
+          front: "Qual é o traço mais cobrado sobre os hebreus em provas?",
+          highlight: "Monoteísmo ético e centralidade da lei/escrita sagrada",
+          explanation: "A identidade coletiva manteve-se mesmo durante períodos de exílio e dispersão."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Contrastes do Levante",
+          template: "Os fenícios organizavam-se em ___ voltadas ao comércio marítimo, enquanto os hebreus consolidaram o ___ como eixo religioso.",
+          answers: ["cidades-Estado", "monoteísmo"],
+          distractors: ["impérios agrários", "politeísmo cívico", "feudos"],
+          explanation: "Ambos integram o Oriente Próximo antigo, mas com vocações históricas distintas."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "A organização política dos fenícios em cidades-Estado independentes, em vez de um império unificado, associava-se principalmente:",
+          options: [
+            "à fragmentação geográfica do litoral e ao foco em redes comerciais marítimas.",
+            "à adoção de um sistema feudal baseado na servidão da gleba.",
+            "ao isolamento completo em relação ao Mediterrâneo.",
+            "à ausência de atividades artesanais como tinturaria e vidro.",
+            "à submissão permanente a um único templo faraônico."
+          ],
+          correctIndex: 0,
+          explanation: "A <span class='term-hl'>talassocracia fenícia</span> apoiava-se em portos autônomos e rotas de intercâmbio."
+        },
+        {
+          statement: "O principal impacto histórico do alfabeto fenício nas sociedades antigas residiu:",
+          options: [
+            "na substituição definitiva da moeda metálica pelo escambo.",
+            "na simplificação e democratização relativa do registro escrito em comparação a sistemas complexos de sinais.",
+            "na criação do calendário solar egípcio.",
+            "na proibição do comércio entre povos não alfabetizados.",
+            "na unificação política de toda a Mesopotâmia."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class='term-hl'>alfabeto fonético</span> serviu de base para desdobramentos posteriores, como o grego e o latino."
+        },
+        {
+          statement: "Na história dos hebreus antigos, o conceito de monoteísmo ético relaciona-se ao fato de que:",
+          options: [
+            "a divindade única exigia condutas morais e leis comunitárias, e não apenas sacrifícios rituais.",
+            "cada cidade possuía seu próprio deus supremo sem relação com os demais hebreus.",
+            "os reis eram adorados como encarnações físicas de vários astros.",
+            "a religião dispensava textos sagrados ou memória histórica.",
+            "o culto era restrito a mercadores estrangeiros."
+          ],
+          correctIndex: 0,
+          explanation: "O <span class='term-hl'>monoteísmo hebraico</span> articulou fé, norma jurídica e coesão identitária."
+        },
+        {
+          statement: "As diásporas e cativeiros vivenciados pelos hebreus na Antiguidade evidenciam:",
+          options: [
+            "o desaparecimento imediato da língua e da tradição escrita do grupo.",
+            "a capacidade de preservação cultural e religiosa por meio da tradição textual e comunitária.",
+            "a adoção irrestrita do politeísmo mesopotâmico como religião oficial.",
+            "a formação de um império naval superior ao de Cartago.",
+            "a abolição de qualquer vínculo entre lei e religião."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>tradição escrita</span> ajudou a manter a coesão do povo mesmo fora do território original."
+        },
+        {
+          statement: "Ao comparar fenícios e hebreus em questões discursivas ou objetivas, é correto afirmar que:",
+          options: [
+            "ambos construíram Estados burocráticos baseados exclusivamente na agricultura de inundação.",
+            "os fenícios se destacaram pela projeção marítima e mercantil, enquanto os hebreus se singularizaram pelo monoteísmo e pela codificação bíblica.",
+            "os hebreus inventaram as feitorias mediterrâneas e os fenícios rejeitaram o comércio.",
+            "nenhum dos dois povos manteve contato com impérios do Oriente Próximo.",
+            "ambos adotaram o sistema de castas rígidas da Índia."
+          ],
+          correctIndex: 1,
+          explanation: "A oposição entre <span class='term-hl'>comércio marítimo</span> (fenícios) e <span class='term-hl'>monoteísmo/lei</span> (hebreus) resume o contraste clássico."
+        }
+      ]
+    }
       ]
     }
   ]
