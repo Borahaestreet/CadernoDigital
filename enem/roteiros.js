@@ -201,41 +201,30 @@ const AUDIO_SCRIPTS = {
   // GEOGRAFIA
   // --------------------------------------------------------------------------
   "geo-fusos": `
-    Olá! Vamos revisar fusos horários e a Linha Internacional de Data, um tema que parte do movimento de rotação da Terra. Como o planeta gira trezentos e sessenta graus em vinte e quatro horas, cada fuso corresponde, em teoria, a quinze graus de longitude.
-    O meridiano de Greenwich, a zero grau, é a referência inicial. Caminhando para leste, as horas aumentam, porque o sol nasce primeiro lá. Caminhando para oeste, as horas diminuem. Na extremidade oposta, perto de cento e oitenta graus, fica a Linha Internacional de Data, no Oceano Pacífico: cruzar de leste para oeste avança um dia no calendário, e cruzar de oeste para leste faz voltar um dia.
+    Olá! Vamos revisar fusos horários e a Linha Internacional de Data, a partir da rotação da Terra. Como o planeta gira trezentos e sessenta graus em vinte e quatro horas, cada fuso corresponde, em teoria, a quinze graus de longitude.
+    O meridiano de Greenwich, a zero grau, é a referência inicial. Para leste, as horas aumentam; para oeste, diminuem. Na extremidade oposta, perto de cento e oitenta graus, fica a Linha Internacional de Data: cruzar de leste para oeste avança um dia no calendário, e cruzar de oeste para leste faz voltar um dia.
     O Brasil tem quatro fusos horários, todos a oeste de Greenwich: menos dois nas ilhas oceânicas, menos três no horário oficial de Brasília, menos quatro na maior parte da Amazônia e do Centro-Oeste, e menos cinco no Acre e no extremo oeste do Amazonas.
-    Para resolver questões sem errar, compare os hemisférios: iguais, subtrai; opostos, soma. Divida por quinze, aplique o sentido de leste ou oeste e, se houver viagem, some o tempo de voo no final. Bons estudos!
+    Para resolver questões, compare os hemisférios, divida por quinze, aplique o sentido e some o tempo de voo ao final. Bons estudos!
   `,
 
   "geo-sol": `
     Agora vamos revisar orientação geográfica e a posição aparente do sol. Na rosa dos ventos, leste é oriental ou nascente, oeste é ocidental ou poente, norte é setentrional ou boreal, e sul é meridional ou austral.
-    Pela manhã, o sol está mais a leste; ao meio-dia, atinge seu ponto mais alto; e à tarde, desloca-se para oeste. Na prova, sempre desenhe a cruz dos pontos cardeais e gire o sentido do deslocamento antes de decidir o que fica à esquerda ou à direita.
-    Quanto à latitude, os raios solares incidem perpendicularmente apenas entre os trópicos de Câncer e de Capricórnio. Por isso, em cidades ao sul do Trópico de Capricórnio, como Curitiba ou Porto Alegre, o sol aparece sempre deslocado para o norte ao longo do ano. Já acima do Trópico de Câncer, como na Europa ou nos Estados Unidos, ele aparece sempre deslocado para o sul. Bons estudos!
+    Pela manhã, o sol está mais a leste; ao meio-dia, atinge seu ponto mais alto; e à tarde, desloca-se para oeste. Na prova, desenhe a cruz cardeal e gire o sentido do deslocamento antes de decidir esquerda ou direita.
+    Quanto à latitude, os raios solares incidem perpendicularmente apenas entre os trópicos de Câncer e de Capricórnio. Por isso, em cidades ao sul do Trópico de Capricórnio, o sol aparece sempre deslocado para o norte ao longo do ano. Bons estudos!
   `,
 
   "geo-cartografia": `
-    Vamos fechar esta revisão com Cartografia, reunindo coordenadas, projeções, escalas, mapas temáticos, curvas de nível e geotecnologias.
-    As latitudes variam de zero a noventa graus a partir da Linha do Equador, e as longitudes variam de zero a cento e oitenta graus a partir de Greenwich.
-    Toda projeção distorce a esfera terrestre de algum jeito. A cilíndrica de Mercator preserva formas e ângulos, favorecendo a navegação, mas exagera áreas em altas latitudes. A de Peters preserva a proporção real das áreas. As cônicas atendem bem às médias latitudes, as planas ou azimutais destacam polos e recortes geopolíticos, e as afiláticas equilibram as distorções.
-    Na escala, lembre-se da relação inversa: denominador menor significa escala grande, com mais detalhes e menor área; denominador maior significa escala pequena, com mais generalização. Para converter centímetros em quilômetros na escala numérica, corte cinco zeros.
-    Em mapas temáticos, a anamorfose deforma áreas conforme um dado estatístico, e nas curvas de nível, linhas próximas indicam relevo íngreme, enquanto linhas afastadas indicam declividade suave. Por fim, no sensoriamento remoto, sensores passivos dependem do albedo, ou seja, da reflexão solar, enquanto sensores ativos emitem a própria energia, e o sistema de informação geográfica cruza camadas de dados. Bons estudos!
-  `,
-  "geo-fenomenos-enos": `
-    Olá! Vamos revisar fenômenos atmosféricos e o ciclo do êne ó éssi, que envolve o El Niño e a La Niña.
-    Na dinâmica do ar, sistemas de alta pressão costumam ter ar frio e descendente, enquanto áreas de baixa pressão favorecem subida e convergência. A rotação da Terra gera o efeito Coriolis, organizando ciclones tropicais, furacões e tufões, avaliados pela escala Saffir-Simpson, além de ciclones extratropicais, como o ciclone bomba no Sul, e tornados na escala Fujita[cite: 61, 62, 65, 66, 67, 68].
-    No Pacífico Equatorial, o El Niño representa o aquecimento anômalo com enfraquecimento dos alísios, deixando o Norte e o Nordeste mais secos e aumentando chuvas no Sul; já a La Niña corresponde ao resfriamento, alterando o regime global de chuvas[cite: 91, 93, 94]. Bons estudos!
+    Vamos revisar Cartografia, reunindo coordenadas, projeções, escalas, curvas de nível e geotecnologias.
+    As latitudes vão de zero a noventa graus a partir do Equador, e as longitudes, de zero a cento e oitenta graus a partir de Greenwich.
+    A projeção de Mercator preserva formas e ângulos, mas exagera áreas em altas latitudes; a de Peters preserva a proporção das áreas; as cônicas atendem médias latitudes; as planas destacam polos e geopolítica; e as afiláticas equilibram distorções.
+    Na escala, denominador menor significa escala maior e mais detalhes; para converter centímetros em quilômetros, corte cinco zeros. As curvas de nível próximas indicam relevo íngreme, e no sensoriamento remoto, sensores passivos dependem do albedo, enquanto sensores ativos emitem energia própria. Bons estudos!
   `,
 
-  "geo-massas-sistemas-br": `
-    Agora vamos revisar as massas de ar e os sistemas atmosféricos que comandam o tempo no Brasil.
-    Entre as principais massas, a equatorial continental e a equatorial atlântica são quentes e úmidas; a tropical atlântica leva umidade ao litoral; a tropical continental é quente e seca; e a polar atlântica traz ar frio, avançando sobretudo no inverno[cite: 85, 86, 89].
-    Em escala regional, a Zona de Convergência Intertropical reúne os alísios na faixa equatorial com chuvas intensas, enquanto a Zona de Convergência do Atlântico Sul forma uma faixa persistente de nebulosidade do sul da Amazônia ao Atlântico, e as frentes frias marcam contrastes térmicos nas cartas sinóticas[cite: 83, 84, 87, 88]. Bons estudos!
-  `,
-
-  "geo-climas-climogramas-br": `
-    Para fechar este bloco, vamos revisar tipos de clima, leitura de climogramas e os climas do Brasil.
-    No climograma, as colunas mostram a chuva e a linha mostra a temperatura média, permitindo observar sazonalidade e amplitude térmica[cite: 77, 78].
-    No Brasil, o equatorial úmido tem calor e chuva constantes; o tropical semiárido tem chuvas escassas e irregulares; o tropical típico alterna verão úmido e inverno seco; o tropical de altitude suaviza o calor pelo relevo; e o subtropical úmido tem maior amplitude térmica[cite: 70, 71, 72, 74]. Fora do país, vale comparar o mediterrâneo, de inverno mais úmido, com climas temperados, polares e de montanha[cite: 79, 80, 81]. Bons estudos!
+  "geo-atmosfera-dinamica-climatica": `
+    Para fechar Geografia, vamos revisar atmosfera, massas de ar, êne ó éssi e climogramas.
+    A atmosfera tem cerca de setenta e oito por cento de nitrogênio, vinte e um por cento de oxigênio e um por cento de outros gases. A troposfera concentra mais de oitenta por cento dos gases e os fenômenos meteorológicos; a estratosfera guarda a camada de ozônio; a mesosfera registra as menores temperaturas; a termosfera reflete ondas de rádio; e a exosfera marca a transição para o espaço.
+    O tempo é momentâneo; o clima é a sucessão habitual. A altitude reduz temperatura e pressão, e a maritimidade modera a amplitude térmica. Brisas alternam dia e noite; monções invertem-se na Ásia; e chuvas orográficas dependem de barlavento e sotavento.
+    No ciclo do êne ó éssi, o El Niño aquece o Pacífico Equatorial e o La Niña resfria. No Brasil, atuam as massas equatorial continental, equatorial atlântica, tropical atlântica, tropical continental e polar atlântica, moldando os climogramas de cada domínio. Bons estudos!
   `,
   // --------------------------------------------------------------------------
   // LITERATURA

@@ -2159,8 +2159,8 @@ function renderVestibular() {
 
   targetEl.innerHTML = questions
     .map((q, qIdx) => {
-      const optionsHtml = q.options
-        .map(
+      const optionsHtml = (Array.isArray(q?.options) ? q.options : [])
+  .map(
           (opt, optIdx) => `
           <button type="button" class="vest-option-btn" data-q-idx="${qIdx}" data-opt-idx="${optIdx}">
             <span class="vest-option-letter">${letters[optIdx] || optIdx + 1}</span>
