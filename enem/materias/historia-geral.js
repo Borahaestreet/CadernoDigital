@@ -216,7 +216,69 @@ STUDY_DATA.push({
           distractors: ["nomos", "politeísmo egípcio", "monoteísmo ético"],
           explanation: "As satrapias eram governadas por sátrapas, e o zoroastrismo (de Zaratustra) opunha Ahura-Mazda (bem) a Arimã (mal)."
         }
+      ],
+      vestibular: [
+        {
+          statement: "A transição da escrita cuneiforme para o alfabeto fonético no Oriente Próximo antigo teve como efeito principal:",
+          options: [
+            "eliminar o comércio marítimo entre cidades-Estado.",
+            "reduzir a quantidade de sinais e ampliar o acesso ao registro escrito.",
+            "substituir a agricultura de irrigação pelo nomadismo.",
+            "impedir a formação de impérios na Mesopotâmia.",
+            "unificar todos os cultos sob um único faraó."
+          ],
+          correctIndex: 1,
+          explanation: "O <span class='term-hl'>alfabeto fonético</span> simplificou o sistema gráfico em relação a centenas de sinais pictográficos."
+        },
+        {
+          statement: "No Egito Antigo, o controle das cheias do rio Nilo relacionava-se diretamente:",
+          options: [
+            "à descentralização política em feudos sem administração central.",
+            "à centralização <span class='term-hl'>teocrática</span> e ao trabalho coletivo em obras hidráulicas.",
+            "ao abandono da religião em favor do comércio marítimo.",
+            "à igualdade jurídica plena entre escribas e camponeses.",
+            "à inexistência de tributos sobre a produção."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>economia hidráulica</span> reforçou o poder do faraó e da burocracia."
+        },
+        {
+          statement: "Sobre o Código de Hamurábi na Mesopotâmia, é correto afirmar que ele:",
+          options: [
+            "estabelecia penas idênticas independentemente da camada social.",
+            "reunia normas escritas baseadas na <span class='term-hl'>Lei de Talião</span>, com gradação social.",
+            "proibia qualquer forma de comércio ou propriedade privada.",
+            "foi criado pelos hebreus durante o cativeiro.",
+            "substituiu a escrita cuneiforme pelo alfabeto grego."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>Lei de Talião</span> previa retribuição proporcional, mas aplicada de forma desigual entre grupos sociais."
+        },
+        {
+          statement: "O Império Persa destacou-se na Antiguidade Oriental por:",
+          options: [
+            "destruir sistematicamente todas as culturas locais conquistadas.",
+            "articular <span class='term-hl'>satrapias</span>, estradas, moeda única e tolerância cultural.",
+            "restringir-se a uma única cidade-Estado litorânea.",
+            "adotar o monoteísmo hebraico como lei imperial obrigatória.",
+            "abandonar a cobrança de impostos nas províncias."
+          ],
+          correctIndex: 1,
+          explanation: "A organização administrativa de Ciro II e Dario I sustentou um império multiétnico."
+        },
+        {
+          statement: "Qual é a principal diferença entre os sistemas de escrita do Egito Antigo e da Fenícia?",
+          options: [
+            "O egípcio era puramente alfabético; o fenício era apenas pictográfico.",
+            "O egípcio combinava sinais ideográficos/fonéticos em contextos monumentais e administrativos; o fenício consolidou um <span class='term-hl'>alfabeto consonantal</span>.",
+            "Ambos usavam exclusivamente tábuas de argila com cunhas.",
+            "Nenhum dos dois serviu para registros comerciais.",
+            "O fenício só era compreendido por sacerdotes."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>escrita fenícia</span> priorizou a economia de símbolos nas rotas marítimas."
+        }
       ]
     }
-  ]
-});
+      ]
+    });
