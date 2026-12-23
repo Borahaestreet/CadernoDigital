@@ -186,6 +186,7 @@ STUDY_DATA.push({
           {
             title: "3. Eixo Norte–Sul (Latitude vs. Trópicos)",
             tone: "tone-pink",
+             fullwidth: true,
             items: [
               "Incidência perpendicular apenas entre os <span class='term-hl'>Trópicos (23°27' N e S)</span>.",
               "<strong>Abaixo de 23°27' S:</strong> Sol sempre deslocado ao <span class='term-hl'>Norte</span>.",
@@ -425,39 +426,71 @@ STUDY_DATA.push({
             tone: "tone-lilac",
             fullWidth: true,
             items: [
-              "<strong>Composição e funções:</strong> A camada gasosa que envolve a Terra reúne cerca de 78% de <span class='term-hl'>nitrogênio</span>, 21% de <span class='term-hl'>oxigênio</span> e 1% de outros gases (como argônio, vapor d'água e gases do <span class='term-hl'>efeito estufa</span>). Ela protege contra meteoritos, filtra radiações nocivas e retém calor suficiente para manter a vida.",
-              "<strong>Camadas verticais:</strong> <span class='term-hl'>Troposfera</span> (até cerca de 12 km; concentra mais de 80% dos gases e quase todos os fenômenos meteorológicos), <span class='term-hl'>Estratosfera</span> (até cerca de 50 km; abriga a camada de ozônio, responsável por absorver raios ultravioleta), <span class='term-hl'>Mesosfera</span> (até cerca de 80 km; registra as menores temperaturas da atmosfera), <span class='term-hl'>Termosfera / Ionosfera</span> (até cerca de 600 km; onde ocorrem as auroras polares e a reflexão de ondas de rádio) e <span class='term-hl'>Exosfera</span> (faixa mais externa, de transição para o espaço).",
-              "<strong>Tempo × Clima:</strong> O <span class='term-hl'>tempo atmosférico</span> retrata as condições momentâneas e passageiras do ar em um dia específico. Já o <span class='term-hl'>clima</span> corresponde ao comportamento habitual e recorrente dessas condições ao longo de várias décadas."
+              "<strong>Composição e funções:</strong> A camada gasosa reúne cerca de 78% de <span class='term-hl'>nitrogênio</span>, 21% de <span class='term-hl'>oxigênio</span> e 1% de outros gases (como argônio, vapor d'água e gases do <span class='term-hl'>efeito estufa</span>). Ela protege contra meteoritos, filtra radiações nocivas e retém calor suficiente para manter a vida.",
+              "<strong>Camadas verticais:</strong> <span class='term-hl'>Troposfera</span> (até cerca de 12 km; concentra mais de 80% dos gases e os fenômenos meteorológicos), <span class='term-hl'>Estratosfera</span> (até cerca de 50 km; abriga a camada de ozônio), <span class='term-hl'>Mesosfera</span> (até cerca de 80 km; menores temperaturas), <span class='term-hl'>Termosfera / Ionosfera</span> (até cerca de 600 km; auroras polares e reflexão de ondas de rádio) e <span class='term-hl'>Exosfera</span> (transição para o espaço).",
+              "<strong>Tempo × Clima:</strong> O <span class='term-hl'>tempo atmosférico</span> retrata as condições momentâneas e passageiras do ar em um dia específico. Já o <span class='term-hl'>clima</span> corresponde ao comportamento habitual dessas condições ao longo de décadas."
+            ]
+          },
+          {
+            title: "Esquema Visual: Camadas da Atmosfera",
+            tone: "tone-lilac",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 210' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='202' rx='12' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.5'/><rect x='16' y='12' width='648' height='22' rx='7' fill='#ECE3F5'/><text x='340' y='27' text-anchor='middle' font-size='11' font-weight='800' fill='#5E4387'>Camadas da Atmosfera Terrestre</text><rect x='24' y='42' width='632' height='26' rx='6' fill='#EFE8F6' stroke='#CDBDE3'/><text x='40' y='59' font-size='10' font-weight='800' fill='#5E4387'>EXOSFERA</text><text x='180' y='59' font-size='9.5' font-weight='600' fill='#35234A'>Acima de ~600 km • Limite superior / transição para o espaço</text><rect x='24' y='72' width='632' height='26' rx='6' fill='#E4D9F2' stroke='#B8A3D9'/><text x='40' y='89' font-size='10' font-weight='800' fill='#5E4387'>TERMOSFERA (IONOSFERA)</text><text x='235' y='89' font-size='9.5' font-weight='600' fill='#35234A'>~80 a 600 km • Aurora boreal e reflexão de ondas de rádio</text><rect x='24' y='102' width='632' height='26' rx='6' fill='#D9CBEB' stroke='#A28BC7'/><text x='40' y='119' font-size='10' font-weight='800' fill='#4B3963'>MESOSFERA</text><text x='180' y='119' font-size='9.5' font-weight='600' fill='#35234A'>~50 a 80 km • Registra as menores temperaturas (~ -90 °C)</text><rect x='24' y='132' width='632' height='26' rx='6' fill='#CFE3F5' stroke='#8BB6DE'/><text x='40' y='149' font-size='10' font-weight='800' fill='#28527A'>ESTRATOSFERA</text><text x='180' y='149' font-size='9.5' font-weight='600' fill='#1E122B'>~12 a 50 km • Camada de ozônio (O₃): filtra raios UV</text><rect x='24' y='162' width='632' height='28' rx='6' fill='#FAEECD' stroke='#D9B35F'/><text x='40' y='180' font-size='10.5' font-weight='800' fill='#8A5A0A'>TROPOSFERA</text><text x='180' y='180' font-size='9.5' font-weight='700' fill='#35234A'>0 a ~12 km • +80% dos gases e fenômenos meteorológicos</text><rect x='24' y='192' width='632' height='8' rx='4' fill='#7B5EA7'/></svg></div>"
             ]
           },
           {
             title: "2. Fatores do Clima e Rios Voadores",
             tone: "tone-indigo",
             items: [
-              "<strong>Latitude e zonas térmicas:</strong> Quanto mais afastado do Equador, mais inclinados chegam os raios solares e menores tendem a ser as médias térmicas. Entre os Trópicos (23°27' N e S) está a zona intertropical; entre trópicos e círculos polares (66°33'), as zonas temperadas; acima disso, as zonas glaciais.",
-              "<strong>Altitude:</strong> O ar fica mais rarefeito em pontos elevados, retendo menos calor. Por isso, a temperatura média e a pressão atmosférica diminuem conforme se sobe uma serra.",
-              "<strong>Maritimidade × Continentalidade e Correntes:</strong> Oceanos demoram mais para aquecer e resfriar, moderando a <span class='term-hl'>amplitude térmica</span> do litoral. No interior dos continentes, os extremos entre verão e inverno são mais acentuados. Já as <span class='term-hl'>correntes marítimas</span> quentes aumentam evaporação e umidade, enquanto correntes frias reduzem a evaporação costeira.",
-              "<strong>Vegetação e Rios Voadores:</strong> Florestas densas como a Amazônia devolvem grandes volumes de vapor d'água para o ar pela <span class='term-hl'>evapotranspiração</span>, formando corredores aéreos de umidade (<span class='term-hl'>rios voadores</span>) que alimentam chuvas no Centro-Oeste, Sudeste e Sul do Brasil."
+              "<strong>Latitude e zonas térmicas:</strong> Quanto mais afastado do Equador, mais inclinados chegam os raios solares e menores tendem a ser as médias térmicas.",
+              "<strong>Altitude:</strong> O ar fica mais rarefeito em pontos elevados, retendo menos calor. Por isso, a temperatura média e a pressão diminuem com a altitude.",
+              "<strong>Maritimidade × Continentalidade:</strong> Oceanos moderam a <span class='term-hl'>amplitude térmica</span> do litoral; no interior continental, os extremos são maiores.",
+              "<strong>Vegetação e Rios Voadores:</strong> A <span class='term-hl'>evapotranspiração</span> amazônica forma corredores aéreos de umidade (<span class='term-hl'>rios voadores</span>) que alimentam chuvas no Centro-Oeste, Sudeste e Sul."
             ]
           },
           {
             title: "3. Pressão, Isóbaras e Circulação Geral",
             tone: "tone-emerald",
             items: [
-              "<strong>Pressão atmosférica e isóbaras:</strong> É a força exercida pelo peso da coluna de gases sobre a superfície, geralmente expressa em milibares (mb) ou hectopascais. Em cartas sinóticas, linhas que ligam pontos de igual pressão são chamadas de <span class='term-hl'>isóbaras</span>.",
-              "<strong>Alta × Baixa pressão:</strong> Ar frio e denso desce e gera <span class='term-hl'>alta pressão</span> (anticiclone, zona dispersora de ventos). Ar quente e leve sobe e cria <span class='term-hl'>baixa pressão</span> (ciclone, zona receptora de ventos).",
-              "<strong>Células de Hadley e ventos alísios:</strong> Na zona equatorial (baixa pressão), o ar sobe, condensa e gera chuvas intensas na <span class='term-hl'>Zona de Convergência Intertropical (ZCIT)</span>. Em altitude, esse ar desloca-se rumo aos trópicos (contra-alísios), desce por volta de 30° de latitude (alta pressão, áreas secas) e retorna ao Equador como <span class='term-hl'>ventos alísios</span> de nordeste e sudeste.",
-              "<strong>Brisas e monções:</strong> As brisas mudam diariamente entre o dia (mar para terra) e a noite (terra para mar). No Sul e Sudeste da Ásia, as <span class='term-hl'>monções</span> invertem-se conforme a estação: no verão, sopram do oceano para o continente trazendo muita chuva; no inverno, sopram do continente seco para o mar."
+              "<strong>Pressão atmosférica e isóbaras:</strong> Força exercida pelo peso da coluna de gases, medida em milibares (mb). Em cartas sinóticas, <span class='term-hl'>isóbaras</span> ligam pontos de igual pressão.",
+              "<strong>Alta × Baixa pressão:</strong> Ar frio e denso desce (<span class='term-hl'>alta pressão</span>, anticiclone, dispersora); ar quente e leve sobe (<span class='term-hl'>baixa pressão</span>, ciclone, receptora).",
+              "<strong>Células de Hadley e alísios:</strong> No Equador (baixa pressão), o ar sobe e gera chuvas na <span class='term-hl'>ZCIT</span>. Em altitude retorna como contra-alísios, desce perto de 30° (alta pressão, áreas secas) e volta ao Equador como <span class='term-hl'>ventos alísios</span>.",
+              "<strong>Brisas e monções:</strong> Brisas alternam dia (mar para terra) e noite (terra para mar). As <span class='term-hl'>monções</span> invertem-se entre verão úmido e inverno seco na Ásia."
+            ]
+          },
+          {
+            title: "Esquema Visual: Alta Pressão (Anticiclone) × Baixa Pressão (Ciclone)",
+            tone: "tone-emerald",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 185' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='177' rx='12' fill='#F7FCF9' stroke='#B5E3CF' stroke-width='1.5'/><rect x='20' y='18' width='308' height='148' rx='10' fill='#E9F4FC' stroke='#4A779D' stroke-width='1.6'/><text x='174' y='40' text-anchor='middle' font-size='11.5' font-weight='800' fill='#28527A'>ALTA PRESSÃO (ANTICICLONE)</text><text x='174' y='58' text-anchor='middle' font-size='9.5' font-weight='700' fill='#35234A'>Ar frio e mais denso</text><line x1='174' y1='68' x2='174' y2='116' stroke='#28527A' stroke-width='4'/><polygon points='174,126 164,112 184,112' fill='#28527A'/><line x1='154' y1='132' x2='96' y2='132' stroke='#28527A' stroke-width='3'/><polygon points='88,132 100,126 100,138' fill='#28527A'/><line x1='194' y1='132' x2='252' y2='132' stroke='#28527A' stroke-width='3'/><polygon points='260,132 248,126 248,138' fill='#28527A'/><text x='174' y='154' text-anchor='middle' font-size='9.5' font-weight='800' fill='#28527A'>Zona DISPERSORA de ventos</text><rect x='352' y='18' width='308' height='148' rx='10' fill='#FCEBF3' stroke='#AD2163' stroke-width='1.6'/><text x='506' y='40' text-anchor='middle' font-size='11.5' font-weight='800' fill='#AD2163'>BAIXA PRESSÃO (CICLONE)</text><text x='506' y='58' text-anchor='middle' font-size='9.5' font-weight='700' fill='#35234A'>Ar quente e menos denso</text><line x1='506' y1='124' x2='506' y2='76' stroke='#AD2163' stroke-width='4'/><polygon points='506,66 496,80 516,80' fill='#AD2163'/><line x1='418' y1='132' x2='476' y2='132' stroke='#AD2163' stroke-width='3'/><polygon points='484,132 472,126 472,138' fill='#AD2163'/><line x1='594' y1='132' x2='536' y2='132' stroke='#AD2163' stroke-width='3'/><polygon points='528,132 540,126 540,138' fill='#AD2163'/><text x='506' y='154' text-anchor='middle' font-size='9.5' font-weight='800' fill='#AD2163'>Zona RECEPTORA de ventos</text></svg></div>"
+            ]
+          },
+          {
+            title: "Esquema Visual: Células de Hadley e ZCIT",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 175' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='167' rx='12' fill='#F7F4FC' stroke='#C5CEFA' stroke-width='1.5'/><rect x='16' y='12' width='648' height='22' rx='7' fill='#E9ECFD'/><text x='340' y='27' text-anchor='middle' font-size='11' font-weight='800' fill='#3D47A8'>Circulação Geral: ZCIT (0°), Alísios e Contra-alísios</text><line x1='40' y1='140' x2='640' y2='140' stroke='#35234A' stroke-width='2'/><text x='120' y='158' text-anchor='middle' font-size='9.5' font-weight='800' fill='#28527A'>30° N (Alta Pressão)</text><text x='340' y='158' text-anchor='middle' font-size='9.5' font-weight='800' fill='#AD2163'>0° Equador • ZCIT (Baixa)</text><text x='560' y='158' text-anchor='middle' font-size='9.5' font-weight='800' fill='#28527A'>30° S (Alta Pressão)</text><line x1='120' y1='52' x2='120' y2='124' stroke='#28527A' stroke-width='3'/><polygon points='120,132 113,120 127,120' fill='#28527A'/><line x1='560' y1='52' x2='560' y2='124' stroke='#28527A' stroke-width='3'/><polygon points='560,132 553,120 567,120' fill='#28527A'/><line x1='340' y1='128' x2='340' y2='60' stroke='#AD2163' stroke-width='3.5'/><polygon points='340,50 332,64 348,64' fill='#AD2163'/><line x1='132' y1='130' x2='320' y2='130' stroke='#D97706' stroke-width='2.8'/><polygon points='328,130 316,124 316,136' fill='#D97706'/><text x='226' y='123' text-anchor='middle' font-size='9' font-weight='800' fill='#8A5A0A'>Alísios</text><line x1='548' y1='130' x2='360' y2='130' stroke='#D97706' stroke-width='2.8'/><polygon points='352,130 364,124 364,136' fill='#D97706'/><text x='454' y='123' text-anchor='middle' font-size='9' font-weight='800' fill='#8A5A0A'>Alísios</text><line x1='328' y1='50' x2='132' y2='50' stroke='#4F46E5' stroke-width='2.4' stroke-dasharray='5,3'/><polygon points='124,50 136,44 136,56' fill='#4F46E5'/><text x='226' y='44' text-anchor='middle' font-size='9' font-weight='700' fill='#3D47A8'>Contra-alísios</text><line x1='352' y1='50' x2='548' y2='50' stroke='#4F46E5' stroke-width='2.4' stroke-dasharray='5,3'/><polygon points='556,50 544,44 544,56' fill='#4F46E5'/><text x='454' y='44' text-anchor='middle' font-size='9' font-weight='700' fill='#3D47A8'>Contra-alísios</text><text x='340' y='88' text-anchor='middle' font-size='9' font-weight='800' fill='#28527A'>☁ Chuvas convectivas</text></svg></div>"
             ]
           },
           {
             title: "4. Umidade, Nuvens e Tipos de Precipitação",
             tone: "tone-amber",
+            fullWidth: true,
             items: [
-              "<strong>Umidade do ar:</strong> A <span class='term-hl'>umidade absoluta</span> mede a quantidade real de vapor em gramas por metro cúbico (g/m³). A <span class='term-hl'>umidade relativa</span> compara esse valor com o máximo que o ar suporta naquela temperatura, chamado de <span class='term-hl'>ponto de saturação</span> (ou ponto de orvalho).",
-              "<strong>Tipos de chuva:</strong> A <span class='term-hl'>chuva orográfica</span> (de relevo) ocorre quando o ar úmido sobe a encosta voltada ao mar (<span class='term-hl'>barlavento</span>), esfria e precipita, descendo mais seco no lado oposto (<span class='term-hl'>sotavento</span>). A <span class='term-hl'>convectiva</span> nasce da subida rápida de ar quente e úmido. A <span class='term-hl'>frontal</span> surge no choque entre uma massa de ar frio e uma de ar quente.",
-              "<strong>Fenômenos de condensação e congelamento:</strong> O <span class='term-hl'>orvalho</span> é a condensação do vapor sobre superfícies frias. A <span class='term-hl'>geada</span> ocorre quando o vapor se deposita diretamente como cristais de gelo sobre solo e plantas. O <span class='term-hl'>granizo</span> forma-se por gotas congeladas repetidamente em correntes ascendentes dentro de nuvens <span class='term-hl'>cumulonimbus</span>. A <span class='term-hl'>neve</span> origina-se do congelamento do vapor em nuvens muito frias (entre -20 °C e -40 °C), sem derreter antes de atingir o solo.",
-              "<strong>Nuvens por altitude:</strong> Altas (cirrus, cirrocumulus e cirrostratus), médias (altocumulus e altostratus), baixas (stratus, stratocumulus e nimbostratus) e de grande desenvolvimento vertical (cumulonimbus)."
+              "<strong>Umidade do ar:</strong> A <span class='term-hl'>umidade absoluta</span> mede o vapor em g/m³; a <span class='term-hl'>umidade relativa</span> compara esse valor com o <span class='term-hl'>ponto de saturação</span> (ou ponto de orvalho).",
+              "<strong>Meteoros:</strong> <span class='term-hl'>Orvalho</span> (condensação líquida na superfície), <span class='term-hl'>geada</span> (cristais de gelo sobre solo e plantas), <span class='term-hl'>granizo</span> (congelamento em correntes ascendentes de nuvens cumulonimbus) e <span class='term-hl'>neve</span> (cristais formados entre -20 °C e -40 °C).",
+              "<strong>Nuvens por altitude:</strong> Altas (cirrus, cirrocumulus, cirrostratus), médias (altocumulus, altostratus), baixas (stratus, stratocumulus, nimbostratus) e verticais (cumulonimbus)."
+            ]
+          },
+          {
+            title: "Esquema Visual: Tipos de Chuva",
+            tone: "tone-amber",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 185' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='214' height='177' rx='10' fill='#FFFDF7' stroke='#EED69A' stroke-width='1.5'/><text x='111' y='26' text-anchor='middle' font-size='10.5' font-weight='800' fill='#8A5A0A'>1. OROGRÁFICA (RELEVO)</text><polygon points='28,150 112,68 196,150' fill='#C69C6D' stroke='#8C6239' stroke-width='1.5'/><path d='M36,120 L86,78' stroke='#28527A' stroke-width='2.5'/><polygon points='92,73 81,76 87,84' fill='#28527A'/><text x='54' y='92' font-size='8.5' font-weight='700' fill='#28527A'>Barlavento</text><text x='56' y='103' font-size='8' fill='#28527A'>(úmido)</text><path d='M132,78 L178,120' stroke='#B45309' stroke-width='2.5'/><polygon points='183,125 173,121 179,114' fill='#B45309'/><text x='146' y='92' font-size='8.5' font-weight='700' fill='#B45309'>Sotavento</text><text x='150' y='103' font-size='8' fill='#B45309'>(seco)</text><text x='111' y='168' text-anchor='middle' font-size='8.5' font-weight='700' fill='#35234A'>Barreira de relevo</text><rect x='233' y='4' width='214' height='177' rx='10' fill='#FFFDF7' stroke='#B5E3CF' stroke-width='1.5'/><text x='340' y='26' text-anchor='middle' font-size='10.5' font-weight='800' fill='#047857'>2. CONVECTIVA</text><line x1='255' y1='150' x2='425' y2='150' stroke='#35234A' stroke-width='1.5'/><line x1='310' y1='144' x2='310' y2='86' stroke='#AD2163' stroke-width='2.8'/><polygon points='310,78 303,90 317,90' fill='#AD2163'/><text x='282' y='124' font-size='8.5' font-weight='700' fill='#AD2163'>Ar quente</text><line x1='372' y1='86' x2='372' y2='142' stroke='#28527A' stroke-width='2.5'/><polygon points='372,148 365,136 379,136' fill='#28527A'/><text x='382' y='124' font-size='8.5' font-weight='700' fill='#28527A'>Chuva</text><ellipse cx='340' cy='68' rx='46' ry='18' fill='#CFE3F5' stroke='#4A779D' stroke-width='1.4'/><text x='340' y='168' text-anchor='middle' font-size='8.5' font-weight='700' fill='#35234A'>Subida rápida de ar quente</text><rect x='462' y='4' width='214' height='177' rx='10' fill='#FFFDF7' stroke='#C5CEFA' stroke-width='1.5'/><text x='569' y='26' text-anchor='middle' font-size='10.5' font-weight='800' fill='#3D47A8'>3. FRONTAL</text><line x1='484' y1='150' x2='654' y2='150' stroke='#35234A' stroke-width='1.5'/><polygon points='492,148 564,148 564,96' fill='#CFE3F5' opacity='0.85' stroke='#28527A' stroke-width='1.2'/><text x='524' y='138' font-size='8.5' font-weight='800' fill='#28527A'>Ar frio</text><path d='M636,136 L576,94' stroke='#AD2163' stroke-width='2.6'/><polygon points='570,90 582,91 577,100' fill='#AD2163'/><text x='594' y='126' font-size='8.5' font-weight='800' fill='#AD2163'>Ar quente</text><ellipse cx='569' cy='68' rx='48' ry='16' fill='#E9ECFD' stroke='#4F46E5' stroke-width='1.4'/><text x='569' y='168' text-anchor='middle' font-size='8.5' font-weight='700' fill='#35234A'>Choque de massas distintas</text></svg></div>"
             ]
           },
           {
@@ -465,9 +498,8 @@ STUDY_DATA.push({
             tone: "tone-pink",
             fullWidth: true,
             items: [
-              "<strong>Furacão, tufão e ciclone tropical:</strong> São o mesmo fenômeno (núcleo de baixa pressão sobre oceanos quentes, organizado pelo <span class='term-hl'>efeito Coriolis</span>), mudando apenas o nome conforme a região: furacão (Atlântico e Pacífico Leste), tufão (Pacífico Oeste) e ciclone tropical (Índico e Pacífico Sul). No Brasil, um caso raro e marcante foi o ciclone Catarina (2004), entre Santa Catarina e Rio Grande do Sul.",
-              "<strong>Tornados:</strong> Diferentemente dos grandes ciclones oceânicos, têm diâmetro muito menor, curta duração e ventos extremamente concentrados que descem da base de nuvens de tempestade.",
-              "<strong>ENOS (El Niño e La Niña):</strong> Variação periódica da temperatura das águas superficiais do Pacífico Equatorial. No <span class='term-hl'>El Niño</span>, o enfraquecimento dos alísios aquece o oceano, tendendo a deixar o Norte e o Nordeste do Brasil mais secos e a aumentar as frentes frias e chuvas no Sul, além de tornar o inverno do Sudeste e Centro-Oeste mais quente e seco. Na <span class='term-hl'>La Niña</span>, ocorre resfriamento anômalo, invertendo parte desses padrões."
+              "<strong>Furacão, tufão e ciclone tropical:</strong> Núcleo de baixa pressão sobre oceanos quentes organizado pelo <span class='term-hl'>efeito Coriolis</span>. O nome varia conforme a bacia oceânica.",
+              "<strong>ENOS (El Niño e La Niña):</strong> No <span class='term-hl'>El Niño</span>, o Pacífico Equatorial aquece, tendendo a deixar Norte e Nordeste mais secos e aumentar chuvas no Sul. Na <span class='term-hl'>La Niña</span>, ocorre resfriamento anômalo."
             ],
             table: [
               ["Classificação (Saffir-Simpson)", "Velocidade do Vento", "Observação"],
@@ -485,24 +517,23 @@ STUDY_DATA.push({
             tone: "tone-lilac",
             fullWidth: true,
             items: [
-              "<strong>Massas de ar no Brasil:</strong> Uma massa de ar é um grande volume atmosférico com temperatura e umidade relativamente uniformes. Atuam no país: <span class='term-hl'>mEc</span> (equatorial continental, quente e úmida), <span class='term-hl'>mEa</span> (equatorial atlântica, quente e úmida), <span class='term-hl'>mTa</span> (tropical atlântica, quente e úmida), <span class='term-hl'>mTc</span> (tropical continental, quente e seca) e <span class='term-hl'>mPa</span> (polar atlântica, fria e úmida, responsável por frentes frias e friagem no inverno).",
-              "<strong>ZCAS:</strong> A <span class='term-hl'>Zona de Convergência do Atlântico Sul</span> é uma extensa faixa persistente de nuvens e chuva que se estende do sul da Amazônia até o Atlântico Sul-Central, no sentido noroeste-sudeste.",
-              "<strong>Como ler climogramas:</strong> As colunas (barras) mostram o índice pluviométrico em milímetros (mm) e a linha indica a temperatura média em graus Celsius (°C). Curvas térmicas mais altas em junho e julho indicam o hemisfério norte; mais baixas em junho e julho indicam o hemisfério sul."
+              "<strong>Massas de ar no Brasil:</strong> <span class='term-hl'>mEc</span>, <span class='term-hl'>mEa</span> e <span class='term-hl'>mTa</span> (quentes e úmidas), <span class='term-hl'>mTc</span> (quente e seca) e <span class='term-hl'>mPa</span> (fria e úmida; friagem no inverno).",
+              "<strong>ZCAS:</strong> Faixa persistente de nuvens e chuva do sul da Amazônia até o Atlântico Sul-Central.",
+              "<strong>Climogramas:</strong> Colunas mostram chuva (mm) e a linha mostra temperatura média (°C)."
             ],
             table: [
               ["Domínio Climático", "Região / Exemplo", "Características Principais"],
-              ["Equatorial úmido", "São Gabriel da Cachoeira (AM)", "Quente o ano todo, baixa amplitude térmica e chuvas muito abundantes."],
-              ["Tropical típico", "Brasília (DF) / Cuiabá (MT)", "Duas estações bem definidas: verão chuvoso e inverno seco."],
-              ["Tropical semiárido", "Ouricuri (PE) / Quixeramobim (CE)", "Temperaturas altas com chuvas escassas e irregulares."],
-              ["Tropical de altitude", "Belo Horizonte (MG)", "Temperaturas suavizadas pelo relevo; chuvas concentradas no verão."],
-              ["Tropical úmido (litorâneo)", "Recife (PE)", "Forte influência das massas marítimas atlânticas."],
-              ["Subtropical úmido", "Florianópolis (SC)", "Maior amplitude térmica anual e chuvas mais distribuídas."],
-              ["Árido / Desértico", "In Salah (Argélia)", "Pluviosidade muito baixa e grande amplitude térmica."],
-              ["Mediterrâneo", "Argel (Argélia)", "Verões quentes e secos; invernos mais amenos e chuvosos."],
-              ["Temperado continental", "Varsóvia (Polônia)", "Invernos rigorosos e verões quentes (alta amplitude térmica)."],
-              ["Temperado oceânico", "Faixa costeira temperada", "Invernos menos severos e chuvas distribuídas pela maritimidade."],
-              ["Frio / Subpolar", "Salekhard (Rússia)", "Muitas temperaturas negativas ao longo do ano e baixa precipitação."],
-              ["Frio de montanha", "Hoher Sonnblick (Áustria)", "Frio acentuado pela elevada altitude."]
+              ["Equatorial úmido", "São Gabriel da Cachoeira (AM)", "Quente o ano todo, baixa amplitude e chuvas abundantes."],
+              ["Tropical típico", "Brasília (DF) / Cuiabá (MT)", "Verão chuvoso e inverno seco."],
+              ["Tropical semiárido", "Ouricuri (PE) / Quixeramobim (CE)", "Chuvas escassas e irregulares."],
+              ["Tropical de altitude", "Belo Horizonte (MG)", "Temperaturas suavizadas pelo relevo."],
+              ["Tropical úmido (litorâneo)", "Recife (PE)", "Forte influência das massas marítimas."],
+              ["Subtropical úmido", "Florianópolis (SC)", "Maior amplitude térmica anual."],
+              ["Árido / Desértico", "In Salah (Argélia)", "Pluviosidade muito baixa."],
+              ["Mediterrâneo", "Argel (Argélia)", "Verões secos e invernos chuvosos."],
+              ["Temperado continental", "Varsóvia (Polônia)", "Alta amplitude térmica."],
+              ["Frio / Subpolar", "Salekhard (Rússia)", "Muitas temperaturas negativas."],
+              ["Frio de montanha", "Hoher Sonnblick (Áustria)", "Frio acentuado pela altitude."]
             ]
           }
         ]
