@@ -416,9 +416,9 @@ STUDY_DATA.push({
     },
     {
       id: "geo-atmosfera-dinamica-climatica",
-      title: "Atmosfera, Massas de Ar, ENOS e Climas",
+      title: "Atmosfera e Climas",
       mindmap: {
-        rootTitle: "ATMOSFERA, MASSAS, ENOS & CLIMAS",
+        rootTitle: "ATMOSFERA, & CLIMAS",
         rootSub: "Camadas, fatores climáticos, umidade, nuvens, circulação geral, ciclones, ENOS e climogramas do Brasil e do mundo",
         nodes: [
           {
@@ -513,29 +513,24 @@ STUDY_DATA.push({
             ]
           },
           {
-            title: "6. Massas de Ar do Brasil, ZCAS e Climogramas",
+            title: "6. Massas de Ar e Climas do Brasil",
             tone: "tone-lilac",
             fullWidth: true,
             items: [
-              "<strong>Massas de ar no Brasil:</strong> <span class='term-hl'>mEc</span>, <span class='term-hl'>mEa</span> e <span class='term-hl'>mTa</span> (quentes e úmidas), <span class='term-hl'>mTc</span> (quente e seca) e <span class='term-hl'>mPa</span> (fria e úmida; friagem no inverno).",
-              "<strong>ZCAS:</strong> Faixa persistente de nuvens e chuva do sul da Amazônia até o Atlântico Sul-Central.",
-              "<strong>Climogramas:</strong> Colunas mostram chuva (mm) e a linha mostra temperatura média (°C)."
+              "<strong>Massas de ar:</strong> <span class='term-hl'>mEc</span>, <span class='term-hl'>mEa</span> e <span class='term-hl'>mTa</span> (quentes e úmidas), <span class='term-hl'>mTc</span> (quente e seca) e <span class='term-hl'>mPa</span> (fria e úmida; friagem no inverno).",
+              "<strong>Sistemas associados:</strong> <span class='term-hl'>ZCAS</span> (faixa persistente de chuva do sul da Amazônia ao Atlântico) e frentes frias.",
+              "<strong>Climogramas:</strong> Colunas indicam chuva (mm) e a linha indica temperatura média (°C)."
             ],
             table: [
-              ["Domínio Climático", "Região / Exemplo", "Características Principais"],
-              ["Equatorial úmido", "São Gabriel da Cachoeira (AM)", "Quente o ano todo, baixa amplitude e chuvas abundantes."],
-              ["Tropical típico", "Brasília (DF) / Cuiabá (MT)", "Verão chuvoso e inverno seco."],
-              ["Tropical semiárido", "Ouricuri (PE) / Quixeramobim (CE)", "Chuvas escassas e irregulares."],
-              ["Tropical de altitude", "Belo Horizonte (MG)", "Temperaturas suavizadas pelo relevo."],
-              ["Tropical úmido (litorâneo)", "Recife (PE)", "Forte influência das massas marítimas."],
-              ["Subtropical úmido", "Florianópolis (SC)", "Maior amplitude térmica anual."],
-              ["Árido / Desértico", "In Salah (Argélia)", "Pluviosidade muito baixa."],
-              ["Mediterrâneo", "Argel (Argélia)", "Verões secos e invernos chuvosos."],
-              ["Temperado continental", "Varsóvia (Polônia)", "Alta amplitude térmica."],
-              ["Frio / Subpolar", "Salekhard (Rússia)", "Muitas temperaturas negativas."],
-              ["Frio de montanha", "Hoher Sonnblick (Áustria)", "Frio acentuado pela altitude."]
+              ["Clima", "Exemplo", "Padrão"],
+              ["Equatorial", "São Gabriel da Cachoeira (AM)", "Quente e chuvoso o ano todo; baixa amplitude."],
+              ["Tropical", "Brasília (DF) / Cuiabá (MT)", "Verão chuvoso e inverno seco."],
+              ["Semiárido", "Quixeramobim (CE) / Ouricuri (PE)", "Chuvas escassas e irregulares."],
+              ["Tropical de altitude", "Belo Horizonte (MG)", "Temperaturas amenas pelo relevo."],
+              ["Litorâneo úmido", "Recife (PE)", "Umidade trazida por massas oceânicas."],
+              ["Subtropical", "Florianópolis (SC)", "Maior amplitude térmica; invernos mais frios."]
             ]
-          },
+          }
            {
             title: "Esquema Visual: Massas de Ar, ZCAS e Climogramas",
             tone: "tone-lilac",
