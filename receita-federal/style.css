@@ -148,6 +148,7 @@ body {
 .audio-speed-select:focus {
   border-color: #432f2e;
 }
+
 /* =========================================
    CHECKLIST DO EDITAL (ACCORDION)
    ========================================= */
@@ -241,4 +242,3 @@ body {
   text-decoration: line-through;
   opacity: 0.65;
 }
-
