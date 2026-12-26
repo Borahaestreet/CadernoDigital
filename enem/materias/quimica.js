@@ -607,25 +607,6 @@ STUDY_DATA.push({
             formula: "Energia do fóton: <span class=\"term-hl\">E = h · f</span> (onde <span class=\"term-hl\">h</span> é a constante de Planck e <span class=\"term-hl\">f</span> é a frequência)"
           },
           {
-            title: "4. Semelhanças Atômicas e Partículas Subatômicas",
-            tone: "tone-indigo",
-            items: [
-              "<strong>Partículas e cargas:</strong> <span class=\"term-hl\">Próton (p⁺)</span> tem carga relativa <span class=\"term-hl\">+1</span> (≈ +1,6 × 10⁻¹⁹ C) e massa relativa <span class=\"term-hl\">1</span> (≈ 1,67 × 10⁻²⁴ g). <span class=\"term-hl\">Nêutron (n)</span> tem carga <span class=\"term-hl\">0</span> e massa relativa <span class=\"term-hl\">1</span> (≈ 1,67 × 10⁻²⁴ g). <span class=\"term-hl\">Elétron (e⁻)</span> tem carga relativa <span class=\"term-hl\">-1</span> (≈ -1,6 × 10⁻¹⁹ C) e massa cerca de <span class=\"term-hl\">1/1840</span> da do próton (≈ 9,1 × 10⁻²⁸ g).",
-              "<strong>Número atômico (<span class=\"term-hl\">Z</span>) e massa (<span class=\"term-hl\">A</span>):</strong> <span class=\"term-hl\">Z</span> é o número de prótons e <span class=\"term-hl\">identifica o elemento químico</span>. <span class=\"term-hl\">A = p + n</span>. Átomo neutro tem <span class=\"term-hl\">e⁻ = p</span>; ao perder elétrons forma <span class=\"term-hl\">cátion (+)</span> e ao ganhar forma <span class=\"term-hl\">ânion (-)</span>.",
-              "<strong>Classificações:</strong> <span class=\"term-hl\">Isótopos</span> têm mesmo <span class=\"term-hl\">Z</span> e diferente <span class=\"term-hl\">A</span>. <span class=\"term-hl\">Isóbaros</span> têm mesmo <span class=\"term-hl\">A</span> e diferente <span class=\"term-hl\">Z</span>. <span class=\"term-hl\">Isótonos</span> têm mesmo número de <span class=\"term-hl\">nêutrons</span>. <span class=\"term-hl\">Isoeletrônicos</span> têm o mesmo número de <span class=\"term-hl\">elétrons</span> (ex.: <span class=\"term-hl\">Mg²⁺</span>, <span class=\"term-hl\">Na⁺</span> e <span class=\"term-hl\">O²⁻</span> têm <span class=\"term-hl\">10 e⁻</span>)."
-            ],
-            formula: "Número de massa: <span class=\"term-hl\">A = Z + n</span> | Átomo neutro: <span class=\"term-hl\">nº prótons = nº elétrons</span>"
-          },
-          {
-            title: "5. Camadas, Subníveis e Diagrama de Linus Pauling",
-            tone: "tone-pink",
-            items: [
-              "<strong>Camadas eletrônicas:</strong> São <span class=\"term-hl\">7 camadas</span> (<span class=\"term-hl\">K=1, L=2, M=3, N=4, O=5, P=6, Q=7</span>), com capacidade máxima teórica de <span class=\"term-hl\">2, 8, 18, 32, 50, 72 e 98</span> elétrons (fórmula <span class=\"term-hl\">2n²</span>; na última camada de um átomo no estado fundamental, o limite prático é <span class=\"term-hl\">8 elétrons</span>).",
-              "<strong>Subníveis de energia:</strong> <span class=\"term-hl\">s</span> suporta até <span class=\"term-hl\">2 e⁻</span>, <span class=\"term-hl\">p</span> até <span class=\"term-hl\">6 e⁻</span>, <span class=\"term-hl\">d</span> até <span class=\"term-hl\">10 e⁻</span> e <span class=\"term-hl\">f</span> até <span class=\"term-hl\">14 e⁻</span>.",
-              "<strong>Distribuição eletrônica:</strong> Segue a ordem crescente de energia das diagonais do <span class=\"term-hl\">diagrama de Linus Pauling</span> (<span class=\"term-hl\">1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s² 4d¹⁰ 5p⁶ 6s²...</span>), preenchendo cada subnível até o limite permitido ou até esgotar os elétrons (ex.: <span class=\"term-hl\">oxigênio, Z = 8</span>: <span class=\"term-hl\">1s² 2s² 2p⁴</span>)."
-            ]
-          },
-          {
             title: "6. Esquema Visual: Salto Eletrônico de Bohr e Semelhanças Atômicas",
             tone: "tone-lilac",
             fullWidth: true,
@@ -690,122 +671,120 @@ STUDY_DATA.push({
           explanation: "Lavoisier trata da conservação das massas, Proust das proporções definidas e isóbaros têm mesmo número de massa (A)."
         },
         {
-      id: "qui-atomo-modelos-distribuicao",
-      title: "Átomo: Leis Ponderais, Modelos, Quânticos e Distribuição",
+      id: "qui-atomo-parte-2",
+      title: "Átomo - parte 2",
       mindmap: {
-        rootTitle: "Átomo e Eletrosfera",
-        rootSub: "Leis ponderais, modelos atômicos, semelhanças, números quânticos, distribuição de Pauling e magnetismo",
+        rootTitle: "Átomo - Parte 2",
+        rootSub: "Semelhanças atômicas, modelo atômico atual, números quânticos, distribuição eletrônica e magnetismo",
         nodes: [
           {
-            title: "1. Leis Ponderais e Teoria do Flogisto",
+            title: "1. Semelhanças Atômicas",
             tone: "tone-lilac",
+            fullWidth: true,
             items: [
-              "<strong>Origem histórica:</strong> Empédocles (4 elementos: terra, fogo, ar e água) e Demócrito (partículas indivisíveis). A <span class='term-hl'>teoria do flogisto</span> supunha um 'princípio do fogo' liberado na combustão, superada por Lavoisier.",
-              "<strong>Lei de Lavoisier (Conservação das Massas):</strong> 'Na natureza nada se perde, nada se cria, tudo se transforma.' A soma das massas dos reagentes é igual à soma das massas dos produtos (ex.: palha de aço enferrujando com <span class='term-hl'>O₂</span>).",
-              "<strong>Lei de Proust (Proporções Definidas):</strong> Substâncias compostas mantêm proporções fixas em massa. Se um reagente dobra, o outro e o produto acompanham na mesma proporção; o que sobra acima da proporção é o <span class='term-hl'>excesso</span>."
+              "O átomo é neutro, podendo ganhar e⁻ e se tornar um <span class='term-hl'>íon ânion (-)</span> ou perder, se tornando um <span class='term-hl'>íon cátion (+)</span>.",
+              "<strong>• <span class='term-hl'>Isótopos</span>:</strong> possuem msm nº de prótons e massa ≠;",
+              "<strong>• <span class='term-hl'>Isótonos</span>:</strong> possuem msm nº de nêutrons e massa ≠;",
+              "<strong>• <span class='term-hl'>Isóbaros</span>:</strong> possuem msm nº de massa e nº atômico ≠;",
+              "<strong>• <span class='term-hl'>Isoeletrônico</span>:</strong> possuem msm nº de e⁻.",
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 155' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='147' rx='12' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.5'/><text x='100' y='48' text-anchor='middle' font-size='26' font-weight='800' fill='#1E122B'>X</text><text x='118' y='34' font-size='10' font-weight='800' fill='#5E4387'>A → Massa</text><text x='80' y='64' text-anchor='end' font-size='10' font-weight='800' fill='#5E4387'>Z</text><text x='50' y='80' text-anchor='middle' font-size='9.5' font-weight='700' fill='#35234A'>nº atômico</text><text x='50' y='92' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>(prótons)</text><rect x='145' y='66' width='125' height='26' rx='6' fill='#FAEECD' stroke='#D97706'/><text x='207' y='83' text-anchor='middle' font-size='11' font-weight='800' fill='#8A5A0A'>A = Z + Nêutrons</text><text x='360' y='52' text-anchor='middle' font-size='18' font-weight='800' fill='#1E122B'>X<tspan baseline-shift='super' font-size='10'>+2</tspan></text><text x='336' y='58' font-size='10' font-weight='700' fill='#35234A'>20</text><text x='385' y='44' font-size='9.5' font-weight='800' fill='#AD2163'>→ -2e⁻</text><text x='360' y='74' text-anchor='middle' font-size='10' font-weight='800' fill='#AD2163'>Cátion</text><text x='515' y='52' text-anchor='middle' font-size='18' font-weight='800' fill='#1E122B'>X<tspan baseline-shift='super' font-size='10'>-2</tspan></text><text x='491' y='58' font-size='10' font-weight='700' fill='#35234A'>20</text><text x='542' y='44' font-size='9.5' font-weight='800' fill='#047857'>→ +2e⁻</text><text x='515' y='74' text-anchor='middle' font-size='10' font-weight='800' fill='#047857'>Ânion</text><rect x='305' y='96' width='265' height='36' rx='8' fill='#FFFFFF' stroke='#C3B3D4'/><text x='437' y='118' text-anchor='middle' font-size='12' font-weight='800' fill='#1E122B'>₁₂Mg<tspan baseline-shift='super' font-size='9'>2+</tspan> → 12 - 2 = 10 elétrons</text></svg></div>"
             ]
           },
           {
-            title: "2. Modelos Atômicos e Modelo Atual",
-            tone: "tone-emerald",
-            items: [
-              "<strong>Dalton (1808):</strong> esfera maciça e indivisível ('bola de bilhar'); reações são rearranjos de átomos.",
-              "<strong>Thomson (1897):</strong> raios catódicos revelaram o <span class='term-hl'>elétron</span> ('pudim de passas'), átomo neutro com carga negativa em massa positiva.",
-              "<strong>Rutherford (1911):</strong> partículas alfa em lâmina de ouro mostraram <span class='term-hl'>núcleo</span> denso e positivo com eletrosfera ao redor.",
-              "<strong>Bohr (1913):</strong> órbitas estacionárias (camadas <span class='term-hl'>K, L, M, N, O, P, Q</span>); saltos quânticos absorvem ou emitem fótons (<span class='term-hl'>E = h · f</span>), base de incandescência, fluorescência e bioluminescência.",
-              "<strong>Modelo atual:</strong> Sommerfeld, De Broglie, Heisenberg e Schrödinger (orbitais probabilísticos)."
-            ]
-          },
-          {
-            title: "3. Semelhanças Atômicas, Cargas e Massas",
+            title: "2. Modelo Atômico Atual",
             tone: "tone-indigo",
+            fullWidth: true,
             items: [
-              "<strong>Identidade:</strong> <span class='term-hl'>Z</span> (prótons) define o elemento; <span class='term-hl'>A = P + N</span>. Átomo neutro: p = e; cátion perde e⁻ (+); ânion ganha e⁻ (-).",
-              "<strong>Relações:</strong> <span class='term-hl'>Isótopos</span> (mesmo Z), <span class='term-hl'>Isóbaros</span> (mesmo A), <span class='term-hl'>Isótonos</span> (mesmo N) e <span class='term-hl'>Isoeletrônicos</span> (mesmo nº de e⁻).",
-              "<strong>Partículas:</strong> próton (+1,6·10⁻¹⁹ C, massa rel. 1), nêutron (0, massa rel. 1), elétron (-1,6·10⁻¹⁹ C, massa rel. 1/1840)."
+              "• <span class='term-hl'>Sommerfeld</span> alegou que as órbitas são elípticas e ñ circuais; Apresentou os <span class='term-hl'>subníveis</span>;",
+              "• <span class='term-hl'>De Broglie</span> apresentou a dualidade - \"partícula-onda\": quando corpos são mto pequenos, podem alterar seu comportamento de partícula p/ onda - fis. quântica;",
+              "• <span class='term-hl'>Heisenberg</span> apresentou o <span class='term-hl'>princípio da incerteza</span>, alegando que velocidade e local do e⁻ ñ podem ser definidos ao msm tempo. + perto = + velocidade do e⁻;",
+              "• <span class='term-hl'>Schrodinger</span> apresentou a idéia de <span class='term-hl'>orbital</span> p/ se adequar ao princípio da incerteza. Em Bohr, a órbita era onde estava o e⁻, orbital é onde provavelmente ele está. Apresentou os <span class='term-hl'>números quânticos</span>."
             ]
           },
           {
-            title: "4. Números Quânticos e Distribuição Eletrônica",
+            title: "3. Nº Quânticos (Camadas, Subníveis, Magnético, Spin e Hund)",
+            tone: "tone-emerald",
+            fullWidth: true,
+            items: [
+              "São nº que indicam onde está o e⁻. → Existem específicas, mas podemos teorizar outras. Na prática, o maior deles é 7.",
+              "<strong>• Camadas (n):</strong> → p/ descobrir qnts e⁻ cabem em cada: <span class='term-hl'>2n²</span>.",
+              "<strong>• Secundários / Azimutal (l):</strong> são os <span class='term-hl'>subníveis</span> (s, p, d, f).",
+              "<strong>• Magnético (mʟ):</strong> indica o orbital do e⁻.",
+              "<strong>• Spin:</strong> indica a direção do giro, sendo horário e antihorário. Valores: <span class='term-hl'>-1/2 e +1/2</span> (a prova tolera de, mas o padrão é esse).",
+              "<strong>• <span class='term-hl'>Exclusão de Pauli</span>:</strong> 2 e⁻ ñ podem ter, no msm átomo, o msm conjunto de nº quânticos, ou seja, sempre terá spins contrários.",
+              "<strong>• <span class='term-hl'>Regra de Hund</span>:</strong> tem q colocar e⁻ dentro de cada subnível antes de completar ele.",
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 285' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='277' rx='12' fill='#F7FCF9' stroke='#B5E3CF' stroke-width='1.5'/><text x='170' y='24' text-anchor='middle' font-size='11' font-weight='800' fill='#047857'>Camadas (K–Q) &amp; Máx. de e⁻ (2n²)</text><text x='40' y='46' font-size='10.5' font-weight='800' fill='#1E122B'>Camadas:</text><text x='110' y='46' font-size='10.5' font-weight='800' fill='#5E4387'>K  L  M  N  O  P  Q</text><text x='40' y='66' font-size='10.5' font-weight='800' fill='#1E122B'>n:</text><text x='110' y='66' font-size='10.5' font-weight='700' fill='#35234A'>1  2   3   4   5   6   7</text><text x='40' y='86' font-size='10.5' font-weight='800' fill='#1E122B'>máx e⁻:</text><text x='110' y='86' font-size='10.5' font-weight='800' fill='#047857'>2  8  18 32 50 72 98</text><text x='40' y='118' font-size='10.5' font-weight='800' fill='#047857'>Subníveis (l):</text><text x='135' y='118' font-size='10.5' font-weight='800' fill='#5E4387'>s   p   d   f</text><text x='40' y='138' font-size='10' font-weight='700' fill='#35234A'>l:</text><text x='135' y='138' font-size='10' font-weight='700' fill='#35234A'>0   1   2   3</text><text x='40' y='158' font-size='10' font-weight='700' fill='#35234A'>máx de e⁻:</text><text x='135' y='158' font-size='10' font-weight='800' fill='#047857'>2   6  10  14</text><text x='40' y='178' font-size='10' font-weight='700' fill='#35234A'>nº de orbitais:</text><text x='135' y='178' font-size='10' font-weight='800' fill='#AD2163'>1   3   5   7</text><line x1='340' y1='14' x2='340' y2='270' stroke='#B5E3CF' stroke-width='1.5'/><text x='510' y='24' text-anchor='middle' font-size='11' font-weight='800' fill='#5E4387'>Magnético (mʟ) • Spin • Regra de Hund</text><text x='362' y='48' font-size='9.5' font-weight='800' fill='#1E122B'>s:</text><rect x='385' y='36' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><text x='396' y='50' text-anchor='middle' font-size='11'>↑</text><text x='416' y='50' font-size='9' font-weight='700' fill='#5E4387'>mʟ=0</text><text x='362' y='78' font-size='9.5' font-weight='800' fill='#1E122B'>p:</text><rect x='385' y='66' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='407' y='66' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='429' y='66' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><text x='396' y='80' text-anchor='middle' font-size='11'>↑</text><text x='459' y='80' font-size='9' font-weight='700' fill='#5E4387'>mʟ=-1</text><text x='396' y='63' text-anchor='middle' font-size='7.5'>-1</text><text x='418' y='63' text-anchor='middle' font-size='7.5'>0</text><text x='440' y='63' text-anchor='middle' font-size='7.5'>+1</text><text x='362' y='110' font-size='9.5' font-weight='800' fill='#1E122B'>d:</text><rect x='385' y='98' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='407' y='98' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='429' y='98' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='451' y='98' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='473' y='98' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><text x='462' y='112' text-anchor='middle' font-size='11'>↑</text><text x='503' y='112' font-size='9' font-weight='700' fill='#5E4387'>mʟ=+1</text><text x='362' y='142' font-size='9.5' font-weight='800' fill='#1E122B'>f:</text><rect x='385' y='130' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='407' y='130' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='429' y='130' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='451' y='130' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='473' y='130' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='495' y='130' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><rect x='517' y='130' width='22' height='20' fill='#FFFFFF' stroke='#1E122B'/><text x='528' y='144' text-anchor='middle' font-size='11'>↑</text><text x='547' y='144' font-size='9' font-weight='700' fill='#5E4387'>mʟ=+3</text><text x='362' y='182' font-size='9.5' font-weight='800' fill='#AD2163'>Spin:</text><rect x='405' y='168' width='26' height='22' fill='#FAEECD' stroke='#D97706'/><text x='418' y='183' text-anchor='middle' font-size='11'>↑↓</text><text x='418' y='202' text-anchor='middle' font-size='8'>-1/2 +1/2</text><text x='362' y='230' font-size='9.5' font-weight='800' fill='#047857'>Hund (3p⁴):</text><rect x='432' y='216' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='456' y='216' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='480' y='216' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><text x='444' y='231' text-anchor='middle' font-size='11'>↑↓</text><text x='468' y='231' text-anchor='middle' font-size='11'>↑</text><text x='492' y='231' text-anchor='middle' font-size='11'>↑</text><text x='362' y='262' font-size='9.5' font-weight='800' fill='#047857'>Hund (4d⁵):</text><rect x='432' y='248' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='456' y='248' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='480' y='248' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='504' y='248' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='528' y='248' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><text x='444' y='263' text-anchor='middle' font-size='11'>↑</text><text x='468' y='263' text-anchor='middle' font-size='11'>↑</text><text x='492' y='263' text-anchor='middle' font-size='11'>↑</text><text x='516' y='263' text-anchor='middle' font-size='11'>↑</text><text x='540' y='263' text-anchor='middle' font-size='11'>↑</text></svg></div>"
+            ]
+          },
+          {
+            title: "4. Distribuição Eletrônica — Diagrama de Linus Pauling",
             tone: "tone-amber",
             fullWidth: true,
             items: [
-              "<strong>Quânticos:</strong> <span class='term-hl'>n</span> (camada, máx. 2n²), <span class='term-hl'>l</span> (subnível: s=0, p=1, d=2, f=3), <span class='term-hl'>m</span> (orbital), <span class='term-hl'>s</span> (spin: +1/2 ou -1/2).",
-              "<strong>Regras:</strong> <span class='term-hl'>Pauli</span> (spins opostos no mesmo orbital), <span class='term-hl'>Hund</span> (preenche um por orbital antes de emparelhar) e <span class='term-hl'>Pauling</span> (ordem crescente de energia, desempate pelo maior n).",
-              "<strong>Íons e exceções:</strong> em cátions, retire elétrons da <strong>camada mais externa</strong> (ex.: Fe³⁺). Subníveis semipreenchidos ou cheios dão estabilidade extra (ex.: <span class='term-hl'>₂₄Cr</span> e <span class='term-hl'>₂₉Cu</span>).",
-              "<strong>Magnetismo:</strong> <span class='term-hl'>diamagnético</span> (todos emparelhados) vs. <span class='term-hl'>paramagnético</span> (ao menos 1 desemparelhado; se muito intenso, ferromagnetismo)."
+              "Ao somar n (principais K, L...) com os l (secundários s, p...), tem-se a <span class='term-hl'>energia do e⁻</span>. Quando ela é igual, aquele com + nº principal será o + energético. Ex.: 4s (4 + 0 = 4) &gt; 3p (3 + 1 = 4) → por isso a distribuição é na diagonal, terminando no s.",
+              "<strong>• Em cátions e ânions:</strong> tem q tirar / botar e⁻ na <span class='term-hl'>camada mais externa</span> (camada de valência) e ñ necessariamente a mais energética.",
+              "Ex.: ₂₆Fe³⁺ (-3e⁻): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶ → tira 2e⁻ do 4s e 1e⁻ do 3d → fica 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵.",
+              "Ex.: ₈O²⁻ (+2e⁻): 1s² 2s² 2p⁴ → +2e⁻ → 1s² 2s² 2p⁶.",
+              "<strong>• Distribuição Anômala:</strong> quando um subnível está semi ou totalmente preenchido, ele é + estável, ent buscamos a estabilidade. É o caso do <span class='term-hl'>Cromo</span> e o <span class='term-hl'>Cobre</span>.",
+              "₂₄Cr: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁵ &nbsp;|&nbsp; ₂₉Cu: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹⁰.",
+              "<strong>• <span class='term-hl'>Diamagnetismo</span>:</strong> tds os e⁻ emparelhados. &nbsp;<strong>• <span class='term-hl'>Paramagnetismo</span>:</strong> ao menos 1 e⁻ desemparelhado. &nbsp;<strong>• <span class='term-hl'>Ferromagnetismo</span>:</strong> atraído pelo ímã, Fe, Co, Ni: ñ dá p/ matar por distribuição eletrônica.",
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 230' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='222' rx='12' fill='#FFFDF7' stroke='#EED69A' stroke-width='1.5'/><text x='155' y='24' text-anchor='middle' font-size='11' font-weight='800' fill='#8A5A0A'>Diagrama de Linus Pauling (diagonal)</text><text x='45' y='50' font-size='10' font-weight='800' fill='#5E4387'>K</text><text x='85' y='50' font-size='10.5' font-weight='700'>1s²</text><text x='45' y='74' font-size='10' font-weight='800' fill='#5E4387'>L</text><text x='85' y='74' font-size='10.5' font-weight='700'>2s²  2p⁶</text><text x='45' y='98' font-size='10' font-weight='800' fill='#5E4387'>M</text><text x='85' y='98' font-size='10.5' font-weight='700'>3s²  3p⁶  3d¹⁰</text><text x='45' y='122' font-size='10' font-weight='800' fill='#5E4387'>N</text><text x='85' y='122' font-size='10.5' font-weight='700'>4s²  4p⁶  4d¹⁰  4f¹⁴</text><text x='45' y='146' font-size='10' font-weight='800' fill='#5E4387'>O</text><text x='85' y='146' font-size='10.5' font-weight='700'>5s²  5p⁶  5d¹⁰  5f¹⁴</text><text x='45' y='170' font-size='10' font-weight='800' fill='#5E4387'>P</text><text x='85' y='170' font-size='10.5' font-weight='700'>6s²  6p⁶  6d¹⁰</text><text x='45' y='194' font-size='10' font-weight='800' fill='#5E4387'>Q</text><text x='85' y='194' font-size='10.5' font-weight='700'>7s²  7p⁶</text><line x1='102' y1='40' x2='78' y2='60' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='102' y1='64' x2='78' y2='84' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='132' y1='64' x2='78' y2='108' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='132' y1='88' x2='78' y2='132' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='340' y1='14' x2='340' y2='214' stroke='#EED69A' stroke-width='1.5'/><text x='510' y='24' text-anchor='middle' font-size='11' font-weight='800' fill='#8A5A0A'>Magnetismo (orbitais)</text><text x='362' y='66' font-size='10' font-weight='800' fill='#047857'>Diamagnetismo:</text><rect x='460' y='52' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='484' y='52' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='508' y='52' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><text x='472' y='67' text-anchor='middle' font-size='11'>↑↓</text><text x='496' y='67' text-anchor='middle' font-size='11'>↑↓</text><text x='520' y='67' text-anchor='middle' font-size='11'>↑↓</text><text x='362' y='112' font-size='10' font-weight='800' fill='#AD2163'>Paramagnetismo:</text><rect x='460' y='98' width='24' height='22' fill='#FFFFFF' stroke='#AD2163'/><rect x='484' y='98' width='24' height='22' fill='#FFFFFF' stroke='#AD2163'/><rect x='508' y='98' width='24' height='22' fill='#FFFFFF' stroke='#AD2163'/><text x='472' y='113' text-anchor='middle' font-size='11'>↑↓</text><text x='496' y='113' text-anchor='middle' font-size='11'>↑↓</text><text x='520' y='113' text-anchor='middle' font-size='11'>↑</text><rect x='362' y='142' width='285' height='56' rx='8' fill='#FCEBF3' stroke='#AD2163'/><text x='504' y='164' text-anchor='middle' font-size='10' font-weight='800' fill='#AD2163'>Ferromagnetismo: Fe, Co, Ni</text><text x='504' y='182' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>atraído pelo ímã • ñ dá p/ matar só pela distribuição</text></svg></div>"
             ]
           }
         ]
       },
       practice: [
         {
-          question: "Na reação N₂ + 3 H₂ → 2 NH₃, se 28 g de N₂ reagem com 6 g de H₂ formando 34 g de NH₃, qual massa de NH₃ se forma a partir de 56 g de N₂ e 12 g de H₂?",
-          answer: "68 g de NH₃, sem excesso.",
-          steps: "A proporção dobrou em ambos os reagentes (28 → 56 e 6 → 12), logo a massa do produto também dobra: 34 · 2 = 68 g."
-        },
-        {
-          question: "Qual é a distribuição eletrônica do cátion Fe³⁺ (Z = 26)?",
+          question: "Faça a distribuição eletrônica do cátion ₂₆Fe³⁺ e identifique de quais subníveis saem os elétrons.",
           answer: "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵.",
-          steps: "No átomo neutro (₂₆Fe), termina em 4s² 3d⁶. Para formar Fe³⁺, removem-se 3 elétrons da camada mais externa (2 do 4s e 1 do 3d), restando 3d⁵ (subnível semipreenchido)."
+          steps: "Átomo neutro: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶. Como é cátion, retiramos 2e⁻ da camada mais externa (4s²) e 1e⁻ do 3d⁶."
         }
       ],
       flashcards: [
         {
-          front: "Por que o ferro perde primeiro os elétrons de 4s ao formar Fe³⁺?",
-          highlight: "Camada mais externa (n = 4)",
-          explanation: "Na ionização de cátions, a remoção ocorre na camada de maior número quântico principal, não na última preenchida pelo diagrama."
+          front: "Qual a diferença entre órbita (Bohr) e orbital (Schrodinger)?",
+          highlight: "Órbita = onde o e⁻ estava; orbital = onde provavelmente ele está",
+          explanation: "O conceito de orbital adequa o modelo ao princípio da incerteza de Heisenberg."
         },
         {
-          front: "Qual a diferença entre substância diamagnética e paramagnética?",
-          highlight: "Presença de elétrons desemparelhados",
-          explanation: "Sem elétrons desemparelhados é diamagnética; com pelo menos um desemparelhado é paramagnética."
+          front: "O que diz a Regra de Hund e a Exclusão de Pauli?",
+          highlight: "Hund = preencher cada orbital antes de completar; Pauli = 2 e⁻ no mesmo átomo sempre têm spins contrários",
+          explanation: "Evita que dois elétrons tenham exatamente os mesmos 4 números quânticos."
         }
       ],
       fillblanks: [
         {
-          type: "Leis Ponderais",
-          template: "A conservação das massas em reações fechadas é a Lei de ___, enquanto a proporção fixa em massa é a Lei de ___.",
-          answers: ["Lavoisier", "Proust"],
-          distractors: ["Dalton", "Bohr", "Hund"],
-          explanation: "Lavoisier trata da soma das massas; Proust trata da proporção constante entre participantes."
+          type: "Semelhanças Atômicas",
+          template: "___ possuem mesmo número de prótons; ___ possuem mesmo número de nêutrons; ___ possuem mesmo número de massa.",
+          answers: ["Isótopos", "Isótonos", "Isóbaros"],
+          distractors: ["Isoeletrônicos", "Cátions", "Ânions"],
+          explanation: "Comparação direta entre número atômico (Z), nêutrons e massa (A)."
         }
       ],
       vestibular: [
         {
-          statement: "Um metal representativo, sólido à temperatura ambiente e abundante na crosta terrestre, apresenta subnível mais energético 3p. Considerando os dados Z = 6 (C), Z = 13 (Al), Z = 11 (Na) e Z = 26 (Fe), esse elemento é:",
+          statement: "No caso do cátion ₂₆Fe³⁺, os três elétrons perdidos saem inicialmente de qual subnível?",
           options: [
-            "C.",
-            "Al.",
-            "Na.",
-            "Fe."
+            "3d⁶, pois é o mais energético.",
+            "4s², por pertencer à camada mais externa (valência), e depois 1 elétron do 3d⁶.",
+            "1s², por ser o mais próximo do núcleo.",
+            "2p⁶, por estar completo.",
+            "3p⁶, por ter menor energia."
           ],
           correctIndex: 1,
-          explanation: "A distribuição de <span class='term-hl'>Al (Z = 13)</span> é 1s² 2s² 2p⁶ 3s² 3p¹, encerrando no subnível <span class='term-hl'>3p</span>."
+          explanation: "Em cátions, retira-se elétrons da <span class='term-hl'>camada mais externa</span> (4s²), e não necessariamente do subnível mais energético."
         },
         {
-          statement: "Em uma espécie isoeletrônica ao Neônio (10 elétrons), o íon ²⁴Mg²⁺ apresenta quantos prótons, nêutrons e elétrons, respectivamente?",
+          statement: "A distribuição eletrônica anômala do cromo (₂₄Cr) e do cobre (₂₉Cu) ocorre para:",
           options: [
-            "12, 12 e 10.",
-            "10, 12 e 12.",
-            "12, 10 e 12.",
-            "14, 12 e 10.",
-            "12, 12 e 12."
-          ],
-          correctIndex: 0,
-          explanation: "Para <span class='term-hl'>²⁴Mg²⁺</span>, Z = 12 prótons, N = 24 - 12 = 12 nêutrons e e⁻ = 12 - 2 = 10 elétrons."
-        },
-        {
-          statement: "Ao comparar o comportamento magnético de espécies com base na distribuição eletrônica, o critério que distingue uma espécie diamagnética de uma paramagnética é:",
-          options: [
-            "o número de prótons no núcleo ser par ou ímpar.",
-            "a ausência ou presença de elétrons desemparelhados nos orbitais.",
-            "a massa atômica ser superior à do carbono-12.",
-            "a presença de subnível f completo na camada de valência.",
-            "a carga total do íon ser negativa."
+            "deixar a camada K vazia.",
+            "alcançar maior estabilidade com subnível d semipreenchido (3d⁵) ou totalmente preenchido (3d¹⁰).",
+            "anular a carga nuclear.",
+            "transformar o átomo em ânion.",
+            "contrariar o princípio da incerteza."
           ],
           correctIndex: 1,
-          explanation: "Espécies <span class='term-hl'>paramagnéticas</span> possuem ao menos um elétron desemparelhado; as <span class='term-hl'>diamagnéticas</span> têm todos emparelhados."
+          explanation: "Cr termina em <span class='term-hl'>4s¹ 3d⁵</span> e Cu em <span class='term-hl'>4s¹ 3d¹⁰</span>."
         }
       ]
     }
