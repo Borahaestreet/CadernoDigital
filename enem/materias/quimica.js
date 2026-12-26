@@ -669,8 +669,10 @@ STUDY_DATA.push({
           answers: ["Lavoisier", "Proust", "isóbaros"],
           distractors: ["Thomson", "Dalton", "isótopos"],
           explanation: "Lavoisier trata da conservação das massas, Proust das proporções definidas e isóbaros têm mesmo número de massa (A)."
-        },
-        {
+        }
+      ]
+    },
+    {
       id: "qui-atomo-parte-2",
       title: "Átomo - parte 2",
       mindmap: {
@@ -728,66 +730,7 @@ STUDY_DATA.push({
               "<strong>• Distribuição Anômala:</strong> quando um subnível está semi ou totalmente preenchido, ele é + estável, ent buscamos a estabilidade. É o caso do <span class='term-hl'>Cromo</span> e o <span class='term-hl'>Cobre</span>.",
               "₂₄Cr: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁵ &nbsp;|&nbsp; ₂₉Cu: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹⁰.",
               "<strong>• <span class='term-hl'>Diamagnetismo</span>:</strong> tds os e⁻ emparelhados. &nbsp;<strong>• <span class='term-hl'>Paramagnetismo</span>:</strong> ao menos 1 e⁻ desemparelhado. &nbsp;<strong>• <span class='term-hl'>Ferromagnetismo</span>:</strong> atraído pelo ímã, Fe, Co, Ni: ñ dá p/ matar por distribuição eletrônica.",
-              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 230' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='222' rx='12' fill='#FFFDF7' stroke='#EED69A' stroke-width='1.5'/><text x='155' y='24' text-anchor='middle' font-size='11' font-weight='800' fill='#8A5A0A'>Diagrama de Linus Pauling (diagonal)</text><text x='45' y='50' font-size='10' font-weight='800' fill='#5E4387'>K</text><text x='85' y='50' font-size='10.5' font-weight='700'>1s²</text><text x='45' y='74' font-size='10' font-weight='800' fill='#5E4387'>L</text><text x='85' y='74' font-size='10.5' font-weight='700'>2s²  2p⁶</text><text x='45' y='98' font-size='10' font-weight='800' fill='#5E4387'>M</text><text x='85' y='98' font-size='10.5' font-weight='700'>3s²  3p⁶  3d¹⁰</text><text x='45' y='122' font-size='10' font-weight='800' fill='#5E4387'>N</text><text x='85' y='122' font-size='10.5' font-weight='700'>4s²  4p⁶  4d¹⁰  4f¹⁴</text><text x='45' y='146' font-size='10' font-weight='800' fill='#5E4387'>O</text><text x='85' y='146' font-size='10.5' font-weight='700'>5s²  5p⁶  5d¹⁰  5f¹⁴</text><text x='45' y='170' font-size='10' font-weight='800' fill='#5E4387'>P</text><text x='85' y='170' font-size='10.5' font-weight='700'>6s²  6p⁶  6d¹⁰</text><text x='45' y='194' font-size='10' font-weight='800' fill='#5E4387'>Q</text><text x='85' y='194' font-size='10.5' font-weight='700'>7s²  7p⁶</text><line x1='102' y1='40' x2='78' y2='60' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='102' y1='64' x2='78' y2='84' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='132' y1='64' x2='78' y2='108' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='132' y1='88' x2='78' y2='132' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='340' y1='14' x2='340' y2='214' stroke='#EED69A' stroke-width='1.5'/><text x='510' y='24' text-anchor='middle' font-size='11' font-weight='800' fill='#8A5A0A'>Magnetismo (orbitais)</text><text x='362' y='66' font-size='10' font-weight='800' fill='#047857'>Diamagnetismo:</text><rect x='460' y='52' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='484' y='52' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='508' y='52' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><text x='472' y='67' text-anchor='middle' font-size='11'>↑↓</text><text x='496' y='67' text-anchor='middle' font-size='11'>↑↓</text><text x='520' y='67' text-anchor='middle' font-size='11'>↑↓</text><text x='362' y='112' font-size='10' font-weight='800' fill='#AD2163'>Paramagnetismo:</text><rect x='460' y='98' width='24' height='22' fill='#FFFFFF' stroke='#AD2163'/><rect x='484' y='98' width='24' height='22' fill='#FFFFFF' stroke='#AD2163'/><rect x='508' y='98' width='24' height='22' fill='#FFFFFF' stroke='#AD2163'/><text x='472' y='113' text-anchor='middle' font-size='11'>↑↓</text><text x='496' y='113' text-anchor='middle' font-size='11'>↑↓</text><text x='520' y='113' text-anchor='middle' font-size='11'>↑</text><rect x='362' y='142' width='285' height='56' rx='8' fill='#FCEBF3' stroke='#AD2163'/><text x='504' y='164' text-anchor='middle' font-size='10' font-weight='800' fill='#AD2163'>Ferromagnetismo: Fe, Co, Ni</text><text x='504' y='182' text-anchor='middle' font-size='9' font-weight='700' fill='#35234A'>atraído pelo ímã • ñ dá p/ matar só pela distribuição</text></svg></div>"
-            ]
-          }
-        ]
-      },
-      practice: [
-        {
-          question: "Faça a distribuição eletrônica do cátion ₂₆Fe³⁺ e identifique de quais subníveis saem os elétrons.",
-          answer: "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵.",
-          steps: "Átomo neutro: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶. Como é cátion, retiramos 2e⁻ da camada mais externa (4s²) e 1e⁻ do 3d⁶."
-        }
-      ],
-      flashcards: [
-        {
-          front: "Qual a diferença entre órbita (Bohr) e orbital (Schrodinger)?",
-          highlight: "Órbita = onde o e⁻ estava; orbital = onde provavelmente ele está",
-          explanation: "O conceito de orbital adequa o modelo ao princípio da incerteza de Heisenberg."
-        },
-        {
-          front: "O que diz a Regra de Hund e a Exclusão de Pauli?",
-          highlight: "Hund = preencher cada orbital antes de completar; Pauli = 2 e⁻ no mesmo átomo sempre têm spins contrários",
-          explanation: "Evita que dois elétrons tenham exatamente os mesmos 4 números quânticos."
-        }
-      ],
-      fillblanks: [
-        {
-          type: "Semelhanças Atômicas",
-          template: "___ possuem mesmo número de prótons; ___ possuem mesmo número de nêutrons; ___ possuem mesmo número de massa.",
-          answers: ["Isótopos", "Isótonos", "Isóbaros"],
-          distractors: ["Isoeletrônicos", "Cátions", "Ânions"],
-          explanation: "Comparação direta entre número atômico (Z), nêutrons e massa (A)."
-        }
-      ],
-      vestibular: [
-        {
-          statement: "No caso do cátion ₂₆Fe³⁺, os três elétrons perdidos saem inicialmente de qual subnível?",
-          options: [
-            "3d⁶, pois é o mais energético.",
-            "4s², por pertencer à camada mais externa (valência), e depois 1 elétron do 3d⁶.",
-            "1s², por ser o mais próximo do núcleo.",
-            "2p⁶, por estar completo.",
-            "3p⁶, por ter menor energia."
-          ],
-          correctIndex: 1,
-          explanation: "Em cátions, retira-se elétrons da <span class='term-hl'>camada mais externa</span> (4s²), e não necessariamente do subnível mais energético."
-        },
-        {
-          statement: "A distribuição eletrônica anômala do cromo (₂₄Cr) e do cobre (₂₉Cu) ocorre para:",
-          options: [
-            "deixar a camada K vazia.",
-            "alcançar maior estabilidade com subnível d semipreenchido (3d⁵) ou totalmente preenchido (3d¹⁰).",
-            "anular a carga nuclear.",
-            "transformar o átomo em ânion.",
-            "contrariar o princípio da incerteza."
-          ],
-          correctIndex: 1,
-          explanation: "Cr termina em <span class='term-hl'>4s¹ 3d⁵</span> e Cu em <span class='term-hl'>4s¹ 3d¹⁰</span>."
-        }
-      ]
-    }
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 230' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='222' rx='12' fill='#FFFDF7' stroke='#EED69A' stroke-width='1.5'/><text x='155' y='24' text-anchor='middle' font-size='11' font-weight='800' fill='#8A5A0A'>Diagrama de Linus Pauling (diagonal)</text><text x='45' y='50' font-size='10' font-weight='800' fill='#5E4387'>K</text><text x='85' y='50' font-size='10.5' font-weight='700'>1s²</text><text x='45' y='74' font-size='10' font-weight='800' fill='#5E4387'>L</text><text x='85' y='74' font-size='10.5' font-weight='700'>2s²  2p⁶</text><text x='45' y='98' font-size='10' font-weight='800' fill='#5E4387'>M</text><text x='85' y='98' font-size='10.5' font-weight='700'>3s²  3p⁶  3d¹⁰</text><text x='45' y='122' font-size='10' font-weight='800' fill='#5E4387'>N</text><text x='85' y='122' font-size='10.5' font-weight='700'>4s²  4p⁶  4d¹⁰  4f¹⁴</text><text x='45' y='146' font-size='10' font-weight='800' fill='#5E4387'>O</text><text x='85' y='146' font-size='10.5' font-weight='700'>5s²  5p⁶  5d¹⁰  5f¹⁴</text><text x='45' y='170' font-size='10' font-weight='800' fill='#5E4387'>P</text><text x='85' y='170' font-size='10.5' font-weight='700'>6s²  6p⁶  6d¹⁰</text><text x='45' y='194' font-size='10' font-weight='800' fill='#5E4387'>Q</text><text x='85' y='194' font-size='10.5' font-weight='700'>7s²  7p⁶</text><line x1='102' y1='40' x2='78' y2='60' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='102' y1='64' x2='78' y2='84' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='132' y1='64' x2='78' y2='108' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='132' y1='88' x2='78' y2='132' stroke='#AD2163' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='340' y1='14' x2='340' y2='214' stroke='#EED69A' stroke-width='1.5'/><text x='510' y='24' text-anchor='middle' font-size='11' font-weight='800' fill='#8A5A0A'>Magnetismo (orbitais)</text><text x='362' y='66' font-size='10' font-weight='800' fill='#047857'>Diamagnetismo:</text><rect x='460' y='52' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='484' y='52' width='24' height='22' fill='#FFFFFF' stroke='#059669'/><rect x='508' y='52' width='24' height='22' fill
       ]
     }
   ]
