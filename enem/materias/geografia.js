@@ -2,7 +2,7 @@
    MATÉRIA: Geografia
    Para adicionar novos tópicos, basta inserir blocos { ... } em topics: [ ]
    ============================================================================ */
-STUDY_DATA.push({
+STUDY_DATA.push(
   id: "geografia",
   name: "Geografia",
   icon: "🌍",
