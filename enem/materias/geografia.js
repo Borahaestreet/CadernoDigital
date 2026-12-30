@@ -700,7 +700,7 @@ STUDY_DATA.push({
             title: "2. Fatores do Clima e Rios Voadores",
             tone: "tone-indigo",
             items: [
-              "<strong>Latitude e zonas térmicas:</strong> Quanto mais afastado do Equador, mais inclinados chegam os raios solares e menores tendem a ser as médias térmicas.",
+              "<strong>Latitude e zonas térmicas:</strong> Quanto mais afastado do Equador, mais inclinados chegam os raios solares e menores tendem a ser as médias térmicas, ou seja, maior amplitude térmica.",
               "<strong>Altitude:</strong> O ar fica mais rarefeito em pontos elevados, retendo menos calor. Por isso, a temperatura média e a pressão diminuem com a altitude.",
               "<strong>Maritimidade × Continentalidade:</strong> Oceanos moderam a <span class='term-hl'>amplitude térmica</span> do litoral; no interior continental, os extremos são maiores.",
               "<strong>Vegetação e Rios Voadores:</strong> A <span class='term-hl'>evapotranspiração</span> amazônica forma corredores aéreos de umidade (<span class='term-hl'>rios voadores</span>) que alimentam chuvas no Centro-Oeste, Sudeste e Sul."
@@ -889,23 +889,89 @@ STUDY_DATA.push({
       title: "Tipos de Clima, Climogramas e Climas do Brasil",
       mindmap: {
         rootTitle: "Climas do Mundo, do Brasil e Climogramas",
-        rootSub: "Leitura termopluviométrica, amplitude térmica e domínios climáticos",
+        rootSub: "Leitura termopluviométrica, amplitude térmica e os 6 domínios climáticos do Brasil",
         nodes: [
           {
             title: "1. Como Ler um Climograma",
             tone: "tone-lilac",
+            fullWidth: true,
             items: [
-              "<strong>Barras vs. linha:</strong> Barras mostram precipitação (mm); linha mostra temperatura média (°C).",
-              "<strong>Amplitude e sazonalidade:</strong> Baixa amplitude indica proximidade equatorial; inversão da curva térmica indica hemisfério oposto."
+              "<strong>Barras vs. linha:</strong> As <span class='term-hl'>barras</span> indicam o volume de chuva (<span class='term-hl'>precipitação em mm</span>) e a <span class='term-hl'>linha</span> mostra a <span class='term-hl'>temperatura média (°C)</span> mês a mês.",
+              "<strong>Hemisfério:</strong> Se a linha de temperatura cai entre junho e julho, o local está no <span class='term-hl'>Hemisfério Sul</span> (como o Brasil); se sobe nesses meses, está no <span class='term-hl'>Hemisfério Norte</span>.",
+              "<strong>Amplitude térmica:</strong> Diferença entre o mês mais quente e o mais frio. Linha quase reta indica <span class='term-hl'>baixa amplitude</span> (perto do Equador); curva em 'U' ou 'V' acentuada indica <span class='term-hl'>alta amplitude</span> (mais longe do Equador)."
             ]
           },
           {
-            title: "2. Climas do Brasil e Globais",
+            title: "Mapa Visual: Os 6 Climas do Brasil",
             tone: "tone-emerald",
             fullWidth: true,
             items: [
-              "<strong>Brasil:</strong> Equatorial úmido, tropical semiárido, tropical típico, tropical de altitude, litorâneo úmido e subtropical úmido.",
-              "<strong>Mundo:</strong> Árido, mediterrâneo, temperado continental/oceânico, polar, subpolar e de montanha."
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 280' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='272' rx='12' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.5'/><rect x='16' y='12' width='648' height='24' rx='7' fill='#ECE3F5'/><text x='340' y='28' text-anchor='middle' font-size='11.5' font-weight='800' fill='#5E4387'>Distribuição dos Climas do Brasil (Cores Combinando com os Cards)</text><g transform='translate(25, 42)'><path d='M102,16 L138,14 L172,30 L210,36 L204,76 L176,104 L112,102 L68,108 L40,86 L34,54 L68,36 Z' fill='#C6EBD8' stroke='#059669' stroke-width='1.6'/><path d='M210,36 L260,52 L276,82 L254,116 L228,108 L220,76 L204,76 Z' fill='#FCE3C4' stroke='#D97706' stroke-width='1.5'/><path d='M276,82 L286,106 L274,142 L256,166 L246,162 L262,130 L264,102 Z' fill='#D9E2FA' stroke='#3D47A8' stroke-width='1.5'/><path d='M112,102 L176,104 L204,76 L220,76 L228,108 L254,116 L264,102 L262,130 L246,162 L214,174 L178,168 L156,166 L138,154 L126,130 Z' fill='#FAEECD' stroke='#D97706' stroke-width='1.5'/><path d='M212,134 L244,128 L250,152 L222,164 L204,154 Z' fill='#E4D9F2' stroke='#7E5AA6' stroke-width='1.5'/><path d='M156,166 L178,168 L214,174 L222,196 L194,218 L168,210 L158,188 Z' fill='#F9D6E5' stroke='#AD2163' stroke-width='1.6'/><text x='118' y='66' text-anchor='middle' font-size='9.5' font-weight='800' fill='#047857'>Equatorial</text><text x='236' y='74' text-anchor='middle' font-size='8' font-weight='800' fill='#9A3412'>Semiárido</text><text x='176' y='132' text-anchor='middle' font-size='9' font-weight='800' fill='#8A5A0A'>Tropical</text><text x='228' y='148' text-anchor='middle' font-size='6.8' font-weight='800' fill='#5E4387'>Altitude</text><text x='186' y='194' text-anchor='middle' font-size='7.8' font-weight='800' fill='#AD2163'>Subtropical</text><line x1='276' y1='124' x2='296' y2='124' stroke='#3D47A8' stroke-width='1.5'/><text x='300' y='127' font-size='7.8' font-weight='800' fill='#3D47A8'>Litorâneo</text></g><g transform='translate(388, 52)'><text x='0' y='12' font-size='10.5' font-weight='800' fill='#35234A'>Legenda dos Climas:</text><rect x='0' y='24' width='18' height='14' rx='4' fill='#C6EBD8' stroke='#059669' stroke-width='1.3'/><text x='26' y='35' font-size='9.5' font-weight='700' fill='#1E122B'>Equatorial (Verde)</text><rect x='0' y='48' width='18' height='14' rx='4' fill='#FAEECD' stroke='#D97706' stroke-width='1.3'/><text x='26' y='59' font-size='9.5' font-weight='700' fill='#1E122B'>Tropical / Típico (Amarelo)</text><rect x='0' y='72' width='18' height='14' rx='4' fill='#FCE3C4' stroke='#D97706' stroke-width='1.3'/><text x='26' y='83' font-size='9.5' font-weight='700' fill='#1E122B'>Semiárido (Laranja)</text><rect x='0' y='96' width='18' height='14' rx='4' fill='#E4D9F2' stroke='#7E5AA6' stroke-width='1.3'/><text x='26' y='107' font-size='9.5' font-weight='700' fill='#1E122B'>Tropical de Altitude (Lilás)</text><rect x='0' y='120' width='18' height='14' rx='4' fill='#D9E2FA' stroke='#3D47A8' stroke-width='1.3'/><text x='26' y='131' font-size='9.5' font-weight='700' fill='#1E122B'>Litorâneo Úmido (Azul)</text><rect x='0' y='144' width='18' height='14' rx='4' fill='#F9D6E5' stroke='#AD2163' stroke-width='1.3'/><text x='26' y='155' font-size='9.5' font-weight='700' fill='#1E122B'>Subtropical (Rosa)</text><rect x='0' y='172' width='260' height='34' rx='7' fill='#FFFFFF' stroke='#DCD2EB' stroke-width='1.2'/><text x='130' y='186' text-anchor='middle' font-size='8.5' font-weight='800' fill='#5E4387'>Dica de prova (ENEM):</text><text x='130' y='198' text-anchor='middle' font-size='8' font-weight='700' fill='#35234A'>Equatorial = + chuva | Semiárido = - chuva | Sul = + frio</text></g></svg></div>"
+            ]
+          },
+          {
+            title: "🟢 Clima Equatorial (Verde)",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Características:</strong> Quente (média entre 24 °C e 27 °C) e muito úmido o ano inteiro, com <span class='term-hl'>baixa amplitude térmica</span> e chuvas convectivas frequentes. Sofre atuação da <span class='term-hl'>mEc</span> e da <span class='term-hl'>ZCIT</span>.",
+              "<strong>Como é o climograma:</strong> Linha de temperatura quase reta no topo e barras de chuva muito altas em praticamente todos os meses (sem estação seca definida).",
+              "<strong>Exemplos:</strong> <span class='term-hl'>Amazonas (AM)</span>, Pará (PA), Acre (AC), Rondônia (RO), Roraima (RR) e Amapá (AP). Cidades clássicas: <em>São Gabriel da Cachoeira (AM)</em>, Manaus (AM) e Belém (PA)."
+            ]
+          },
+          {
+            title: "🟡 Clima Tropical / Típico (Amarelo)",
+            tone: "tone-amber",
+            items: [
+              "<strong>Características:</strong> Temperaturas elevadas o ano todo, mas com duas estações bem marcadas: <span class='term-hl'>verão quente e chuvoso</span> e <span class='term-hl'>inverno ameno e seco</span>.",
+              "<strong>Como é o climograma:</strong> Barras de chuva muito altas de outubro a março e baixíssimas (perto de zero) entre maio e agosto, formando um 'vale' bem nítido no meio do ano.",
+              "<strong>Exemplos:</strong> <span class='term-hl'>Mato Grosso (MT)</span>, Goiás (GO), Distrito Federal (DF), Mato Grosso do Sul (MS), Tocantins (TO) e partes de MG, SP e MA. Cidades: <em>Cuiabá (MT)</em> e <em>Brasília (DF)</em>."
+            ]
+          },
+          {
+            title: "🟠 Clima Semiárido (Laranja)",
+            tone: "tone-amber",
+            items: [
+              "<strong>Características:</strong> Quente o ano inteiro, com <span class='term-hl'>chuvas escassas e irregulares</span> (geralmente abaixo de 800 mm/ano) e longos períodos de seca no <span class='term-hl'>Sertão nordestino</span>.",
+              "<strong>Como é o climograma:</strong> Linha de temperatura bem alta e constante; barras de chuva curtas, concentradas em poucos meses (geralmente início do ano) e vários meses praticamente zerados.",
+              "<strong>Exemplos:</strong> Interior de <span class='term-hl'>Ceará (CE)</span>, Pernambuco (PE), Bahia (BA), Paraíba (PB), Rio Grande do Norte (RN) e Piauí (PI). Cidades: <em>Quixeramobim (CE)</em> e <em>Ouricuri (PE)</em>."
+            ]
+          },
+          {
+            title: "🟣 Clima Tropical de Altitude (Lilás)",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Características:</strong> Semelhante ao tropical (verão chuvoso e inverno seco), mas com <span class='term-hl'>temperaturas mais amenas</span> devido ao relevo elevado (serras e planaltos do Sudeste).",
+              "<strong>Como é o climograma:</strong> Mantém o padrão de chuva no verão e seca no inverno, porém a linha de temperatura fica mais baixa do que no tropical típico, especialmente entre junho e agosto.",
+              "<strong>Exemplos:</strong> Áreas serranas de <span class='term-hl'>Minas Gerais (MG)</span>, São Paulo (SP), Rio de Janeiro (RJ) e Espírito Santo (ES). Cidades: <em>Belo Horizonte (MG)</em>, Campos do Jordão (SP) e Petrópolis (RJ)."
+            ]
+          },
+          {
+            title: "🔵 Clima Litorâneo Úmido (Azul)",
+            tone: "tone-indigo",
+            items: [
+              "<strong>Características:</strong> Quente e úmido pela <span class='term-hl'>maritimidade</span> e pela atuação constante da <span class='term-hl'>mTa</span>. No litoral nordestino, as chuvas costumam se concentrar no outono/inverno.",
+              "<strong>Como é o climograma:</strong> Temperaturas estáveis e médias altas (baixa amplitude térmica pela influência do oceano) e barras de chuva bem presentes, com pico no meio do ano no Nordeste.",
+              "<strong>Exemplos:</strong> Faixa costeira de <span class='term-hl'>Pernambuco (PE)</span>, Alagoas (AL), Bahia (BA), Rio de Janeiro (RJ) e São Paulo (SP). Cidades: <em>Recife (PE)</em>, Salvador (BA) e Maceió (AL)."
+            ]
+          },
+          {
+            title: "🔴 Clima Subtropical (Rosa)",
+            tone: "tone-pink",
+            items: [
+              "<strong>Características:</strong> Predomina abaixo do Trópico de Capricórnio. Tem as <span class='term-hl'>quatro estações bem definidas</span>, <span class='term-hl'>maior amplitude térmica</span> do Brasil, invernos frios (geadas e eventual neve) e atuação da <span class='term-hl'>mPa</span>.",
+              "<strong>Como é o climograma:</strong> Linha de temperatura faz um 'U' bem acentuado (cai bastante em junho e julho) e as barras de chuva ficam <span class='term-hl'>bem distribuídas</span> durante todo o ano.",
+              "<strong>Exemplos:</strong> <span class='term-hl'>Rio Grande do Sul (RS)</span>, Santa Catarina (SC) e Paraná (PR). Cidades: <em>Florianópolis (SC)</em>, Porto Alegre (RS), Curitiba (PR) e São Joaquim (SC)."
+            ]
+          },
+          {
+            title: "Climas Mundiais (Apoio Rápido para Climogramas)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>• <span class='term-hl'>Mediterrâneo</span>:</strong> Verão quente e seco; inverno ameno e chuvoso (ex.: Argel, Lisboa e Grécia).",
+              "<strong>• <span class='term-hl'>Desértico / Árido</span>:</strong> Chuvas quase inexistentes o ano todo e grande amplitude térmica diária (ex.: Saara / In Salah).",
+              "<strong>• <span class='term-hl'>Temperado</span>:</strong> Quatro estações bem marcadas; no continental a amplitude é bem maior que no oceânico (ex.: Varsóvia).",
+              "<strong>• <span class='term-hl'>Polar e Frio de Montanha</span>:</strong> Médias muito baixas ou negativas boa parte do ano e pouca precipitação."
             ]
           }
         ]
@@ -914,14 +980,29 @@ STUDY_DATA.push({
         {
           question: "(Estilo ENEM) Ao comparar um climograma de São Gabriel da Cachoeira (AM) com o de São Joaquim (SC), qual contraste térmico é mais nítido?",
           answer: "Menor amplitude térmica anual na Amazônia e temperaturas mais baixas no inverno serrano do Sul.",
-          steps: "A latitude equatorial mantém médias elevadas o ano todo, enquanto altitude e latitude elevadas ampliam a variação no Sul."
+          steps: "A latitude equatorial mantém médias elevadas o ano todo (clima equatorial), enquanto a maior latitude e a altitude ampliam a variação térmica no Sul (clima subtropical)."
+        },
+        {
+          question: "(Estilo ENEM) Um climograma exibe temperaturas médias elevadas o ano todo, barras de chuva muito altas entre novembro e março e quase zero entre junho e agosto. Qual clima brasileiro ele representa?",
+          answer: "Clima Tropical (ou Tropical Típico).",
+          steps: "A alternância clara entre verão chuvoso e inverno seco é a marca registrada do clima tropical do Brasil Central (ex.: Cuiabá e Brasília)."
         }
       ],
       flashcards: [
         {
-          front: "Qual característica distingue o clima tropical típico do clima subtropical úmido no Brasil?",
+          front: "Qual característica distingue o clima tropical típico do clima subtropical no Brasil?",
           highlight: "Sazonalidade das chuvas e amplitude térmica",
-          explanation: "O tropical típico concentra chuvas no verão; o subtropical apresenta temperaturas médias mais baixas e maior amplitude."
+          explanation: "O tropical concentra chuvas no verão e tem inverno seco; o subtropical tem chuvas bem distribuídas, maior amplitude térmica e invernos frios."
+        },
+        {
+          front: "Qual é a principal marca de um climograma de clima Equatorial?",
+          highlight: "Linha de temperatura reta no topo e barras de chuva altas o ano todo",
+          explanation: "Ex.: São Gabriel da Cachoeira (AM) e Manaus (AM)."
+        },
+        {
+          front: "Como identificar o clima Mediterrâneo em um climograma?",
+          highlight: "Verão seco e inverno mais chuvoso",
+          explanation: "No Hemisfério Norte, as barras de chuva ficam menores justamente entre junho e agosto (quando a temperatura sobe)."
         }
       ],
       fillblanks: [
@@ -930,18 +1011,25 @@ STUDY_DATA.push({
           template: "Em um climograma, as colunas indicam a ___ e a linha contínua indica a ___.",
           answers: ["precipitação", "temperatura média"],
           distractors: ["pressão", "altitude", "umidade relativa"],
-          explanation: "A leitura conjunta permite identificar estação seca, úmida e amplitude anual."
+          explanation: "A leitura conjunta permite identificar estação seca, úmida e amplitude térmica anual."
+        },
+        {
+          type: "Climas do Brasil",
+          template: "O clima ___ tem chuvas bem distribuídas e maior amplitude térmica no Sul, enquanto o ___ tem chuvas escassas e irregulares no Sertão nordestino.",
+          answers: ["subtropical", "semiárido"],
+          distractors: ["equatorial", "litorâneo úmido"],
+          explanation: "Esses dois domínios representam extremos bem contrastantes nos climogramas brasileiros."
         }
       ],
       vestibular: [
         {
           statement: "Um climograma apresenta temperaturas médias elevadas o ano inteiro (em torno de 24 °C a 26 °C), baixa amplitude térmica anual e chuvas abundantes em praticamente todos os meses. Esse padrão corresponde, no Brasil, ao clima:",
-          options: ["subtropical úmido.", "tropical semiárido.", "equatorial úmido.", "frio de montanha.", "mediterrâneo."],
+          options: ["subtropical.", "semiárido.", "equatorial.", "frio de montanha.", "mediterrâneo."],
           correctIndex: 2,
-          explanation: "O <span class='term-hl'>equatorial úmido</span> reúne calor constante e elevada pluviosidade."
+          explanation: "O <span class='term-hl'>equatorial</span> reúne calor constante e elevada pluviosidade."
         },
         {
-          statement: "No Brasil, o clima tropical semiárido (como em áreas do sertão nordestino) associa-se principalmente:",
+          statement: "No Brasil, o clima semiárido (como em áreas do sertão nordestino) associa-se principalmente:",
           options: [
             "à distribuição regular de chuvas orográficas durante todo o inverno.",
             "a temperaturas elevadas e precipitação reduzida e irregular, influenciada pela dinâmica das massas de ar.",
@@ -950,7 +1038,7 @@ STUDY_DATA.push({
             "ao domínio exclusivo de massas polares marítimas."
           ],
           correctIndex: 1,
-          explanation: "O <span class='term-hl'>tropical semiárido</span> combina calor e escassez/irregularidade pluviométrica."
+          explanation: "O <span class='term-hl'>semiárido</span> combina calor e escassez ou irregularidade pluviométrica."
         },
         {
           statement: "Ao comparar o clima tropical típico (como em Cuiabá) com o tropical de altitude (como em Belo Horizonte), o fator que mais explica temperaturas mais amenas em áreas serranas de latitude semelhante é:",
@@ -977,7 +1065,7 @@ STUDY_DATA.push({
           explanation: "O clima <span class='term-hl'>mediterrâneo</span> apresenta verões mais secos e invernos mais úmidos."
         },
         {
-          statement: "No Sul do Brasil, o clima subtropical úmido difere da faixa amazônica por apresentar:",
+          statement: "No Sul do Brasil, o clima subtropical difere da faixa amazônica por apresentar:",
           options: [
             "maior amplitude térmica anual e invernos mais frios.",
             "ausência de influência de frentes frias.",
@@ -987,7 +1075,159 @@ STUDY_DATA.push({
           ],
           correctIndex: 0,
           explanation: "A latitude mais elevada e a atuação de massas polares ampliam a <span class='term-hl'>amplitude térmica</span> no Sul."
+        },
+        {
+      id: "geo-geologia-tectonismo",
+      title: "Geologia: Tectonismo, Epirogênese, Orogênese e Agentes Endógenos",
+      mindmap: {
+        rootTitle: "GEOLOGIA: TECTONISMO & AGENTES ENDÓGENOS",
+        rootSub: "Deriva continental, placas tectônicas, epirogênese, orogênese, terremotos e vulcanismo",
+        nodes: [
+          {
+            title: "1. Teorias: Deriva Continental e Tectônica de Placas",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Deriva Continental (Wegener):</strong> Os continentes estiveram reunidos na <span class='term-hl'>Pangeia</span>, cercada pelo oceano Pantalassa, e se separaram ao longo do tempo geológico. Evidências: encaixe dos contornos (como América do Sul e África), fósseis idênticos, continuidade litológica e marcas glaciais[cite: 75].",
+              "<strong>Tectônica de Placas:</strong> A <span class='term-hl'>litosfera</span> é fragmentada em placas que se movem sobre a <span class='term-hl'>astenosfera</span> pastosa, impulsionadas por <span class='term-hl'>correntes de convecção</span> do manto[cite: 75].",
+              "<strong>Limites de placas:</strong> <span class='term-hl'>Divergentes</span> (afastamento e formação de assoalho oceânico, ex.: Dorsal Mesoatlântica), <span class='term-hl'>convergentes</span> (choque, subducção, fossas e cadeias montanhosas) e <span class='term-hl'>transformantes</span> (deslizamento lateral, ex.: Falha de San Andreas)."
+            ]
+          },
+          {
+            title: "2. Epirogênese vs. Orogênese",
+            tone: "tone-amber",
+            items: [
+              "<strong>Epirogênese:</strong> Movimentos tectônicos <span class='term-hl'>verticais</span>, lentos e de amplo alcance regional, que soerguem ou rebaixam áreas continentais estáveis (bacias sedimentares e escudos antigos) sem formar grandes cadeias montanhosas recentes[cite: 75].",
+              "<strong>Orogênese:</strong> Movimentos tectônicos <span class='term-hl'>horizontais</span> e compressivos (mais intensos), associados à convergência de placas, que dobram, falham e soerguem <span class='term-hl'>cadeias de montanhas</span> (ex.: Andes e Himalaia)[cite: 75].",
+              "<strong>Dica de prova:</strong> Epirogênese associa-se a reajustes de equilíbrio da crosta; orogênese associa-se a colisões e dobramentos modernos."
+            ]
+          },
+          {
+            title: "3. Agentes Endógenos: Terremotos e Vulcanismo",
+            tone: "tone-pink",
+            items: [
+              "<strong>Terremotos (Abalos sísmicos):</strong> Liberação brusca de energia acumulada nas rochas (falhas geológicas). O <span class='term-hl'>hipocentro</span> (ou foco) é o ponto interno; o <span class='term-hl'>epicentro</span> é a projeção na superfície. Em áreas oceânicas, podem gerar <span class='term-hl'>tsunamis</span>[cite: 75].",
+              "<strong>Vulcanismo:</strong> Ascensão de magma até a superfície por fraturas ou zonas de subducção. Gera solos férteis (como <span class='term-hl'>terra roxa</span> de decomposição basáltica), energia geotérmica e rochas ígneas/magmáticas[cite: 75].",
+              "<strong>Brasil:</strong> Por estar no interior da Placa Sul-Americana, não tem vulcanismo ativo recente nem grandes terremotos tectônicos frequentes, mas registra tremores de baixa magnitude e reativações antigas."
+            ]
+          },
+          {
+            title: "Esquema Visual: Limites de Placas, Epirogênese e Orogênese",
+            tone: "tone-emerald",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:6px 0;'><svg viewBox='0 0 680 215' style='width:100%; max-width:660px; height:auto; font-family:Nunito, sans-serif;'><rect x='4' y='4' width='672' height='207' rx='12' fill='#F8F6FC' stroke='#DCD2EB' stroke-width='1.5'/><rect x='16' y='12' width='648' height='24' rx='7' fill='#ECE3F5'/><text x='340' y='28' text-anchor='middle' font-size='11' font-weight='800' fill='#5E4387'>Tectonismo: Divergente, Convergente (Orogênese) e Vertical (Epirogênese)</text><rect x='18' y='46' width='208' height='152' rx='9' fill='#FFFFFF' stroke='#059669' stroke-width='1.4'/><text x='122' y='66' text-anchor='middle' font-size='10' font-weight='800' fill='#047857'>Divergente (Afastamento)</text><rect x='30' y='96' width='76' height='24' rx='4' fill='#C6EBD8' stroke='#059669'/><rect x='138' y='96' width='76' height='24' rx='4' fill='#C6EBD8' stroke='#059669'/><line x1='94' y1='82' x2='44' y2='82' stroke='#047857' stroke-width='2.5'/><polygon points='38,82 48,77 48,87' fill='#047857'/><line x1='150' y1='82' x2='200' y2='82' stroke='#047857' stroke-width='2.5'/><polygon points='206,82 196,77 196,87' fill='#047857'/><rect x='106' y='96' width='32' height='68' fill='#FCE3C4' stroke='#D97706' stroke-dasharray='3,2'/><text x='122' y='142' text-anchor='middle' font-size='8.5' font-weight='800' fill='#9A3412'>Rift / Dorsal</text><text x='122' y='184' text-anchor='middle' font-size='8.5' font-weight='700' fill='#35234A'>Nova crosta oceânica</text><rect x='236' y='46' width='208' height='152' rx='9' fill='#FFFFFF' stroke='#AD2163' stroke-width='1.4'/><text x='340' y='66' text-anchor='middle' font-size='10' font-weight='800' fill='#AD2163'>Convergente (Orogênese)</text><polygon points='262,114 316,74 364,74 418,114' fill='#E4D9F2' stroke='#7E5AA6' stroke-width='1.5'/><line x1='252' y1='132' x2='304' y2='132' stroke='#AD2163' stroke-width='2.5'/><polygon points='310,132 300,127 300,137' fill='#AD2163'/><line x1='428' y1='132' x2='376' y2='132' stroke='#AD2163' stroke-width='2.5'/><polygon points='370,132 380,127 380,137' fill='#AD2163'/><text x='340' y='162' text-anchor='middle' font-size='8.5' font-weight='800' fill='#5E4387'>Dobramento e falhas</text><text x='340' y='184' text-anchor='middle' font-size='8.5' font-weight='700' fill='#35234A'>Ex.: Andes e Himalaia</text><rect x='454' y='46' width='208' height='152' rx='9' fill='#FFFFFF' stroke='#D97706' stroke-width='1.4'/><text x='558' y='66' text-anchor='middle' font-size='10' font-weight='800' fill='#8A5A0A'>Epirogênese (Vertical)</text><rect x='474' y='104' width='168' height='26' rx='5' fill='#FAEECD' stroke='#D97706' stroke-width='1.4'/><line x1='520' y1='78' x2='520' y2='100' stroke='#D97706' stroke-width='2.5'/><polygon points='520,74 515,84 525,84' fill='#D97706'/><line x1='596' y1='134' x2='596' y2='162' stroke='#3D47A8' stroke-width='2.5'/><polygon points='596,166 591,156 601,156' fill='#3D47A8'/><text x='558' y='184' text-anchor='middle' font-size='8.5' font-weight='700' fill='#35234A'>Soerguimento e subsidência</text></svg></div>"
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) A Cordilheira dos Andes originou-se principalmente da convergência entre a placa de Nazca e a placa Sul-Americana. Esse processo tectônico compressivo, responsável pelo soerguimento de grandes cadeias montanhosas, corresponde a:",
+          answer: "Orogênese.",
+          steps: "A <span class='term-hl'>orogênese</span> envolve esforços horizontais intensos em zonas de colisão/subducção, formando dobramentos modernos; já a <span class='term-hl'>epirogênese</span> atua em movimentos verticais mais amplos e lentos[cite: 75]."
+        },
+        {
+          question: "Em um abalo sísmico, qual é a diferença entre hipocentro e epicentro?",
+          answer: "O hipocentro é o foco interno onde ocorre a ruptura; o epicentro é o ponto na superfície logo acima dele.",
+          steps: "A energia propaga-se em ondas sísmicas a partir do interior da crosta e costuma causar maiores danos próximos ao epicentro[cite: 75]."
         }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença principal entre orogênese e epirogênese?",
+          highlight: "Orogênese = montanhas por compressão horizontal; Epirogênese = movimentos verticais amplos",
+          explanation: "Ambos são processos tectônicos internos, mas com escalas e efeitos geomorfológicos distintos[cite: 75]."
+        },
+        {
+          front: "O que impulsiona o movimento das placas tectônicas sobre a astenosfera?",
+          highlight: "Correntes de convecção do manto",
+          explanation: "O calor interno da Terra gera fluxos convectivos que deslocam os blocos litosféricos[cite: 75]."
+        },
+        {
+          front: "Por que o Brasil não apresenta vulcanismo ativo recente como o Círculo de Fogo do Pacífico?",
+          highlight: "Posição intraplaca (longe das bordas ativas de placas)",
+          explanation: "A maior parte do território está no interior da Placa Sul-Americana[cite: 75]."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Tectonismo",
+          template: "O choque de placas que ergue cadeias montanhosas é a ___, enquanto o reajuste vertical em áreas continentais é a ___.",
+          answers: ["orogênese", "epirogênese"],
+          distractors: ["lixiviação", "erosão eólica", "sedimentação"],
+          explanation: "Orogênese e epirogênese diferenciam-se pelo sentido predominante do esforço tectônico[cite: 75]."
+        },
+        {
+          type: "Sismologia",
+          template: "O ponto de ruptura no interior da crosta é o ___, e sua projeção na superfície é o ___.",
+          answers: ["hipocentro", "epicentro"],
+          distractors: ["solstício", "albedo", "talude"],
+          explanation: "A partir do foco interno irradiam as ondas sísmicas[cite: 75]."
+        }
+      ],
+      vestibular: [
+        {
+          statement: "A teoria da deriva continental, formulada por Alfred Wegener, ganhou sustentação moderna com a tectônica de placas ao explicar que:",
+          options: [
+            "os continentes permanecem imóveis desde o Arqueano.",
+            "a litosfera é dividida em placas que se deslocam sobre o manto, favorecendo terremotos e vulcanismo nas bordas.",
+            "o vulcanismo ocorre apenas no interior de escudos cristalinos estáveis.",
+            "a orogênese resulta exclusivamente da ação das chuvas.",
+            "os oceanos impedem qualquer movimentação da crosta."
+          ],
+          correctIndex: 1,
+          explanation: "As bordas de placas concentram <span class='term-hl'>tectonismo</span>, <span class='term-hl'>terremotos</span> e <span class='term-hl'>vulcanismo</span>[cite: 75]."
+        },
+        {
+          statement: "Em relação aos agentes internos do relevo, o processo de epirogênese caracteriza-se por:",
+          options: [
+            "formar cadeias montanhosas recentes por colisão frontal imediata.",
+            "promover movimentos verticais lentos de soerguimento ou subsidência em áreas continentais.",
+            "ocorrer apenas por explosões vulcânicas submarinas.",
+            "eliminar bacias sedimentares por abrasão marinha.",
+            "substituir a gravidade pelo efeito Coriolis."
+          ],
+          correctIndex: 1,
+          explanation: "A <span class='term-hl'>epirogênese</span> atua em movimentos verticais de longa duração[cite: 75]."
+        },
+        {
+          statement: "Em áreas de subducção oceânica, a ocorrência de terremotos de grande magnitude no fundo do mar pode desencadear:",
+          options: [
+            "marés de quadratura sem deslocamento de água.",
+            "tsunamis capazes de atingir zonas costeiras distantes.",
+            "formação imediata de desertos subtropicais.",
+            "inversão do campo magnético terrestre.",
+            "chuvas orográficas apenas em planícies."
+          ],
+          correctIndex: 1,
+          explanation: "O deslocamento vertical do assoalho oceânico gera ondas de <span class='term-hl'>tsunami</span>[cite: 75]."
+        },
+        {
+          statement: "Solos férteis como a terra roxa no Brasil relacionam-se historicamente a rochas de origem:",
+          options: [
+            "evaporítica marinha.",
+            "vulcânica/magmática (derrames basálticos).",
+            "orgânica carbonífera recente.",
+            "glacial pleistocênica.",
+            "eólica desértica."
+          ],
+          correctIndex: 1,
+          explanation: "O intemperismo de <span class='term-hl'>basaltos</span> antigos originou solos férteis em porções do centro-sul brasileiro[cite: 75]."
+        },
+        {
+          statement: "Na comparação entre limites de placas, uma falha transformante distingue-se de um limite divergente por:",
+          options: [
+            "criar nova crosta oceânica por afastamento.",
+            "apresentar deslizamento lateral relativo sem criação ou destruição expressiva de litosfera.",
+            "gerar sempre uma fossa abissal com subducção profunda.",
+            "ocorrer apenas na atmosfera inferior.",
+            "anular a atividade sísmica."
+          ],
+          correctIndex: 1,
+          explanation: "Falhas transformantes envolvem cisalhamento lateral entre placas[cite: 75]."
+        }
+      ]
+    }
       ]
     }
   ]
