@@ -242,3 +242,11 @@ body {
   text-decoration: line-through;
   opacity: 0.65;
 }
+
+/* Conteúdo das apostilas */
+.tabela{overflow-x:auto;margin:.75rem 0}.tabela table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:480px}
+.tabela td{border:1px solid #c4dae8;padding:.5rem;vertical-align:top}.tabela tr:first-child td{background:#e6eff5;font-weight:800}
+.mapa-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.6rem;margin:.6rem 0}
+.mapa-grid>div{border:2px solid #c4dae8;border-radius:.8rem;padding:.75rem;font-size:.85rem}.mapa-grid p:first-child{font-weight:800}
+#study-container ul{list-style:disc;padding-left:1.25rem}#study-container li,#study-container p{margin:.35rem 0}
+.nota{border-left:4px solid #d4af4a;background:#feefb8;border-radius:.5rem;padding:.6rem .8rem;margin:.6rem 0;font-size:.85rem}
