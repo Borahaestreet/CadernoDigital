@@ -521,6 +521,76 @@ function getTotalTopicsCount() {
   return STUDY_DATA.reduce((acc, s) => acc + s.topics.length, 0);
 }
 
+function getFlatTopics() {
+  const flat = [];
+  STUDY_DATA.forEach((subj) => {
+    if (!Array.isArray(subj.topics)) return;
+    subj.topics.forEach((topic) => {
+      flat.push({ subjectId: subj.id, subjectName: subj.name, topic });
+    });
+  });
+  return flat;
+}
+
+function getAdjacentTopics() {
+  const flat = getFlatTopics();
+  const idx = flat.findIndex(
+    (entry) => entry.subjectId === currentSubjectId && entry.topic.id === currentTopicId
+  );
+  if (idx === -1) return { prev: null, next: null };
+  return {
+    prev: idx > 0 ? flat[idx - 1] : null,
+    next: idx < flat.length - 1 ? flat[idx + 1] : null
+  };
+}
+
+function goToAdjacentTopic(direction) {
+  const { prev, next } = getAdjacentTopics();
+  const target = direction === "next" ? next : prev;
+  if (!target) return;
+  showTopic(target.subjectId, target.topic.id, currentMode);
+  const topAnchor = document.getElementById("view-topic-container") || document.querySelector(".topbar");
+  if (topAnchor) {
+    topAnchor.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+}
+
+function buildTopicPagerHtml(position) {
+  const { prev, next } = getAdjacentTopics();
+  const prevTitle = prev ? prev.topic.title : "Início";
+  const nextTitle = next ? next.topic.title : "Fim";
+
+  return `
+    <nav class="topic-nav-bar topic-nav-bar--${position}" aria-label="Navegação entre tópicos (${position === "top" ? "topo" : "rodapé"})">
+      <button type="button" class="topic-nav-btn topic-nav-btn--prev" data-nav-dir="prev" ${prev ? "" : "disabled"} title="${prevTitle}">
+        <span aria-hidden="true">←</span>
+        <span class="topic-nav-label">${prev ? prevTitle : "Primeiro tópico"}</span>
+      </button>
+      <button type="button" class="topic-nav-btn topic-nav-btn--next" data-nav-dir="next" ${next ? "" : "disabled"} title="${nextTitle}">
+        <span class="topic-nav-label">${next ? "Próxima: " + nextTitle : "Último tópico"}</span>
+        <span aria-hidden="true">→</span>
+      </button>
+    </nav>
+  `;
+}
+
+function renderTopicPagerBars() {
+  if (!viewTopicContainerEl) return;
+  viewTopicContainerEl.querySelectorAll(".topic-nav-bar").forEach((el) => el.remove());
+
+  const headerEl = viewTopicContainerEl.querySelector(".workspace-header");
+  if (headerEl) {
+    headerEl.insertAdjacentHTML("afterend", buildTopicPagerHtml("top"));
+  }
+  viewTopicContainerEl.insertAdjacentHTML("beforeend", buildTopicPagerHtml("bottom"));
+
+  viewTopicContainerEl.querySelectorAll(".topic-nav-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      goToAdjacentTopic(btn.dataset.navDir);
+    });
+  });
+}
+
 function updateGlobalStats() {
   const totalTopics = getTotalTopicsCount();
   globalProgressPillEl.textContent = `✦ ${masteredTopics.size}/${totalTopics} tópicos dominados`;
