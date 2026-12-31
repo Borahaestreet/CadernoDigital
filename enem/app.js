@@ -239,7 +239,9 @@ function buildTeacherSpeechText(topic) {
     return cleanTextForSpeech(topic.audioScript);
   }
 
-  mm.nodes.forEach((node) => {
+  const parts = [];
+  const mm = topic.mindmap || { nodes: [] };
+  (mm.nodes || []).forEach((node) => {
     const titleClean = cleanTextForSpeech(node.title).replace(/^\d+[\.\)]\s*/, "");
     parts.push(`Sobre ${titleClean}:`);
 
@@ -1389,7 +1391,7 @@ function buildAudioTeacherBarHtml() {
         <button type="button" class="btn-audio-stop hidden" id="audio-stop-btn">
           <span>⏹️ Parar</span>
         </button>
-        <select class="audio-speed-select" id="audio-speed-select" id="audio-voice-select" aria-label="Velocidade da voz">
+        <select class="audio-speed-select" id="audio-speed-select" aria-label="Velocidade da voz">
           <option value="1" ${speechRate === 1 ? "selected" : ""}>1.0x</option>
           <option value="1.25" ${speechRate === 1.25 ? "selected" : ""}>1.25x</option>
           <option value="1.5" ${speechRate === 1.5 ? "selected" : ""}>1.5x</option>
@@ -1597,6 +1599,7 @@ function renderMindmap() {
   const audioBarHtml = buildAudioTeacherBarHtml();
   const practiceHtml = buildPracticeSectionHtml(topic);
   viewMindmapEl.innerHTML = `${audioBarHtml}${styleBarHtml}${mapBodyHtml}${practiceHtml}`;
+  renderTopicPagerBars();
   updateLayoutForMode();
 
   requestAnimationFrame(syncActiveMindmapConnectors);
@@ -1701,6 +1704,7 @@ function setMode(mode) {
   }
 
   updateLayoutForMode();
+  renderTopicPagerBars();
 
   if (!topic) return;
 
@@ -2230,7 +2234,7 @@ function renderVestibular() {
   targetEl.innerHTML = questions
     .map((q, qIdx) => {
       const optionsHtml = (Array.isArray(q?.options) ? q.options : [])
-  .map(
+        .map(
           (opt, optIdx) => `
           <button type="button" class="vest-option-btn" data-q-idx="${qIdx}" data-opt-idx="${optIdx}">
             <span class="vest-option-letter">${letters[optIdx] || optIdx + 1}</span>
