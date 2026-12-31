@@ -24,6 +24,8 @@
   --rfb-gold: #E8C872;
   --bcb-blue: #C9D8E8;
   --crp-mint: #CBE5D8;
+  --anpd-lilac: #D8C7F0;
+  --prf-sand: #DFCBB5;
 
   /* Destaque de termos-chave (.term-hl) */
   --hl-bg: rgba(232, 200, 114, 0.35);
@@ -50,7 +52,6 @@ body {
   font-family: var(--font-body);
   color: var(--text-main);
   line-height: 1.65;
-  /* Combinação do fundo creme (#FAF6EE) com pontilhado lavanda (#DACADD / #EDE8ED) */
   background-color: var(--bg-parchment);
   background-image:
     radial-gradient(var(--dot-lavender) 1.45px, transparent 1.45px),
@@ -141,6 +142,17 @@ body {
   margin-top: 1rem;
 }
 
+.storage-alert {
+  margin-top: 1.15rem;
+  padding: 0.95rem 1.15rem;
+  border-radius: 14px;
+  background-color: rgba(237, 232, 237, 0.55);
+  border: 1.5px solid var(--enem-accent-soft);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
 /* Destaque padrão para conceitos e termos principais */
 .term-hl {
   background-color: var(--hl-bg);
@@ -157,6 +169,7 @@ body {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1.35rem;
+  align-items: stretch;
 }
 
 .notebook-card {
@@ -310,6 +323,56 @@ body {
   color: var(--crp-mint);
 }
 
+/* --- Botão 5: CONCURSO - ANPD 2026 --- */
+.card-anpd {
+  background-color: var(--concurso-bg);
+  color: var(--concurso-text);
+  border: 2.5px solid var(--anpd-lilac);
+  box-shadow: 0 8px 20px rgba(78, 54, 41, 0.18);
+}
+
+.card-anpd:hover,
+.card-anpd:focus-visible {
+  background-color: var(--concurso-bg-hover);
+  box-shadow: 0 14px 28px rgba(78, 54, 41, 0.28);
+}
+
+.card-anpd .card-tag {
+  background-color: rgba(216, 199, 240, 0.18);
+  color: var(--anpd-lilac);
+  border: 1px solid rgba(216, 199, 240, 0.45);
+}
+
+.card-anpd .card-title,
+.card-anpd .card-action {
+  color: var(--anpd-lilac);
+}
+
+/* --- Botão 6: CONCURSO - PRF --- */
+.card-prf {
+  background-color: var(--concurso-bg);
+  color: var(--concurso-text);
+  border: 2.5px solid var(--prf-sand);
+  box-shadow: 0 8px 20px rgba(78, 54, 41, 0.18);
+}
+
+.card-prf:hover,
+.card-prf:focus-visible {
+  background-color: var(--concurso-bg-hover);
+  box-shadow: 0 14px 28px rgba(78, 54, 41, 0.28);
+}
+
+.card-prf .card-tag {
+  background-color: rgba(223, 203, 181, 0.18);
+  color: var(--prf-sand);
+  border: 1px solid rgba(223, 203, 181, 0.45);
+}
+
+.card-prf .card-title,
+.card-prf .card-action {
+  color: var(--prf-sand);
+}
+
 /* ==========================================================================
    CAIXA DE AVISO / NOTA FINAL
    ========================================================================== */
@@ -340,6 +403,29 @@ body {
   font-size: 0.88rem;
   font-weight: 600;
   color: var(--text-muted);
+}
+
+.footer-notebooks-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 0.65rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer-bottom-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.65rem 1.25rem;
+}
+
+.back-to-top-btn {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background-color: var(--enem-bg);
+  border: 1.5px solid var(--enem-accent-soft);
 }
 
 .site-footer a {
