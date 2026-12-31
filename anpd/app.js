@@ -1230,7 +1230,6 @@ function setupSearch() {
     results.classList.remove('hidden');
   });
 }
-
 document.addEventListener('DOMContentLoaded', () => {
   loadState();
   renderChecklistAccordion();
@@ -1245,4 +1244,3 @@ document.addEventListener('DOMContentLoaded', () => {
     showToast('Progresso reiniciado.');
   });
 });
-```[cite: 47, 48, 49, 50, 51, 55, 58, 61, 63, 67, 70, 73, 76]
