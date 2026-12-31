@@ -2765,3 +2765,96 @@ svg text[fill="#705B8A"] {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* ==================== NAVEGAÇÃO RÁPIDA ENTRE TÓPICOS ==================== */
+.topic-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.topic-nav-bar--top {
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1.5px dashed var(--lilac-rose);
+}
+
+.topic-nav-bar--bottom {
+  margin-top: 1.5rem;
+  padding-top: 1.1rem;
+  border-top: 1.5px dashed var(--lilac-main);
+}
+
+.topic-nav-btn {
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+  background: #FFF;
+  border: 1.5px solid var(--lilac-main);
+  border-radius: 0.9rem;
+  padding: 0.62rem 1rem;
+  min-height: 44px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  box-shadow: 0 3px 8px rgba(104, 75, 147, 0.08);
+  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.topic-nav-btn:hover:not(:disabled) {
+  background: var(--subj-bg, var(--surface-soft));
+  border-color: var(--subj-accent, var(--primary));
+  transform: translateY(-1px);
+}
+
+.topic-nav-btn--next {
+  margin-left: auto;
+  color: #FFF;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  border-color: transparent;
+  box-shadow: 0 5px 12px rgba(104, 75, 147, 0.24);
+}
+
+.topic-nav-btn--next:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.topic-nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.topic-nav-label {
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .topic-nav-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+
+  .topic-nav-btn {
+    justify-content: center;
+    padding: 0.65rem 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  .topic-nav-btn--next {
+    margin-left: 0;
+  }
+
+  .topic-nav-label {
+    max-width: 115px;
+  }
+}
