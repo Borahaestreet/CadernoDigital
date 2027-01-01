@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Caderno Virtual • ENEM &amp; Vestibulares</title>
   <!-- Google Fonts 100% compatíveis com acentuação em Português BR -->
@@ -31,7 +30,7 @@
     </div>
   </header>
  
-  <!-- ==================== LAYOUT PRINCIPAL (4 COLUNAS NA HOME) ==================== -->
+  <!-- ==================== LAYOUT PRINCIPAL ==================== -->
   <div class="app-layout is-home">
 
     <!-- Menu lateral (aparece apenas dentro de uma matéria, mostrando 1 matéria por vez) -->
@@ -48,11 +47,17 @@
 
       <div class="subject-tabs hidden" id="subject-tabs" role="tablist" aria-label="Matérias"></div>
 
+      <!-- Botão exclusivo de Português: Mapa Interativo Geral -->
+      <button type="button" class="port-supermap-btn hidden" id="port-supermap-btn">
+        <span>🗺️ Mapa Interativo Geral</span>
+        <span class="port-supermap-pill">Novo</span>
+      </button>
+
       <div class="topic-section-label" id="topics-heading">Tópicos</div>
       <div class="topic-list" id="topic-list"></div>
     </aside>
 
-    <!-- Coluna 3: Bloco branco principal -->
+    <!-- Coluna principal: Bloco branco -->
     <main class="workspace">
 
       <!-- ==================== VIEW 0: PÁGINA INICIAL ==================== -->
@@ -168,7 +173,7 @@
         <button type="button" class="btn-secondary" id="empty-back-home-btn">🏠 Voltar para o Início</button>
       </section>
 
-      <!-- ==================== VIEW 1: ÁREA DO TÓPICO (MAPA MENTAL, FLASHCARDS & COMPLETAR) ==================== -->
+      <!-- ==================== VIEW 1: ÁREA DO TÓPICO ==================== -->
       <div id="view-topic-container" class="hidden">
         <div class="workspace-header">
           <div>
@@ -371,7 +376,7 @@
 
         </section>
 
-        <!-- CONTAINER 3: JOGUINHO "COMPLETAR" (LACUNAS / FÓRMULAS / CÁLCULOS) -->
+        <!-- CONTAINER 3: JOGUINHO "COMPLETAR" -->
         <section id="view-fillblank" class="fillblank-stage hidden">
 
           <!-- Subtela A: Desafio Ativo -->
@@ -416,7 +421,7 @@
             </div>
           </div>
 
-         <!-- Subtela B: Resultado Final da Rodada -->
+          <!-- Subtela B: Resultado Final da Rodada -->
           <div id="fb-summary-screen" class="fc-summary hidden">
             <div class="summary-top">
               <span class="stat-pill">🧩 Rodada Concluída</span>
@@ -447,11 +452,9 @@
           </div>
 
         </section>
-      <!-- CONTAINER 4: QUESTÕES DE VESTIBULARES -->
-        <section id="view-vestibular" class="vestibular-stage hidden">
-          <div id="vest-questions-container" class="vest-questions-list"></div>
 
-          <!-- CAIXA DE EXPLICAÇÃO (EDITE O TEXTO ABAIXO SEMPRE QUE QUISER) -->
+        <!-- CONTAINER 4: QUESTÕES DE VESTIBULARES -->
+        <section id="view-vestibular" class="vestibular-stage hidden">
           <div class="vest-intro-box">
             <strong>💡 Sobre esta seção</strong>
             <p>
@@ -459,13 +462,11 @@
             </p>
           </div>
 
-          <!-- LISTA DAS QUESTÕES (PREENCHIDA AUTOMATICAMENTE PELO JS) -->
           <div id="vest-questions-container" class="vest-questions-list"></div>
+        </section>
 
-        </section>
-        
-          <!-- Renderizado dinamicamente via JS -->
-        </section>
+        <!-- CONTAINER 5: MAPA INTERATIVO GERAL DE PORTUGUÊS -->
+        <section id="view-port-supermap" class="port-supermap-stage hidden"></section>
       </div>
 
     </main>
@@ -483,9 +484,8 @@
     </p>
   </footer>
   
-    <!-- Lista geral das matérias (cada arquivo abaixo adiciona o seu conteúdo aqui) -->
+  <!-- Lista geral das matérias -->
   <script>const STUDY_DATA = [];</script>
-  <!-- Matérias (1 arquivo por matéria na pasta materias/) -->
   <script src="materias/biologia.js"></script>
   <script src="materias/fisica.js"></script>
   <script src="materias/geografia.js"></script>
@@ -500,7 +500,6 @@
   <script src="materias/filosofia.js"></script>
   <script src="materias/sociologia.js"></script>
   <script src="materias/linguas.js"></script>
-  <!-- Motor do site -->
   <script src="roteiros.js"></script>
   <script src="app.js"></script>
 </body>
