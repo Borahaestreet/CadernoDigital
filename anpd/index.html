@@ -59,9 +59,6 @@
             onclick="openHomePage()"
             class="flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-extrabold transition-all flex items-center justify-center gap-1.5 bg-[#feefb8] text-[#432f2e] shadow-sm"
           >
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
-            </svg>
             <span>Guia Inicial</span>
           </button>
           <button
@@ -88,9 +85,6 @@
             onclick="switchModuleGroup('material')"
             class="flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 text-[#feefb8]/85 hover:text-[#feefb8] hover:bg-[#432f2e]"
           >
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-            </svg>
             <span>Material</span>
           </button>
           <a
@@ -109,9 +103,6 @@
             autocomplete="off"
             class="w-full bg-[#fffdf7] border border-[#c4dae8] focus:border-[#feefb8] focus:outline-none rounded-xl pl-9 pr-3 py-2 text-xs font-semibold text-[#432f2e] placeholder-[#432f2e]/55 transition-colors"
           />
-          <svg class="w-4 h-4 text-[#432f2e]/70 absolute left-3 top-2.5 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
-          </svg>
           <div id="search-results" class="hidden absolute right-0 mt-1.5 w-full sm:w-80 bg-[#fffdf7] border-2 border-[#432f2e]/20 rounded-xl shadow-2xl overflow-hidden z-50 max-h-72 overflow-y-auto"></div>
         </div>
 
@@ -194,7 +185,7 @@
           </h2>
 
           <p class="text-sm sm:text-base font-medium text-[#432f2e]/90 leading-relaxed">
-            Este caderno digital reúne os conteúdos das suas apostilas da <span class="term-hl">ANPD 2026</span> (banca <span class="term-hl">Cebraspe</span>) organizados em <span class="term-hl">9 módulos completos</span>, com teoria esquematizada, tabelas comparativas, diagramas em SVG, roteiros em áudio e simulados de Certo ou Errado comentados.
+            Este caderno digital reúne os conteúdos das apostilas da <span class="term-hl">ANPD 2026</span> (banca <span class="term-hl">Cebraspe</span>) organizados em <span class="term-hl">9 módulos completos</span>, com teoria esquematizada, tabelas comparativas, diagramas em SVG, roteiros em áudio e simulados de Certo ou Errado comentados.
           </p>
 
           <div class="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
@@ -225,10 +216,10 @@
           </div>
           <h4 class="text-base font-extrabold text-[#432f2e]">Conhecimentos Básicos e Legislação Base</h4>
           <ul class="text-xs sm:text-sm font-medium text-[#432f2e]/90 space-y-1.5 list-disc list-inside">
-            <li><span class="font-extrabold text-[#432f2e]">B1:</span> Direito Administrativo (Atos, Poderes, Lei 8.112 e Lei 9.784)</li>
-            <li><span class="font-extrabold text-[#432f2e]">B2:</span> Noções de Regulação e Agências Reguladoras (Lei 13.848, LINDB)</li>
-            <li><span class="font-extrabold text-[#432f2e]">B3:</span> Políticas Públicas Digitais (Lei 14.129/2021 e Regulação Global)</li>
-            <li><span class="font-extrabold text-[#432f2e]">B4:</span> ECA Digital (Lei nº 15.211/2025 e Decreto nº 12.880/2026)</li>
+            <li>B1: Direito Administrativo (Atos, Poderes, Lei 8.112 e Lei 9.784)</li>
+            <li>B2: Noções de Regulação e Agências Reguladoras (Lei 13.848, LINDB)</li>
+            <li>B3: Políticas Públicas Digitais (Lei 14.129/2021 e Regulação Global)</li>
+            <li>B4: ECA Digital (Lei nº 15.211/2025 e Decreto nº 12.880/2026)</li>
           </ul>
           <button type="button" onclick="switchModuleGroup('basicos')" class="w-full mt-2 py-2.5 rounded-xl bg-[#c4dae8]/60 hover:bg-[#c4dae8] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold transition-colors">
             Abrir Trilha do Módulo I →
@@ -242,11 +233,11 @@
           </div>
           <h4 class="text-base font-extrabold text-[#432f2e]">Conhecimentos Específicos e Discursivas</h4>
           <ul class="text-xs sm:text-sm font-medium text-[#432f2e]/90 space-y-1.5 list-disc list-inside">
-            <li><span class="font-extrabold text-[#432f2e]">E1:</span> LGPD Completa (Lei nº 13.709/2018)</li>
-            <li><span class="font-extrabold text-[#432f2e]">E2:</span> Metodologia de Pesquisa e Produção de Conhecimento</li>
-            <li><span class="font-extrabold text-[#432f2e]">E3:</span> Gestão de Riscos, Governança e Conformidade</li>
-            <li><span class="font-extrabold text-[#432f2e]">E4:</span> Gestão Pública (Estratégia, KPIs, BPM e Lei 14.133/2021)</li>
-            <li><span class="font-extrabold text-[#432f2e]">E5:</span> Redação e Situação-Problema Cebraspe (Peso 3)</li>
+            <li>E1: LGPD Completa (Lei nº 13.709/2018)</li>
+            <li>E2: Metodologia de Pesquisa e Produção de Conhecimento</li>
+            <li>E3: Gestão de Riscos, Governança e Conformidade</li>
+            <li>E4: Gestão Pública (Estratégia, KPIs, BPM e Lei 14.133/2021)</li>
+            <li>E5: Redação e Situação-Problema Cebraspe (Peso 3)</li>
           </ul>
           <button type="button" onclick="switchModuleGroup('especificos')" class="w-full mt-2 py-2.5 rounded-xl bg-[#feefb8] hover:bg-[#f9e396] border border-[#432f2e]/20 text-[#432f2e] text-xs font-extrabold transition-colors">
             Abrir Trilha do Módulo II →
@@ -264,7 +255,7 @@
               </h3>
             </div>
             <p class="text-xs sm:text-sm font-medium text-[#432f2e]/80">
-              Clique em uma disciplina para abrir ou fechar os tópicos. Seu progresso fica salvo no navegador.
+              Clique em uma disciplina para abrir ou fechar os tópicos. O progresso fica salvo no navegador.
             </p>
           </div>
 
@@ -297,7 +288,15 @@
 
   <footer class="border-t-2 border-[#432f2e]/15 bg-[#f3ede0] py-5 mt-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-semibold text-[#432f2e]/80">
-      <p>Caderno Digital: ANPD 2026 • Especialista em Regulação (Cargo 3 • Banca Cebraspe).</p>
+      <div class="space-y-1 text-center sm:text-left">
+        <p>Caderno Digital: ANPD 2026 • Especialista em Regulação (Cargo 3 • Banca Cebraspe).</p>
+        <p>
+          Em caso de erros comunicar no meu twitter/X:
+          <a href="https://x.com/borahaestreet" target="_blank" rel="noopener noreferrer" class="underline font-extrabold text-[#432f2e]">@borahaestreet</a>
+          •
+          <a href="../index.html" class="underline font-extrabold text-[#432f2e]">&larr; Voltar ao Portal do Caderno Digital</a>
+        </p>
+      </div>
       <button id="reset-progress-btn" type="button" class="text-[#432f2e] hover:text-rose-700 font-bold transition-colors underline underline-offset-4">
         Reiniciar progresso salvo
       </button>
