@@ -656,6 +656,99 @@ function showHome() {
   updateLayoutForMode();
   renderHomeStats();
   renderSidebar();
+   let isTopicListCollapsed = true;
+
+function ensureTopicCollapseControl() {
+  const heading = document.getElementById("topics-heading");
+  const collapseBtn = document.getElementById("btn-collapse-topics");
+  if (!heading || !topicListEl || !collapseBtn) return;
+
+  if (!collapseBtn.dataset.bound) {
+    collapseBtn.dataset.bound = "true";
+    collapseBtn.addEventListener("click", () => {
+      isTopicListCollapsed = !isTopicListCollapsed;
+      topicListEl.classList.toggle("is-collapsed", isTopicListCollapsed);
+      collapseBtn.setAttribute("aria-expanded", String(!isTopicListCollapsed));
+      collapseBtn.textContent = isTopicListCollapsed ? "▾ Ver todos" : "▴ Recolher";
+    });
+  }
+
+  topicListEl.classList.toggle("is-collapsed", isTopicListCollapsed);
+  collapseBtn.setAttribute("aria-expanded", String(!isTopicListCollapsed));
+  collapseBtn.textContent = isTopicListCollapsed ? "▾ Ver todos" : "▴ Recolher";
+}
+
+function getAdjacentTopicEntry(direction) {
+  const subj = getCurrentSubject();
+  const topics = Array.isArray(subj.topics) ? subj.topics : [];
+  const idx = topics.findIndex((t) => t.id === currentTopicId);
+
+  if (direction === "next") {
+    if (idx !== -1 && idx + 1 < topics.length) {
+      return { subjectId: subj.id, topicId: topics[idx + 1].id, label: `Próximo: ${topics[idx + 1].title}` };
+    }
+    const sIdx = STUDY_DATA.findIndex((s) => s.id === subj.id);
+    for (let i = sIdx + 1; i < STUDY_DATA.length; i++) {
+      if (STUDY_DATA[i].topics && STUDY_DATA[i].topics.length > 0) {
+        return {
+          subjectId: STUDY_DATA[i].id,
+          topicId: STUDY_DATA[i].topics[0].id,
+          label: `Próxima matéria: ${STUDY_DATA[i].name}`
+        };
+      }
+    }
+    return null;
+  }
+
+  if (idx > 0) {
+    return { subjectId: subj.id, topicId: topics[idx - 1].id, label: `Anterior: ${topics[idx - 1].title}` };
+  }
+  const sIdx = STUDY_DATA.findIndex((s) => s.id === subj.id);
+  for (let i = sIdx - 1; i >= 0; i--) {
+    if (STUDY_DATA[i].topics && STUDY_DATA[i].topics.length > 0) {
+      const prevTopics = STUDY_DATA[i].topics;
+      const last = prevTopics[prevTopics.length - 1];
+      return {
+        subjectId: STUDY_DATA[i].id,
+        topicId: last.id,
+        label: `Matéria anterior: ${STUDY_DATA[i].name}`
+      };
+    }
+  }
+  return null;
+}
+
+function renderTopicPagerBars() {
+  if (!viewTopicContainerEl) return;
+  viewTopicContainerEl.querySelectorAll(".topic-nav-bar").forEach((el) => el.remove());
+
+  const prev = getAdjacentTopicEntry("prev");
+  const next = getAdjacentTopicEntry("next");
+
+  const buildBar = (pos) => `
+    <nav class="topic-nav-bar topic-nav-bar--${pos}" aria-label="Navegação entre tópicos e matérias">
+      <button type="button" class="topic-nav-btn" data-dir="prev" ${prev ? "" : "disabled"}>
+        <span>← ${prev ? prev.label : "Início"}</span>
+      </button>
+      <button type="button" class="topic-nav-btn topic-nav-btn--next" data-dir="next" ${next ? "" : "disabled"}>
+        <span>${next ? next.label : "Fim"} →</span>
+      </button>
+    </nav>
+  `;
+
+  const headerEl = viewTopicContainerEl.querySelector(".workspace-header");
+  if (headerEl) headerEl.insertAdjacentHTML("afterend", buildBar("top"));
+  viewTopicContainerEl.insertAdjacentHTML("beforeend", buildBar("bottom"));
+
+  viewTopicContainerEl.querySelectorAll(".topic-nav-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const entry = getAdjacentTopicEntry(btn.dataset.dir);
+      if (!entry) return;
+      showTopic(entry.subjectId, entry.topicId, currentMode);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+}
 }
 
 function showEmptySubject(subjectId) {
