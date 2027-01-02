@@ -2936,3 +2936,114 @@ svg text[fill="#705B8A"] {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==================== SIDEBAR RETRÁTIL E NAVEGAÇÃO ENTRE MATÉRIAS ==================== */
+.topic-collapse-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.45rem;
+}
+
+.topic-collapse-bar .topic-section-label {
+  margin-bottom: 0;
+}
+
+.btn-collapse-topics {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+  background: #FFF;
+  border: 1.5px solid var(--lilac-main);
+  padding: 0.24rem 0.62rem;
+  border-radius: 999px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.btn-collapse-topics:hover {
+  background: var(--surface-soft);
+}
+
+.topic-list.is-collapsed {
+  max-height: 230px;
+  overflow-y: auto;
+  padding-right: 0.25rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--lilac-main) transparent;
+}
+
+.topic-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.topic-nav-bar--top {
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1.5px dashed var(--lilac-rose);
+}
+
+.topic-nav-bar--bottom {
+  margin-top: 1.35rem;
+  padding-top: 1rem;
+  border-top: 1.5px dashed var(--lilac-main);
+}
+
+.topic-nav-btn {
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+  background: #FFF;
+  border: 1.5px solid var(--lilac-main);
+  border-radius: 0.9rem;
+  padding: 0.62rem 1rem;
+  min-height: 44px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  box-shadow: 0 3px 8px rgba(104, 75, 147, 0.08);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.topic-nav-btn:hover:not(:disabled) {
+  background: var(--subj-bg, var(--surface-soft));
+  transform: translateY(-1px);
+}
+
+.topic-nav-btn--next {
+  margin-left: auto;
+  color: #FFF;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  border-color: transparent;
+}
+
+.topic-nav-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .topic-nav-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+
+  .topic-nav-btn {
+    justify-content: center;
+    padding: 0.65rem 0.7rem;
+    font-size: 0.78rem;
+  }
+
+  .topic-nav-btn--next {
+    margin-left: 0;
+  }
+}
